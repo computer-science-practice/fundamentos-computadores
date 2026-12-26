@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambiar-de-signo
+enunciado:
+  es: Para escribir −14 con 8 bits alguien da 1111 0001. ¿Qué ha olvidado?
+  en: To write −14 with 8 bits someone gives 1111 0001. What did they forget?
+opciones:
+- texto:
+    es: Invertir los bits
+    en: To invert the bits
+  porque:
+    es: 'Ya están invertidos: 14 es 0000 1110.'
+    en: 'They are already inverted: 14 is 0000 1110.'
+- texto:
+    es: Poner el signo delante
+    en: To put the sign in front
+  porque:
+    es: El primer bit ya es 1.
+    en: The first bit is already 1.
+- texto:
+    es: 'Nada: está bien'
+    en: 'Nothing: it is right'
+  porque:
+    es: −14 es 1111 0010.
+    en: −14 is 1111 0010.
+- texto:
+    es: Sumar 1 después de invertir
+    en: To add 1 after inverting
+  correcta: true
+  porque:
+    es: Lo que ha escrito es −15.
+    en: What they wrote is −15.
+pistas:
+- es: Calcula cuánto vale lo que ha escrito.
+  en: Work out what they wrote is worth.
+explicacion:
+  es: Invertir da −x − 1; falta el 1. Ver [[cambiar-de-signo]].
+  en: Inverting gives −x − 1; the 1 is missing. See [[cambiar-de-signo]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- signo-y-magnitud
+enunciado:
+  es: ¿Qué número es 1100 0001 en signo y magnitud?
+  en: Which number is 1100 0001 in sign and magnitude?
+base: 10
+solucion: '-65'
+pistas:
+- es: El primer bit es solo el signo.
+  en: The first bit is only the sign.
+explicacion:
+  es: Signo negativo y magnitud 65. Ver [[signo-y-magnitud]].
+  en: Negative sign and magnitude 65. See [[signo-y-magnitud]].

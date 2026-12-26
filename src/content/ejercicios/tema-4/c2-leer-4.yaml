@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- valor-en-complemento-a-2
+enunciado:
+  es: ¿Qué número es 1111 1100 en complemento a 2?
+  en: Which number is 1111 1100 in two's complement?
+base: 10
+solucion: '-4'
+pistas:
+- es: El primer bit pesa en negativo.
+  en: The first bit has a negative weight.
+explicacion:
+  es: −128 + 64 + 32 + 16 + 8 + 4 = −4. Ver [[valor-en-complemento-a-2|cómo se lee]].
+  en: −128 + 64 + 32 + 16 + 8 + 4 = −4. See [[valor-en-complemento-a-2|how to read it]].

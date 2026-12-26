@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- signo-y-magnitud
+enunciado:
+  es: Escribe −3 en signo y magnitud con 5 bits.
+  en: Write −3 in sign and magnitude with 5 bits.
+base: 2
+solucion: 1 0011
+cifras: 5
+pistas:
+- es: Primero el signo y después el número sin signo.
+  en: First the sign and then the number without its sign.
+explicacion:
+  es: El signo es 1 y 3 con 4 bits es 0011. Ver [[signo-y-magnitud]].
+  en: The sign is 1 and 3 with 4 bits is 0011. See [[signo-y-magnitud]].

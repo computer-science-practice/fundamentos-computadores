@@ -1,0 +1,9 @@
+nombre: { es: "Signo y magnitud", en: "Sign and magnitude" }
+tipo: definicion
+definicion:
+  es: "El primer bit dice el signo (1, negativo) y los demás, el número sin signo."
+  en: "The first bit gives the sign (1, negative) and the others, the number without its sign."
+ejemplo:
+  es: "Con 8 bits, −5 es 1000 0101."
+  en: "With 8 bits, −5 is 1000 0101."
+relacionados: [problemas-de-signo-y-magnitud, complemento-a-2]

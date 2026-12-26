@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- signo-y-magnitud
+enunciado:
+  es: ¿Qué número es 1001 0100 en signo y magnitud?
+  en: Which number is 1001 0100 in sign and magnitude?
+base: 10
+solucion: '-20'
+pistas:
+- es: El primer bit es solo el signo.
+  en: The first bit is only the sign.
+explicacion:
+  es: Signo negativo y magnitud 20. Ver [[signo-y-magnitud]].
+  en: Negative sign and magnitude 20. See [[signo-y-magnitud]].

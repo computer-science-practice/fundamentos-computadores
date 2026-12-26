@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- valor-en-complemento-a-2
+enunciado:
+  es: ¿Qué número es 100 0110, de 7 bits, en complemento a 2?
+  en: Which number is 100 0110, with 7 bits, in two's complement?
+base: 10
+solucion: '-58'
+pistas:
+- es: El primer bit pesa en negativo; los demás, como siempre.
+  en: The first bit has a negative weight; the others, as usual.
+explicacion:
+  es: −64 + 4 + 2 = −58. Ver [[valor-en-complemento-a-2]].
+  en: −64 + 4 + 2 = −58. See [[valor-en-complemento-a-2]].

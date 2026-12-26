@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- mismos-bits-varios-valores
+- valor-en-complemento-a-2
+- representacion-en-exceso
+enunciado:
+  es: Un byte se escribe en hexadecimal como 5A. ¿Cuánto vale en cada representación?
+  en: A byte is written in hexadecimal as 5A. What is it worth in each representation?
+columnas:
+- es: Signo y magnitud
+  en: Sign and magnitude
+- es: Complemento a 2
+  en: Two's complement
+- es: Exceso 127
+  en: Excess 127
+filas:
+- - ?90
+  - ?90
+  - ?-37
+casillas: dec
+pistas:
+- es: Pásalo a binario y mira el primer bit.
+  en: Convert it to binary and look at the first bit.
+explicacion:
+  es: 5A₁₆ = 0101 1010, que como natural es 90. Ver [[mismos-bits-varios-valores]].
+  en: 5A₁₆ = 0101 1010, which as a natural number is 90. See [[mismos-bits-varios-valores]].

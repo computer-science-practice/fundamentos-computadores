@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- extension-de-signo
+- escribir-en-complemento-a-2
+enunciado:
+  es: Escribe −90 en complemento a 2 con 16 bits, en hexadecimal.
+  en: Write −90 in two's complement with 16 bits, in hexadecimal.
+base: 16
+solucion: FFA6
+cifras: 4
+pistas:
+- es: Escríbelo con 8 bits y extiende el signo.
+  en: Write it with 8 bits and extend the sign.
+explicacion:
+  es: Con 8 bits es 1010 0110; con 16, 1111 1111 1010 0110, que es FFA6. Ver [[extension-de-signo]].
+  en: With 8 bits it is 1010 0110; with 16, 1111 1111 1010 0110, which is FFA6. See [[extension-de-signo]].

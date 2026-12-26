@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −1 en complemento a 2 con 4 bits.
+  en: Write −1 in two's complement with 4 bits.
+base: 2
+solucion: '1111'
+cifras: 4
+pistas:
+- es: Escribe el positivo, invierte los bits y suma 1.
+  en: Write the positive number, invert the bits and add 1.
+explicacion:
+  es: 1 es 0001; invertido, 1110; más 1, 1111. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 1 is 0001; inverted, 1110; plus 1, 1111. See [[cambiar-de-signo|changing the sign]].

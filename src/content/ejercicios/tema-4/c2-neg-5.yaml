@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −64 en complemento a 2 con 8 bits.
+  en: Write −64 in two's complement with 8 bits.
+base: 2
+solucion: 1100 0000
+cifras: 8
+pistas:
+- es: Escribe el positivo, invierte los bits y suma 1.
+  en: Write the positive number, invert the bits and add 1.
+explicacion:
+  es: 64 es 0100 0000; invertido, 1011 1111; más 1, 1100 0000. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 64 is 0100 0000; inverted, 1011 1111; plus 1, 1100 0000. See [[cambiar-de-signo|changing the sign]].

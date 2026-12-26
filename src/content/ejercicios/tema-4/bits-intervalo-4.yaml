@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-del-complemento-a-2
+enunciado:
+  es: ¿Cuántos bits hacen falta como mínimo para guardar en complemento a 2 cualquier entero de −513 a
+    0?
+  en: How many bits are needed at least to store in two's complement any integer from −513 to 0?
+base: 10
+solucion: '11'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 'Comprueba los dos extremos: el rango no es simétrico.'
+  en: 'Check both ends: the range is not symmetrical.'
+explicacion:
+  es: Con 10 bits se va de −512 a 511, que no basta; con 11, de −1024 a 1023. Ver [[rango-del-complemento-a-2]].
+  en: With 10 bits you go from −512 to 511, which is not enough; with 11, from −1024 to 1023. See [[rango-del-complemento-a-2]].

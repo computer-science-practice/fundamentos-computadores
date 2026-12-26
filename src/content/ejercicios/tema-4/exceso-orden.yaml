@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-en-exceso
+enunciado:
+  es: ¿Qué ventaja tiene el exceso frente al complemento a 2?
+  en: What advantage does excess have over two's complement?
+opciones:
+- texto:
+    es: El 0 es todo ceros
+    en: 0 is all zeros
+  porque:
+    es: En exceso, todo ceros es el menor número.
+    en: In excess, all zeros is the smallest number.
+- texto:
+    es: Caben más números
+    en: More numbers fit
+  porque:
+    es: Con n bits siempre hay 2ⁿ combinaciones.
+    en: With n bits there are always 2ⁿ combinations.
+- texto:
+    es: Se comparan como si fueran naturales
+    en: They are compared as if they were natural numbers
+  correcta: true
+  porque:
+    es: Cuanto mayor es el número, mayor es la combinación de bits.
+    en: The larger the number, the larger the combination of bits.
+- texto:
+    es: Se suman sin ninguna corrección
+    en: They are added without any correction
+  porque:
+    es: Al sumar dos, el exceso se cuenta dos veces.
+    en: When adding two, the excess is counted twice.
+pistas:
+- es: Escribe −1 y 1 en las dos.
+  en: Write −1 and 1 in both.
+explicacion:
+  es: En complemento a 2, −1 (1111) parece mayor que 1 (0001); en [[representacion-en-exceso|exceso]],
+    no.
+  en: In two's complement, −1 (1111) looks larger than 1 (0001); in [[representacion-en-exceso|excess]],
+    it does not.

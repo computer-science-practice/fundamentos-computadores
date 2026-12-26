@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −45 en complemento a 2 con 7 bits.
+  en: Write −45 in two's complement with 7 bits.
+base: 2
+solucion: 101 0011
+cifras: 7
+pistas:
+- es: Copia desde la derecha hasta el primer 1 e invierte el resto.
+  en: Copy from the right up to the first 1 and invert the rest.
+explicacion:
+  es: 45 es 010 1101; invertido y más 1, 101 0011. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 45 is 010 1101; inverted and plus 1, 101 0011. See [[cambiar-de-signo|changing the sign]].

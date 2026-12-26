@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desplazamiento-aritmetico
+enunciado:
+  es: En complemento a 2 con 8 bits, −50 se desplaza 3 puestos a la derecha conservando el signo. ¿Qué
+    número queda?
+  en: In two's complement with 8 bits, −50 is shifted 3 places to the right keeping the sign. Which number
+    is left?
+base: 10
+solucion: '-7'
+pistas:
+- es: −50 / 8 = −6,25, y se redondea hacia abajo.
+  en: −50 / 8 = −6.25, and it is rounded down.
+explicacion:
+  es: 1100 1110 → 1111 1001, que es −7. Ver [[desplazamiento-aritmetico]].
+  en: 1100 1110 → 1111 1001, which is −7. See [[desplazamiento-aritmetico]].

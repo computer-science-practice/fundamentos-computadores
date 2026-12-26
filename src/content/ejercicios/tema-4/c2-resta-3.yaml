@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- resta-como-suma
+- suma-en-complemento-a-2
+enunciado:
+  es: Calcula 5 − 7 en complemento a 2 con 4 bits, sumando el opuesto.
+  en: Compute 5 − 7 in two's complement with 4 bits, by adding the opposite.
+base: 2
+solucion: '1110'
+cifras: 4
+pistas:
+- es: Escribe primero −7 con 4 bits.
+  en: First write −7 with 4 bits.
+explicacion:
+  es: 0101 + 1001 → 1110, que es −2. Ver [[resta-como-suma|restar sumando]].
+  en: 0101 + 1001 → 1110, which is −2. See [[resta-como-suma|subtracting by adding]].

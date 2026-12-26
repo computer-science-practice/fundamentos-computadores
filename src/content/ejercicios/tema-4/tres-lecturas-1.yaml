@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- mismos-bits-varios-valores
+- valor-en-complemento-a-2
+- signo-y-magnitud
+enunciado:
+  es: ¿Cuánto vale 1001 1010 según cómo se lea?
+  en: What is 1001 1010 worth depending on how it is read?
+columnas:
+- es: Natural
+  en: Natural number
+- es: Signo y magnitud
+  en: Sign and magnitude
+- es: Complemento a 2
+  en: Two's complement
+filas:
+- - ?154
+  - ?-26
+  - ?-102
+casillas: dec
+pistas:
+- es: Solo cambia lo que hace el primer bit.
+  en: Only what the first bit does changes.
+explicacion:
+  es: El primer bit suma 128, dice "menos" o resta 128. Ver [[mismos-bits-varios-valores]].
+  en: The first bit adds 128, says "minus" or subtracts 128. See [[mismos-bits-varios-valores]].

@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- resta-como-suma
+- desbordamiento-en-complemento-a-2
+enunciado:
+  es: En complemento a 2 con 8 bits, calcula 1001 0000 − 0010 0101 sumando el opuesto. Di qué sumas, qué
+    bits quedan y si ha desbordado (1) o no (0).
+  en: In two's complement with 8 bits, compute 1001 0000 − 0010 0101 by adding the opposite. Say what
+    you add, which bits are left and whether it overflowed (1) or not (0).
+columnas:
+- es: Opuesto del segundo
+  en: Opposite of the second
+- es: Resultado
+  en: Result
+- es: Desborda
+  en: Overflow
+filas:
+- - ?1101 1011
+  - ?0110 1011
+  - ?1
+casillas:
+- bin
+- bin
+- bit
+pistas:
+- es: Invierte el segundo y suma 1; después, suma.
+  en: Invert the second and add 1; then add.
+explicacion:
+  es: −112 − 37 = −149, que no cabe. Ver [[resta-como-suma]].
+  en: −112 − 37 = −149, which does not fit. See [[resta-como-suma]].

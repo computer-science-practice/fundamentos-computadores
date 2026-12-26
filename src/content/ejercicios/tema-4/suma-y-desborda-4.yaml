@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- desbordamiento-en-complemento-a-2
+- suma-en-complemento-a-2
+enunciado:
+  es: En complemento a 2 con 8 bits, suma 1110 0000 + 0111 0011. Di qué bits quedan, qué número son y
+    si ha desbordado (1) o no (0).
+  en: In two's complement with 8 bits, add 1110 0000 + 0111 0011. Say which bits are left, which number
+    they are and whether it overflowed (1) or not (0).
+columnas:
+- es: Resultado
+  en: Result
+- es: Valor
+  en: Value
+- es: Desborda
+  en: Overflow
+filas:
+- - ?0101 0011
+  - ?83
+  - ?0
+casillas:
+- bin
+- dec
+- bit
+pistas:
+- es: Compara el signo del resultado con el de los sumandos.
+  en: Compare the sign of the result with those of the two numbers.
+explicacion:
+  es: '−32 + 115 = 83: cabe. Ver [[desbordamiento-en-complemento-a-2]].'
+  en: '−32 + 115 = 83: it fits. See [[desbordamiento-en-complemento-a-2]].'

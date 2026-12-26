@@ -1,0 +1,9 @@
+nombre: { es: "Desplazamiento aritmético", en: "Arithmetic shift" }
+tipo: definicion
+definicion:
+  es: "Desplazamiento a la derecha en que entra por delante una copia del primer bit: divide entre 2 redondeando hacia abajo."
+  en: "Right shift in which a copy of the first bit comes in at the front: it divides by 2 rounding down."
+ejemplo:
+  es: "1111 0100 (−12) → 1111 1101 (−3), dos puestos."
+  en: "1111 0100 (−12) → 1111 1101 (−3), two places."
+relacionados: [desplazamiento, extension-de-signo]

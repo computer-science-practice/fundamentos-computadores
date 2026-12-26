@@ -1,0 +1,22 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- rango-del-complemento-a-2
+enunciado:
+  es: ¿Entre qué números se puede escribir en complemento a 2 con 6 bits?
+  en: Between which numbers can you write in two's complement with 6 bits?
+columnas:
+- es: Menor
+  en: Smallest
+- es: Mayor
+  en: Largest
+filas:
+- - ?-32
+  - ?31
+casillas: dec
+pistas:
+- es: De −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1.
+  en: From −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1.
+explicacion:
+  es: '2⁵ = 32: de −32 a 31. Ver [[rango-del-complemento-a-2|rango]].'
+  en: '2⁵ = 32: from −32 to 31. See [[rango-del-complemento-a-2|range]].'

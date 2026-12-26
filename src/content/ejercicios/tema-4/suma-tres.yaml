@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- suma-en-complemento-a-2
+- desbordamiento-en-complemento-a-2
+enunciado:
+  es: Con 8 bits en complemento a 2 se calcula 100 + 50 y después se suma −60. ¿Qué número queda al final?
+  en: With 8 bits in two's complement, 100 + 50 is computed and then −60 is added. Which number is left
+    at the end?
+base: 10
+solucion: '90'
+pistas:
+- es: Desborda por el camino, pero sigue girando la rueda.
+  en: It overflows on the way, but keep turning the wheel.
+explicacion:
+  es: 100 + 50 → −106; −106 − 60 = −166 → −166 + 256 = 90. El resultado final, 90, cabe, y sale bien aunque
+    se haya [[desbordamiento-en-complemento-a-2|desbordado]] por el camino.
+  en: 100 + 50 → −106; −106 − 60 = −166 → −166 + 256 = 90. The final result, 90, fits, and it comes out
+    right even though it [[desbordamiento-en-complemento-a-2|overflowed]] on the way.

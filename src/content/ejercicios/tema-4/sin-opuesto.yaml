@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-del-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Con 8 bits en complemento a 2, ¿qué sale al cambiar de signo 1000 0000?
+  en: With 8 bits in two's complement, what do you get when you change the sign of 1000 0000?
+base: 2
+solucion: 1000 0000
+cifras: 8
+pistas:
+- es: Invierte y suma 1.
+  en: Invert and add 1.
+explicacion:
+  es: '0111 1111 + 1 = 1000 0000: −128 es su propio opuesto, porque +128 no cabe. Ver [[rango-del-complemento-a-2|rango]].'
+  en: '0111 1111 + 1 = 1000 0000: −128 is its own opposite, because +128 does not fit. See [[rango-del-complemento-a-2|range]].'

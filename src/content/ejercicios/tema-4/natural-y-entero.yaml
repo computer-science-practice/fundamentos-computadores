@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- suma-en-complemento-a-2
+- mismos-bits-varios-valores
+enunciado:
+  es: Se suman los bytes 1111 0000 y 0010 0000. ¿Cuándo es correcto el resultado de 8 bits?
+  en: The bytes 1111 0000 and 0010 0000 are added. When is the 8-bit result correct?
+opciones:
+- texto:
+    es: En los dos casos
+    en: In both cases
+  porque:
+    es: Como naturales sale un acarreo que se pierde.
+    en: As natural numbers a carry comes out and is lost.
+- texto:
+    es: Si son enteros en complemento a 2
+    en: If they are two's complement integers
+  correcta: true
+  porque:
+    es: −16 + 32 = 16 cabe; 240 + 32 = 272, no.
+    en: −16 + 32 = 16 fits; 240 + 32 = 272 does not.
+- texto:
+    es: En ninguno
+    en: In neither
+  porque:
+    es: −16 + 32 = 16 = 0001 0000 es correcto.
+    en: −16 + 32 = 16 = 0001 0000 is right.
+- texto:
+    es: Solo si son naturales
+    en: Only if they are natural numbers
+  porque:
+    es: 240 + 32 = 272 pasa de 255.
+    en: 240 + 32 = 272 is more than 255.
+pistas:
+- es: Haz la cuenta en decimal de las dos maneras.
+  en: Do the sum in decimal both ways.
+explicacion:
+  es: El circuito hace lo mismo; que el resultado valga depende de [[mismos-bits-varios-valores|cómo se
+    lean los bits]].
+  en: The circuit does the same; whether the result is valid depends on [[mismos-bits-varios-valores|how
+    the bits are read]].

@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- valor-en-complemento-a-2
+- complemento-a-2
+enunciado:
+  es: Un número en complemento a 2 de 8 bits se escribe en hexadecimal como F0. ¿Qué número es?
+  en: A 8-bit number in two's complement is written in hexadecimal as F0. Which number is it?
+base: 10
+solucion: '-16'
+pistas:
+- es: Si la primera cifra es 8 o más, empieza por 1.
+  en: If the first digit is 8 or more, it starts with 1.
+explicacion:
+  es: 'F0 empieza por 1, así que es negativo: 240 − 256 = −16. Ver [[complemento-a-2]].'
+  en: 'F0 starts with 1, so it is negative: 240 − 256 = −16. See [[complemento-a-2|two''s complement]].'

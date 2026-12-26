@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazamiento-aritmetico
+enunciado:
+  es: Desplaza 1110 1000 (−24 en complemento a 2) un puesto a la derecha, conservando el signo.
+  en: Shift 1110 1000 (−24 in two's complement) one place to the right, keeping the sign.
+base: 2
+solucion: 1111 0100
+cifras: 8
+pistas:
+- es: Por delante entra una copia del primer bit.
+  en: A copy of the first bit comes in at the front.
+explicacion:
+  es: Queda 1111 0100, que es −12. Ver [[desplazamiento-aritmetico|desplazamiento aritmético]].
+  en: The result is 1111 0100, which is −12. See [[desplazamiento-aritmetico|arithmetic shift]].

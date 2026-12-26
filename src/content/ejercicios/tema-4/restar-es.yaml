@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resta-como-suma
+enunciado:
+  es: ¿Cómo resta un computador a − b en complemento a 2?
+  en: How does a computer subtract a − b in two's complement?
+opciones:
+- texto:
+    es: Quita el primer bit de b
+    en: It removes the first bit of b
+  porque:
+    es: Eso cambia el valor de b, no su signo.
+    en: That changes the value of b, not its sign.
+- texto:
+    es: Suma a más b y cambia el signo
+    en: It adds a and b and changes the sign
+  porque:
+    es: Eso es −(a + b).
+    en: That is −(a + b).
+- texto:
+    es: Suma a más el opuesto de b
+    en: It adds a and the opposite of b
+  correcta: true
+  porque:
+    es: Le basta con el sumador y unos inversores.
+    en: The adder and some inverters are enough.
+- texto:
+    es: Le resta 1 a a, b veces
+    en: It subtracts 1 from a, b times
+  porque:
+    es: Funcionaría, pero tardaría muchísimo.
+    en: It would work, but it would take ages.
+pistas:
+- es: 7 − 3 = 7 + (−3).
+  en: 7 − 3 = 7 + (−3).
+explicacion:
+  es: 'a − b = a + (−b): ver [[resta-como-suma|restar sumando]].'
+  en: 'a − b = a + (−b): see [[resta-como-suma|subtracting by adding]].'

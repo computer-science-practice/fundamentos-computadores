@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- valor-en-complemento-a-2
+enunciado:
+  es: ¿Qué número es 1011 0101, de 8 bits, en complemento a 2?
+  en: Which number is 1011 0101, with 8 bits, in two's complement?
+base: 10
+solucion: '-75'
+pistas:
+- es: El primer bit pesa en negativo; los demás, como siempre.
+  en: The first bit has a negative weight; the others, as usual.
+explicacion:
+  es: −128 + 32 + 16 + 4 + 1 = −75. Ver [[valor-en-complemento-a-2]].
+  en: −128 + 32 + 16 + 4 + 1 = −75. See [[valor-en-complemento-a-2]].

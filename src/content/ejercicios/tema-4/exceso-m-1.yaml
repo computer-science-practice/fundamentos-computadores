@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- representacion-en-exceso
+enunciado:
+  es: Escribe −100 en exceso 127 con 8 bits.
+  en: Write −100 in excess 127 with 8 bits.
+base: 2
+solucion: 0001 1011
+cifras: 8
+pistas:
+- es: Suma el exceso antes de pasar a binario.
+  en: Add the excess before converting to binary.
+explicacion:
+  es: −100 + 127 = 27 → 0001 1011. Ver [[representacion-en-exceso]].
+  en: −100 + 127 = 27 → 0001 1011. See [[representacion-en-exceso]].

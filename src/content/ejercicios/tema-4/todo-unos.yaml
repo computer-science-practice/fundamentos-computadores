@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-en-complemento-a-2
+enunciado:
+  es: En complemento a 2, ¿cuánto vale un número formado solo por unos?
+  en: In two's complement, what is a number made only of ones worth?
+opciones:
+- texto:
+    es: El menor número que cabe
+    en: The smallest number that fits
+  porque:
+    es: Ese es un 1 seguido de ceros.
+    en: That is a 1 followed by zeros.
+- texto:
+    es: −1, con los bits que sean
+    en: −1, with any number of bits
+  correcta: true
+  porque:
+    es: Es el que va justo antes del 0 en la rueda.
+    en: It is the one just before 0 on the wheel.
+- texto:
+    es: Depende de cuántos bits sean
+    en: It depends on how many bits there are
+  porque:
+    es: 'Sale siempre −1: el peso negativo gana por uno a la suma de los demás.'
+    en: 'It is always −1: the negative weight beats the sum of the others by one.'
+- texto:
+    es: El mayor número que cabe
+    en: The largest number that fits
+  porque:
+    es: Ese es un 0 seguido de unos.
+    en: That is a 0 followed by ones.
+pistas:
+- es: ¿Qué pasa si se le suma 1?
+  en: What happens if you add 1 to it?
+explicacion:
+  es: 1111 + 1 = 0000, así que 1111 es −1. Ver [[complemento-a-2]].
+  en: 1111 + 1 = 0000, so 1111 is −1. See [[complemento-a-2|two's complement]].

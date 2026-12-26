@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desbordamiento-en-complemento-a-2
+enunciado:
+  es: Con 8 bits en complemento a 2 se suma −100 + (−40). ¿Qué número queda guardado?
+  en: With 8 bits in two's complement, −100 + (−40) is added. Which number is stored?
+base: 10
+solucion: '116'
+pistas:
+- es: 'El resultado no cabe: da la vuelta a la rueda de 256.'
+  en: 'The result does not fit: it goes round the wheel of 256.'
+explicacion:
+  es: −140 no está entre −128 y 127. Queda −140 + 256 = 116. Ver [[desbordamiento-en-complemento-a-2|desbordamiento]].
+  en: −140 is not between −128 and 127. −140 + 256 = 116 is left. See [[desbordamiento-en-complemento-a-2|overflow]].

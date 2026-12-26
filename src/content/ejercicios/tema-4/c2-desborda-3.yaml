@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desbordamiento-en-complemento-a-2
+enunciado:
+  es: Con 4 bits en complemento a 2 se suma 6 + 5. ¿Qué número queda guardado?
+  en: With 4 bits in two's complement, 6 + 5 is added. Which number is stored?
+base: 10
+solucion: '-5'
+pistas:
+- es: 'El resultado no cabe: da la vuelta a la rueda de 16.'
+  en: 'The result does not fit: it goes round the wheel of 16.'
+explicacion:
+  es: 11 no está entre −8 y 7. Queda 11 − 16 = −5. Ver [[desbordamiento-en-complemento-a-2|desbordamiento]].
+  en: 11 is not between −8 and 7. 11 − 16 = −5 is left. See [[desbordamiento-en-complemento-a-2|overflow]].

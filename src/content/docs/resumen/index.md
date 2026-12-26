@@ -13,7 +13,7 @@ Versión condensada de cada tema, pensada para repasar.
 1. [Qué es un computador](tema-1/)
 2. [Sistemas de numeración y cambios de base](tema-2/)
 3. [Números naturales en binario](tema-3/)
-4. Números enteros
+4. [Números enteros](tema-4/)
 5. Números con decimales: coma fija y coma flotante
 6. Texto, imagen, sonido y otros códigos
 

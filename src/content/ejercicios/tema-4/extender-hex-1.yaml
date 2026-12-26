@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- extension-de-signo
+- escribir-en-complemento-a-2
+enunciado:
+  es: Escribe −26 en complemento a 2 con 12 bits, en hexadecimal.
+  en: Write −26 in two's complement with 12 bits, in hexadecimal.
+base: 16
+solucion: FE6
+cifras: 3
+pistas:
+- es: Escríbelo con 6 bits y extiende el signo.
+  en: Write it with 6 bits and extend the sign.
+explicacion:
+  es: Con 6 bits es 10 0110; con 12, 1111 1110 0110, que es FE6. Ver [[extension-de-signo]].
+  en: With 6 bits it is 10 0110; with 12, 1111 1110 0110, which is FE6. See [[extension-de-signo]].

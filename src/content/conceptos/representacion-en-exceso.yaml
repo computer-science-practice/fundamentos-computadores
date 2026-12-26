@@ -1,0 +1,11 @@
+nombre: { es: "Representación en exceso", en: "Excess representation" }
+tipo: definicion
+definicion:
+  es: "Se guarda el número más una cantidad fija M, en binario sin signo. Para leerlo, se resta M."
+  en: "The number plus a fixed amount M is stored, in unsigned binary. To read it, subtract M."
+formula: "guardado = x + M"
+ejemplo:
+  es: "Con exceso 8 y 4 bits, −3 es 0101."
+  en: "With excess 8 and 4 bits, −3 is 0101."
+alias: { es: ["exceso a M", "sesgo"], en: ["excess-K", "bias", "offset binary"] }
+relacionados: [mismos-bits-varios-valores]

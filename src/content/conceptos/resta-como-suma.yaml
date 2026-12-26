@@ -1,0 +1,7 @@
+nombre: { es: "Restar sumando", en: "Subtracting by adding" }
+tipo: metodo
+definicion:
+  es: "a − b se calcula como a + (−b): se invierte b, se suma y se añade 1."
+  en: "a − b is computed as a + (−b): invert b, add and then add 1."
+formula: "a − b = a + (−b)"
+relacionados: [cambiar-de-signo, suma-en-complemento-a-2]

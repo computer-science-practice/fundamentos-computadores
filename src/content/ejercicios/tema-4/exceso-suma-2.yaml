@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- representacion-en-exceso
+enunciado:
+  es: En exceso 8 con 4 bits, 6 es 1110 y −8 es 0000. Al sumar esas dos combinaciones como naturales sale
+    14. ¿Qué hay que restar para que quede la representación en exceso 8 de la suma?
+  en: In excess 8 with 4 bits, 6 is 1110 and −8 is 0000. Adding those two combinations as natural numbers
+    gives 14. What must be subtracted to get the excess-8 representation of the sum?
+base: 10
+solucion: '8'
+pistas:
+- es: Cada sumando lleva dentro un exceso.
+  en: Each number carries one excess inside.
+explicacion:
+  es: '(x + 8) + (y + 8) = (x + y) + 16: sobra un 8. 14 − 8 = 6 = 0110, que es −2. Ver [[representacion-en-exceso]].'
+  en: '(x + 8) + (y + 8) = (x + y) + 16: one 8 too many. 14 − 8 = 6 = 0110, which is −2. See [[representacion-en-exceso]].'

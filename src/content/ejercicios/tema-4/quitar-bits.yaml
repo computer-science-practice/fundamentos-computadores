@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- extension-de-signo
+enunciado:
+  es: ¿Cuál de estos números de 8 bits en complemento a 2 se puede pasar a 4 bits sin que cambie?
+  en: Which of these 8-bit two's complement numbers can go to 4 bits without changing?
+opciones:
+- texto:
+    es: 1111 1010
+    en: 1111 1010
+  correcta: true
+  porque:
+    es: 'Es −6, que cabe en 4 bits: 1010.'
+    en: 'It is −6, which fits in 4 bits: 1010.'
+- texto:
+    es: 0000 1010
+    en: 0000 1010
+  porque:
+    es: Es 10. Al cortar queda 1010, que es −6.
+    en: It is 10. Cutting leaves 1010, which is −6.
+- texto:
+    es: 1111 0010
+    en: 1111 0010
+  porque:
+    es: Es −14. Al cortar queda 0010, que es 2.
+    en: It is −14. Cutting leaves 0010, which is 2.
+- texto:
+    es: 1000 0101
+    en: 1000 0101
+  porque:
+    es: Es −123, muy lejos de lo que cabe.
+    en: It is −123, far from what fits.
+pistas:
+- es: Con 4 bits se va de −8 a 7.
+  en: With 4 bits you go from −8 to 7.
+explicacion:
+  es: 'Los que se quitan y el primero que queda tienen que ser iguales: ver [[extension-de-signo]].'
+  en: 'The ones removed and the first one left have to be equal: see [[extension-de-signo]].'

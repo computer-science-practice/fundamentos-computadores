@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desbordamiento-en-complemento-a-2
+enunciado:
+  es: Con 8 bits en complemento a 2, 1111 1111 + 0000 0101 da 0000 0100 y sale un acarreo. ¿Ha desbordado?
+  en: With 8 bits in two's complement, 1111 1111 + 0000 0101 gives 0000 0100 and a carry comes out. Did
+    it overflow?
+opciones:
+- texto:
+    es: Sí, porque el resultado cambia de signo
+    en: Yes, because the sign of the result changes
+  porque:
+    es: 'Los sumandos tienen signos distintos: el resultado puede tener cualquiera.'
+    en: 'The two numbers have different signs: the result can have either.'
+- texto:
+    es: Sí, porque sale un acarreo
+    en: Yes, because a carry comes out
+  porque:
+    es: Eso solo vale para los naturales.
+    en: That only works for natural numbers.
+- texto:
+    es: 'No: −1 + 5 = 4, que cabe'
+    en: 'No: −1 + 5 = 4, which fits'
+  correcta: true
+  porque:
+    es: 'Los signos son distintos: no puede desbordar.'
+    en: 'The signs are different: it cannot overflow.'
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta mirar los signos.
+    en: Looking at the signs is enough.
+pistas:
+- es: Pasa los números a decimal.
+  en: Convert the numbers to decimal.
+explicacion:
+  es: En [[desbordamiento-en-complemento-a-2|complemento a 2]] el acarreo de salida no dice si desborda.
+  en: In [[desbordamiento-en-complemento-a-2|two's complement]] the carry out does not say whether it
+    overflows.

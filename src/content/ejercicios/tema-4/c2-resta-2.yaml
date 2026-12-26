@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- resta-como-suma
+- suma-en-complemento-a-2
+enunciado:
+  es: Calcula −20 − 45 en complemento a 2 con 8 bits, sumando el opuesto.
+  en: Compute −20 − 45 in two's complement with 8 bits, by adding the opposite.
+base: 2
+solucion: 1011 1111
+cifras: 8
+pistas:
+- es: Escribe primero −45 con 8 bits.
+  en: First write −45 with 8 bits.
+explicacion:
+  es: 1110 1100 + 1101 0011 → 1011 1111, que es −65. Ver [[resta-como-suma|restar sumando]].
+  en: 1110 1100 + 1101 0011 → 1011 1111, which is −65. See [[resta-como-suma|subtracting by adding]].

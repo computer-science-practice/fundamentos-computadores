@@ -1,0 +1,200 @@
+---
+title: 'Tema 4. Números enteros'
+description: 'Tres maneras de escribir números negativos con bits, por qué casi todos los computadores usan el complemento a 2, y cuándo desborda una suma de enteros.'
+sidebar:
+  label: '4. Números enteros'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Esta noche ha helado: fuera del invernadero hay −5 grados. En un papel se pone un guion delante y ya está. En la memoria no hay guiones, solo ceros y unos, así que hay que **acordar** qué combinaciones de bits van a ser números
+negativos. Hay varios acuerdos posibles, y el que ha ganado no es el que se le ocurre a uno primero.
+
+## Signo y magnitud
+
+<Explica concepto="signo-y-magnitud">
+
+La idea más directa: el primer bit dice el **signo** (0, positivo; 1, negativo) y los demás, el número sin signo, que se llama **magnitud**.
+
+Con 8 bits, +5 es **0**000 0101 y −5 es **1**000 0101.
+
+Con n bits quedan n − 1 para la magnitud, así que se llega hasta 2ⁿ⁻¹ − 1 por los dos lados. Con 8 bits, de **−127 a 127**.
+
+</Explica>
+
+<Explica concepto="problemas-de-signo-y-magnitud">
+
+Es fácil de leer, pero mala para calcular:
+
+- **Hay dos ceros**: 0000 0000 y 1000 0000. Cada vez que se pregunte "¿es cero?" habrá que mirar los dos.
+- **La suma de siempre no vale.** 5 + (−5), sumando por columnas, da 1000 1010, que es −10. Hay que mirar primero los signos, y después sumar o restar según el caso.
+
+Se sigue usando donde se suma poco o donde importa separar el signo, como en la coma flotante del tema siguiente.
+
+</Explica>
+
+## Complemento a 2
+
+En el tema anterior los números de n bits formaban una rueda, y 5 − 9 con 4 bits daba 1100. La idea es dejar que los bits hagan lo suyo y **decidir** que 1100 es −4.
+
+<Explica concepto="complemento-a-2">
+
+En **complemento a 2** la mitad de la rueda se reparte para los negativos: las combinaciones que empiezan por 0 son los números de siempre, y a las que empiezan por 1 se les **resta 2ⁿ**.
+
+| Bits | Valor | | Bits | Valor |
+|---|---|---|---|---|
+| 0000 | 0 | | 1000 | −8 |
+| 0001 | 1 | | 1001 | −7 |
+| 0010 | 2 | | 1010 | −6 |
+| 0011 | 3 | | 1011 | −5 |
+| 0100 | 4 | | 1100 | −4 |
+| 0101 | 5 | | 1101 | −3 |
+| 0110 | 6 | | 1110 | −2 |
+| 0111 | 7 | | 1111 | −1 |
+
+El primer bit sigue diciendo el signo, pero **lo que va detrás no es la magnitud**: 1111 no es −7, sino −1.
+
+</Explica>
+
+<Explica concepto="rango-del-complemento-a-2">
+
+Con n bits se representan los números
+
+de **−2ⁿ⁻¹** a **2ⁿ⁻¹ − 1**
+
+Con 8 bits, de −128 a 127; con 16, de −32 768 a 32 767. Hay **un negativo más** que positivos, porque el 0 empieza por 0 y ocupa un sitio de los de ese lado. A cambio, el cero es único.
+
+</Explica>
+
+<Explica concepto="valor-en-complemento-a-2">
+
+Para saber cuánto vale una combinación hay un truco que vale siempre: el **primer bit pesa lo mismo que siempre, pero en negativo**.
+
+**Ejemplo.** 1111 0110 con 8 bits:
+
+| −128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1 | 1 | 0 | 1 | 1 | 0 |
+
+−128 + 64 + 32 + 16 + 4 + 2 = **−10**.
+
+Si empieza por 0, ese peso no cuenta y es un número normal.
+
+</Explica>
+
+<Explica concepto="cambiar-de-signo">
+
+Para pasar de un número a su opuesto:
+
+1. Se **invierten** todos los bits: los ceros son unos, y los unos, ceros.
+2. Se **suma 1**.
+
+**Ejemplo.** −5 con 8 bits: 5 es 0000 0101; invertido, 1111 1010; más 1, **1111 1011**.
+
+¿Por qué sale? Un número más su invertido es siempre 1111 1111, que es −1. Así que invertido = −x − 1, y sumándole 1 queda −x.
+
+El mismo camino sirve de vuelta: si se invierte 1111 1011 y se suma 1, sale 5. Y hay un atajo: **copiar desde la derecha hasta el primer 1, incluido, e invertir el resto**.
+
+0000 1**100** → 1111 0**100**, que es −12.
+
+</Explica>
+
+<Explica concepto="escribir-en-complemento-a-2">
+
+Para escribir un número con n bits:
+
+1. Se mira si está en el **rango**.
+2. Si es positivo o cero, se escribe en binario y se completa con ceros. **No se invierte nada.**
+3. Si es negativo, se escribe su opuesto con los n bits y se cambia de signo.
+
+El error más repetido es aplicar "invertir y sumar 1" también a los positivos. Complemento a 2 es el nombre del sistema, no una operación que haya que hacer siempre.
+
+</Explica>
+
+<Explica concepto="extension-de-signo">
+
+Para pasar un número a **más bits** sin que cambie su valor se repite por delante su **primer bit**: ceros si es positivo, unos si es negativo.
+
+1011 (−5 con 4 bits) → **1111** 1011 (−5 con 8 bits). Completar con ceros daría 0000 1011, que es 11.
+
+Quitar bits es lo contrario: solo se puede si los que se quitan, y el primero que queda, son **todos iguales**.
+
+</Explica>
+
+## Sumar y restar
+
+<Explica concepto="suma-en-complemento-a-2">
+
+Se suma por columnas como si fueran naturales, y **el acarreo que sale de la última columna se tira**. No hay que mirar los signos.
+
+```text
+          0001 0111      23
+        + 1111 1011    +(-5)
+        -----------
+      (1) 0001 0010      18
+```
+
+Esta es la razón de que haya ganado: **el mismo circuito suma naturales y enteros**, positivos y negativos.
+
+</Explica>
+
+<Explica concepto="resta-como-suma">
+
+Restar es **sumar el opuesto**: a − b = a + (−b). Y el opuesto es invertir y sumar 1. Con un sumador y unos inversores, un computador ya sabe restar, sin préstamos ni circuitos aparte.
+
+</Explica>
+
+<Explica concepto="desbordamiento-en-complemento-a-2">
+
+Aquí el acarreo de salida **no dice nada**: en la suma de antes salió un 1 y el resultado era correcto. Lo que hay que mirar son los signos:
+
+- Si los dos sumandos tienen **signos distintos**, no puede haber desbordamiento: el resultado queda entre los dos.
+- Si tienen **el mismo signo** y el resultado sale con **el otro**, ha desbordado.
+
+**Ejemplo.** Con 8 bits, 100 + 50 da 1001 0110, que es −106. Dos positivos no pueden sumar un negativo: 150 no cabía.
+
+Hay otra forma equivalente, que es la que usan los circuitos: hay desbordamiento si el acarreo que **entra** en la última columna es distinto del que **sale**.
+
+</Explica>
+
+<Explica concepto="desplazamiento-aritmetico">
+
+Al desplazar a la derecha un número con signo no se mete un 0 por delante, sino una copia del **primer bit**. Así un negativo sigue siendo negativo y se divide entre 2, redondeando **hacia abajo**.
+
+1111 0100 (−12), dos puestos a la derecha: 1111 1101 (−3). Y 1111 1011 (−5), un puesto: 1111 1101, que es −3, no −2.
+
+</Explica>
+
+## Exceso
+
+<Explica concepto="representacion-en-exceso">
+
+En **exceso M** se guarda el número **más M**, en binario normal. Para leerlo, se resta M.
+
+Con 4 bits y exceso 8: el −8 es 0000, el −3 es 0101, el 0 es 1000 y el 7 es 1111.
+
+Con n bits, el exceso suele ser 2ⁿ⁻¹ o **2ⁿ⁻¹ − 1**. El rango va de **−M** a **2ⁿ − 1 − M**.
+
+¿Para qué sirve? Los bits quedan **en orden**: el número más pequeño es todo ceros y el mayor, todo unos. Para comparar dos números basta compararlos como naturales. Se usa en el exponente de la coma flotante.
+
+</Explica>
+
+<Explica concepto="mismos-bits-varios-valores">
+
+Los mismos bits valen cosas distintas según el acuerdo. 1000 0101, por ejemplo:
+
+| Se lee como | Valor |
+|---|---|
+| Natural | 133 |
+| Signo y magnitud | −5 |
+| Complemento a 2 | −123 |
+| Exceso 127 | 6 |
+
+En la memoria no está escrito cuál es. Lo sabe el programa que usa el dato, y si se equivoca, el resultado no tiene sentido.
+
+</Explica>
+
+## Para practicar
+
+Antes de los [ejercicios del tema 4](../../ejercicios/tema-4/), escribe de memoria la tabla de 4 bits. Con ella se resuelve la mitad de las dudas.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representacion-en-exceso
+- complemento-a-2
+enunciado:
+  es: Con 4 bits, ¿cómo se pasa de exceso 8 a complemento a 2?
+  en: With 4 bits, how do you go from excess 8 to two's complement?
+opciones:
+- texto:
+    es: Cambiando solo el primer bit
+    en: Changing only the first bit
+  correcta: true
+  porque:
+    es: Restar 8 con 4 bits es justo eso.
+    en: Subtracting 8 with 4 bits is exactly that.
+- texto:
+    es: No se puede sin pasar por el decimal
+    en: It cannot be done without going through decimal
+  porque:
+    es: Compara las dos tablas y verás un patrón.
+    en: Compare the two tables and you will see a pattern.
+- texto:
+    es: Sumando 1
+    en: Adding 1
+  porque:
+    es: 0 es 1000 en exceso y saldría 1001.
+    en: 0 is 1000 in excess and you would get 1001.
+- texto:
+    es: Invirtiendo todos los bits
+    en: Inverting all the bits
+  porque:
+    es: −8 es 0000 en exceso y saldría 1111, que es −1.
+    en: −8 is 0000 in excess and you would get 1111, which is −1.
+pistas:
+- es: Escribe −8, 0 y 7 de las dos formas.
+  en: Write −8, 0 and 7 both ways.
+explicacion:
+  es: 'Exceso 8: 0000, 1000, 1111. Complemento a 2: 1000, 0000, 0111. Solo cambia el primero. Ver [[representacion-en-exceso]].'
+  en: 'Excess 8: 0000, 1000, 1111. Two''s complement: 1000, 0000, 0111. Only the first one changes. See
+    [[representacion-en-exceso]].'

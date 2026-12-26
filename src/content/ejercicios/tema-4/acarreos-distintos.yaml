@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desbordamiento-en-complemento-a-2
+enunciado:
+  es: En una suma en complemento a 2, el acarreo que entra en la última columna es 1 y el que sale es
+    0. ¿Qué ha pasado?
+  en: In a two's complement addition, the carry into the last column is 1 and the carry out is 0. What
+    happened?
+opciones:
+- texto:
+    es: Se han sumado un positivo y un negativo
+    en: A positive and a negative number were added
+  porque:
+    es: '0 + 1 + 1 = 10: saldría un acarreo.'
+    en: '0 + 1 + 1 = 10: a carry would come out.'
+- texto:
+    es: Se han sumado dos positivos y no cabe
+    en: Two positive numbers were added and it does not fit
+  correcta: true
+  porque:
+    es: '0 + 0 + 1 = 01: el resultado empieza por 1.'
+    en: '0 + 0 + 1 = 01: the result starts with 1.'
+- texto:
+    es: 'Nada: el resultado es correcto'
+    en: 'Nothing: the result is right'
+  porque:
+    es: Si los dos acarreos son distintos, desborda.
+    en: If the two carries are different, it overflows.
+- texto:
+    es: Se han sumado dos negativos y no cabe
+    en: Two negative numbers were added and it does not fit
+  porque:
+    es: Con dos unos en la columna saldría un acarreo.
+    en: With two ones in the column a carry would come out.
+pistas:
+- es: 'Entra un 1 y no sale nada: ¿cuántos unos había en la columna?'
+  en: 'A 1 comes in and nothing goes out: how many ones were there in the column?'
+explicacion:
+  es: 'Los dos signos eran 0 y el del resultado es 1: [[desbordamiento-en-complemento-a-2|desbordamiento]].'
+  en: 'Both signs were 0 and that of the result is 1: [[desbordamiento-en-complemento-a-2|overflow]].'

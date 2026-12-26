@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −77 en complemento a 2 con 8 bits.
+  en: Write −77 in two's complement with 8 bits.
+base: 2
+solucion: 1011 0011
+cifras: 8
+pistas:
+- es: Copia desde la derecha hasta el primer 1 e invierte el resto.
+  en: Copy from the right up to the first 1 and invert the rest.
+explicacion:
+  es: 77 es 0100 1101; invertido y más 1, 1011 0011. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 77 is 0100 1101; inverted and plus 1, 1011 0011. See [[cambiar-de-signo|changing the sign]].

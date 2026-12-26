@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- suma-en-complemento-a-2
+- rango-del-complemento-a-2
+enunciado:
+  es: Un programa va restando 1 a un entero de 8 bits en complemento a 2 que vale −126. ¿Qué número hay
+    después de tres restas?
+  en: A program keeps subtracting 1 from an 8-bit two's complement integer equal to −126. Which number
+    is there after three subtractions?
+base: 10
+solucion: '127'
+pistas:
+- es: −127, −128 y…
+  en: −127, −128 and…
+explicacion:
+  es: 'Tras el −128 la rueda pasa al 127: la tercera resta [[desbordamiento-en-complemento-a-2|desborda]].'
+  en: 'After −128 the wheel goes to 127: the third subtraction [[desbordamiento-en-complemento-a-2|overflows]].'

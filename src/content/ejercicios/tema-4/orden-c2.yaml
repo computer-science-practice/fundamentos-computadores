@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- complemento-a-2
+enunciado:
+  es: Estos números están en complemento a 2 con 4 bits. ¿Cuál es el orden de menor a mayor?
+  en: These numbers are in two's complement with 4 bits. Which is the order from smallest to largest?
+opciones:
+- texto:
+    es: 1001, 1110, 0101, 0010
+    en: 1001, 1110, 0101, 0010
+  porque:
+    es: 5 no va antes que 2.
+    en: 5 does not go before 2.
+- texto:
+    es: 1110, 1001, 0010, 0101
+    en: 1110, 1001, 0010, 0101
+  porque:
+    es: −2 no es menor que −7.
+    en: −2 is not less than −7.
+- texto:
+    es: 1001, 1110, 0010, 0101
+    en: 1001, 1110, 0010, 0101
+  correcta: true
+  porque:
+    es: −7, −2, 2 y 5.
+    en: −7, −2, 2 and 5.
+- texto:
+    es: 0010, 0101, 1001, 1110
+    en: 0010, 0101, 1001, 1110
+  porque:
+    es: 'Es el orden como naturales: 2, 5, 9 y 14.'
+    en: 'That is the order as natural numbers: 2, 5, 9 and 14.'
+pistas:
+- es: Entre los negativos, el orden de los bits se mantiene.
+  en: Among negative numbers, the order of the bits is kept.
+explicacion:
+  es: Primero los que empiezan por 1. Dentro de cada grupo, el orden es el de los naturales. Ver [[complemento-a-2]].
+  en: First those that start with 1. Within each group, the order is that of natural numbers. See [[complemento-a-2|two's
+    complement]].

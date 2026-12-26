@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- problemas-de-signo-y-magnitud
+enunciado:
+  es: En signo y magnitud con 4 bits, ¿qué número sale si se suman por columnas 0011 (+3) y 1010 (−2)?
+  en: In sign and magnitude with 4 bits, which number do you get if 0011 (+3) and 1010 (−2) are added
+    by columns?
+base: 10
+solucion: '-5'
+pistas:
+- es: Suma los bits y lee el resultado con el mismo acuerdo.
+  en: Add the bits and read the result with the same agreement.
+explicacion:
+  es: 0011 + 1010 = 1101, que se lee −5, y tendría que ser 1. Es uno de sus [[problemas-de-signo-y-magnitud|problemas]].
+  en: 0011 + 1010 = 1101, which reads −5, and it should be 1. It is one of its [[problemas-de-signo-y-magnitud|problems]].

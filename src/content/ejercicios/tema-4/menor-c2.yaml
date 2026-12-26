@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- rango-del-complemento-a-2
+enunciado:
+  es: En complemento a 2 con 8 bits, ¿cuál es el menor número?
+  en: In two's complement with 8 bits, which is the smallest number?
+opciones:
+- texto:
+    es: 1111 1111
+    en: 1111 1111
+  porque:
+    es: Es −1.
+    en: It is −1.
+- texto:
+    es: 1000 0000
+    en: 1000 0000
+  correcta: true
+  porque:
+    es: 'Es −128: solo cuenta el peso negativo.'
+    en: 'It is −128: only the negative weight counts.'
+- texto:
+    es: 0000 0000
+    en: 0000 0000
+  porque:
+    es: Es 0.
+    en: It is 0.
+- texto:
+    es: 1000 0001
+    en: 1000 0001
+  porque:
+    es: Es −127.
+    en: It is −127.
+pistas:
+- es: ¿Qué unos hacen que el número suba?
+  en: Which ones make the number go up?
+explicacion:
+  es: 'Cualquier otro 1 suma: el menor es el que solo tiene el de delante. Ver [[rango-del-complemento-a-2|rango]].'
+  en: 'Any other 1 adds: the smallest is the one with only the front one. See [[rango-del-complemento-a-2|range]].'

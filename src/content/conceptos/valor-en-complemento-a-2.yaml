@@ -1,0 +1,9 @@
+nombre: { es: "Leer un número en complemento a 2", en: "Reading a number in two's complement" }
+tipo: metodo
+definicion:
+  es: "Se suman los pesos de los unos, con el primero en negativo."
+  en: "Add the weights of the ones, with the first one negative."
+ejemplo:
+  es: "1111 0110 = −128 + 64 + 32 + 16 + 4 + 2 = −10"
+  en: "1111 0110 = −128 + 64 + 32 + 16 + 4 + 2 = −10"
+relacionados: [complemento-a-2, peso-de-una-cifra]

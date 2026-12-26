@@ -1,0 +1,12 @@
+nombre: { es: "Extensión de signo", en: "Sign extension" }
+tipo: metodo
+definicion:
+  es: "Para pasar un número en complemento a 2 a más bits se repite por delante su primer bit."
+  en: "To move a two's complement number to more bits, repeat its first bit in front."
+ejemplo:
+  es: "1011 → 1111 1011 (−5)"
+  en: "1011 → 1111 1011 (−5)"
+relacionados: [complemento-a-2, ceros-a-la-izquierda]
+errores:
+  - es: "Completar un negativo con ceros: 0000 1011 es 11."
+    en: "Filling in a negative number with zeros: 0000 1011 is 11."

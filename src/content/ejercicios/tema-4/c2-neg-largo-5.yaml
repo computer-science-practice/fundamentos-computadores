@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −101 en complemento a 2 con 8 bits.
+  en: Write −101 in two's complement with 8 bits.
+base: 2
+solucion: 1001 1011
+cifras: 8
+pistas:
+- es: Copia desde la derecha hasta el primer 1 e invierte el resto.
+  en: Copy from the right up to the first 1 and invert the rest.
+explicacion:
+  es: 101 es 0110 0101; invertido y más 1, 1001 1011. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 101 is 0110 0101; inverted and plus 1, 1001 1011. See [[cambiar-de-signo|changing the sign]].

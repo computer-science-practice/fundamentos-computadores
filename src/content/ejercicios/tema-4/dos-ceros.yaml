@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- problemas-de-signo-y-magnitud
+enunciado:
+  es: ¿En cuál de estas representaciones hay dos maneras de escribir el 0?
+  en: In which of these representations are there two ways of writing 0?
+opciones:
+- texto:
+    es: Complemento a 2
+    en: Two's complement
+  porque:
+    es: El 0 es único, y por eso hay un negativo más.
+    en: There is only one 0, which is why there is one more negative.
+- texto:
+    es: Signo y magnitud
+    en: Sign and magnitude
+  correcta: true
+  porque:
+    es: 0000 y 1000, con 4 bits.
+    en: 0000 and 1000, with 4 bits.
+- texto:
+    es: Exceso 7
+    en: Excess 7
+  porque:
+    es: El 0 es solo 0111.
+    en: 0 is only 0111.
+- texto:
+    es: Binario sin signo
+    en: Unsigned binary
+  porque:
+    es: El 0 es solo todo ceros.
+    en: 0 is only all zeros.
+pistas:
+- es: ¿Dónde tiene sentido un "menos cero"?
+  en: Where does a "minus zero" make sense?
+explicacion:
+  es: Es uno de los [[problemas-de-signo-y-magnitud|problemas]] de signo y magnitud.
+  en: It is one of the [[problemas-de-signo-y-magnitud|problems]] of sign and magnitude.

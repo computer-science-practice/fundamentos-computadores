@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- representacion-en-exceso
+enunciado:
+  es: ¿Qué número es 1000 0010 en exceso 127?
+  en: Which number is 1000 0010 in excess 127?
+base: 10
+solucion: '3'
+pistas:
+- es: Léelo como natural y resta el exceso.
+  en: Read it as a natural number and subtract the excess.
+explicacion:
+  es: 130 − 127 = 3. Ver [[representacion-en-exceso|exceso]].
+  en: 130 − 127 = 3. See [[representacion-en-exceso|excess]].

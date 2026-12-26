@@ -1,0 +1,10 @@
+nombre: { es: "Rango del complemento a 2", en: "Range of two's complement" }
+tipo: regla
+definicion:
+  es: "Con n bits, de −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1: hay un negativo más que positivos."
+  en: "With n bits, from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1: there is one more negative than positives."
+formula: "−2ⁿ⁻¹ … 2ⁿ⁻¹ − 1"
+ejemplo:
+  es: "Con 8 bits, de −128 a 127."
+  en: "With 8 bits, from −128 to 127."
+relacionados: [complemento-a-2, rango-de-los-naturales]

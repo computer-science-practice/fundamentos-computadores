@@ -1,0 +1,38 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- escribir-en-complemento-a-2
+- signo-y-magnitud
+- representacion-en-exceso
+enunciado:
+  es: Escribe cada número con 5 bits en las tres representaciones.
+  en: Write each number with 5 bits in the three representations.
+columnas:
+- es: Número
+  en: Number
+- es: Signo y magnitud
+  en: Sign and magnitude
+- es: Complemento a 2
+  en: Two's complement
+- es: Exceso 15
+  en: Excess 15
+filas:
+- - −10
+  - ?11010
+  - ?10110
+  - ?00101
+- - '7'
+  - ?00111
+  - ?00111
+  - ?10110
+- - −1
+  - ?10001
+  - ?11111
+  - ?01110
+casillas: bin
+pistas:
+- es: En signo y magnitud y en complemento a 2, los positivos coinciden.
+  en: In sign and magnitude and in two's complement, positive numbers are the same.
+explicacion:
+  es: Los negativos cambian en cada una; en exceso 15 se suma 15 a todos. Ver [[mismos-bits-varios-valores]].
+  en: Negative numbers change in each one; in excess 15, 15 is added to all of them. See [[mismos-bits-varios-valores]].

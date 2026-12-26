@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −6 en complemento a 2 con 4 bits.
+  en: Write −6 in two's complement with 4 bits.
+base: 2
+solucion: '1010'
+cifras: 4
+pistas:
+- es: Escribe el positivo, invierte los bits y suma 1.
+  en: Write the positive number, invert the bits and add 1.
+explicacion:
+  es: 6 es 0110; invertido, 1001; más 1, 1010. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 6 is 0110; inverted, 1001; plus 1, 1010. See [[cambiar-de-signo|changing the sign]].

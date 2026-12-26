@@ -1,0 +1,12 @@
+nombre: { es: "Desbordamiento en complemento a 2", en: "Two's complement overflow" }
+tipo: regla
+definicion:
+  es: "Hay desbordamiento si los dos sumandos tienen el mismo signo y el resultado, el otro. El acarreo de salida no lo dice."
+  en: "There is overflow if the two numbers have the same sign and the result has the other. The carry out does not tell you."
+ejemplo:
+  es: "Con 8 bits, 100 + 50 → 1001 0110 = −106."
+  en: "With 8 bits, 100 + 50 → 1001 0110 = −106."
+relacionados: [desbordamiento, suma-en-complemento-a-2]
+errores:
+  - es: "Mirar el acarreo de salida, que solo vale para los naturales."
+    en: "Looking at the carry out, which only works for natural numbers."

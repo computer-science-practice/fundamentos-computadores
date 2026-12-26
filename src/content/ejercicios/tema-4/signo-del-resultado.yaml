@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- complemento-a-2
+enunciado:
+  es: En complemento a 2, ¿cómo se ve de un vistazo que un número es negativo?
+  en: In two's complement, how can you see at a glance that a number is negative?
+opciones:
+- texto:
+    es: Tiene más unos que ceros
+    en: It has more ones than zeros
+  porque:
+    es: 0111 los tiene y es 7.
+    en: 0111 has more, and it is 7.
+- texto:
+    es: Lleva un guion delante
+    en: It has a dash in front
+  porque:
+    es: En la memoria solo hay bits.
+    en: In memory there are only bits.
+- texto:
+    es: Su último bit es 1
+    en: Its last bit is 1
+  porque:
+    es: Eso dice que es impar.
+    en: That says that it is odd.
+- texto:
+    es: Su primer bit es 1
+    en: Its first bit is 1
+  correcta: true
+  porque:
+    es: Es el que tiene el peso negativo.
+    en: It is the one with the negative weight.
+pistas:
+- es: Mira la tabla de 4 bits.
+  en: Look at the 4-bit table.
+explicacion:
+  es: 'Los que empiezan por 1 son los negativos: ver [[complemento-a-2]].'
+  en: 'Those that start with 1 are the negative ones: see [[complemento-a-2|two''s complement]].'

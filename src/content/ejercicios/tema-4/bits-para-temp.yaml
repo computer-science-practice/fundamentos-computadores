@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: media
+conceptos:
+- rango-del-complemento-a-2
+enunciado:
+  es: Un sensor da temperaturas enteras de −40 a 60 grados. ¿Cuántos bits hacen falta en complemento a
+    2?
+  en: A sensor gives whole temperatures from −40 to 60 degrees. How many bits are needed in two's complement?
+base: 10
+solucion: '7'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Mira los dos extremos.
+  en: Look at both ends.
+explicacion:
+  es: Con 6 bits se va de −32 a 31; con 7, de −64 a 63. Ver [[rango-del-complemento-a-2|rango]].
+  en: With 6 bits you go from −32 to 31; with 7, from −64 to 63. See [[rango-del-complemento-a-2|range]].

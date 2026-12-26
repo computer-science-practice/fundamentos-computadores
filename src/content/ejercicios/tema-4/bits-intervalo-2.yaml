@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-del-complemento-a-2
+enunciado:
+  es: ¿Cuántos bits hacen falta como mínimo para guardar en complemento a 2 cualquier entero de −128 a
+    128?
+  en: How many bits are needed at least to store in two's complement any integer from −128 to 128?
+base: 10
+solucion: '9'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 'Comprueba los dos extremos: el rango no es simétrico.'
+  en: 'Check both ends: the range is not symmetrical.'
+explicacion:
+  es: Con 8 bits se va de −128 a 127, que no basta; con 9, de −256 a 255. Ver [[rango-del-complemento-a-2]].
+  en: With 8 bits you go from −128 to 127, which is not enough; with 9, from −256 to 255. See [[rango-del-complemento-a-2]].

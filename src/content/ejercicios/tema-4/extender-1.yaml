@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- extension-de-signo
+enunciado:
+  es: Pasa 1001, en complemento a 2 con 4 bits, a 8 bits.
+  en: Convert 1001, in two's complement with 4 bits, to 8 bits.
+base: 2
+solucion: 1111 1001
+cifras: 8
+pistas:
+- es: El valor no puede cambiar, y es negativo.
+  en: The value cannot change, and it is negative.
+explicacion:
+  es: 'Se repite el primer bit: sigue siendo −7. Ver [[extension-de-signo|extensión de signo]].'
+  en: 'The first bit is repeated: it is still −7. See [[extension-de-signo|sign extension]].'

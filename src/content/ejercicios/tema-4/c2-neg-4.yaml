@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −33 en complemento a 2 con 8 bits.
+  en: Write −33 in two's complement with 8 bits.
+base: 2
+solucion: 1101 1111
+cifras: 8
+pistas:
+- es: Escribe el positivo, invierte los bits y suma 1.
+  en: Write the positive number, invert the bits and add 1.
+explicacion:
+  es: 33 es 0010 0001; invertido, 1101 1110; más 1, 1101 1111. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 33 is 0010 0001; inverted, 1101 1110; plus 1, 1101 1111. See [[cambiar-de-signo|changing the sign]].

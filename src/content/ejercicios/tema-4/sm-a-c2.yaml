@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- signo-y-magnitud
+- complemento-a-2
+enunciado:
+  es: ¿Qué combinación de 8 bits representa el mismo número en signo y magnitud y en complemento a 2,
+    siendo negativo?
+  en: Which 8-bit combination represents the same number in sign and magnitude and in two's complement,
+    being negative?
+opciones:
+- texto:
+    es: 1000 0000
+    en: 1000 0000
+  porque:
+    es: 0 y −128.
+    en: 0 and −128.
+- texto:
+    es: 1111 1111
+    en: 1111 1111
+  porque:
+    es: −127 y −1.
+    en: −127 and −1.
+- texto:
+    es: 1000 0001
+    en: 1000 0001
+  porque:
+    es: −1 y −127.
+    en: −1 and −127.
+- texto:
+    es: 1100 0000
+    en: 1100 0000
+  correcta: true
+  porque:
+    es: 'En los dos, −64: −(64) y −128 + 64.'
+    en: 'In both, −64: −(64) and −128 + 64.'
+pistas:
+- es: 'Llama m a los 7 últimos bits: −m = −128 + m.'
+  en: 'Call the last 7 bits m: −m = −128 + m.'
+explicacion:
+  es: −m = −128 + m solo si m = 64. Ver [[mismos-bits-varios-valores]].
+  en: −m = −128 + m only if m = 64. See [[mismos-bits-varios-valores]].

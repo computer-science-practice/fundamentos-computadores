@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −120 en complemento a 2 con 8 bits.
+  en: Write −120 in two's complement with 8 bits.
+base: 2
+solucion: 1000 1000
+cifras: 8
+pistas:
+- es: Copia desde la derecha hasta el primer 1 e invierte el resto.
+  en: Copy from the right up to the first 1 and invert the rest.
+explicacion:
+  es: 120 es 0111 1000; invertido y más 1, 1000 1000. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 120 is 0111 1000; inverted and plus 1, 1000 1000. See [[cambiar-de-signo|changing the sign]].

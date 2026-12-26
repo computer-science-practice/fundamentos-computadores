@@ -1,0 +1,9 @@
+nombre: { es: "Mismos bits, varios valores", en: "Same bits, several values" }
+tipo: regla
+definicion:
+  es: "El valor de unos bits depende de la representación que se haya acordado, y eso no está escrito en ellos."
+  en: "The value of some bits depends on the representation agreed on, and that is not written in them."
+ejemplo:
+  es: "1000 0101: 133 como natural, −5 en signo y magnitud, −123 en complemento a 2, 6 en exceso 127."
+  en: "1000 0101: 133 as a natural number, −5 in sign and magnitude, −123 in two's complement, 6 in excess 127."
+relacionados: [complemento-a-2, signo-y-magnitud, representacion-en-exceso]

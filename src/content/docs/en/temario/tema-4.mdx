@@ -1,0 +1,200 @@
+---
+title: 'Topic 4. Integers'
+description: 'Three ways of writing negative numbers with bits, why almost all computers use two''s complement, and when an addition of integers overflows.'
+sidebar:
+  label: '4. Integers'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Last night it froze: outside the greenhouse it is −5 degrees. On paper you put a dash in front and that is all. In memory there are no dashes, only zeros and ones, so we have to **agree** on which combinations of bits will be negative
+numbers. Several agreements are possible, and the one that won is not the one that first comes to mind.
+
+## Sign and magnitude
+
+<Explica concepto="signo-y-magnitud">
+
+The most direct idea: the first bit gives the **sign** (0, positive; 1, negative) and the others, the number without its sign, which is called the **magnitude**.
+
+With 8 bits, +5 is **0**000 0101 and −5 is **1**000 0101.
+
+With n bits, n − 1 are left for the magnitude, so you reach 2ⁿ⁻¹ − 1 on both sides. With 8 bits, from **−127 to 127**.
+
+</Explica>
+
+<Explica concepto="problemas-de-signo-y-magnitud">
+
+It is easy to read, but bad for computing:
+
+- **There are two zeros**: 0000 0000 and 1000 0000. Every time you ask "is it zero?" you have to look at both.
+- **Ordinary addition does not work.** 5 + (−5), added by columns, gives 1000 1010, which is −10. You have to look at the signs first, and then add or subtract depending on the case.
+
+It is still used where little adding is done or where it matters to keep the sign apart, as in the floating point of the next topic.
+
+</Explica>
+
+## Two's complement
+
+In the previous topic the n-bit numbers formed a wheel, and 5 − 9 with 4 bits gave 1100. The idea is to let the bits do their thing and **decide** that 1100 is −4.
+
+<Explica concepto="complemento-a-2">
+
+In **two's complement** half of the wheel is given to the negative numbers: the combinations that start with 0 are the usual numbers, and from those that start with 1 you **subtract 2ⁿ**.
+
+| Bits | Value | | Bits | Value |
+|---|---|---|---|---|
+| 0000 | 0 | | 1000 | −8 |
+| 0001 | 1 | | 1001 | −7 |
+| 0010 | 2 | | 1010 | −6 |
+| 0011 | 3 | | 1011 | −5 |
+| 0100 | 4 | | 1100 | −4 |
+| 0101 | 5 | | 1101 | −3 |
+| 0110 | 6 | | 1110 | −2 |
+| 0111 | 7 | | 1111 | −1 |
+
+The first bit still gives the sign, but **what follows is not the magnitude**: 1111 is not −7, but −1.
+
+</Explica>
+
+<Explica concepto="rango-del-complemento-a-2">
+
+With n bits you can represent the numbers
+
+from **−2ⁿ⁻¹** to **2ⁿ⁻¹ − 1**
+
+With 8 bits, from −128 to 127; with 16, from −32,768 to 32,767. There is **one more negative** than positives, because 0 starts with 0 and takes one of the places on that side. In exchange, there is only one zero.
+
+</Explica>
+
+<Explica concepto="valor-en-complemento-a-2">
+
+To know what a combination is worth there is a trick that always works: the **first bit weighs the same as ever, but negatively**.
+
+**Example.** 1111 0110 with 8 bits:
+
+| −128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 1 | 1 | 0 | 1 | 1 | 0 |
+
+−128 + 64 + 32 + 16 + 4 + 2 = **−10**.
+
+If it starts with 0, that weight does not count and it is an ordinary number.
+
+</Explica>
+
+<Explica concepto="cambiar-de-signo">
+
+To go from a number to its opposite:
+
+1. **Invert** all the bits: zeros become ones, and ones, zeros.
+2. **Add 1**.
+
+**Example.** −5 with 8 bits: 5 is 0000 0101; inverted, 1111 1010; plus 1, **1111 1011**.
+
+Why does it work? A number plus its inverse is always 1111 1111, which is −1. So inverse = −x − 1, and adding 1 leaves −x.
+
+The same path works on the way back: if you invert 1111 1011 and add 1, you get 5. And there is a shortcut: **copy from the right up to the first 1, included, and invert the rest**.
+
+0000 1**100** → 1111 0**100**, which is −12.
+
+</Explica>
+
+<Explica concepto="escribir-en-complemento-a-2">
+
+To write a number with n bits:
+
+1. Check that it is in the **range**.
+2. If it is positive or zero, write it in binary and fill in with zeros. **Nothing is inverted.**
+3. If it is negative, write its opposite with the n bits and change the sign.
+
+The most common mistake is to apply "invert and add 1" to positive numbers too. Two's complement is the name of the system, not an operation that always has to be done.
+
+</Explica>
+
+<Explica concepto="extension-de-signo">
+
+To move a number to **more bits** without changing its value, repeat its **first bit** in front: zeros if it is positive, ones if it is negative.
+
+1011 (−5 with 4 bits) → **1111** 1011 (−5 with 8 bits). Filling in with zeros would give 0000 1011, which is 11.
+
+Removing bits is the opposite: it is only possible if the ones removed, and the first one left, are **all equal**.
+
+</Explica>
+
+## Adding and subtracting
+
+<Explica concepto="suma-en-complemento-a-2">
+
+Add by columns as if they were natural numbers, and **throw away the carry that comes out of the last column**. There is no need to look at the signs.
+
+```text
+          0001 0111      23
+        + 1111 1011    +(-5)
+        -----------
+      (1) 0001 0010      18
+```
+
+This is why it won: **the same circuit adds natural numbers and integers**, positive and negative.
+
+</Explica>
+
+<Explica concepto="resta-como-suma">
+
+Subtracting is **adding the opposite**: a − b = a + (−b). And the opposite is invert and add 1. With an adder and some inverters, a computer already knows how to subtract, without borrows or separate circuits.
+
+</Explica>
+
+<Explica concepto="desbordamiento-en-complemento-a-2">
+
+Here the carry out **says nothing**: in the addition above a 1 came out and the result was right. What you have to look at is the signs:
+
+- If the two numbers have **different signs**, there can be no overflow: the result lies between the two.
+- If they have **the same sign** and the result comes out with **the other one**, it has overflowed.
+
+**Example.** With 8 bits, 100 + 50 gives 1001 0110, which is −106. Two positive numbers cannot add up to a negative one: 150 did not fit.
+
+There is another equivalent way, which is the one circuits use: there is overflow if the carry **into** the last column is different from the one **out** of it.
+
+</Explica>
+
+<Explica concepto="desplazamiento-aritmetico">
+
+When shifting a signed number to the right, you do not put a 0 in front, but a copy of the **first bit**. This way a negative number stays negative and is divided by 2, rounding **down**.
+
+1111 0100 (−12), two places to the right: 1111 1101 (−3). And 1111 1011 (−5), one place: 1111 1101, which is −3, not −2.
+
+</Explica>
+
+## Excess
+
+<Explica concepto="representacion-en-exceso">
+
+In **excess M** you store the number **plus M**, in ordinary binary. To read it, subtract M.
+
+With 4 bits and excess 8: −8 is 0000, −3 is 0101, 0 is 1000 and 7 is 1111.
+
+With n bits, the excess is usually 2ⁿ⁻¹ or **2ⁿ⁻¹ − 1**. The range goes from **−M** to **2ⁿ − 1 − M**.
+
+What is it for? The bits end up **in order**: the smallest number is all zeros and the largest, all ones. To compare two numbers it is enough to compare them as natural numbers. It is used in the exponent of floating point.
+
+</Explica>
+
+<Explica concepto="mismos-bits-varios-valores">
+
+The same bits are worth different things depending on the agreement. 1000 0101, for example:
+
+| Read as | Value |
+|---|---|
+| Natural number | 133 |
+| Sign and magnitude | −5 |
+| Two's complement | −123 |
+| Excess 127 | 6 |
+
+Memory does not say which one it is. The program that uses the data knows, and if it is wrong, the result makes no sense.
+
+</Explica>
+
+## Practice
+
+Before the [exercises for topic 4](../../ejercicios/tema-4/), write the 4-bit table from memory. It settles half of the doubts.

@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- representacion-en-exceso
+enunciado:
+  es: Escribe −5 en exceso 8 con 4 bits.
+  en: Write −5 in excess 8 with 4 bits.
+base: 2
+solucion: '0011'
+cifras: 4
+pistas:
+- es: Suma el exceso y pasa a binario.
+  en: Add the excess and convert to binary.
+explicacion:
+  es: −5 + 8 = 3 = 0011₂. Ver [[representacion-en-exceso|exceso]].
+  en: −5 + 8 = 3 = 0011₂. See [[representacion-en-exceso|excess]].

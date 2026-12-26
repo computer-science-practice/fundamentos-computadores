@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-complemento-a-2
+enunciado:
+  es: Escribe +25 en complemento a 2 con 8 bits.
+  en: Write +25 in two's complement with 8 bits.
+base: 2
+solucion: 0001 1001
+cifras: 8
+pistas:
+- es: ¿Hay que invertir algo si es positivo?
+  en: Do you have to invert anything if it is positive?
+explicacion:
+  es: 'Un positivo se escribe en binario, con ceros delante: 0001 1001. Ver [[escribir-en-complemento-a-2]].'
+  en: 'A positive number is written in binary, with leading zeros: 0001 1001. See [[escribir-en-complemento-a-2]].'

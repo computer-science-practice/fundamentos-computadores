@@ -15,3 +15,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 1. [Qué es un computador](tema-1/) · [examen](tema-1/examen/)
 2. [Sistemas de numeración y cambios de base](tema-2/) · [examen](tema-2/examen/)
 3. [Números naturales en binario](tema-3/) · [examen](tema-3/examen/)
+4. [Números enteros](tema-4/) · [examen](tema-4/examen/)

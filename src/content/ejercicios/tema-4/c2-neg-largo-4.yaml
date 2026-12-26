@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −200 en complemento a 2 con 10 bits.
+  en: Write −200 in two's complement with 10 bits.
+base: 2
+solucion: 11 0011 1000
+cifras: 10
+pistas:
+- es: Copia desde la derecha hasta el primer 1 e invierte el resto.
+  en: Copy from the right up to the first 1 and invert the rest.
+explicacion:
+  es: 200 es 00 1100 1000; invertido y más 1, 11 0011 1000. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 200 is 00 1100 1000; inverted and plus 1, 11 0011 1000. See [[cambiar-de-signo|changing the sign]].

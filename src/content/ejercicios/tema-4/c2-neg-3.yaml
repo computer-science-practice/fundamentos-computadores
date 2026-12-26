@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-complemento-a-2
+- cambiar-de-signo
+enunciado:
+  es: Escribe −20 en complemento a 2 con 8 bits.
+  en: Write −20 in two's complement with 8 bits.
+base: 2
+solucion: 1110 1100
+cifras: 8
+pistas:
+- es: Escribe el positivo, invierte los bits y suma 1.
+  en: Write the positive number, invert the bits and add 1.
+explicacion:
+  es: 20 es 0001 0100; invertido, 1110 1011; más 1, 1110 1100. Ver [[cambiar-de-signo|cambiar de signo]].
+  en: 20 is 0001 0100; inverted, 1110 1011; plus 1, 1110 1100. See [[cambiar-de-signo|changing the sign]].

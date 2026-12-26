@@ -1,0 +1,24 @@
+tipo: numero
+dificultad: media
+conceptos:
+- suma-en-complemento-a-2
+enunciado:
+  es: Suma en complemento a 2. Da el resultado con 8 bits.
+  en: Add in two's complement. Give the result with 8 bits.
+figura:
+  codigo:
+    es: '  1100 0000
+
+      + 0110 0100'
+    en: '  1100 0000
+
+      + 0110 0100'
+base: 2
+solucion: 0010 0100
+cifras: 8
+pistas:
+- es: Suma por columnas y tira el último acarreo.
+  en: Add by columns and throw away the last carry.
+explicacion:
+  es: −64 + 100 = 36, que es 0010 0100. Ver [[suma-en-complemento-a-2|suma]].
+  en: −64 + 100 = 36, which is 0010 0100. See [[suma-en-complemento-a-2|addition]].

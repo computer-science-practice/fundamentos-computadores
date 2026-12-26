@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- valor-en-complemento-a-2
+enunciado:
+  es: ¿Qué número es 11 1010 1100, de 10 bits, en complemento a 2?
+  en: Which number is 11 1010 1100, with 10 bits, in two's complement?
+base: 10
+solucion: '-84'
+pistas:
+- es: El primer bit pesa en negativo; los demás, como siempre.
+  en: The first bit has a negative weight; the others, as usual.
+explicacion:
+  es: −512 + 256 + 128 + 32 + 8 + 4 = −84. Ver [[valor-en-complemento-a-2]].
+  en: −512 + 256 + 128 + 32 + 8 + 4 = −84. See [[valor-en-complemento-a-2]].

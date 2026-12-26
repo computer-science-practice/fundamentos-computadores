@@ -1,0 +1,10 @@
+nombre: { es: "Problemas de signo y magnitud", en: "Problems of sign and magnitude" }
+tipo: regla
+definicion:
+  es: "Tiene dos ceros y no se puede sumar por columnas sin mirar antes los signos."
+  en: "It has two zeros and you cannot add by columns without looking at the signs first."
+ejemplo:
+  es: "0000 0000 y 1000 0000 son los dos 0."
+  en: "0000 0000 and 1000 0000 are both 0."
+alias: { es: ["doble cero"], en: ["double zero", "negative zero"] }
+relacionados: [signo-y-magnitud, suma-en-complemento-a-2]

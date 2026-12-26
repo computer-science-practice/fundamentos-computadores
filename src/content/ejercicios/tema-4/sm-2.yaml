@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- signo-y-magnitud
+enunciado:
+  es: Escribe −100 en signo y magnitud con 8 bits.
+  en: Write −100 in sign and magnitude with 8 bits.
+base: 2
+solucion: 1110 0100
+cifras: 8
+pistas:
+- es: Primero el signo y después el número sin signo.
+  en: First the sign and then the number without its sign.
+explicacion:
+  es: El signo es 1 y 100 con 7 bits es 1100100. Ver [[signo-y-magnitud]].
+  en: The sign is 1 and 100 with 7 bits is 1100100. See [[signo-y-magnitud]].

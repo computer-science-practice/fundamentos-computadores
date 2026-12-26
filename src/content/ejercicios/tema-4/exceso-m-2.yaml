@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- representacion-en-exceso
+enunciado:
+  es: Escribe 9 en exceso 15 con 5 bits.
+  en: Write 9 in excess 15 with 5 bits.
+base: 2
+solucion: 1 1000
+cifras: 5
+pistas:
+- es: Suma el exceso antes de pasar a binario.
+  en: Add the excess before converting to binary.
+explicacion:
+  es: 9 + 15 = 24 → 1 1000. Ver [[representacion-en-exceso]].
+  en: 9 + 15 = 24 → 1 1000. See [[representacion-en-exceso]].

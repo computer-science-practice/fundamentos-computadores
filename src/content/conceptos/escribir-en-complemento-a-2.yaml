@@ -1,0 +1,12 @@
+nombre: { es: "Escribir en complemento a 2", en: "Writing in two's complement" }
+tipo: metodo
+definicion:
+  es: "Los positivos, en binario con ceros delante; los negativos, escribiendo su opuesto y cambiándolo de signo."
+  en: "Positive numbers, in binary with leading zeros; negative ones, writing their opposite and changing its sign."
+ejemplo:
+  es: "Con 8 bits, 5 es 0000 0101 y −5, 1111 1011."
+  en: "With 8 bits, 5 is 0000 0101 and −5, 1111 1011."
+relacionados: [cambiar-de-signo, rango-del-complemento-a-2]
+errores:
+  - es: "Invertir también los positivos."
+    en: "Inverting positive numbers too."

@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- rango-del-complemento-a-2
+- signo-y-magnitud
+enunciado:
+  es: Con 8 bits, ¿cuántos números distintos se representan en signo y magnitud y cuántos en complemento
+    a 2?
+  en: With 8 bits, how many different numbers are represented in sign and magnitude and how many in two's
+    complement?
+columnas:
+- es: Signo y magnitud
+  en: Sign and magnitude
+- es: Complemento a 2
+  en: Two's complement
+filas:
+- - ?255
+  - ?256
+casillas: dec
+pistas:
+- es: Hay 256 combinaciones en los dos. ¿Se repite algún número?
+  en: There are 256 combinations in both. Is any number repeated?
+explicacion:
+  es: En signo y magnitud el 0 gasta dos combinaciones. Ver [[problemas-de-signo-y-magnitud]].
+  en: In sign and magnitude 0 uses up two combinations. See [[problemas-de-signo-y-magnitud]].

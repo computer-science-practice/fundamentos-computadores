@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- mismos-bits-varios-valores
+- valor-en-complemento-a-2
+- representacion-en-exceso
+enunciado:
+  es: Un byte se escribe en hexadecimal como FE. ¿Cuánto vale en cada representación?
+  en: A byte is written in hexadecimal as FE. What is it worth in each representation?
+columnas:
+- es: Signo y magnitud
+  en: Sign and magnitude
+- es: Complemento a 2
+  en: Two's complement
+- es: Exceso 127
+  en: Excess 127
+filas:
+- - ?-126
+  - ?-2
+  - ?127
+casillas: dec
+pistas:
+- es: Pásalo a binario y mira el primer bit.
+  en: Convert it to binary and look at the first bit.
+explicacion:
+  es: FE₁₆ = 1111 1110, que como natural es 254. Ver [[mismos-bits-varios-valores]].
+  en: FE₁₆ = 1111 1110, which as a natural number is 254. See [[mismos-bits-varios-valores]].

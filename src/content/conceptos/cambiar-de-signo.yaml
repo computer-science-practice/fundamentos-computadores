@@ -1,0 +1,13 @@
+nombre: { es: "Cambiar de signo", en: "Changing the sign" }
+tipo: metodo
+definicion:
+  es: "En complemento a 2: invertir todos los bits y sumar 1. Vale de positivo a negativo y al revés."
+  en: "In two's complement: invert all the bits and add 1. It works from positive to negative and the other way round."
+ejemplo:
+  es: "5 = 0000 0101 → 1111 1010 → 1111 1011 = −5"
+  en: "5 = 0000 0101 → 1111 1010 → 1111 1011 = −5"
+alias: { es: ["opuesto", "invertir y sumar 1", "complementar"], en: ["opposite", "invert and add 1", "negation"] }
+relacionados: [complemento-a-2, resta-como-suma]
+errores:
+  - es: "Invertir y olvidar el 1."
+    en: "Inverting and forgetting the 1."

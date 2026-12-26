@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- extension-de-signo
+enunciado:
+  es: Un número de 6 bits en complemento a 2, 010110, pasa a 8 bits. ¿Cómo queda?
+  en: A 6-bit number in two's complement, 010110, goes to 8 bits. What does it look like?
+base: 2
+solucion: 0001 0110
+cifras: 8
+pistas:
+- es: El primer bit es 0.
+  en: The first bit is 0.
+explicacion:
+  es: 'Se repite el 0: sigue siendo 22. Ver [[extension-de-signo]].'
+  en: 'The 0 is repeated: it is still 22. See [[extension-de-signo]].'

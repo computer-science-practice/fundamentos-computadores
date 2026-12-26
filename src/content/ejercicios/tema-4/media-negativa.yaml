@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desplazamiento-aritmetico
+enunciado:
+  es: Con números negativos en complemento a 2, ¿en qué se diferencia desplazar a la derecha un puesto
+    conservando el signo de dividir entre 2 y quitar los decimales?
+  en: With negative numbers in two's complement, how does shifting right one place keeping the sign differ
+    from dividing by 2 and dropping the decimals?
+opciones:
+- texto:
+    es: 'En los pares: −8 da −3 y no −4'
+    en: 'In even numbers: −8 gives −3 and not −4'
+  porque:
+    es: 'Los pares dan exacto: −8 da −4.'
+    en: 'Even numbers are exact: −8 gives −4.'
+- texto:
+    es: 'En el signo: el resultado sale positivo'
+    en: 'In the sign: the result is positive'
+  porque:
+    es: El signo se conserva.
+    en: The sign is kept.
+- texto:
+    es: 'En nada: dan siempre lo mismo'
+    en: 'Not at all: they always give the same'
+  porque:
+    es: Prueba con −7.
+    en: Try −7.
+- texto:
+    es: 'En los impares: −7 da −4 y no −3'
+    en: 'In odd numbers: −7 gives −4 and not −3'
+  correcta: true
+  porque:
+    es: El desplazamiento redondea siempre hacia abajo.
+    en: The shift always rounds down.
+pistas:
+- es: Prueba con 1001 (−7).
+  en: Try 1001 (−7).
+explicacion:
+  es: 1001 → 1100, que es −4, y −7 / 2 = −3,5. Ver [[desplazamiento-aritmetico]].
+  en: 1001 → 1100, which is −4, and −7 / 2 = −3.5. See [[desplazamiento-aritmetico]].

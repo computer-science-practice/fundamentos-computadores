@@ -1,0 +1,13 @@
+nombre: { es: "Complemento a 2", en: "Two's complement" }
+tipo: definicion
+definicion:
+  es: "Representación de enteros en que las combinaciones que empiezan por 1 valen lo que valdrían como naturales menos 2ⁿ."
+  en: "Representation of integers in which combinations that start with 1 are worth what they would be worth as natural numbers minus 2ⁿ."
+ejemplo:
+  es: "Con 4 bits, 1100 es 12 − 16 = −4."
+  en: "With 4 bits, 1100 is 12 − 16 = −4."
+alias: { es: ["Ca2", "C2", "complemento a dos"], en: ["2's complement"] }
+relacionados: [rango-del-complemento-a-2, valor-en-complemento-a-2, cambiar-de-signo, dar-la-vuelta]
+errores:
+  - es: "Leer lo que sigue al signo como la magnitud: 1111 no es −7, sino −1."
+    en: "Reading what follows the sign as the magnitude: 1111 is not −7, but −1."

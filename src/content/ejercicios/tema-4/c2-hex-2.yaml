@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- valor-en-complemento-a-2
+- complemento-a-2
+enunciado:
+  es: Un número en complemento a 2 de 8 bits se escribe en hexadecimal como 9C. ¿Qué número es?
+  en: A 8-bit number in two's complement is written in hexadecimal as 9C. Which number is it?
+base: 10
+solucion: '-100'
+pistas:
+- es: Si la primera cifra es 8 o más, empieza por 1.
+  en: If the first digit is 8 or more, it starts with 1.
+explicacion:
+  es: '9C empieza por 1, así que es negativo: 156 − 256 = −100. Ver [[complemento-a-2]].'
+  en: '9C starts with 1, so it is negative: 156 − 256 = −100. See [[complemento-a-2|two''s complement]].'
