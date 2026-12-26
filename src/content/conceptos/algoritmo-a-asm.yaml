@@ -1,0 +1,6 @@
+nombre: { es: "Del algoritmo al diagrama ASM", en: "From algorithm to ASM chart" }
+tipo: metodo
+definicion:
+  es: "Agrupar en cajas lo que se puede hacer a la vez, convertir \"si\" y \"mientras\" en preguntas, unir con flechas y revisar cada pregunta."
+  en: "Group in boxes what can be done at once, turn \"if\" and \"while\" into questions, join them with arrows and check each question."
+relacionados: [diagrama-asm, juntar-operaciones, pregunta-atrasada]

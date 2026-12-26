@@ -1,0 +1,7 @@
+nombre: { es: "Diagrama ASM", en: "ASM chart" }
+tipo: definicion
+definicion:
+  es: "Dibujo de un algoritmo ciclo a ciclo, con cajas de estado y preguntas."
+  en: "Drawing of an algorithm cycle by cycle, with state boxes and questions."
+alias: { es: ["máquina de estados algorítmica"], en: ["algorithmic state machine"] }
+relacionados: [caja-de-estado, pregunta-asm, grafo-con-ordenes]

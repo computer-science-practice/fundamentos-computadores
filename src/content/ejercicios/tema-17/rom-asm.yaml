@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- asm-a-circuito
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Un diagrama ASM tiene 5 cajas, 2 preguntas distintas y 6 órdenes. Su controlador se hace con una
+    ROM y el mínimo de biestables. ¿Cuántos bits guarda la ROM?
+  en: An ASM chart has 5 boxes, 2 different questions and 6 orders. Its controller is made with a ROM
+    and the minimum number of flip-flops. How many bits does the ROM store?
+base: 10
+solucion: '288'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 3 biestables, 2 condiciones y 6 órdenes.
+  en: 3 flip-flops, 2 conditions and 6 orders.
+explicacion:
+  es: 2⁵ × (3 + 6) = 32 × 9 = 288. Ver [[asm-a-circuito]].
+  en: 2⁵ × (3 + 6) = 32 × 9 = 288. See [[asm-a-circuito]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pregunta-atrasada
+enunciado:
+  es: Una caja hace K ← K + 1 y se quiere salir justo cuando K vaya a quedar igual que N. ¿Qué se pregunta
+    debajo?
+  en: A box does K ← K + 1 and it should leave just when K is about to equal N. What is asked below it?
+opciones:
+- texto:
+    es: K − 1 = N
+    en: K − 1 = N
+  porque:
+    es: Sale dos vueltas tarde.
+    en: It leaves two rounds late.
+- texto:
+    es: K = N
+    en: K = N
+  porque:
+    es: Sale una vuelta tarde.
+    en: It leaves one round late.
+- texto:
+    es: K ≠ N
+    en: K ≠ N
+  porque:
+    es: Sale casi siempre a la primera.
+    en: It nearly always leaves the first time.
+- texto:
+    es: K + 1 = N
+    en: K + 1 = N
+  correcta: true
+  porque:
+    es: Compara lo que K va a valer.
+    en: It compares what K is going to be.
+pistas:
+- es: ¿Cuánto valdrá K en el ciclo siguiente?
+  en: What will K be in the next cycle?
+explicacion:
+  es: Ver [[pregunta-atrasada]].
+  en: See [[pregunta-atrasada]].

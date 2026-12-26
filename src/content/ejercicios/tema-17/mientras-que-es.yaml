@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- mientras-o-repetir
+enunciado:
+  es: En un bucle "mientras", ¿cuántas veces se hace el trabajo si la pregunta falla la primera vez?
+  en: In a "while" loop, how many times is the work done if the question fails the first time?
+base: 10
+solucion: '0'
+pistas:
+- es: La pregunta va antes.
+  en: The question comes before.
+explicacion:
+  es: Ver [[mientras-o-repetir]].
+  en: See [[mientras-o-repetir]].

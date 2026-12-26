@@ -1,0 +1,95 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Multiplica A por B sumando.
+
+
+    A = 14. Completa la ejecución.'
+  en: 'It multiplies A by B by adding.
+
+
+    A = 14. Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          P ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: 'E1
+
+          P ← P + A
+
+          B ← B − 1'
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: B = 1
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          ok'
+        en:
+        - 0
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E1
+      guarda: '0'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - P
+  - '0'
+  - ?0
+  - ?14
+  - ?28
+  - ?42
+- - B
+  - '3'
+  - ?3
+  - ?2
+  - ?1
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 14 × 3 = 42. Ver [[seguir-un-asm]].
+  en: 14 × 3 = 42. See [[seguir-un-asm]].

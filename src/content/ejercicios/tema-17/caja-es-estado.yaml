@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- asm-a-circuito
+- codificar-los-estados
+enunciado:
+  es: Un diagrama ASM tiene 7 cajas y 3 preguntas. ¿Cuántos biestables necesita su controlador, como mínimo?
+  en: An ASM chart has 7 boxes and 3 questions. How many flip-flops does its controller need, at least?
+base: 10
+solucion: '3'
+pistas:
+- es: Las preguntas no son estados.
+  en: Questions are not states.
+explicacion:
+  es: '7 estados: 2³ = 8. Ver [[asm-a-circuito]].'
+  en: '7 states: 2³ = 8. See [[asm-a-circuito]].'

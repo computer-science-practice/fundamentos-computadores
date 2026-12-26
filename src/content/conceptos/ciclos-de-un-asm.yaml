@@ -1,0 +1,9 @@
+nombre: { es: "Ciclos de un diagrama ASM", en: "Cycles of an ASM chart" }
+tipo: regla
+definicion:
+  es: "Tantos como cajas se recorren, contando cada paso. Las preguntas no cuentan."
+  en: "As many as boxes gone through, counting each time. Questions do not count."
+ejemplo:
+  es: "Dividir con cociente q: 2q + 2 ciclos."
+  en: "Dividing with quotient q: 2q + 2 cycles."
+relacionados: [caja-de-estado, periodo-y-frecuencia]

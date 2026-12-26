@@ -1,0 +1,113 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pregunta-asm
+- bloque-asm
+enunciado:
+  es: El circuito está en E1 y B = 0. ¿En qué caja estará en el ciclo siguiente?
+  en: The circuit is in E1 and B = 0. Which box will it be in in the next cycle?
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          P ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: B = 0
+        en:
+        - 0
+        - 2
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 1
+        - 2
+      E1??:
+        tipo: pregunta
+        texto: B impar|B odd
+        en:
+        - 0
+        - 3
+      E2:
+        texto: 'E2
+
+          P ← P + A'
+        en:
+        - 1
+        - 3
+      E3:
+        texto: 'E3
+
+          A ← A + A
+
+          B ← B ≫ 1'
+        en:
+        - 0
+        - 4
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E4
+      guarda: '1'
+    - de: E1?
+      a: E1??
+      guarda: '0'
+    - de: E1??
+      a: E2
+      guarda: '1'
+    - de: E1??
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E3
+    - de: E3
+      a: E1
+      por: izquierda
+opciones:
+- texto:
+    es: E4
+    en: E4
+  correcta: true
+  porque:
+    es: B = 0.
+    en: B = 0.
+- texto:
+    es: E3
+    en: E3
+  porque:
+    es: Sigue el 0 o el 1 de cada pregunta.
+    en: Follow the 0 or the 1 of each question.
+- texto:
+    es: E2
+    en: E2
+  porque:
+    es: Sigue el 0 o el 1 de cada pregunta.
+    en: Follow the 0 or the 1 of each question.
+- texto:
+    es: E0
+    en: E0
+  porque:
+    es: Sigue el 0 o el 1 de cada pregunta.
+    en: Follow the 0 or the 1 of each question.
+pistas:
+- es: Contesta las preguntas de debajo de la caja.
+  en: Answer the questions below the box.
+explicacion:
+  es: E1 → E4. Ver [[pregunta-asm]].
+  en: E1 → E4. See [[pregunta-asm]].

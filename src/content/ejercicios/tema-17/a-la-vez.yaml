@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- caja-de-estado
+- transferencia-entre-registros
+enunciado:
+  es: En una caja pone A ← B y B ← A. Antes, A = 3 y B = 8. ¿Cómo quedan?
+  en: A box says A ← B and B ← A. Before, A = 3 and B = 8. What are they afterwards?
+columnas:
+- A
+- B
+filas:
+- - ?8
+  - ?3
+casillas: dec
+pistas:
+- es: Las dos usan los valores de antes.
+  en: Both use the earlier values.
+explicacion:
+  es: Se intercambian. Ver [[caja-de-estado]].
+  en: They are swapped. See [[caja-de-estado]].

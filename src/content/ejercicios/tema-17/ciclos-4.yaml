@@ -1,0 +1,92 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Cuenta en K los unos que tiene N en binario. N ≫ 1 es la mitad de N, sin decimales.
+
+
+    Con N = 12, ¿cuántos ciclos pasan antes de llegar a E4?'
+  en: 'It counts in K the ones that N has in binary. N ≫ 1 is half of N, without decimals.
+
+
+    With N = 12, how many cycles go by before reaching E4?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          K ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 0
+        en:
+        - 1
+        - 2
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 2
+        - 2
+      E1??:
+        tipo: pregunta
+        texto: N impar|N odd
+        en:
+        - 1
+        - 3
+      E2:
+        texto: 'E2
+
+          K ← K + 1'
+        en:
+        - 2
+        - 3
+      E3:
+        texto: 'E3
+
+          N ← N ≫ 1'
+        en:
+        - 1
+        - 4
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E4
+      guarda: '1'
+    - de: E1?
+      a: E1??
+      guarda: '0'
+    - de: E1??
+      a: E2
+      guarda: '1'
+    - de: E1??
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E3
+    - de: E3
+      a: E1
+      por: izquierda
+base: 10
+solucion: '12'
+pistas:
+- es: Cuenta cuántas veces se pasa por cada caja.
+  en: Count how many times each box is gone through.
+explicacion:
+  es: 'E0: 1; E1: 5; E2: 2; E3: 4. Total, 12. Ver [[ciclos-de-un-asm]].'
+  en: 'E0: 1; E1: 5; E2: 2; E3: 4. Total, 12. See [[ciclos-de-un-asm]].'

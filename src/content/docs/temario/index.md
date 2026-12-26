@@ -35,7 +35,7 @@ Explicación completa de cada tema de la asignatura.
 ## De los circuitos al procesador
 
 16. [Controlador y camino de datos](tema-16/)
-17. Algoritmos hechos circuito
+17. [Algoritmos hechos circuito](tema-17/)
 
 ## El computador
 

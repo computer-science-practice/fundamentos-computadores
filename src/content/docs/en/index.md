@@ -56,7 +56,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### From circuits to the processor
 
 16. [Controller and datapath](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
-17. Algorithms turned into circuits
+17. [Algorithms turned into circuits](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/) · [exam](ejercicios/tema-17/examen/)
 
 ### The computer
 

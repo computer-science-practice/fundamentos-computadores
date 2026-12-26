@@ -1,0 +1,49 @@
+tipo: asm
+nodos:
+  E0:
+    texto: 'E0
+
+      Q ← 0'
+    en:
+    - 0
+    - 0
+  E1:
+    texto: E1
+    en:
+    - 0
+    - 1
+  E1?:
+    tipo: pregunta
+    texto: R ≥ D
+    en:
+    - 0
+    - 2
+  E2:
+    texto: 'E2
+
+      R ← R − D
+
+      Q ← Q + 1'
+    en:
+    - 0
+    - 3
+  E3:
+    texto: 'E3
+
+      ok'
+    en:
+    - 1
+    - 3
+flujos:
+- de: E0
+  a: E1
+- de: E1
+  a: E1?
+- de: E1?
+  a: E2
+  guarda: '1'
+- de: E1?
+  a: E3
+  guarda: '0'
+- de: E2
+  a: E1

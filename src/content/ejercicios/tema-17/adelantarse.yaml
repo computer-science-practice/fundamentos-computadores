@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- pregunta-atrasada
+enunciado:
+  es: Una caja hace N ← N − 1. ¿Qué hay que preguntar debajo para salir justo cuando N vaya a quedar a
+    0?
+  en: A box does N ← N − 1. What has to be asked below it to leave just when N is about to become 0?
+opciones:
+- texto:
+    es: N ≠ 1
+    en: N ≠ 1
+  porque:
+    es: Es justo al revés.
+    en: It is just the opposite.
+- texto:
+    es: N = 0
+    en: N = 0
+  porque:
+    es: Daría una vuelta de más.
+    en: It would do one round too many.
+- texto:
+    es: N = 2
+    en: N = 2
+  porque:
+    es: Saldría con N en 1.
+    en: It would leave with N at 1.
+- texto:
+    es: N = 1
+    en: N = 1
+  correcta: true
+  porque:
+    es: Si ahora vale 1, en el flanco pasará a 0.
+    en: If it is 1 now, it will become 0 at the edge.
+pistas:
+- es: La pregunta ve el valor viejo.
+  en: The question sees the old value.
+explicacion:
+  es: Ver [[pregunta-atrasada]].
+  en: See [[pregunta-atrasada]].

@@ -1,0 +1,72 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Divide R entre D: el cociente queda en Q y el resto, en R.
+
+
+    Con R = 10 y D = 4, ¿por cuántas cajas pasa antes de llegar a E3? Cuenta cada paso.'
+  en: 'It divides R by D: the quotient is left in Q and the remainder, in R.
+
+
+    With R = 10 and D = 4, how many boxes does it go through before reaching E3? Count each time.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          Q ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: R ≥ D
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          R ← R − D
+
+          Q ← Q + 1'
+        en:
+        - 0
+        - 3
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+base: 10
+solucion: '6'
+pistas:
+- es: Cada paso por una caja es un ciclo.
+  en: Each time through a box is one cycle.
+explicacion:
+  es: E0 → E1 → E2 → E1 → E2 → E1 → E3. Ver [[ciclos-de-un-asm]].
+  en: E0 → E1 → E2 → E1 → E2 → E1 → E3. See [[ciclos-de-un-asm]].

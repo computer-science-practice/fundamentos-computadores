@@ -1,0 +1,88 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Calcula la distancia entre A y B.
+
+
+    A = 18 y B = 31. Completa la ejecución.'
+  en: 'It works out the distance between A and B.
+
+
+    A = 18 and B = 31. Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: E0
+        en:
+        - 1
+        - 0
+      E1:
+        texto: 'E1
+
+          R ← A − B'
+        en:
+        - 0
+        - 1
+      E0?:
+        tipo: pregunta
+        texto: A ≥ B
+        en:
+        - 1
+        - 1
+      E2:
+        texto: 'E2
+
+          R ← B − A'
+        en:
+        - 2
+        - 1
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 1
+        - 2
+    flujos:
+    - de: E0
+      a: E0?
+    - de: E0?
+      a: E1
+      guarda: '1'
+    - de: E0?
+      a: E2
+      guarda: '0'
+    - de: E1
+      a: E3
+    - de: E2
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E2
+  - ?E3
+- - R
+  - '0'
+  - ?0
+  - ?13
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 31 − 18 = 13. Ver [[seguir-un-asm]].
+  en: 31 − 18 = 13. See [[seguir-un-asm]].

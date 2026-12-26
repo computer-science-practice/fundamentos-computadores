@@ -1,0 +1,73 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Calcula A elevado a N, con un multiplicador.
+
+
+    Con N = 10, ¿cuántos ciclos pasan antes de llegar a E3?'
+  en: 'It works out A to the power of N, with a multiplier.
+
+
+    With N = 10, how many cycles go by before reaching E3?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          P ← 1'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 0
+        en:
+        - 1
+        - 2
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 2
+      E2:
+        texto: 'E2
+
+          P ← P × A
+
+          N ← N − 1'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E3
+      guarda: '1'
+    - de: E1?
+      a: E2
+      guarda: '0'
+    - de: E2
+      a: E1
+      por: izquierda
+base: 10
+solucion: '22'
+pistas:
+- es: Cuenta cuántas veces se pasa por cada caja.
+  en: Count how many times each box is gone through.
+explicacion:
+  es: 'E0: 1; E1: 11; E2: 10. Total, 22. Ver [[ciclos-de-un-asm]].'
+  en: 'E0: 1; E1: 11; E2: 10. Total, 22. See [[ciclos-de-un-asm]].'

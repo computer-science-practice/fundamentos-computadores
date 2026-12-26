@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asm-a-circuito
+enunciado:
+  es: ¿En qué se convierte la pregunta "A = B" al construir el circuito?
+  en: What does the question "A = B" become when building the circuit?
+opciones:
+- texto:
+    es: En un registro que guarda A y B
+    en: A register that stores A and B
+  porque:
+    es: Ya están en sus registros.
+    en: They are already in their registers.
+- texto:
+    es: En un estado más del controlador
+    en: One more state of the controller
+  porque:
+    es: Los estados son las cajas.
+    en: States are the boxes.
+- texto:
+    es: En una orden del controlador al camino
+    en: An order from controller to datapath
+  porque:
+    es: Va en el sentido contrario.
+    en: It goes the opposite way.
+- texto:
+    es: En un comparador que avisa al controlador
+    en: A comparator that tells the controller
+  correcta: true
+  porque:
+    es: Es una condición.
+    en: It is a condition.
+pistas:
+- es: ¿Quién ve A y B?
+  en: Which one sees A and B?
+explicacion:
+  es: Ver [[asm-a-circuito]].
+  en: See [[asm-a-circuito]].

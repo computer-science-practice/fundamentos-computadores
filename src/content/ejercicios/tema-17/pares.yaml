@@ -1,0 +1,152 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Una RAM V guarda cuatro números. El circuito suma en S los que son pares.
+
+
+    V guarda 6, 3, 10 y 5. Completa la ejecución.'
+  en: 'A RAM V stores four numbers. The circuit adds in S those that are even.
+
+
+    V stores 6, 3, 10 and 5. Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          S ← 0
+
+          I ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: V[I] impar|V[I] odd
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          S ← S + V[I]'
+        en:
+        - 0
+        - 3
+      E3:
+        texto: 'E3
+
+          I ← I + 1'
+        en:
+        - 1
+        - 4
+      E3?:
+        tipo: pregunta
+        texto: I = 3
+        en:
+        - 1
+        - 5
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 1
+        - 6
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E3
+      guarda: '1'
+    - de: E1?
+      a: E2
+      guarda: '0'
+    - de: E2
+      a: E3
+    - de: E3
+      a: E3?
+    - de: E3?
+      a: E4
+      guarda: '1'
+    - de: E3?
+      a: E1
+      guarda: '0'
+      por: izquierda
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+- '10'
+- '11'
+- '12'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E1
+  - ?E3
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E1
+  - ?E3
+  - ?E4
+- - I
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+  - ?4
+- - S
+  - '0'
+  - ?0
+  - ?0
+  - ?6
+  - ?6
+  - ?6
+  - ?6
+  - ?6
+  - ?16
+  - ?16
+  - ?16
+  - ?16
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 6 + 10 = 16. Ver [[seguir-un-asm]].
+  en: 6 + 10 = 16. See [[seguir-un-asm]].

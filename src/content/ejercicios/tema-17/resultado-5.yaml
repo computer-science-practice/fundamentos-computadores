@@ -1,0 +1,73 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Suma los números de N a 1.
+
+
+    Con N = 12, ¿cuánto vale S al llegar a E3?'
+  en: 'It adds the numbers from N to 1.
+
+
+    With N = 12, what is S on reaching E3?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          S ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 0
+        en:
+        - 1
+        - 2
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 2
+      E2:
+        texto: 'E2
+
+          S ← S + N
+
+          N ← N − 1'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E3
+      guarda: '1'
+    - de: E1?
+      a: E2
+      guarda: '0'
+    - de: E2
+      a: E1
+      por: izquierda
+base: 10
+solucion: '78'
+pistas:
+- es: Sigue solo los registros, vuelta a vuelta.
+  en: Follow just the registers, round by round.
+explicacion:
+  es: S = 78, tras 26 ciclos. Ver [[seguir-un-asm]].
+  en: S = 78, after 26 cycles. See [[seguir-un-asm]].

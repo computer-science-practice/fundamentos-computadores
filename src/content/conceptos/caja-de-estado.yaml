@@ -1,0 +1,9 @@
+nombre: { es: "Caja de estado", en: "State box" }
+tipo: definicion
+definicion:
+  es: "Un ciclo de reloj, con las operaciones que se hacen en él, todas a la vez."
+  en: "One clock cycle, with the operations done in it, all at once."
+relacionados: [diagrama-asm, transferencia-entre-registros]
+errores:
+  - es: "Hacer sus operaciones una detrás de otra, como en un programa."
+    en: "Doing its operations one after another, as in a program."

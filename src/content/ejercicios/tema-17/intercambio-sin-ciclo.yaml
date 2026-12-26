@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- caja-de-estado
+- juntar-operaciones
+enunciado:
+  es: 'Un programa intercambia A y B con tres pasos: T ← A, A ← B y B ← T. ¿Cuántas cajas hacen falta
+    en un circuito, como mínimo?'
+  en: 'A program swaps A and B in three steps: T ← A, A ← B and B ← T. How many boxes are needed in a
+    circuit, at least?'
+base: 10
+solucion: '1'
+pistas:
+- es: Dentro de una caja, todo usa los valores de antes.
+  en: Inside a box, everything uses the earlier values.
+explicacion:
+  es: A ← B y B ← A, a la vez, sin T. Ver [[caja-de-estado]].
+  en: A ← B and B ← A, at once, without T. See [[caja-de-estado]].

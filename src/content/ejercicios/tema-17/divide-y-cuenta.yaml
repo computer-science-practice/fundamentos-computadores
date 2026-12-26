@@ -1,0 +1,118 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Divide R entre D: el cociente queda en Q y el resto, en R.
+
+
+    D = 34. Los registros van en hexadecimal. Completa la ejecución.'
+  en: 'It divides R by D: the quotient is left in Q and the remainder, in R.
+
+
+    D = 34. Registers are in hexadecimal. Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          Q ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: R ≥ D
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          R ← R − D
+
+          Q ← Q + 1'
+        en:
+        - 0
+        - 3
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - R
+  - B0
+  - ?B0
+  - ?B0
+  - ?7C
+  - ?7C
+  - ?48
+  - ?48
+  - ?14
+  - ?14
+- - Q
+  - '00'
+  - ?00
+  - ?00
+  - ?01
+  - ?01
+  - ?02
+  - ?02
+  - ?03
+  - ?03
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 'B0₁₆ = 176 y 34₁₆ = 52: 176 = 52 × 3 + 20, y 20 = 14₁₆. Ver [[seguir-un-asm]].'
+  en: 'B0₁₆ = 176 and 34₁₆ = 52: 176 = 52 × 3 + 20, and 20 = 14₁₆. See [[seguir-un-asm]].'

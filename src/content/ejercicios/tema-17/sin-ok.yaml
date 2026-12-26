@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- algoritmo-a-asm
+- diagrama-asm
+enunciado:
+  es: Un circuito calcula y vuelve enseguida a su primera caja sin avisar de que ha acabado. ¿Qué problema
+    tiene quien lo usa?
+  en: A circuit computes and returns at once to its first box without signalling that it has finished.
+    What problem does its user have?
+opciones:
+- texto:
+    es: No sabe en qué ciclo leer el resultado
+    en: They do not know in which cycle to read the result
+  correcta: true
+  porque:
+    es: Los ciclos dependen de los datos.
+    en: The cycles depend on the data.
+- texto:
+    es: El circuito gasta más biestables
+    en: The circuit uses more flip-flops
+  porque:
+    es: Gasta los mismos o menos.
+    en: It uses the same or fewer.
+- texto:
+    es: El resultado sale siempre mal
+    en: The result is always wrong
+  porque:
+    es: Se calcula bien.
+    en: It is computed correctly.
+- texto:
+    es: El reloj tiene que ser más lento
+    en: The clock has to be slower
+  porque:
+    es: No cambia.
+    en: It does not change.
+pistas:
+- es: ¿Cuándo está listo?
+  en: When is it ready?
+explicacion:
+  es: Por eso casi todos tienen una caja final con una señal como ok. Ver [[diagrama-asm]].
+  en: That is why almost all of them have a final box with a signal such as ok. See [[diagrama-asm]].

@@ -1,0 +1,6 @@
+nombre: { es: "Mientras o repetir", en: "While or repeat" }
+tipo: definicion
+definicion:
+  es: "Con la pregunta antes del trabajo, puede no hacerse nunca; con la pregunta después, se hace al menos una vez."
+  en: "With the question before the work, it may never be done; with the question after, it is done at least once."
+relacionados: [algoritmo-a-asm, pregunta-asm]

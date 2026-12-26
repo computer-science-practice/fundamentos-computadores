@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- pregunta-asm
+enunciado:
+  es: ¿Cuántos ciclos gasta una pregunta?
+  en: How many cycles does a question take?
+base: 10
+solucion: '0'
+pistas:
+- es: No es un estado.
+  en: It is not a state.
+explicacion:
+  es: Se contesta durante el ciclo de su caja. Ver [[pregunta-asm]].
+  en: It is answered during the cycle of its box. See [[pregunta-asm]].

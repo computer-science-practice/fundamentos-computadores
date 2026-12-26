@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- juntar-operaciones
+enunciado:
+  es: ¿Pueden ir en la misma caja S ← S + X y C ← C + 1?
+  en: Can S ← S + X and C ← C + 1 go in the same box?
+opciones:
+- texto:
+    es: 'Sí: ninguna usa el resultado de la otra'
+    en: 'Yes: neither uses the result of the other'
+  correcta: true
+  porque:
+    es: Es lo que hace el circuito de la media.
+    en: That is what the averaging circuit does.
+- texto:
+    es: 'No: las dos son sumas'
+    en: 'No: both are additions'
+  porque:
+    es: Hacen falta dos sumadores, pero se puede.
+    en: Two adders are needed, but it is possible.
+- texto:
+    es: Solo si X vale 1
+    en: Only if X is 1
+  porque:
+    es: No importa cuánto valga.
+    en: Its value does not matter.
+- texto:
+    es: 'No: una caja solo admite una operación'
+    en: 'No: a box only takes one operation'
+  porque:
+    es: Admite varias, a la vez.
+    en: It takes several, at once.
+pistas:
+- es: ¿Aparece S en la segunda, o C en la primera?
+  en: Does S appear in the second, or C in the first?
+explicacion:
+  es: Ver [[juntar-operaciones]].
+  en: See [[juntar-operaciones]].

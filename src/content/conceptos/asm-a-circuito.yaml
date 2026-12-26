@@ -1,0 +1,6 @@
+nombre: { es: "Del diagrama ASM al circuito", en: "From ASM chart to circuit" }
+tipo: metodo
+definicion:
+  es: "Cada caja es un estado; cada pregunta, una condición; cada registro va al camino de datos, y cada operación es una orden."
+  en: "Each box is a state; each question, a condition; each register goes to the datapath, and each operation is an order."
+relacionados: [controlador, camino-de-datos, construir-una-maquina]

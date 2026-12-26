@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- algoritmo-a-asm
+enunciado:
+  es: 'Un algoritmo dice: "P ← A; mientras P < L: P ← P + P". Con A = 3 y L = 50, ¿cuánto vale P al acabar?'
+  en: 'An algorithm says: "P ← A; while P < L: P ← P + P". With A = 3 and L = 50, what is P at the end?'
+base: 10
+solucion: '96'
+pistas:
+- es: 3, 6, 12, …
+  en: 3, 6, 12, …
+explicacion:
+  es: 3, 6, 12, 24, 48 y 96, que ya no es menor que 50. Ver [[algoritmo-a-asm]].
+  en: 3, 6, 12, 24, 48 and 96, which is no longer less than 50. See [[algoritmo-a-asm]].

@@ -1,0 +1,80 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Calcula la raíz cuadrada de X, sin decimales, y la deja en T. T × T lo hace un multiplicador.
+
+
+    Con X = 90, ¿cuánto vale T al llegar a E4?'
+  en: 'It works out the square root of X, without decimals, and leaves it in T. A multiplier does T ×
+    T.
+
+
+    With X = 90, what is T on reaching E4?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          T ← 1'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: X ≥ T × T
+        en:
+        - 0
+        - 2
+      E3:
+        texto: 'E3
+
+          T ← T − 1'
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          T ← T + 1'
+        en:
+        - 0
+        - 3
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+    - de: E3
+      a: E4
+base: 10
+solucion: '9'
+pistas:
+- es: Piensa qué hace cada vuelta.
+  en: Think about what each round does.
+explicacion:
+  es: T = 9, tras 21 ciclos. Ver [[seguir-un-asm]].
+  en: T = 9, after 21 cycles. See [[seguir-un-asm]].

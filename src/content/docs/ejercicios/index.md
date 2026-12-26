@@ -37,3 +37,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 ## De los circuitos al procesador
 
 16. [Controlador y camino de datos](tema-16/) · [examen](tema-16/examen/)
+17. [Algoritmos hechos circuito](tema-17/) · [examen](tema-17/examen/)

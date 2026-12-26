@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- asm-a-circuito
+enunciado:
+  es: 'Un diagrama tiene estas operaciones: S ← S + X, C ← C − 1, S ← 0 y C ← N. ¿Cuántos registros distintos
+    cambia el circuito?'
+  en: 'A chart has these operations: S ← S + X, C ← C − 1, S ← 0 and C ← N. How many different registers
+    does the circuit change?'
+base: 10
+solucion: '2'
+pistas:
+- es: Mira a la izquierda de las flechas.
+  en: Look to the left of the arrows.
+explicacion:
+  es: S y C. X y N solo se leen. Ver [[asm-a-circuito]].
+  en: S and C. X and N are only read. See [[asm-a-circuito]].

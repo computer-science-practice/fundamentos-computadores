@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- algoritmo-a-asm
+enunciado:
+  es: 'Un algoritmo dice "mientras N ≠ 0: N ← N − 2". ¿Con qué N de 8 bits no acaba nunca?'
+  en: 'An algorithm says "while N ≠ 0: N ← N − 2". For which 8-bit N does it never end?'
+opciones:
+- texto:
+    es: Con ninguno
+    en: None
+  porque:
+    es: Prueba con 1.
+    en: Try 1.
+- texto:
+    es: Con los mayores que 127
+    en: Those greater than 127
+  porque:
+    es: 200 llega a 0 tras 100 restas.
+    en: 200 reaches 0 after 100 subtractions.
+- texto:
+    es: Con los impares
+    en: Odd ones
+  correcta: true
+  porque:
+    es: De 1 pasa a 255 y sigue siendo impar.
+    en: From 1 it goes to 255 and stays odd.
+- texto:
+    es: Con los pares
+    en: Even ones
+  porque:
+    es: Llegan a 0.
+    en: They reach 0.
+pistas:
+- es: Prueba con 4 y con 5.
+  en: Try 4 and 5.
+explicacion:
+  es: Ver [[algoritmo-a-asm]].
+  en: See [[algoritmo-a-asm]].

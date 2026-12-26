@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- algoritmo-a-asm
+enunciado:
+  es: ¿En qué se convierte un "si" de un algoritmo?
+  en: What does an "if" in an algorithm become?
+opciones:
+- texto:
+    es: En un registro
+    en: A register
+  porque:
+    es: Los registros guardan números.
+    en: Registers store numbers.
+- texto:
+    es: En una caja de estado
+    en: A state box
+  porque:
+    es: Las cajas llevan las operaciones.
+    en: Boxes hold the operations.
+- texto:
+    es: En una pregunta
+    en: A question
+  correcta: true
+  porque:
+    es: Con un camino para el 1 y otro para el 0.
+    en: With one path for 1 and another for 0.
+- texto:
+    es: En una flecha hacia atrás
+    en: An arrow going back
+  porque:
+    es: Eso son las repeticiones.
+    en: Those are the repetitions.
+pistas:
+- es: Hay que elegir camino.
+  en: A path has to be chosen.
+explicacion:
+  es: Ver [[algoritmo-a-asm]].
+  en: See [[algoritmo-a-asm]].

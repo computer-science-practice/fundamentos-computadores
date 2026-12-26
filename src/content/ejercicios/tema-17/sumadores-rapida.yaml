@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- juntar-operaciones
+- asm-a-circuito
+enunciado:
+  es: En una caja se hacen P ← P + A y A ← A + A. La segunda suma se puede hacer sin sumador. ¿Cómo?
+  en: In a box, P ← P + A and A ← A + A are done. The second addition can be done without an adder. How?
+opciones:
+- texto:
+    es: Haciéndola en la pregunta, que no gasta ciclo
+    en: By doing it in the question, which takes no cycle
+  porque:
+    es: Las preguntas no cambian registros.
+    en: Questions do not change registers.
+- texto:
+    es: Desplazando A un bit a la derecha
+    en: By shifting A one bit to the right
+  porque:
+    es: Eso lo parte por la mitad.
+    en: That halves it.
+- texto:
+    es: Desplazando A un bit a la izquierda
+    en: By shifting A one bit to the left
+  correcta: true
+  porque:
+    es: 'Doblar es añadir un 0: solo cables.'
+    en: 'Doubling is adding a 0: just wires.'
+- texto:
+    es: Usando dos veces el sumador de P en el mismo ciclo
+    en: By using the adder of P twice in the same cycle
+  porque:
+    es: En un ciclo un sumador hace una suma.
+    en: In one cycle an adder does one addition.
+pistas:
+- es: A + A = 2 · A.
+  en: A + A = 2 · A.
+explicacion:
+  es: Así basta un sumador. Ver [[juntar-operaciones]].
+  en: That way one adder is enough. See [[juntar-operaciones]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caja-de-estado
+enunciado:
+  es: ¿Qué hace el circuito en una caja vacía?
+  en: What does the circuit do in an empty box?
+opciones:
+- texto:
+    es: 'Nada con los registros: solo contesta las preguntas'
+    en: 'Nothing with the registers: it only answers the questions'
+  correcta: true
+  porque:
+    es: Gasta un ciclo igualmente.
+    en: It still takes one cycle.
+- texto:
+    es: La misma operación que en la caja anterior
+    en: The same operation as in the previous box
+  porque:
+    es: Cada caja da sus propias órdenes.
+    en: Each box gives its own orders.
+- texto:
+    es: Pone todos los registros a cero
+    en: It sets all the registers to zero
+  porque:
+    es: Habría que escribirlo dentro.
+    en: That would have to be written inside.
+- texto:
+    es: Se la salta sin gastar ningún ciclo
+    en: It skips it without spending any cycle
+  porque:
+    es: Toda caja es un ciclo.
+    en: Every box is one cycle.
+pistas:
+- es: No hay ninguna operación escrita.
+  en: No operation is written.
+explicacion:
+  es: Ver [[caja-de-estado]].
+  en: See [[caja-de-estado]].

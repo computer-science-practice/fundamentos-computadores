@@ -1,0 +1,6 @@
+nombre: { es: "Bloque de un diagrama ASM", en: "Block of an ASM chart" }
+tipo: definicion
+definicion:
+  es: "Una caja de estado con las preguntas que la siguen: todo lo que pasa en un ciclo."
+  en: "A state box with the questions that follow it: everything that happens in one cycle."
+relacionados: [caja-de-estado, pregunta-asm]

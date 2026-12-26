@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asm-a-circuito
+enunciado:
+  es: ¿Qué hace falta para saber si B es impar?
+  en: What is needed to know whether B is odd?
+opciones:
+- texto:
+    es: Un divisor entre 2
+    en: A divider by 2
+  porque:
+    es: Mucho circuito para un bit que ya está.
+    en: A lot of circuit for a bit that is already there.
+- texto:
+    es: Solo su último bit
+    en: Just its last bit
+  correcta: true
+  porque:
+    es: 'Vale 1 en los impares: es un cable.'
+    en: 'It is 1 in odd numbers: it is a wire.'
+- texto:
+    es: Su primer bit
+    en: Its first bit
+  porque:
+    es: Ese es el de más peso.
+    en: That is the most significant one.
+- texto:
+    es: Un comparador con 1
+    en: A comparator with 1
+  porque:
+    es: Eso dice si B es 1.
+    en: That says whether B is 1.
+pistas:
+- es: Escribe 4, 5, 6 y 7 en binario.
+  en: Write 4, 5, 6 and 7 in binary.
+explicacion:
+  es: Ver [[asm-a-circuito]].
+  en: See [[asm-a-circuito]].

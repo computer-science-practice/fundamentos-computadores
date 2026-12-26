@@ -1,0 +1,65 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pregunta-atrasada
+enunciado:
+  es: 'Quería multiplicar A por B sumando, pero tiene un fallo.
+
+
+    Con A = 5 y B = 3, ¿cuánto vale P al llegar a E2?'
+  en: 'It was meant to multiply A by B by adding, but it has a bug.
+
+
+    With A = 5 and B = 3, what is P on reaching E2?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          P ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: 'E1
+
+          P ← P + A
+
+          B ← B − 1'
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: B = 0
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          ok'
+        en:
+        - 0
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E1
+      guarda: '0'
+base: 10
+solucion: '20'
+pistas:
+- es: La pregunta ve el B de antes de restar.
+  en: The question sees B before subtracting.
+explicacion:
+  es: 'Suma A una vez de más: 4 veces en vez de 3. Ver [[pregunta-atrasada]].'
+  en: 'It adds A once too many: 4 times instead of 3. See [[pregunta-atrasada]].'

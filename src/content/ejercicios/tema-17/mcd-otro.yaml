@@ -1,0 +1,117 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Busca el máximo común divisor de A y B.
+
+
+    Completa la ejecución.'
+  en: 'It finds the greatest common divisor of A and B.
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: E0
+        en:
+        - 1
+        - 0
+      E0?:
+        tipo: pregunta
+        texto: A = B
+        en:
+        - 1
+        - 1
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 1
+      E1:
+        texto: 'E1
+
+          A ← A − B'
+        en:
+        - 0
+        - 2
+      E0??:
+        tipo: pregunta
+        texto: A > B
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          B ← B − A'
+        en:
+        - 2
+        - 2
+    flujos:
+    - de: E0
+      a: E0?
+    - de: E0?
+      a: E3
+      guarda: '1'
+    - de: E0?
+      a: E0??
+      guarda: '0'
+    - de: E0??
+      a: E1
+      guarda: '1'
+    - de: E0??
+      a: E2
+      guarda: '0'
+    - de: E1
+      a: E0
+      por: izquierda
+    - de: E2
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E2
+  - ?E0
+  - ?E2
+  - ?E0
+  - ?E3
+- - A
+  - '7'
+  - ?7
+  - ?7
+  - ?7
+  - ?7
+  - ?7
+- - B
+  - '21'
+  - ?21
+  - ?14
+  - ?14
+  - ?7
+  - ?7
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: El resultado es 7. Ver [[seguir-un-asm]].
+  en: The result is 7. See [[seguir-un-asm]].

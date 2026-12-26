@@ -1,0 +1,9 @@
+nombre: { es: "Juntar operaciones en una caja", en: "Merging operations into one box" }
+tipo: regla
+definicion:
+  es: "Se puede si ninguna necesita el resultado nuevo de otra. Ahorra ciclos y puede pedir más circuito."
+  en: "Possible if none needs the new result of another. It saves cycles and may need more circuit."
+relacionados: [caja-de-estado, compartir-un-bloque]
+errores:
+  - es: "Juntar S ← A + B con T ← S + 1: T usaría el S viejo."
+    en: "Merging S ← A + B with T ← S + 1: T would use the old S."

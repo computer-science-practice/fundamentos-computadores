@@ -1,0 +1,12 @@
+nombre: { es: "Pregunta atrasada", en: "Late question" }
+tipo: regla
+definicion:
+  es: "Una pregunta ve los registros antes de que cambie lo que se hace en su propia caja. Se arregla con una caja vacía o preguntando por el valor que tendrán."
+  en: "A question sees the registers before the change made in its own box. It is fixed with an empty box or by asking about the value they will have."
+ejemplo:
+  es: "Tras B ← B ≫ 1, preguntar B ≤ 1 en vez de B = 0."
+  en: "After B ← B ≫ 1, ask B ≤ 1 instead of B = 0."
+relacionados: [condicion-con-el-valor-de-antes, pregunta-asm]
+errores:
+  - es: "Preguntar \"B = 0\" debajo de la caja que cambia B."
+    en: "Asking \"B = 0\" below the box that changes B."

@@ -1,0 +1,89 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Suma los números de N a 1.
+
+
+    ¿Cuántos ciclos pasan antes de la última caja, para N mayor que 0?'
+  en: 'It adds the numbers from N to 1.
+
+
+    How many cycles go by before the last box, for N greater than 0?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          S ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: 'E1
+
+          S ← S + N
+
+          N ← N − 1'
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 1
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          ok'
+        en:
+        - 0
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E1
+      guarda: '0'
+opciones:
+- texto:
+    es: N + 1
+    en: N + 1
+  correcta: true
+  porque:
+    es: E0 una vez y E1, N veces.
+    en: E0 once and E1, N times.
+- texto:
+    es: 2 · N + 2
+    en: 2 · N + 2
+  porque:
+    es: Con N = 2 pasan 3.
+    en: With N = 2, 3 go by.
+- texto:
+    es: N + 2
+    en: N + 2
+  porque:
+    es: Con N = 2 pasan 3.
+    en: With N = 2, 3 go by.
+- texto:
+    es: N
+    en: N
+  porque:
+    es: Con N = 2 pasan 3.
+    en: With N = 2, 3 go by.
+pistas:
+- es: Cuenta las cajas con N = 1 y con N = 2.
+  en: Count the boxes with N = 1 and with N = 2.
+explicacion:
+  es: E0 una vez y E1, N veces. Ver [[ciclos-de-un-asm]].
+  en: E0 once and E1, N times. See [[ciclos-de-un-asm]].

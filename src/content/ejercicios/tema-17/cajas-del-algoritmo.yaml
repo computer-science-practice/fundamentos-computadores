@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- algoritmo-a-asm
+- juntar-operaciones
+enunciado:
+  es: '"P ← 0; K ← 0; mientras K ≠ N: P ← P + X; K ← K + 1". Juntando todo lo que se puede, con una caja
+    vacía para la pregunta y otra final, ¿cuántas cajas salen?'
+  en: '"P ← 0; K ← 0; while K ≠ N: P ← P + X; K ← K + 1". Merging everything possible, with an empty box
+    for the question and a final one, how many boxes are there?'
+base: 10
+solucion: '4'
+pistas:
+- es: Las dos primeras operaciones caben juntas, y las dos del bucle, también.
+  en: The first two operations fit together, and so do the two in the loop.
+explicacion:
+  es: Inicio, pregunta, trabajo y final. Ver [[algoritmo-a-asm]].
+  en: Start, question, work and end. See [[algoritmo-a-asm]].

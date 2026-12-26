@@ -1,0 +1,67 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- mientras-o-repetir
+enunciado:
+  es: 'Suma los números de N a 1.
+
+
+    Con N = 0, ¿cuántas veces pasa por E1?'
+  en: 'It adds the numbers from N to 1.
+
+
+    With N = 0, how many times does it go through E1?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          S ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: 'E1
+
+          S ← S + N
+
+          N ← N − 1'
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 1
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          ok'
+        en:
+        - 0
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E1
+      guarda: '0'
+base: 10
+solucion: '256'
+pistas:
+- es: De 0, con 8 bits, se pasa a 255.
+  en: From 0, with 8 bits, it goes to 255.
+explicacion:
+  es: 'N pasa por 0, 255, 254, …, 1: 256 valores. Por eso con listas que pueden estar vacías se pregunta
+    antes. Ver [[mientras-o-repetir]].'
+  en: 'N goes through 0, 255, 254, …, 1: 256 values. That is why the question comes first when there may
+    be nothing to do. See [[mientras-o-repetir]].'

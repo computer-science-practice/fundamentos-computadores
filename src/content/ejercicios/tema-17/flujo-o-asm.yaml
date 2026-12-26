@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-asm
+enunciado:
+  es: ¿Qué dice un diagrama ASM que no dice un diagrama de flujo?
+  en: What does an ASM chart say that a flowchart does not?
+opciones:
+- texto:
+    es: Qué pasa en cada ciclo
+    en: What happens in each cycle
+  correcta: true
+  porque:
+    es: Cada caja es uno.
+    en: Each box is one.
+- texto:
+    es: Qué preguntas se hacen
+    en: Which questions are asked
+  porque:
+    es: Lo dicen los dos.
+    en: Both say so.
+- texto:
+    es: Cómo son las puertas
+    en: What the gates are like
+  porque:
+    es: No lo dice ninguno.
+    en: Neither says so.
+- texto:
+    es: En qué orden van los pasos
+    en: In which order the steps go
+  porque:
+    es: Lo dicen los dos.
+    en: Both say so.
+pistas:
+- es: Piensa en el reloj.
+  en: Think of the clock.
+explicacion:
+  es: Ver [[diagrama-asm]].
+  en: See [[diagrama-asm]].

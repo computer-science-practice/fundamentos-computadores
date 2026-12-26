@@ -1,0 +1,131 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Calcula la raíz cuadrada de X, sin decimales, y la deja en T. T × T lo hace un multiplicador.
+
+
+    X = 25. Completa la ejecución.'
+  en: 'It works out the square root of X, without decimals, and leaves it in T. A multiplier does T ×
+    T.
+
+
+    X = 25. Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          T ← 1'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: X ≥ T × T
+        en:
+        - 0
+        - 2
+      E3:
+        texto: 'E3
+
+          T ← T − 1'
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          T ← T + 1'
+        en:
+        - 0
+        - 3
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+    - de: E3
+      a: E4
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+  - ?E4
+- - T
+  - '0'
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+  - ?4
+  - ?4
+  - ?5
+  - ?5
+  - ?6
+  - ?6
+  - ?5
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 5 × 5 = 25 aún cabe; se prueba el 6, no cabe y se vuelve al 5. Ver [[seguir-un-asm]].
+  en: 5 × 5 = 25 still fits; 6 is tried, does not fit and it goes back to 5. See [[seguir-un-asm]].

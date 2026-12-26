@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- algoritmo-a-asm
+- ciclos-de-un-asm
+enunciado:
+  es: 'Para calcular A¹⁶ hay dos algoritmos: multiplicar por A cada vez, o elevar al cuadrado lo que se
+    lleva. Empezando con P = A, ¿cuántas multiplicaciones hace el segundo?'
+  en: 'To work out A¹⁶ there are two algorithms: multiplying by A each time, or squaring what you have.
+    Starting with P = A, how many multiplications does the second one do?'
+base: 10
+solucion: '4'
+pistas:
+- es: A², A⁴, …
+  en: A², A⁴, …
+explicacion:
+  es: 'A², A⁴, A⁸ y A¹⁶: 4 en vez de 15. Un algoritmo mejor gana más que un reloj más rápido. Ver [[algoritmo-a-asm]].'
+  en: 'A², A⁴, A⁸ and A¹⁶: 4 instead of 15. A better algorithm gains more than a faster clock. See [[algoritmo-a-asm]].'

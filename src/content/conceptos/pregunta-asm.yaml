@@ -1,0 +1,6 @@
+nombre: { es: "Pregunta de un diagrama ASM", en: "Question in an ASM chart" }
+tipo: definicion
+definicion:
+  es: "Elige camino, por 1 si se cumple y por 0 si no, durante el ciclo de la caja anterior. No gasta ciclo."
+  en: "It chooses a path, 1 if it holds and 0 if not, during the cycle of the previous box. It takes no cycle."
+relacionados: [diagrama-asm, condiciones, pregunta-atrasada]

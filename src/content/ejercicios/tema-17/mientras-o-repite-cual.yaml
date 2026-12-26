@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- mientras-o-repetir
+enunciado:
+  es: Hay que sumar los datos de una lista que puede estar vacía. ¿Qué bucle conviene?
+  en: The data in a list that may be empty have to be added. Which loop is preferable?
+opciones:
+- texto:
+    es: 'Cualquiera: dan siempre lo mismo'
+    en: 'Either: they always give the same'
+  porque:
+    es: No con cero datos.
+    en: Not with zero data.
+- texto:
+    es: 'Ninguno: hace falta una caja por dato'
+    en: 'Neither: one box per piece of data is needed'
+  porque:
+    es: Para eso están los bucles.
+    en: That is what loops are for.
+- texto:
+    es: 'Mientras: con la pregunta antes'
+    en: 'While: with the question before'
+  correcta: true
+  porque:
+    es: Con la lista vacía no se suma nada.
+    en: With an empty list nothing is added.
+- texto:
+    es: 'Repetir: con la pregunta después'
+    en: 'Repeat: with the question after'
+  porque:
+    es: Sumaría un dato que no hay.
+    en: It would add data that are not there.
+pistas:
+- es: Prueba con cero datos.
+  en: Try with zero data.
+explicacion:
+  es: Ver [[mientras-o-repetir]].
+  en: See [[mientras-o-repetir]].

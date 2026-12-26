@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ciclos-de-un-asm
+- periodo-y-frecuencia
+enunciado:
+  es: Un algoritmo tarda 250 ciclos con un reloj de 50 MHz. ¿Cuántos microsegundos son?
+  en: An algorithm takes 250 cycles with a 50 MHz clock. How many microseconds is that?
+base: 10
+solucion: '5'
+unidad:
+  es: µs
+  en: µs
+pistas:
+- es: Un ciclo son 20 ns.
+  en: One cycle is 20 ns.
+explicacion:
+  es: 250 × 20 = 5000 ns. Ver [[ciclos-de-un-asm]].
+  en: 250 × 20 = 5000 ns. See [[ciclos-de-un-asm]].

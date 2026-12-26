@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- bloque-asm
+enunciado:
+  es: Una caja tiene debajo dos preguntas seguidas. ¿Cuántos ciclos pasan desde la caja hasta la siguiente?
+  en: A box has two questions in a row below it. How many cycles go from that box to the next one?
+base: 10
+solucion: '1'
+pistas:
+- es: Un bloque es un ciclo.
+  en: A block is one cycle.
+explicacion:
+  es: Las dos se contestan en el mismo ciclo. Ver [[bloque-asm]].
+  en: Both are answered in the same cycle. See [[bloque-asm]].

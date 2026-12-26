@@ -1,0 +1,154 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Multiplica A por B y deja el resultado en P. B ≫ 1 es la mitad de B, sin decimales.
+
+
+    Los registros van en hexadecimal. Completa la ejecución.'
+  en: 'It multiplies A by B and leaves the result in P. B ≫ 1 is half of B, without decimals.
+
+
+    Registers are in hexadecimal. Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          P ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: B = 0
+        en:
+        - 1
+        - 2
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 2
+        - 2
+      E1??:
+        tipo: pregunta
+        texto: B impar|B odd
+        en:
+        - 1
+        - 3
+      E2:
+        texto: 'E2
+
+          P ← P + A
+
+          A ← A + A
+
+          B ← B ≫ 1'
+        en:
+        - 2
+        - 3
+      E3:
+        texto: 'E3
+
+          A ← A + A
+
+          B ← B ≫ 1'
+        en:
+        - 1
+        - 4
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E4
+      guarda: '1'
+    - de: E1?
+      a: E1??
+      guarda: '0'
+    - de: E1??
+      a: E2
+      guarda: '1'
+    - de: E1??
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+    - de: E3
+      a: E1
+      por: izquierda
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E4
+- - P
+  - '00'
+  - ?00
+  - ?00
+  - ?2C
+  - ?2C
+  - ?2C
+  - ?2C
+  - ?DC
+  - ?DC
+- - A
+  - 2C
+  - ?2C
+  - ?2C
+  - ?58
+  - ?58
+  - ?B0
+  - ?B0
+  - ?60
+  - ?60
+- - B
+  - '05'
+  - ?05
+  - ?05
+  - ?02
+  - ?02
+  - ?01
+  - ?01
+  - ?00
+  - ?00
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 44 × 5 = 220 = DC₁₆. A dobla hasta 160₁₆, que con 8 bits se queda en 60. Ver [[seguir-un-asm]].
+  en: 44 × 5 = 220 = DC₁₆. A doubles up to 160₁₆, which with 8 bits is left at 60. See [[seguir-un-asm]].

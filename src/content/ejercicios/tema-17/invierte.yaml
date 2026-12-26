@@ -1,0 +1,112 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Da la vuelta a los 4 bits de N: el primero pasa a ser el último. N & 1 es el último bit de N, y
+    N ≫ 1, N sin él.
+
+
+    Completa la ejecución.'
+  en: 'It reverses the 4 bits of N: the first becomes the last. N & 1 is the last bit of N, and N ≫ 1,
+    N without it.
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          Q ← 0
+
+          C ← 0'
+        en:
+        - 0
+        - 0
+      E1:
+        texto: 'E1
+
+          Q ← Q + Q + (N&1)
+
+          N ← N ≫ 1
+
+          C ← C + 1'
+        en:
+        - 0
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: C = 3
+        en:
+        - 0
+        - 2
+      E2:
+        texto: 'E2
+
+          ok'
+        en:
+        - 0
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E2
+      guarda: '1'
+    - de: E1?
+      a: E1
+      guarda: '0'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - N
+  - '11'
+  - ?11
+  - ?5
+  - ?2
+  - ?1
+  - ?0
+- - Q
+  - '0'
+  - ?0
+  - ?1
+  - ?3
+  - ?6
+  - ?13
+- - C
+  - '0'
+  - ?0
+  - ?1
+  - ?2
+  - ?3
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: 1011 → 1101 = 13. C tiene 2 bits y vuelve a 0. Ver [[seguir-un-asm]].
+  en: 1011 → 1101 = 13. C has 2 bits and returns to 0. See [[seguir-un-asm]].

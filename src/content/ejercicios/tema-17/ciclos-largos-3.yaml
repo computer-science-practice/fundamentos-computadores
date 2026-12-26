@@ -1,0 +1,94 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Una RAM V guarda cuatro números. El circuito suma en S los que son pares.
+
+
+    Con 2, 4, 7 y 8 en la RAM, ¿cuántos ciclos pasan antes de llegar a E4?'
+  en: 'A RAM V stores four numbers. The circuit adds in S those that are even.
+
+
+    With 2, 4, 7 and 8 in the RAM, how many cycles go by before reaching E4?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          S ← 0
+
+          I ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: V[I] impar|V[I] odd
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          S ← S + V[I]'
+        en:
+        - 0
+        - 3
+      E3:
+        texto: 'E3
+
+          I ← I + 1'
+        en:
+        - 1
+        - 4
+      E3?:
+        tipo: pregunta
+        texto: I = 3
+        en:
+        - 1
+        - 5
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 1
+        - 6
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E3
+      guarda: '1'
+    - de: E1?
+      a: E2
+      guarda: '0'
+    - de: E2
+      a: E3
+    - de: E3
+      a: E3?
+    - de: E3?
+      a: E4
+      guarda: '1'
+    - de: E3?
+      a: E1
+      guarda: '0'
+      por: izquierda
+base: 10
+solucion: '12'
+pistas:
+- es: Cuenta las vueltas y cuántas cajas tiene cada una.
+  en: Count the rounds and how many boxes each one has.
+explicacion:
+  es: 'E0: 1; E1: 4; E2: 3; E3: 4. Total, 12. Ver [[ciclos-de-un-asm]].'
+  en: 'E0: 1; E1: 4; E2: 3; E3: 4. Total, 12. See [[ciclos-de-un-asm]].'

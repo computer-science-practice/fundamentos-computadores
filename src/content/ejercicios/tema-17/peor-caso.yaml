@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Un circuito divide restando: con cociente q pasan 2q + 2 ciclos. Con números de 8 bits sin signo
+    y D distinto de 0, ¿cuántos pasan como mucho?'
+  en: 'A circuit divides by subtracting: with quotient q, 2q + 2 cycles go by. With unsigned 8-bit numbers
+    and D other than 0, how many go by at most?'
+base: 10
+solucion: '512'
+pistas:
+- es: ¿Cuál es el mayor cociente posible?
+  en: What is the greatest possible quotient?
+explicacion:
+  es: '255 ÷ 1 = 255: 2 × 255 + 2 = 512. Ver [[ciclos-de-un-asm]].'
+  en: '255 ÷ 1 = 255: 2 × 255 + 2 = 512. See [[ciclos-de-un-asm]].'

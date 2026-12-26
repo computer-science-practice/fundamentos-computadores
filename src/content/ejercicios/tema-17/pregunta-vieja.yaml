@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- pregunta-atrasada
+enunciado:
+  es: Una caja hace N ← N − 1 y debajo pregunta "N = 0". Si entra con N = 1, ¿por dónde sale?
+  en: A box does N ← N − 1 and below it asks "N = 0". If it enters with N = 1, which way does it leave?
+opciones:
+- texto:
+    es: Por el 1
+    en: Through 1
+  porque:
+    es: N aún no vale 0 durante ese ciclo.
+    en: N is not 0 yet during that cycle.
+- texto:
+    es: Por los dos
+    en: Through both
+  porque:
+    es: Siempre se sale por uno.
+    en: It always leaves through one.
+- texto:
+    es: Se queda en la caja hasta que N sea 0
+    en: It stays in the box until N is 0
+  porque:
+    es: Se queda solo si la flecha vuelve a ella.
+    en: It only stays if the arrow returns to it.
+- texto:
+    es: Por el 0
+    en: Through 0
+  correcta: true
+  porque:
+    es: La pregunta ve N = 1; el 0 llega en el ciclo siguiente.
+    en: The question sees N = 1; the 0 arrives in the next cycle.
+pistas:
+- es: ¿Qué vale N durante el ciclo?
+  en: What is N during the cycle?
+explicacion:
+  es: Ver [[pregunta-atrasada]].
+  en: See [[pregunta-atrasada]].

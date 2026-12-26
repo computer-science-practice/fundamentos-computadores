@@ -1,0 +1,98 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Si N es par, lo parte por la mitad; si es impar, lo triplica y suma 1. Cuenta en K los pasos hasta
+    llegar a 1.
+
+
+    Con N = 6, ¿cuánto vale K al llegar a E4?'
+  en: 'If N is even, it halves it; if it is odd, it triples it and adds 1. It counts in K the steps until
+    reaching 1.
+
+
+    With N = 6, what is K on reaching E4?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          K ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 1
+        en:
+        - 1
+        - 2
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 2
+        - 2
+      E1??:
+        tipo: pregunta
+        texto: N impar|N odd
+        en:
+        - 1
+        - 3
+      E2:
+        texto: 'E2
+
+          N ← N + N + N + 1
+
+          K ← K + 1'
+        en:
+        - 2
+        - 3
+      E3:
+        texto: 'E3
+
+          N ← N ≫ 1
+
+          K ← K + 1'
+        en:
+        - 1
+        - 4
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E4
+      guarda: '1'
+    - de: E1?
+      a: E1??
+      guarda: '0'
+    - de: E1??
+      a: E2
+      guarda: '1'
+    - de: E1??
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+    - de: E3
+      a: E1
+      por: izquierda
+base: 10
+solucion: '8'
+pistas:
+- es: Sigue solo los registros, vuelta a vuelta.
+  en: Follow just the registers, round by round.
+explicacion:
+  es: K = 8, tras 18 ciclos. Ver [[seguir-un-asm]].
+  en: K = 8, after 18 cycles. See [[seguir-un-asm]].

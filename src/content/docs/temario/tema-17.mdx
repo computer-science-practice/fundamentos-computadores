@@ -1,0 +1,138 @@
+---
+title: 'Tema 17. Algoritmos hechos circuito'
+description: 'De un algoritmo escrito paso a paso a un circuito que lo ejecuta, con diagramas ASM: cajas, preguntas y ciclos.'
+sidebar:
+  label: '17. Algoritmos hechos circuito'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+En el tema 16 los circuitos ya venían dibujados. Aquí se parte de un **algoritmo**, una lista de pasos con preguntas y repeticiones, y se llega al circuito.
+
+## El diagrama ASM
+
+<Explica concepto="diagrama-asm">
+
+Un **diagrama ASM** (*algorithmic state machine*, máquina de estados algorítmica) dibuja un algoritmo ciclo a ciclo. Parece un diagrama de flujo, pero dice además **cuándo** pasa cada cosa. Tiene dos piezas: cajas de estado y preguntas.
+
+<Diagrama nombre="tema-17/asm-division" />
+
+Este divide R entre D: mientras quepa, resta D y cuenta una vez más en Q. Al acabar, Q es el cociente y R, el resto.
+
+</Explica>
+
+<Explica concepto="caja-de-estado">
+
+Una **caja de estado** (rectángulo) es **un ciclo de reloj**. Dentro lleva su nombre y las operaciones que se hacen en él, todas **a la vez**, en el flanco que lo termina. Una caja vacía es un ciclo en que solo se pregunta. Si de una caja no sale ninguna flecha, el circuito se queda en ella.
+
+</Explica>
+
+<Explica concepto="pregunta-asm">
+
+Una **pregunta** (hexágono) elige camino: por **1** si se cumple y por **0** si no. **No gasta ciclo**: se contesta durante el ciclo de la caja que tiene encima, con los valores de ese momento.
+
+</Explica>
+
+<Explica concepto="bloque-asm">
+
+Una caja con las preguntas que la siguen, hasta la próxima caja, forma un **bloque**: todo él pasa en un mismo ciclo. Dos preguntas seguidas también se contestan en el mismo ciclo.
+
+</Explica>
+
+## Del algoritmo al diagrama
+
+<Explica concepto="algoritmo-a-asm">
+
+Multiplicar dos números como a mano, en binario: se mira el último bit de B y, si es 1, se suma A; después A se dobla y B pierde ese bit.
+
+```text
+P ← 0
+mientras B ≠ 0:
+    si B es impar: P ← P + A
+    A ← A + A
+    B ← B ≫ 1
+```
+
+B ≫ 1 es B desplazado un bit a la derecha: la mitad, sin decimales. Los pasos:
+
+1. Agrupa las operaciones que se pueden hacer **a la vez**: cada grupo, una caja.
+2. Convierte cada "si" y cada "mientras" en una pregunta.
+3. Une con flechas; las repeticiones vuelven atrás.
+4. Revisa cada pregunta: ¿los registros que mira tienen ya el valor que toca?
+
+<Diagrama nombre="tema-17/asm-multiplica" />
+
+</Explica>
+
+<Explica concepto="seguir-un-asm">
+
+Se sigue como la ejecución del tema 16. Con A = 6 y B = 5:
+
+| Ciclo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Estado | E0 | E1 | E2 | E3 | E1 | E3 | E1 | E2 | E3 | E1 | E4 |
+| P | 0 | 0 | 0 | 6 | 6 | 6 | 6 | 6 | 30 | 30 | 30 |
+| A | 6 | 6 | 6 | 6 | 12 | 12 | 24 | 24 | 24 | 48 | 48 |
+| B | 5 | 5 | 5 | 5 | 2 | 2 | 1 | 1 | 1 | 0 | 0 |
+
+P acaba en 30. Con números de 8 bits, B se queda en 0 tras 8 vueltas como mucho, mientras que sumando A una y otra vez podían ser 255.
+
+</Explica>
+
+<Explica concepto="pregunta-atrasada">
+
+Una pregunta debajo de una caja que cambia un registro ve el valor **viejo**. Si debajo de E3 se preguntara "B = 0", se miraría el B de antes de desplazarlo y se daría una vuelta de más. Hay dos arreglos:
+
+- Poner una **caja vacía** antes de la pregunta, como E1: cuesta un ciclo por vuelta.
+- **Adelantarse**: preguntar por lo que el registro **va a valer**. B ≫ 1 será 0 si B ≤ 1.
+
+</Explica>
+
+<Explica concepto="mientras-o-repetir">
+
+En un bucle **mientras**, la pregunta va **antes** del trabajo: puede no hacerse ninguna vez. Si va **después**, el trabajo se hace **al menos una vez**, y falla cuando no había nada que hacer. A cambio, suele ahorrar un ciclo por vuelta.
+
+</Explica>
+
+## Contar y mejorar
+
+<Explica concepto="ciclos-de-un-asm">
+
+Los ciclos son **las cajas por las que se pasa**, contadas cada vez. Las preguntas no cuentan.
+
+**Ejemplo.** Dividir 23 entre 5: E0 una vez, E1 cinco (cuatro que cabe y una que no) y E2 cuatro. Son 10 ciclos antes de llegar a E3. En general, con cociente q, 2q + 2.
+
+</Explica>
+
+<Explica concepto="juntar-operaciones">
+
+Dos operaciones pueden ir en la **misma caja** si ninguna necesita el resultado **nuevo** de la otra. En la multiplicación, P ← P + A y A ← A + A usan las dos el A de antes: caben juntas, y se ahorra un ciclo cada vez que B es impar. Eso sí, hacen falta **dos sumadores**.
+
+<Diagrama nombre="tema-17/asm-rapida" />
+
+Con A = 6 y B = 5 llega a E4 en el ciclo 9, en vez de en el 11.
+
+</Explica>
+
+## Del diagrama al circuito
+
+<Explica concepto="asm-a-circuito">
+
+El diagrama ya tiene las dos mitades dentro:
+
+- Cada **caja** es un estado del controlador.
+- Cada **pregunta** es una condición: un comparador, o un simple cable. "B impar" es el último bit de B.
+- Cada **registro** que aparece a la izquierda de una flecha va al camino de datos. Si en unas cajas recibe una cosa y en otras, otra, lleva delante un **multiplexor**.
+- Cada **operación** es una orden.
+
+**Ejemplo.** En la multiplicación, P recibe 0 o P + A; A, solo A + A; B, solo B ≫ 1. Con cinco cajas, el controlador tiene cinco estados: tres biestables.
+
+</Explica>
+
+Ya está casi todo lo que hace falta para el paso siguiente: un circuito cuyo algoritmo no esté fijo, sino escrito en la memoria. Es el procesador del tema 18.
+
+## Para practicar
+
+En los [ejercicios del tema 17](../../ejercicios/tema-17/), los registros tienen 8 bits, y los valores que se dan son los del ciclo 1, en E0.

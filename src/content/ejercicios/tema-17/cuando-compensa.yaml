@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- juntar-operaciones
+- periodo-minimo
+enunciado:
+  es: Juntar dos cajas ahorra 1 ciclo de cada 10, pero alarga el periodo del reloj de 10 a 12 ns. ¿Compensa?
+  en: Merging two boxes saves 1 cycle out of every 10, but lengthens the clock period from 10 to 12 ns.
+    Is it worth it?
+opciones:
+- texto:
+    es: 'Sí: 9 × 12 es menos que 10 × 12'
+    en: 'Yes: 9 × 12 is less than 10 × 12'
+  porque:
+    es: Antes el periodo era de 10.
+    en: The period was 10 before.
+- texto:
+    es: 'Sí: siempre conviene gastar menos ciclos'
+    en: 'Yes: fewer cycles is always better'
+  porque:
+    es: Cuenta el tiempo, no solo los ciclos.
+    en: Time counts, not just cycles.
+- texto:
+    es: 'No: 9 × 12 es más que 10 × 10'
+    en: 'No: 9 × 12 is more than 10 × 10'
+  correcta: true
+  porque:
+    es: 108 ns frente a 100.
+    en: 108 ns versus 100.
+- texto:
+    es: 'Da igual: el trabajo es el mismo'
+    en: 'It does not matter: the work is the same'
+  porque:
+    es: Los tiempos son distintos.
+    en: The times are different.
+pistas:
+- es: Multiplica ciclos por periodo en los dos casos.
+  en: Multiply cycles by period in both cases.
+explicacion:
+  es: Ver [[juntar-operaciones]].
+  en: See [[juntar-operaciones]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- juntar-operaciones
+enunciado:
+  es: ¿Qué pareja NO puede ir en la misma caja si se quiere el mismo resultado que haciéndolas una detrás
+    de otra?
+  en: Which pair can NOT go in the same box if the result has to be the same as doing them one after another?
+opciones:
+- texto:
+    es: I ← I + 1 y luego Q ← 0
+    en: I ← I + 1 and then Q ← 0
+  porque:
+    es: No tienen nada en común.
+    en: They have nothing in common.
+- texto:
+    es: P ← P + A y luego A ← A + A
+    en: P ← P + A and then A ← A + A
+  porque:
+    es: P usa el A viejo, que es el que quiere.
+    en: P uses the old A, which is the one it wants.
+- texto:
+    es: S ← A + B y luego T ← A − B
+    en: S ← A + B and then T ← A − B
+  porque:
+    es: Las dos usan A y B, que no cambian.
+    en: Both use A and B, which do not change.
+- texto:
+    es: S ← A + B y luego T ← S + 1
+    en: S ← A + B and then T ← S + 1
+  correcta: true
+  porque:
+    es: T usaría el S viejo.
+    en: T would use the old S.
+pistas:
+- es: ¿Cuál necesita un resultado recién calculado?
+  en: Which one needs a freshly computed result?
+explicacion:
+  es: Ver [[juntar-operaciones]].
+  en: See [[juntar-operaciones]].

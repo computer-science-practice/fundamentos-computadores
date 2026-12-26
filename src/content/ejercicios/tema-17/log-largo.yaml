@@ -1,0 +1,128 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Cuenta en K cuántas veces se puede partir N por la mitad hasta llegar a 1. N ≫ 1 es la mitad, sin
+    decimales.
+
+
+    Completa la ejecución.'
+  en: 'It counts in K how many times N can be halved until reaching 1. N ≫ 1 is half, without decimals.
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          K ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N ≤ 1
+        en:
+        - 1
+        - 2
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 2
+      E2:
+        texto: 'E2
+
+          N ← N ≫ 1
+
+          K ← K + 1'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E3
+      guarda: '1'
+    - de: E1?
+      a: E2
+      guarda: '0'
+    - de: E2
+      a: E1
+      por: izquierda
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+- '10'
+- '11'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - N
+  - '21'
+  - ?21
+  - ?21
+  - ?10
+  - ?10
+  - ?5
+  - ?5
+  - ?2
+  - ?2
+  - ?1
+  - ?1
+- - K
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+  - ?4
+  - ?4
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: '21 → 10 → 5 → 2 → 1: cuatro veces. Ver [[seguir-un-asm]].'
+  en: '21 → 10 → 5 → 2 → 1: four times. See [[seguir-un-asm]].'

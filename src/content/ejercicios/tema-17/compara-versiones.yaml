@@ -1,0 +1,99 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- juntar-operaciones
+enunciado:
+  es: 'Multiplica A por B y deja el resultado en P. B ≫ 1 es la mitad de B, sin decimales.
+
+
+    La versión lenta usa un ciclo más cada vez que B es impar. Con B = 255, ¿cuántos ciclos ahorra esta?'
+  en: 'It multiplies A by B and leaves the result in P. B ≫ 1 is half of B, without decimals.
+
+
+    The slow version uses one more cycle each time B is odd. With B = 255, how many cycles does this one
+    save?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          P ← 0'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: B = 0
+        en:
+        - 1
+        - 2
+      E4:
+        texto: 'E4
+
+          ok'
+        en:
+        - 2
+        - 2
+      E1??:
+        tipo: pregunta
+        texto: B impar|B odd
+        en:
+        - 1
+        - 3
+      E2:
+        texto: 'E2
+
+          P ← P + A
+
+          A ← A + A
+
+          B ← B ≫ 1'
+        en:
+        - 2
+        - 3
+      E3:
+        texto: 'E3
+
+          A ← A + A
+
+          B ← B ≫ 1'
+        en:
+        - 1
+        - 4
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E4
+      guarda: '1'
+    - de: E1?
+      a: E1??
+      guarda: '0'
+    - de: E1??
+      a: E2
+      guarda: '1'
+    - de: E1??
+      a: E3
+      guarda: '0'
+    - de: E2
+      a: E1
+    - de: E3
+      a: E1
+      por: izquierda
+base: 10
+solucion: '8'
+pistas:
+- es: ¿Cuántos unos tiene 255 en binario?
+  en: How many ones does 255 have in binary?
+explicacion:
+  es: '255 = 1111 1111₂: es impar en las ocho vueltas. Ver [[juntar-operaciones]].'
+  en: '255 = 1111 1111₂: it is odd in all eight rounds. See [[juntar-operaciones]].'

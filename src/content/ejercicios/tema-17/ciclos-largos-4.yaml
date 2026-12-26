@@ -1,0 +1,83 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclos-de-un-asm
+enunciado:
+  es: 'Busca el máximo común divisor de A y B.
+
+
+    Con A = 48 y B = 36, ¿cuántos ciclos pasan antes de llegar a E3?'
+  en: 'It finds the greatest common divisor of A and B.
+
+
+    With A = 48 and B = 36, how many cycles go by before reaching E3?'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: E0
+        en:
+        - 1
+        - 0
+      E0?:
+        tipo: pregunta
+        texto: A = B
+        en:
+        - 1
+        - 1
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 1
+      E1:
+        texto: 'E1
+
+          A ← A − B'
+        en:
+        - 0
+        - 2
+      E0??:
+        tipo: pregunta
+        texto: A > B
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          B ← B − A'
+        en:
+        - 2
+        - 2
+    flujos:
+    - de: E0
+      a: E0?
+    - de: E0?
+      a: E3
+      guarda: '1'
+    - de: E0?
+      a: E0??
+      guarda: '0'
+    - de: E0??
+      a: E1
+      guarda: '1'
+    - de: E0??
+      a: E2
+      guarda: '0'
+    - de: E1
+      a: E0
+      por: izquierda
+    - de: E2
+      a: E0
+base: 10
+solucion: '7'
+pistas:
+- es: Cuenta las vueltas y cuántas cajas tiene cada una.
+  en: Count the rounds and how many boxes each one has.
+explicacion:
+  es: 'E0: 4; E1: 1; E2: 2. Total, 7. Ver [[ciclos-de-un-asm]].'
+  en: 'E0: 4; E1: 1; E2: 2. Total, 7. See [[ciclos-de-un-asm]].'

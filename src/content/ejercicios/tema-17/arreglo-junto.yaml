@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- juntar-operaciones
+enunciado:
+  es: Hay que hacer S ← A + B y después T ← S + 1. ¿Cómo se pone en una sola caja?
+  en: S ← A + B and then T ← S + 1 have to be done. How can they go in a single box?
+opciones:
+- texto:
+    es: T ← S + 1 y S ← A + B
+    en: T ← S + 1 and S ← A + B
+  porque:
+    es: 'El orden dentro de la caja da igual: T usa el viejo.'
+    en: 'The order inside the box does not matter: T uses the old one.'
+- texto:
+    es: S ← A + B y T ← S
+    en: S ← A + B and T ← S
+  porque:
+    es: T se quedaría con el S viejo.
+    en: T would get the old S.
+- texto:
+    es: S ← A + B y T ← A + B + 1
+    en: S ← A + B and T ← A + B + 1
+  correcta: true
+  porque:
+    es: T ya no necesita esperar a S.
+    en: T no longer needs to wait for S.
+- texto:
+    es: No se puede de ninguna forma
+    en: There is no way
+  porque:
+    es: Se puede, con más circuito.
+    en: There is, with more circuit.
+pistas:
+- es: Escribe T sin usar S.
+  en: Write T without using S.
+explicacion:
+  es: Ver [[juntar-operaciones]].
+  en: See [[juntar-operaciones]].

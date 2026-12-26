@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclos-de-un-asm
+- algoritmo-a-asm
+enunciado:
+  es: Dos circuitos multiplican por B = 100. Uno suma A cien veces, una por ciclo, más un ciclo al empezar.
+    El otro recorre los 7 bits de B con dos ciclos por bit, más uno al empezar y uno al acabar. ¿Cuántos
+    ciclos ahorra el segundo?
+  en: Two circuits multiply by B = 100. One adds A a hundred times, one per cycle, plus one cycle at the
+    start. The other goes through the 7 bits of B with two cycles per bit, plus one at the start and one
+    at the end. How many cycles does the second one save?
+base: 10
+solucion: '85'
+pistas:
+- es: Calcula los dos totales.
+  en: Work out both totals.
+explicacion:
+  es: 101 − (2 × 7 + 2) = 85. Ver [[ciclos-de-un-asm]].
+  en: 101 − (2 × 7 + 2) = 85. See [[ciclos-de-un-asm]].

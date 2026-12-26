@@ -1,0 +1,143 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-asm
+enunciado:
+  es: 'Calcula un número de la sucesión de Fibonacci y lo deja en A.
+
+
+    Completa la ejecución.'
+  en: 'It works out a number of the Fibonacci sequence and leaves it in A.
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: 'E0
+
+          A ← 0
+
+          B ← 1'
+        en:
+        - 1
+        - 0
+      E1:
+        texto: E1
+        en:
+        - 1
+        - 1
+      E1?:
+        tipo: pregunta
+        texto: N = 0
+        en:
+        - 1
+        - 2
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 2
+      E2:
+        texto: 'E2
+
+          A ← B
+
+          B ← A + B
+
+          N ← N − 1'
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1?
+    - de: E1?
+      a: E3
+      guarda: '1'
+    - de: E1?
+      a: E2
+      guarda: '0'
+    - de: E2
+      a: E1
+      por: izquierda
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+- '10'
+- '11'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - A
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+- - B
+  - '0'
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+  - ?5
+  - ?5
+- - N
+  - '4'
+  - ?4
+  - ?4
+  - ?3
+  - ?3
+  - ?2
+  - ?2
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: Todo lo de una caja se hace a la vez, con los valores de ese ciclo.
+  en: Everything in a box is done at once, with the values in that cycle.
+- es: Lo que se hace en un ciclo se ve en el siguiente.
+  en: What is done in one cycle is seen in the next.
+explicacion:
+  es: '0, 1, 1, 2, 3: A acaba en 3. Ver [[seguir-un-asm]].'
+  en: '0, 1, 1, 2, 3: A ends at 3. See [[seguir-un-asm]].'

@@ -1,0 +1,96 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pregunta-asm
+- bloque-asm
+enunciado:
+  es: El circuito está en E0 y A = 4, B = 7. ¿En qué caja estará en el ciclo siguiente?
+  en: The circuit is in E0 and A = 4, B = 7. Which box will it be in in the next cycle?
+figura:
+  diagrama:
+    tipo: asm
+    nodos:
+      E0:
+        texto: E0
+        en:
+        - 1
+        - 0
+      E0?:
+        tipo: pregunta
+        texto: A = B
+        en:
+        - 1
+        - 1
+      E3:
+        texto: 'E3
+
+          ok'
+        en:
+        - 2
+        - 1
+      E1:
+        texto: 'E1
+
+          A ← A − B'
+        en:
+        - 0
+        - 2
+      E0??:
+        tipo: pregunta
+        texto: A > B
+        en:
+        - 1
+        - 2
+      E2:
+        texto: 'E2
+
+          B ← B − A'
+        en:
+        - 2
+        - 2
+    flujos:
+    - de: E0
+      a: E0?
+    - de: E0?
+      a: E3
+      guarda: '1'
+    - de: E0?
+      a: E0??
+      guarda: '0'
+    - de: E0??
+      a: E1
+      guarda: '1'
+    - de: E0??
+      a: E2
+      guarda: '0'
+    - de: E1
+      a: E0
+      por: izquierda
+    - de: E2
+      a: E0
+opciones:
+- texto:
+    es: E3
+    en: E3
+  porque:
+    es: Sigue el 0 o el 1 de cada pregunta.
+    en: Follow the 0 or the 1 of each question.
+- texto:
+    es: E1
+    en: E1
+  porque:
+    es: Sigue el 0 o el 1 de cada pregunta.
+    en: Follow the 0 or the 1 of each question.
+- texto:
+    es: E2
+    en: E2
+  correcta: true
+  porque:
+    es: A ≠ B, y A no es mayor.
+    en: A ≠ B, and A is not greater.
+pistas:
+- es: Contesta las preguntas de debajo de la caja.
+  en: Answer the questions below the box.
+explicacion:
+  es: E0 → E2. Ver [[pregunta-asm]].
+  en: E0 → E2. See [[pregunta-asm]].

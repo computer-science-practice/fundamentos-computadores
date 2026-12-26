@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- mientras-o-repetir
+enunciado:
+  es: Si la pregunta va después del trabajo, ¿cuántas veces se hace este, como mínimo?
+  en: If the question comes after the work, how many times is the work done, at least?
+base: 10
+solucion: '1'
+pistas:
+- es: Para llegar a la pregunta hay que pasar por el trabajo.
+  en: To reach the question you have to go through the work.
+explicacion:
+  es: Ver [[mientras-o-repetir]].
+  en: See [[mientras-o-repetir]].

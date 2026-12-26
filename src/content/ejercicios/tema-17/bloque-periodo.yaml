@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bloque-asm
+- periodo-minimo
+enunciado:
+  es: Debajo de una caja hay cuatro preguntas seguidas, cada una con un comparador de 5 ns. ¿Qué inconveniente
+    puede tener un bloque así?
+  en: Below a box there are four questions in a row, each with a 5 ns comparator. What drawback may such
+    a block have?
+opciones:
+- texto:
+    es: Puede alargar el periodo del reloj
+    en: It may lengthen the clock period
+  correcta: true
+  porque:
+    es: Todo el bloque tiene que caber en un ciclo.
+    en: The whole block has to fit in one cycle.
+- texto:
+    es: Necesita cuatro estados
+    en: It needs four states
+  porque:
+    es: Solo hay una caja.
+    en: There is only one box.
+- texto:
+    es: Cambia los registros cuatro veces
+    en: It changes the registers four times
+  porque:
+    es: Las preguntas no cambian nada.
+    en: Questions change nothing.
+- texto:
+    es: Gasta cuatro ciclos
+    en: It takes four cycles
+  porque:
+    es: Gasta uno.
+    en: It takes one.
+pistas:
+- es: Todo pasa entre dos flancos.
+  en: Everything happens between two edges.
+explicacion:
+  es: Ver [[bloque-asm]].
+  en: See [[bloque-asm]].

@@ -1,0 +1,138 @@
+---
+title: 'Topic 17. Algorithms turned into circuits'
+description: 'From an algorithm written step by step to a circuit that runs it, with ASM charts: boxes, questions and cycles.'
+sidebar:
+  label: '17. Algorithms turned into circuits'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+In topic 16 the circuits were already drawn. Here we start from an **algorithm**, a list of steps with questions and repetitions, and arrive at the circuit.
+
+## The ASM chart
+
+<Explica concepto="diagrama-asm">
+
+An **ASM chart** (*algorithmic state machine*) draws an algorithm cycle by cycle. It looks like a flowchart, but it also says **when** each thing happens. It has two pieces: state boxes and questions.
+
+<Diagrama nombre="tema-17/asm-division" />
+
+This one divides R by D: as long as it fits, it subtracts D and counts one more in Q. At the end, Q is the quotient and R, the remainder.
+
+</Explica>
+
+<Explica concepto="caja-de-estado">
+
+A **state box** (rectangle) is **one clock cycle**. Inside it has its name and the operations done in it, all **at once**, at the edge that ends it. An empty box is a cycle in which only a question is asked. If no arrow leaves a box, the circuit stays in it.
+
+</Explica>
+
+<Explica concepto="pregunta-asm">
+
+A **question** (hexagon) chooses a path: **1** if it holds and **0** if not. **It takes no cycle**: it is answered during the cycle of the box above it, with the values of that moment.
+
+</Explica>
+
+<Explica concepto="bloque-asm">
+
+A box with the questions that follow it, up to the next box, forms a **block**: the whole of it happens in a single cycle. Two questions in a row are also answered in the same cycle.
+
+</Explica>
+
+## From the algorithm to the chart
+
+<Explica concepto="algoritmo-a-asm">
+
+Multiplying two numbers as by hand, in binary: look at the last bit of B and, if it is 1, add A; then A is doubled and B loses that bit.
+
+```text
+P ← 0
+while B ≠ 0:
+    if B is odd: P ← P + A
+    A ← A + A
+    B ← B ≫ 1
+```
+
+B ≫ 1 is B shifted one bit to the right: half of it, without decimals. The steps:
+
+1. Group the operations that can be done **at once**: each group, a box.
+2. Turn each "if" and each "while" into a question.
+3. Join them with arrows; repetitions go back.
+4. Check each question: do the registers it looks at already hold the right value?
+
+<Diagrama nombre="tema-17/asm-multiplica" />
+
+</Explica>
+
+<Explica concepto="seguir-un-asm">
+
+It is followed like the execution in topic 16. With A = 6 and B = 5:
+
+| Cycle | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| State | E0 | E1 | E2 | E3 | E1 | E3 | E1 | E2 | E3 | E1 | E4 |
+| P | 0 | 0 | 0 | 6 | 6 | 6 | 6 | 6 | 30 | 30 | 30 |
+| A | 6 | 6 | 6 | 6 | 12 | 12 | 24 | 24 | 24 | 48 | 48 |
+| B | 5 | 5 | 5 | 5 | 2 | 2 | 1 | 1 | 1 | 0 | 0 |
+
+P ends at 30. With 8-bit numbers, B reaches 0 after 8 rounds at most, whereas adding A again and again could take 255.
+
+</Explica>
+
+<Explica concepto="pregunta-atrasada">
+
+A question below a box that changes a register sees the **old** value. If "B = 0" were asked below E3, it would look at B before shifting it, and one round too many would be done. There are two fixes:
+
+- Putting an **empty box** before the question, like E1: it costs one cycle per round.
+- **Looking ahead**: asking about what the register **is going to hold**. B ≫ 1 will be 0 if B ≤ 1.
+
+</Explica>
+
+<Explica concepto="mientras-o-repetir">
+
+In a **while** loop, the question comes **before** the work: it may not be done even once. If it comes **after**, the work is done **at least once**, and it fails when there was nothing to do. In exchange, it usually saves one cycle per round.
+
+</Explica>
+
+## Counting and improving
+
+<Explica concepto="ciclos-de-un-asm">
+
+The cycles are **the boxes gone through**, counted each time. Questions do not count.
+
+**Example.** Dividing 23 by 5: E0 once, E1 five times (four in which it fits and one in which it does not) and E2 four. That is 10 cycles before reaching E3. In general, with quotient q, 2q + 2.
+
+</Explica>
+
+<Explica concepto="juntar-operaciones">
+
+Two operations can go in the **same box** if neither needs the **new** result of the other. In the multiplication, P ← P + A and A ← A + A both use the previous A: they fit together, and one cycle is saved each time B is odd. That said, **two adders** are needed.
+
+<Diagrama nombre="tema-17/asm-rapida" />
+
+With A = 6 and B = 5 it reaches E4 in cycle 9, instead of 11.
+
+</Explica>
+
+## From the chart to the circuit
+
+<Explica concepto="asm-a-circuito">
+
+The chart already has both halves inside:
+
+- Each **box** is a state of the controller.
+- Each **question** is a condition: a comparator, or just a wire. "B is odd" is the last bit of B.
+- Each **register** that appears to the left of an arrow goes to the datapath. If it receives one thing in some boxes and another in others, it has a **multiplexer** in front.
+- Each **operation** is an order.
+
+**Example.** In the multiplication, P receives 0 or P + A; A, only A + A; B, only B ≫ 1. With five boxes, the controller has five states: three flip-flops.
+
+</Explica>
+
+Almost everything needed for the next step is ready: a circuit whose algorithm is not fixed, but written in memory. That is the processor in topic 18.
+
+## Practice
+
+In the [exercises for topic 17](../../ejercicios/tema-17/), registers have 8 bits, and the values given are those in cycle 1, in E0.

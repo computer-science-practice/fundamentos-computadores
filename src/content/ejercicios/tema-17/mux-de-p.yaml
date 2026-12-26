@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- asm-a-circuito
+- multiplexor-de-buses
+enunciado:
+  es: En un diagrama aparecen S ← 0, S ← X y S ← S + X, en cajas distintas. ¿Qué lleva delante el registro
+    S?
+  en: In a chart, S ← 0, S ← X and S ← S + X appear in different boxes. What is in front of register S?
+opciones:
+- texto:
+    es: Un sumador conectado siempre a X
+    en: An adder always connected to X
+  porque:
+    es: Así no podría ponerse a 0 ni cargar X.
+    en: That way it could not be cleared or loaded with X.
+- texto:
+    es: Tres registros, uno para cada valor
+    en: Three registers, one for each value
+  porque:
+    es: Solo hay un S.
+    en: There is only one S.
+- texto:
+    es: Un multiplexor que elige entre 0, X y la suma
+    en: A multiplexer that chooses between 0, X and the sum
+  correcta: true
+  porque:
+    es: Su selección la manda el controlador.
+    en: The controller sends its selection.
+- texto:
+    es: Un comparador entre S y X
+    en: A comparator between S and X
+  porque:
+    es: No hay ninguna pregunta.
+    en: There is no question.
+pistas:
+- es: De tres cosas, entra una.
+  en: Out of three things, one goes in.
+explicacion:
+  es: Ver [[asm-a-circuito]].
+  en: See [[asm-a-circuito]].

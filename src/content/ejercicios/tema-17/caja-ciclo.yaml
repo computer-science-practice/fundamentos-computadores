@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caja-de-estado
+enunciado:
+  es: ¿Cuánto dura una caja de estado?
+  en: How long does a state box last?
+opciones:
+- texto:
+    es: Un ciclo por cada operación
+    en: One cycle per operation
+  porque:
+    es: Se hacen todas a la vez.
+    en: They are all done at once.
+- texto:
+    es: Un ciclo de reloj
+    en: One clock cycle
+  correcta: true
+  porque:
+    es: Tenga una operación o cinco.
+    en: Whether it has one operation or five.
+- texto:
+    es: Lo que tarde en contestarse la pregunta
+    en: As long as the question takes to answer
+  porque:
+    es: La pregunta se contesta en ese mismo ciclo.
+    en: The question is answered in that same cycle.
+- texto:
+    es: Hasta que cambien los datos
+    en: Until the data change
+  porque:
+    es: Se pasa a la siguiente en cada flanco.
+    en: It moves to the next one at each edge.
+pistas:
+- es: Es un estado del controlador.
+  en: It is a state of the controller.
+explicacion:
+  es: Ver [[caja-de-estado]].
+  en: See [[caja-de-estado]].
