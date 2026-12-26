@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sumador-completo
+enunciado:
+  es: Un sumador completo da suma 0 y acarreo 1. ¿Cuántas de sus tres entradas valen 1?
+  en: A full adder gives sum 0 and carry 1. How many of its three inputs are 1?
+base: 10
+solucion: '2'
+pistas:
+- es: Lee acarreo y suma como un número.
+  en: Read carry and sum as a number.
+explicacion:
+  es: 10₂ = 2. Ver [[sumador-completo]].
+  en: 10₂ = 2. See [[sumador-completo]].

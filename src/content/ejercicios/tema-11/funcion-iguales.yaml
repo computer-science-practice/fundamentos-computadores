@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- comparador
+enunciado:
+  es: Escribe la suma mínima de la función que vale 1 si dos bits a y b son iguales.
+  en: Write the minimal sum of the function that is 1 if two bits a and b are equal.
+variables:
+- a
+- b
+solucion: ab + a'b'
+forma: minima
+pistas:
+- es: Son iguales en 00 y en 11.
+  en: They are equal at 00 and 11.
+explicacion:
+  es: (a ⊕ b)' = ab + a'b'. Ver [[comparador]].
+  en: (a ⊕ b)' = ab + a'b'. See [[comparador]].

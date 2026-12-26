@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazador
+enunciado:
+  es: ¿Cuántas puertas hacen falta para desplazar siempre un dato dos puestos a la izquierda?
+  en: How many gates are needed to always shift a piece of data two places to the left?
+base: 10
+solucion: '0'
+pistas:
+- es: Basta con cambiar de sitio los cables.
+  en: Moving the wires is enough.
+explicacion:
+  es: Cada bit va directo a su nuevo puesto. Ver [[desplazador]].
+  en: Each bit goes straight to its new place. See [[desplazador]].

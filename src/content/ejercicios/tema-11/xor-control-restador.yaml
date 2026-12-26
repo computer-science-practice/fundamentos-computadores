@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- sumador-restador
+- o-exclusiva
+enunciado:
+  es: ¿Por qué se usa un XOR, y no un NOT, en cada bit de B de un sumador-restador?
+  en: Why is an XOR, and not a NOT, used on each bit of B in an adder-subtractor?
+opciones:
+- texto:
+    es: Porque un NOT tarda más
+    en: Because a NOT takes longer
+  porque:
+    es: Un NOT es de las más rápidas.
+    en: A NOT is one of the fastest.
+- texto:
+    es: Porque un NOT no sirve con varios bits
+    en: Because a NOT does not work with several bits
+  porque:
+    es: Se pondría uno por bit.
+    en: One per bit would be used.
+- texto:
+    es: Porque así se suma también el 1
+    en: Because that way the 1 is added too
+  porque:
+    es: El 1 entra por el acarreo.
+    en: The 1 goes in through the carry.
+- texto:
+    es: Porque solo invierte cuando r = 1
+    en: Because it only inverts when r = 1
+  correcta: true
+  porque:
+    es: Con r = 0 deja B como está.
+    en: With r = 0 it leaves B as it is.
+pistas:
+- es: A veces hay que sumar y a veces, restar.
+  en: Sometimes you have to add and sometimes subtract.
+explicacion:
+  es: Ver [[sumador-restador]].
+  en: See [[sumador-restador]].

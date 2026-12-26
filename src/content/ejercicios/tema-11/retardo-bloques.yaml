@@ -1,0 +1,93 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- retardo
+- circuito-de-bloques
+enunciado:
+  es: Cada bloque MAX tarda 6 ns y el restador, 5 ns. ¿Cuál es el retardo del circuito?
+  en: Each MAX block takes 6 ns and the subtractor, 5 ns. What is the delay of the circuit?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'Un bloque MAX da el mayor de A y B. Otro bloque MAX da el mayor de ese resultado y C.
+      Un restador le quita D: sale F.|A MAX block gives the greater of A and B. Another MAX block gives
+      the greater of that result and C. A subtractor takes D away from it: F comes out.'
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 3
+        nombre: B
+      c:
+        tipo: entrada
+        en:
+        - 0
+        - 5
+        nombre: C
+      u:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: MAX
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      v:
+        tipo: bloque
+        en:
+        - 2
+        - 1.5
+        nombre: MAX
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      r:
+        tipo: bloque
+        en:
+        - 3
+        - 2
+        nombre: −
+        izquierda:
+        - 'a:'
+        - b:=D
+        derecha:
+        - q:=F
+    cables:
+    - de: a
+      a: u.a
+      bits: 8
+    - de: b
+      a: u.b
+      bits: 8
+    - de: u.q
+      a: v.a
+      bits: 8
+    - de: c
+      a: v.b
+      bits: 8
+    - de: v.q
+      a: r.a
+      bits: 8
+base: 10
+solucion: '17'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Busca el camino más largo.
+  en: Look for the longest path.
+explicacion:
+  es: 6 + 6 + 5 = 17. Ver [[retardo]].
+  en: 6 + 6 + 5 = 17. See [[retardo]].

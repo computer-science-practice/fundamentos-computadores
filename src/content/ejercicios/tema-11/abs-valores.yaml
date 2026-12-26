@@ -1,0 +1,93 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- circuito-de-bloques
+enunciado:
+  es: En los restadores, la entrada de arriba es de la que se resta, y el comparador es sin signo. Completa
+    F, en hexadecimal.
+  en: In the subtractors, the upper input is the one subtracted from, and the comparator is unsigned.
+    Complete F, in hexadecimal.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Un restador calcula A − B y otro, B − A. Un comparador da 1 si A > B. Un multiplexor
+      elige B − A (0) o A − B (1) y da F.|One subtractor calculates A − B and another, B − A. A comparator
+      gives 1 if A > B. A multiplexer chooses B − A (0) or A − B (1) and gives F.
+    piezas:
+      r:
+        tipo: bloque
+        en:
+        - 0
+        - 0
+        nombre: −
+        izquierda:
+        - a:=B
+        - b:=A
+        derecha:
+        - 'q:'
+      t:
+        tipo: bloque
+        en:
+        - 0
+        - 3
+        nombre: −
+        izquierda:
+        - a:=A
+        - b:=B
+        derecha:
+        - 'q:'
+      c:
+        tipo: bloque
+        en:
+        - 0
+        - 6
+        nombre: ''
+        izquierda:
+        - a:A=A
+        - b:B=B
+        derecha:
+        - g:A>B
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 1
+        - 1.5
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - 's:'
+        derecha:
+        - q:=F
+    cables:
+    - de: r.q
+      a: m.i0
+      bits: 8
+    - de: t.q
+      a: m.i1
+      bits: 8
+    - de: c.g
+      a: m.s
+columnas:
+- A
+- B
+- F
+filas:
+- - 4C
+  - 2F
+  - ?1D
+- - 2F
+  - 4C
+  - ?1D
+- - '07'
+  - A0
+  - ?99
+casillas: hex
+pistas:
+- es: ¿Qué resta deja pasar el multiplexor?
+  en: Which difference does the multiplexer let through?
+explicacion:
+  es: F = |A − B|. Ver [[circuito-de-bloques]].
+  en: F = |A − B|. See [[circuito-de-bloques]].

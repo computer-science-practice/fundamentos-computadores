@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- alu
+enunciado:
+  es: ¿Qué valor de B hace que A AND B deje solo los 4 bits de menos peso de A, con 8 bits?
+  en: Which value of B makes A AND B keep only the 4 least significant bits of A, with 8 bits?
+base: 16
+solucion: 0F
+cifras: 2
+pistas:
+- es: Un 1 deja pasar y un 0 borra.
+  en: A 1 lets through and a 0 erases.
+explicacion:
+  es: '0000 1111: a eso se le llama máscara. Ver [[alu]].'
+  en: '0000 1111: that is called a mask. See [[alu]].'

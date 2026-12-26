@@ -1,0 +1,6 @@
+nombre: { es: "Comparador", en: "Comparator" }
+tipo: definicion
+definicion:
+  es: "Bloque que recibe dos números y dice si A > B, A = B o A < B."
+  en: "Block that receives two numbers and says whether A > B, A = B or A < B."
+relacionados: [comparar-con-signo, o-exclusiva]

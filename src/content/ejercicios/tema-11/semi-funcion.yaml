@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- semisumador
+enunciado:
+  es: Se conecta un semisumador a a y b, y otro a la suma del primero y c. ¿Qué sale por la suma del segundo?
+  en: A half adder is connected to a and b, and another to the sum of the first and c. What comes out
+    of the sum of the second?
+opciones:
+- texto:
+    es: ab + c
+    en: ab + c
+  porque:
+    es: El primero pasa su suma, no su acarreo.
+    en: The first one passes its sum, not its carry.
+- texto:
+    es: (a ⊕ b)c
+    en: (a ⊕ b)c
+  porque:
+    es: Ese es el acarreo del segundo.
+    en: That is the carry of the second.
+- texto:
+    es: a + b + c
+    en: a + b + c
+  porque:
+    es: Con 1, 1 y 0 daría 1, y la suma es 0.
+    en: With 1, 1 and 0 it would give 1, and the sum is 0.
+- texto:
+    es: a ⊕ b ⊕ c
+    en: a ⊕ b ⊕ c
+  correcta: true
+  porque:
+    es: Es la suma de un sumador completo.
+    en: It is the sum of a full adder.
+pistas:
+- es: La suma de cada uno es un XOR.
+  en: The sum of each one is an XOR.
+explicacion:
+  es: Con un OR de los dos acarreos se tiene un sumador completo. Ver [[semisumador]].
+  en: With an OR of the two carries you have a full adder. See [[semisumador]].

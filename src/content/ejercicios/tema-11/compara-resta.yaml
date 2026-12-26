@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparar-con-signo
+- indicadores
+enunciado:
+  es: Se restan dos enteros en complemento a 2, A − B, y sale N = 1 y V = 1. ¿Cuál es mayor?
+  en: Two two's complement integers are subtracted, A − B, giving N = 1 and V = 1. Which one is greater?
+opciones:
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Con N y V juntos, sí.
+    en: With N and V together, it can.
+- texto:
+    es: Son iguales
+    en: They are equal
+  porque:
+    es: Entonces Z = 1 y N = 0.
+    en: Then Z = 1 and N = 0.
+- texto:
+    es: B
+    en: B
+  porque:
+    es: Así sería con N = 1 y V = 0.
+    en: That would be with N = 1 and V = 0.
+- texto:
+    es: A
+    en: A
+  correcta: true
+  porque:
+    es: 'Ha desbordado: el signo está al revés, y la resta era positiva.'
+    en: 'It has overflowed: the sign is flipped, and the difference was positive.'
+pistas:
+- es: Con 4 bits, prueba 7 − (−3).
+  en: With 4 bits, try 7 − (−3).
+explicacion:
+  es: A < B cuando N y V son distintos. Ver [[comparar-con-signo]].
+  en: A < B when N and V are different. See [[comparar-con-signo]].

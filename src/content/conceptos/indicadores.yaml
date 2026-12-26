@@ -1,0 +1,10 @@
+nombre: { es: "Indicadores", en: "Flags" }
+tipo: definicion
+definicion:
+  es: "Bits que describen un resultado: Z, es cero; N, es negativo; C, hubo acarreo final; V, desbordó en complemento a 2."
+  en: "Bits that describe a result: Z, it is zero; N, it is negative; C, there was a final carry; V, it overflowed in two's complement."
+ejemplo:
+  es: "0101 + 0100 = 1001: N = 1 y V = 1."
+  en: "0101 + 0100 = 1001: N = 1 and V = 1."
+alias: { es: ["flags", "bandera"], en: ["condition codes"] }
+relacionados: [desbordamiento-en-complemento-a-2, alu]

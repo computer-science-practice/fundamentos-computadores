@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- alu
+enunciado:
+  es: 'La ALU hace: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B. ¿Qué sale con A = 81, B = 18 y
+    op = 11? Datos en hexadecimal, de 8 bits.'
+  en: 'The ALU does: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B. What comes out with A = 81, B
+    = 18 and op = 11? Data in hexadecimal, 8 bits.'
+base: 16
+solucion: '99'
+cifras: 2
+pistas:
+- es: AND y OR van bit a bit.
+  en: AND and OR go bit by bit.
+explicacion:
+  es: 1000 0001 OR 0001 1000 = 1001 1001. Ver [[alu]].
+  en: 1000 0001 OR 0001 1000 = 1001 1001. See [[alu]].

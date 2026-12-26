@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alu
+enunciado:
+  es: ¿Qué decide la entrada op de una ALU?
+  en: What does the op input of an ALU decide?
+opciones:
+- texto:
+    es: Qué operación sale por el resultado
+    en: Which operation comes out as the result
+  correcta: true
+  porque:
+    es: Elige en un multiplexor.
+    en: It chooses in a multiplexer.
+- texto:
+    es: Con cuántos bits se trabaja
+    en: How many bits it works with
+  porque:
+    es: Los bits son fijos.
+    en: The number of bits is fixed.
+- texto:
+    es: Si el resultado se guarda o no
+    en: Whether the result is stored or not
+  porque:
+    es: La ALU no guarda nada.
+    en: The ALU stores nothing.
+- texto:
+    es: Qué dato entra por A
+    en: Which piece of data goes in through A
+  porque:
+    es: Eso lo decide lo que haya antes.
+    en: That is decided by whatever comes before.
+pistas:
+- es: op es la operación.
+  en: op is the operation.
+explicacion:
+  es: Ver [[alu]].
+  en: See [[alu]].

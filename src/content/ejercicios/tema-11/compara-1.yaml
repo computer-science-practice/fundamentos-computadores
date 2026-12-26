@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- comparador
+enunciado:
+  es: Un comparador sin signo recibe A = 0110 y B = 0101. Completa sus salidas.
+  en: An unsigned comparator receives A = 0110 and B = 0101. Complete its outputs.
+columnas:
+- A > B
+- A = B
+- A < B
+filas:
+- - ?1
+  - ?0
+  - ?0
+pistas:
+- es: Pasa los dos a decimal.
+  en: Turn both into decimal.
+explicacion:
+  es: 6 > 5. Ver [[comparador]].
+  en: 6 > 5. See [[comparador]].

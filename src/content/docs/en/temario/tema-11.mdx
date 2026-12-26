@@ -1,0 +1,143 @@
+---
+title: 'Topic 11. Blocks that compute'
+description: 'The adder, the subtractor, the comparator, shifts and the ALU: how a circuit does arithmetic.'
+sidebar:
+  label: '11. Blocks that compute'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The calculations in topics 3 and 4 were done by hand, column by column. A circuit does exactly the same: one part per column.
+
+## Adding
+
+<Explica concepto="semisumador">
+
+Adding two bits gives two results: the digit **s** and the **carry** c. Looking at the table, s is an XOR and c, an AND. That circuit is a **half adder**.
+
+| a | b | c | s |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 0 |
+
+</Explica>
+
+<Explica concepto="sumador-completo">
+
+A column in the middle receives **three** bits: the two from the numbers and the carry from the previous column. The **full adder** adds all three:
+
+- s = a ⊕ b ⊕ c: an odd number of ones.
+- carry = ab + ac + bc: at least two ones.
+
+<Diagrama nombre="tema-11/completo" />
+
+Here s is the sum and r, the carry passed to the next column. The carry is written as (a ⊕ b)c + ab, which is the same function and reuses the XOR of the sum.
+
+</Explica>
+
+<Explica concepto="sumador-en-cascada">
+
+An **n-bit adder** is n full adders in a row: the carry that comes out of one goes into the next. A 0 goes into the first column.
+
+<Diagrama nombre="tema-11/cascada" />
+
+In the drawing the least significant column, column 0, is on the left, the opposite of how we write. The last carry, c₄, warns that the sum of natural numbers does not fit.
+
+</Explica>
+
+<Explica concepto="retardo-del-sumador">
+
+The carry has to travel through **all** the columns, so a ripple-carry adder takes longer the more bits it has. With 64 bits that is too much: fast adders spend more gates to work out the carries in advance.
+
+</Explica>
+
+<Explica concepto="sumador-restador">
+
+To **subtract** no other circuit is needed: A − B = A + B' + 1 (topic 4), with B' the bits of B inverted. Each bit of B goes through an XOR with a signal **r**:
+
+- r = 0: b ⊕ 0 = b, and a 0 goes in as carry. It adds.
+- r = 1: b ⊕ 1 = b', and a 1 goes in as carry. **It subtracts.**
+
+The same r does both things: invert B and add the 1.
+
+</Explica>
+
+## Flags and comparisons
+
+<Explica concepto="indicadores">
+
+Besides the result, a circuit that calculates gives some bits that describe it, the **flags**:
+
+- **Z** (zero): the result is 0. It is a NOR of all its bits.
+- **N** (negative): the result is negative. It is its sign bit.
+- **C** (carry): the final carry. In a sum of natural numbers, it does not fit.
+- **V** (overflow): overflow with two's complement integers. In a sum, both numbers have the same sign and the result has the opposite one.
+
+**Example.** With 4 bits, 0101 + 0100 = 1001: Z = 0, N = 1, C = 0 and V = 1, because 5 + 4 = 9 does not fit.
+
+</Explica>
+
+<Explica concepto="comparador">
+
+A **comparator** receives two numbers and says whether A > B, A = B or A \< B. To know whether they are equal, one XNOR for each pair of bits and an AND. To know which is greater, look from the most significant bit: the first different pair decides.
+
+</Explica>
+
+<Explica concepto="comparar-con-signo">
+
+You have to know **what** the numbers **are**. 1100 and 0011, as natural numbers, are 12 and 3: the first is greater. In two's complement they are −4 and 3: it is smaller. That is why there are **unsigned** and **signed** comparators.
+
+Another way to compare is to **subtract** and look at the flags: if A − B gives 0, they are equal.
+
+</Explica>
+
+## Shifting
+
+<Explica concepto="desplazador">
+
+Shifting by a fixed number of places **needs no gates**: the wires are connected one place over and the gap is filled. One place to the left, times 2; to the right, divided by 2, filling with 0 if it is a natural number and with the sign if it is an integer.
+
+With an adder other products can be made: 3X = X + 2X and 10X = 8X + 2X.
+
+To choose how many places, a multiplexer between the different versions.
+
+</Explica>
+
+## All together: the ALU
+
+<Explica concepto="alu">
+
+The **arithmetic logic unit** (ALU) performs several operations with the same two pieces of data, and an **operation** input says which one comes out. Inside, it calculates them all at once and a multiplexer chooses. In this topic we use this one:
+
+| op | Result |
+|---|---|
+| 00 | A + B |
+| 01 | A − B |
+| 10 | A AND B |
+| 11 | A OR B |
+
+<Diagrama nombre="tema-11/alu" />
+
+AND and OR are done bit by bit, without carries. It is the heart of the processor in topic 18.
+
+</Explica>
+
+## Reading a block circuit
+
+<Explica concepto="circuito-de-bloques">
+
+It is read like a gate circuit: from left to right, writing on each wire **which number it carries**. Pay attention to the selection of each multiplexer and to how many bits the result has: what does not fit is lost.
+
+<Diagrama nombre="tema-11/maximo" />
+
+If A > B, A comes out; if not, B: M is **the greater of the two**. A comparator and a multiplexer are an "if… else…" turned into a circuit.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 11](../../ejercicios/tema-11/), the numbers on the buses are in hexadecimal, and the result has as many bits as the data unless stated otherwise.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desplazador
+enunciado:
+  es: ¿Cómo se calcula 5X con un sumador y desplazamientos?
+  en: How is 5X calculated with one adder and shifts?
+opciones:
+- texto:
+    es: X desplazado dos puestos a la izquierda, más X
+    en: X shifted two places to the left, plus X
+  correcta: true
+  porque:
+    es: 4X + X.
+    en: 4X + X.
+- texto:
+    es: X desplazado un puesto a la izquierda, más X
+    en: X shifted one place to the left, plus X
+  porque:
+    es: Eso es 3X.
+    en: That is 3X.
+- texto:
+    es: X desplazado cinco puestos a la izquierda
+    en: X shifted five places to the left
+  porque:
+    es: Eso es 32X.
+    en: That is 32X.
+- texto:
+    es: X desplazado tres puestos a la izquierda, más X
+    en: X shifted three places to the left, plus X
+  porque:
+    es: Eso es 9X.
+    en: That is 9X.
+pistas:
+- es: 5 = 4 + 1.
+  en: 5 = 4 + 1.
+explicacion:
+  es: Ver [[desplazador]].
+  en: See [[desplazador]].

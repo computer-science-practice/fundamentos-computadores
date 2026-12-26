@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- sumador-en-cascada
+enunciado:
+  es: ¿Cuántos sumadores completos tiene un sumador en cascada de 16 bits, si en la primera columna también
+    se pone uno?
+  en: How many full adders does a 16-bit ripple-carry adder have, if the first column also has one?
+base: 10
+solucion: '16'
+pistas:
+- es: Uno por columna.
+  en: One per column.
+explicacion:
+  es: Ver [[sumador-en-cascada]].
+  en: See [[sumador-en-cascada]].

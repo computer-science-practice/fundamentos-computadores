@@ -1,0 +1,6 @@
+nombre: { es: "Semisumador", en: "Half adder" }
+tipo: definicion
+definicion:
+  es: "Circuito que suma dos bits: la cifra es a ⊕ b y el acarreo, ab."
+  en: "Circuit that adds two bits: the digit is a ⊕ b and the carry, ab."
+relacionados: [sumador-completo, suma-binaria]

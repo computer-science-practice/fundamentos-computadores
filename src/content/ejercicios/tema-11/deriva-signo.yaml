@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desplazador
+enunciado:
+  es: Para dividir entre 4 un entero en complemento a 2 de 8 bits, ¿qué se pone en los dos primeros puestos
+    al desplazarlo?
+  en: To divide an 8-bit two's complement integer by 4, what goes in the first two places when shifting
+    it?
+opciones:
+- texto:
+    es: Siempre dos ceros
+    en: Always two zeros
+  porque:
+    es: Un negativo pasaría a positivo.
+    en: A negative number would become positive.
+- texto:
+    es: Siempre dos unos
+    en: Always two ones
+  porque:
+    es: Un positivo pasaría a negativo.
+    en: A positive number would become negative.
+- texto:
+    es: Dos copias del bit de signo
+    en: Two copies of the sign bit
+  correcta: true
+  porque:
+    es: Es el desplazamiento aritmético.
+    en: It is the arithmetic shift.
+- texto:
+    es: Los dos bits que salen por la derecha
+    en: The two bits that go out on the right
+  porque:
+    es: Eso es una rotación, no una división.
+    en: That is a rotation, not a division.
+pistas:
+- es: El signo no puede cambiar.
+  en: The sign cannot change.
+explicacion:
+  es: Ver [[desplazador]].
+  en: See [[desplazador]].

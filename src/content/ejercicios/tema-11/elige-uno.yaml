@@ -1,0 +1,74 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- circuito-de-bloques
+- comparador
+enunciado:
+  es: ¿Cuánto vale M, en hexadecimal, con A = 3F y B = 41? El comparador es sin signo.
+  en: What is M, in hexadecimal, with A = 3F and B = 41? The comparator is unsigned.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: A y B entran en un comparador que da 1 si A > B. Esa señal elige en un multiplexor entre
+      B (0) y A (1), y sale M.|A and B go into a comparator that gives 1 if A > B. That signal chooses
+      in a multiplexer between B (0) and A (1), and M comes out.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 2
+        nombre: B
+      c:
+        tipo: bloque
+        en:
+        - 1
+        - 4
+        nombre: ''
+        izquierda:
+        - a:A
+        - b:B
+        derecha:
+        - g:A>B
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 2
+        - 0.6
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - 's:'
+        derecha:
+        - q:=M
+    cables:
+    - de: a
+      a: m.i1
+      bits: 8
+    - de: b
+      a: m.i0
+      bits: 8
+    - de: a
+      a: c.a
+    - de: b
+      a: c.b
+    - de: c.g
+      a: m.s
+base: 16
+solucion: '41'
+cifras: 2
+pistas:
+- es: ¿Es A mayor que B?
+  en: Is A greater than B?
+explicacion:
+  es: 'A > B da 0: pasa B. Ver [[circuito-de-bloques]].'
+  en: 'A > B gives 0: B goes through. See [[circuito-de-bloques]].'

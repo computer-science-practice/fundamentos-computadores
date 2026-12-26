@@ -1,0 +1,91 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- retardo
+- circuito-de-bloques
+enunciado:
+  es: Un sumador tarda 5 ns, un comparador, 4 ns, y un multiplexor, 1 ns, desde cualquiera de sus entradas.
+    ¿Cuál es el retardo del circuito?
+  en: An adder takes 5 ns, a comparator, 4 ns, and a multiplexer, 1 ns, from any of its inputs. What is
+    the delay of the circuit?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: A y B van a un sumador, que da S. Un comparador da 1 si S > 64. Un multiplexor saca S
+      (0) o 64 (1) como F.|A and B go to an adder, which gives S. A comparator gives 1 if S > 64. A multiplexer
+      outputs S (0) or 64 (1) as F.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 3
+        nombre: B
+      s:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      c:
+        tipo: bloque
+        en:
+        - 2
+        - 3.4
+        nombre: ''
+        izquierda:
+        - a:X
+        - b:Y=64
+        derecha:
+        - g:X>Y
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 3
+        - 0.4
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1=64
+        abajo:
+        - 's:'
+        derecha:
+        - q:=F
+    cables:
+    - de: a
+      a: s.a
+      bits: 8
+    - de: b
+      a: s.b
+      bits: 8
+    - de: s.q
+      a: m.i0
+      bits: 8
+      texto: S
+    - de: s.q
+      a: c.a
+    - de: c.g
+      a: m.s
+base: 10
+solucion: '10'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: La selección del multiplexor también tiene que llegar.
+  en: The selection of the multiplexer also has to arrive.
+explicacion:
+  es: 5 + 4 + 1 = 10. Ver [[retardo]].
+  en: 5 + 4 + 1 = 10. See [[retardo]].

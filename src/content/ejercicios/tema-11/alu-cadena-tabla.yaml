@@ -1,0 +1,118 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- alu
+- circuito-de-bloques
+enunciado:
+  es: 'La ALU hace: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B.
+
+
+    Con C = 0F, completa F, en hexadecimal y con 8 bits.'
+  en: 'The ALU does: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B.
+
+
+    With C = 0F, complete F, in hexadecimal and with 8 bits.'
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Una ALU con operación op1 opera A y B. Su resultado y C entran en otra ALU con operación
+      op2, que da F.|An ALU with operation op1 operates on A and B. Its result and C go into another ALU
+      with operation op2, which gives F.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 3
+        nombre: B
+      c:
+        tipo: entrada
+        en:
+        - 0
+        - 6
+        nombre: C
+      u:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        forma: alu
+        nombre: ALU
+        izquierda:
+        - 'a:'
+        - 'b:'
+        abajo:
+        - o:=op1
+        derecha:
+        - 'r:'
+        alto: 92
+        ancho: 76
+      v:
+        tipo: bloque
+        en:
+        - 2
+        - 2.5
+        forma: alu
+        nombre: ALU
+        izquierda:
+        - 'a:'
+        - 'b:'
+        abajo:
+        - o:=op2
+        derecha:
+        - r:=F
+        alto: 92
+        ancho: 76
+    cables:
+    - de: a
+      a: u.a
+      bits: 8
+    - de: b
+      a: u.b
+      bits: 8
+    - de: u.r
+      a: v.a
+      bits: 8
+    - de: c
+      a: v.b
+      bits: 8
+columnas:
+- A
+- B
+- op1
+- op2
+- F
+filas:
+- - 3C
+  - 0F
+  - '11'
+  - '01'
+  - ?30
+- - '80'
+  - '80'
+  - '00'
+  - '11'
+  - ?0F
+- - '11'
+  - '22'
+  - '01'
+  - '10'
+  - ?0F
+casillas:
+- hex
+- hex
+- bin
+- bin
+- hex
+pistas:
+- es: Primero la ALU de la izquierda; su resultado se queda en 8 bits.
+  en: First the ALU on the left; its result stays in 8 bits.
+explicacion:
+  es: De la primera salen 3F, 00 y EF. Ver [[alu]].
+  en: The first one gives 3F, 00 and EF. See [[alu]].

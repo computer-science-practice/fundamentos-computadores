@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- indicadores
+enunciado:
+  es: Un resultado de 8 bits es 1000 0100. ¿Cuánto vale el indicador N?
+  en: An 8-bit result is 1000 0100. What is the N flag?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Es el bit de signo.
+  en: It is the sign bit.
+explicacion:
+  es: Ver [[indicadores]].
+  en: See [[indicadores]].

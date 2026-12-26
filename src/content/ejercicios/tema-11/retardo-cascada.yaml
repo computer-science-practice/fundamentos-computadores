@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- retardo-del-sumador
+enunciado:
+  es: En cada sumador completo el acarreo tarda 2 ns en pasar de la entrada a la salida. ¿Cuánto tarda
+    en salir el último acarreo de un sumador en cascada de 32 bits?
+  en: In each full adder the carry takes 2 ns to go from input to output. How long does the last carry
+    of a 32-bit ripple-carry adder take to come out?
+base: 10
+solucion: '64'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Pasa por todas las columnas.
+  en: It goes through all the columns.
+explicacion:
+  es: 32 × 2 = 64. Ver [[retardo-del-sumador]].
+  en: 32 × 2 = 64. See [[retardo-del-sumador]].

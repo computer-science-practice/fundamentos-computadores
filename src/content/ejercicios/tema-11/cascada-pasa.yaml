@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sumador-en-cascada
+enunciado:
+  es: En un sumador en cascada, ¿adónde va el acarreo que sale de una columna?
+  en: In a ripple-carry adder, where does the carry that comes out of a column go?
+opciones:
+- texto:
+    es: Directamente al resultado
+    en: Straight to the result
+  porque:
+    es: Solo el último queda fuera.
+    en: Only the last one is left outside.
+- texto:
+    es: A la columna anterior, de menos peso
+    en: To the previous column, less significant
+  porque:
+    es: Se lleva hacia la izquierda.
+    en: You carry to the left.
+- texto:
+    es: A la columna siguiente, de más peso
+    en: To the next column, more significant
+  correcta: true
+  porque:
+    es: Como al sumar a mano.
+    en: As when adding by hand.
+- texto:
+    es: A todas las columnas a la vez
+    en: To all the columns at once
+  porque:
+    es: 'Por eso tarda: va de una en una.'
+    en: 'That is why it takes time: it goes one by one.'
+pistas:
+- es: ¿Dónde te llevas una al sumar?
+  en: Where do you carry one when adding?
+explicacion:
+  es: Ver [[sumador-en-cascada]].
+  en: See [[sumador-en-cascada]].

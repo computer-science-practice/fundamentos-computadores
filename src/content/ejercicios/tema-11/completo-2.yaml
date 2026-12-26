@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- sumador-completo
+enunciado:
+  es: A un sumador completo le llegan a = 0, b = 1 y un acarreo c = 0. ¿Qué sale?
+  en: A full adder receives a = 0, b = 1 and a carry c = 0. What comes out?
+columnas:
+- es: Acarreo
+  en: Carry
+- es: Suma
+  en: Sum
+filas:
+- - ?0
+  - ?1
+pistas:
+- es: Suma los tres bits.
+  en: Add the three bits.
+explicacion:
+  es: 0 + 1 + 0 = 01. Ver [[sumador-completo]].
+  en: 0 + 1 + 0 = 01. See [[sumador-completo]].

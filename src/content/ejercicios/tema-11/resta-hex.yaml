@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sumador-restador
+enunciado:
+  es: Un sumador-restador de 8 bits recibe A = 2D, B = 51 (en hexadecimal) y r = 1. ¿Qué sale, en hexadecimal?
+  en: An 8-bit adder-subtractor receives A = 2D, B = 51 (in hexadecimal) and r = 1. What comes out, in
+    hexadecimal?
+base: 16
+solucion: DC
+cifras: 2
+pistas:
+- es: 'El resultado es negativo: sale en complemento a 2.'
+  en: 'The result is negative: it comes out in two''s complement.'
+explicacion:
+  es: 45 − 81 = −36 → DC. Ver [[sumador-restador]].
+  en: 45 − 81 = −36 → DC. See [[sumador-restador]].

@@ -1,0 +1,6 @@
+nombre: { es: "Sumador en cascada", en: "Ripple-carry adder" }
+tipo: definicion
+definicion:
+  es: "Sumador de n bits hecho con n sumadores completos en fila: el acarreo de cada uno entra en el siguiente."
+  en: "n-bit adder made with n full adders in a row: the carry of each one goes into the next."
+relacionados: [sumador-completo, retardo-del-sumador]

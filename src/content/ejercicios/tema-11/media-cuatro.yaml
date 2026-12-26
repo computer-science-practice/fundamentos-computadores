@@ -1,0 +1,79 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- desplazador
+- circuito-de-bloques
+enunciado:
+  es: Este circuito calcula la media de cuatro temperaturas naturales; ">> 2" desplaza dos puestos a la
+    derecha, con ceros. ¿Cuánto vale F, en decimal, con A = 21, B = 24, C = 19 y D = 22?
+  en: This circuit calculates the average of four natural temperatures; ">> 2" shifts two places to the
+    right, with zeros. What is F, in decimal, with A = 21, B = 24, C = 19 and D = 22?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'A y B van a un sumador; C y D, a otro. Un tercero suma los dos resultados y un desplazador
+      mueve el total 2 puestos a la derecha: sale F.|A and B go to an adder; C and D, to another. A third
+      one adds both results and a shifter moves the total 2 places to the right: F comes out.'
+    piezas:
+      p:
+        tipo: bloque
+        en:
+        - 0
+        - 0
+        nombre: +
+        izquierda:
+        - a:=A
+        - b:=B
+        derecha:
+        - 'q:'
+      q:
+        tipo: bloque
+        en:
+        - 0
+        - 3
+        nombre: +
+        izquierda:
+        - a:=C
+        - b:=D
+        derecha:
+        - 'q:'
+      t:
+        tipo: bloque
+        en:
+        - 1
+        - 1.5
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      d:
+        tipo: bloque
+        en:
+        - 2
+        - 1.5
+        nombre: '>> 2'
+        izquierda:
+        - 'e:'
+        derecha:
+        - q:=F
+        ancho: 70
+    cables:
+    - de: p.q
+      a: t.a
+      bits: 10
+    - de: q.q
+      a: t.b
+      bits: 10
+    - de: t.q
+      a: d.e
+      bits: 10
+base: 10
+solucion: '21'
+pistas:
+- es: Los dos bits que se pierden son los decimales.
+  en: The two bits lost are the fractional part.
+explicacion:
+  es: 86 / 4 = 21,5, y se queda en 21. Ver [[desplazador]].
+  en: 86 / 4 = 21.5, and it stays at 21. See [[desplazador]].

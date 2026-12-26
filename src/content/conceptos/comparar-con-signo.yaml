@@ -1,0 +1,9 @@
+nombre: { es: "Comparar con signo", en: "Signed comparison" }
+tipo: regla
+definicion:
+  es: "El resultado de comparar los mismos bits depende de si son naturales o enteros en complemento a 2."
+  en: "The result of comparing the same bits depends on whether they are natural numbers or two's complement integers."
+ejemplo:
+  es: "1100 y 0011: 12 > 3, pero −4 < 3."
+  en: "1100 and 0011: 12 > 3, but −4 < 3."
+relacionados: [comparador, mismos-bits-varios-valores]

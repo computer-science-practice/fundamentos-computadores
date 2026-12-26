@@ -1,0 +1,29 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- indicadores
+- sumador-restador
+enunciado:
+  es: Un restador de 8 bits calcula 01111111 − 10000001. Completa el resultado y los indicadores.
+  en: An 8-bit subtractor calculates 01111111 − 10000001. Complete the result and the flags.
+columnas:
+- R
+- Z
+- N
+- V
+filas:
+- - ?11111110
+  - ?0
+  - ?1
+  - ?1
+casillas:
+- bin
+- bit
+- bit
+- bit
+pistas:
+- es: V mira si, como enteros en complemento a 2, el resultado cabe.
+  en: V looks at whether, as two's complement integers, the result fits.
+explicacion:
+  es: 'Como enteros: 127 − (−127) = 254, que no cabe en 8 bits. Ver [[indicadores]].'
+  en: 'As integers: 127 − (−127) = 254, which does not fit in 8 bits. See [[indicadores]].'

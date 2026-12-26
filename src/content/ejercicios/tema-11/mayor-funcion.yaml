@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- comparador
+enunciado:
+  es: Dos números naturales de 2 bits, ab y cd, se comparan. Escribe la función que vale 1 si ab > cd,
+    en cualquier forma.
+  en: Two 2-bit natural numbers, ab and cd, are compared. Write the function that is 1 if ab > cd, in
+    any form.
+variables:
+- a
+- b
+- c
+- d
+solucion: ac' + (a⊕c)'bd'
+pistas:
+- es: O gana la primera columna, o empata y gana la segunda.
+  en: Either the first column wins, or it ties and the second wins.
+explicacion:
+  es: f = ac' + (a ⊕ c)'bd'. Ver [[comparador]].
+  en: f = ac' + (a ⊕ c)'bd'. See [[comparador]].

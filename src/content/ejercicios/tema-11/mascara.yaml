@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- alu
+enunciado:
+  es: ¿Qué operación de una ALU pone a 1 el bit de menos peso de A sin tocar los demás?
+  en: Which ALU operation sets the least significant bit of A to 1 without touching the others?
+opciones:
+- texto:
+    es: A AND 0000 0001
+    en: A AND 0000 0001
+  porque:
+    es: Borra los otros siete.
+    en: It erases the other seven.
+- texto:
+    es: A OR 0000 0001
+    en: A OR 0000 0001
+  correcta: true
+  porque:
+    es: Un 0 deja el bit como está y un 1 lo pone a 1.
+    en: A 0 leaves the bit as it is and a 1 sets it to 1.
+- texto:
+    es: A AND 1111 1110
+    en: A AND 1111 1110
+  porque:
+    es: Eso lo pone a 0.
+    en: That sets it to 0.
+- texto:
+    es: A + 0000 0001
+    en: A + 0000 0001
+  porque:
+    es: Si ya era 1, se lleva una y cambia otros.
+    en: If it was already 1, it carries and changes others.
+pistas:
+- es: x + 1 = 1 y x + 0 = x, en álgebra de Boole.
+  en: x + 1 = 1 and x + 0 = x, in Boolean algebra.
+explicacion:
+  es: Ver [[alu]].
+  en: See [[alu]].

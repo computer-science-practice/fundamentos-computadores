@@ -1,0 +1,61 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desplazador
+- circuito-de-bloques
+enunciado:
+  es: '"<< k" desplaza k puestos a la izquierda. ¿Cuánto vale F, en hexadecimal y con 8 bits, si X = 1D?'
+  en: '"<< k" shifts k places to the left. What is F, in hexadecimal and with 8 bits, if X = 1D?'
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'X se desplaza 1 puestos a la izquierda y se suma a X: sale F.|X is shifted 1 places
+      to the left and added to X: F comes out.'
+    piezas:
+      x:
+        tipo: entrada
+        en:
+        - 0
+        - 1.5
+        nombre: X
+      d:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: << 1
+        izquierda:
+        - 'e:'
+        derecha:
+        - 'q:'
+        ancho: 70
+      s:
+        tipo: bloque
+        en:
+        - 2
+        - 0
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - q:=F
+    cables:
+    - de: x
+      a: d.e
+      bits: 8
+    - de: d.q
+      a: s.a
+      bits: 8
+    - de: x
+      a: s.b
+      bits: 8
+base: 16
+solucion: '57'
+cifras: 2
+pistas:
+- es: Escribe F como un número por X.
+  en: Write F as a number times X.
+explicacion:
+  es: F = 3X = 3 × 29 = 87 = 57₁₆. Ver [[desplazador]].
+  en: F = 3X = 3 × 29 = 87 = 57₁₆. See [[desplazador]].

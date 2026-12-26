@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- sumador-en-cascada
+- sumador-completo
+enunciado:
+  es: Se suman dos números de 2 bits, ab y cd. Escribe la función del acarreo final, en cualquier forma.
+  en: Two 2-bit numbers, ab and cd, are added. Write the function of the final carry, in any form.
+variables:
+- a
+- b
+- c
+- d
+solucion: ac + (a + c)bd
+nombre: r
+pistas:
+- es: El acarreo de la primera columna es bd.
+  en: The carry of the first column is bd.
+explicacion:
+  es: r = ac + (a + c)bd. Ver [[sumador-en-cascada]].
+  en: r = ac + (a + c)bd. See [[sumador-en-cascada]].

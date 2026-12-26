@@ -1,0 +1,104 @@
+tipo: test
+dificultad: alta
+conceptos:
+- circuito-de-bloques
+enunciado:
+  es: En los restadores, la entrada de arriba es de la que se resta. ¿Qué calcula el circuito, con números
+    naturales?
+  en: In the subtractors, the upper input is the one subtracted from. What does the circuit calculate,
+    with natural numbers?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Un restador calcula A − B y otro, B − A. Un comparador da 1 si A > B. Un multiplexor
+      elige B − A (0) o A − B (1) y da F.|One subtractor calculates A − B and another, B − A. A comparator
+      gives 1 if A > B. A multiplexer chooses B − A (0) or A − B (1) and gives F.
+    piezas:
+      r:
+        tipo: bloque
+        en:
+        - 0
+        - 0
+        nombre: −
+        izquierda:
+        - a:=B
+        - b:=A
+        derecha:
+        - 'q:'
+      t:
+        tipo: bloque
+        en:
+        - 0
+        - 3
+        nombre: −
+        izquierda:
+        - a:=A
+        - b:=B
+        derecha:
+        - 'q:'
+      c:
+        tipo: bloque
+        en:
+        - 0
+        - 6
+        nombre: ''
+        izquierda:
+        - a:A=A
+        - b:B=B
+        derecha:
+        - g:A>B
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 1
+        - 1.5
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - 's:'
+        derecha:
+        - q:=F
+    cables:
+    - de: r.q
+      a: m.i0
+      bits: 8
+    - de: t.q
+      a: m.i1
+      bits: 8
+    - de: c.g
+      a: m.s
+opciones:
+- texto:
+    es: 'La distancia entre A y B: siempre el mayor menos el menor'
+    en: 'The distance between A and B: always the greater minus the smaller'
+  correcta: true
+  porque:
+    es: Si A > B sale A − B; si no, B − A.
+    en: If A > B, A − B comes out; if not, B − A.
+- texto:
+    es: El mayor de los dos números, A o B, sin cambiarlo
+    en: The greater of the two numbers, A or B, unchanged
+  porque:
+    es: A la salida siempre llega una resta.
+    en: A difference always reaches the output.
+- texto:
+    es: A − B, y 0 si B es mayor que A
+    en: A − B, and 0 if B is greater than A
+  porque:
+    es: Si B es mayor sale B − A.
+    en: If B is greater, B − A comes out.
+- texto:
+    es: La suma de las dos restas, A − B y B − A
+    en: The sum of the two differences, A − B and B − A
+  porque:
+    es: El multiplexor elige una, no las suma.
+    en: The multiplexer picks one, it does not add them.
+pistas:
+- es: Prueba con 5 y 3, y con 3 y 5.
+  en: Try 5 and 3, and 3 and 5.
+explicacion:
+  es: Ver [[circuito-de-bloques]].
+  en: See [[circuito-de-bloques]].

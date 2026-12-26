@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- indicadores
+enunciado:
+  es: Al sumar dos enteros en complemento a 2, sus bits de signo son a y b, y el del resultado, s. Escribe
+    la suma mínima del indicador V.
+  en: When adding two two's complement integers, their sign bits are a and b, and that of the result,
+    s. Write the minimal sum of the V flag.
+variables:
+- a
+- b
+- s
+solucion: a'b's + abs'
+forma: minima
+nombre: V
+pistas:
+- es: Dos positivos dan un negativo, o dos negativos dan un positivo.
+  en: Two positives give a negative, or two negatives give a positive.
+explicacion:
+  es: V = a'b's + abs'. Ver [[indicadores]].
+  en: V = a'b's + abs'. See [[indicadores]].

@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- sumador-restador
+enunciado:
+  es: Un sumador-restador de 4 bits recibe A = 0011, B = 0101 y r = 1. ¿Qué bits da?
+  en: A 4-bit adder-subtractor receives A = 0011, B = 0101 and r = 1. Which bits does it give?
+base: 2
+solucion: '1110'
+cifras: 4
+pistas:
+- es: 0011 + 1010 + 1.
+  en: 0011 + 1010 + 1.
+explicacion:
+  es: '1110 es −2 en complemento a 2: 3 − 5. Ver [[sumador-restador]].'
+  en: '1110 is −2 in two''s complement: 3 − 5. See [[sumador-restador]].'

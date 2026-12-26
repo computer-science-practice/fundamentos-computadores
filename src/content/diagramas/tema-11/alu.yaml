@@ -1,0 +1,7 @@
+tipo: circuito
+descripcion: "Una ALU con entradas A y B de 8 bits y operación op. Da el resultado R, de 8 bits, y los indicadores Z y N.|An ALU with 8-bit inputs A and B and operation op. It gives the 8-bit result R and the flags Z and N."
+piezas:
+  a: { tipo: entrada, nombre: A, en: [0, 0] }
+  b: { tipo: entrada, nombre: B, en: [0, 3] }
+  u: { tipo: bloque, forma: alu, nombre: ALU, izquierda: ['a:', 'b:'], abajo: ['o:=op'], derecha: ['r:=R', 'z:=Z', 'n:=N'], alto: 110, ancho: 84, en: [1, 0] }
+cables: [{ de: a, a: u.a, bits: 8 }, { de: b, a: u.b, bits: 8 }]

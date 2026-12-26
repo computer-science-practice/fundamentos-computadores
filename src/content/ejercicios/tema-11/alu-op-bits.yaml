@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- alu
+- multiplexor
+enunciado:
+  es: Una ALU hace 11 operaciones distintas. ¿Cuántos bits tiene, como mínimo, su entrada op?
+  en: An ALU performs 11 different operations. How many bits does its op input have, at least?
+base: 10
+solucion: '4'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Es la selección de un multiplexor.
+  en: It is the selection of a multiplexer.
+explicacion:
+  es: 2³ = 8 no llega; 2⁴ = 16. Ver [[alu]].
+  en: 2³ = 8 is not enough; 2⁴ = 16. See [[alu]].

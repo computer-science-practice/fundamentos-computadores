@@ -1,0 +1,33 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- sumador-en-cascada
+enunciado:
+  es: Un sumador en cascada de 4 bits suma A = 1101 y B = 1011, con acarreo de entrada 1. Completa los
+    acarreos que salen de cada columna y el resultado.
+  en: A 4-bit ripple-carry adder adds A = 1101 and B = 1011, with an input carry of 1. Complete the carries
+    that come out of each column and the result.
+columnas:
+- c4
+- c3
+- c2
+- c1
+- S
+filas:
+- - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?1001
+casillas:
+- bit
+- bit
+- bit
+- bit
+- bin
+pistas:
+- es: c1 sale de la columna de menos peso.
+  en: c1 comes out of the least significant column.
+explicacion:
+  es: 13 + 11 + 1 = 25 = 11001. Ver [[sumador-en-cascada]].
+  en: 13 + 11 + 1 = 25 = 11001. See [[sumador-en-cascada]].

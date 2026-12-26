@@ -1,0 +1,9 @@
+nombre: { es: "Sumador completo", en: "Full adder" }
+tipo: definicion
+definicion:
+  es: "Circuito que suma tres bits, los dos de una columna y el acarreo que llega. s = a ⊕ b ⊕ c y acarreo = ab + ac + bc."
+  en: "Circuit that adds three bits, the two of a column and the incoming carry. s = a ⊕ b ⊕ c and carry = ab + ac + bc."
+ejemplo:
+  es: "1 + 1 + 1 = 11: s = 1 y acarreo 1."
+  en: "1 + 1 + 1 = 11: s = 1 and carry 1."
+relacionados: [semisumador, sumador-en-cascada]

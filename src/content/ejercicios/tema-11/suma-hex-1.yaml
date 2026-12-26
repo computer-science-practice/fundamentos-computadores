@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- sumador-en-cascada
+enunciado:
+  es: Un sumador de 8 bits recibe 35 y 4A (en hexadecimal). ¿Qué suma da, con 8 bits?
+  en: An 8-bit adder receives 35 and 4A (in hexadecimal). What sum does it give, with 8 bits?
+base: 16
+solucion: 7F
+cifras: 2
+pistas:
+- es: Suma en hexadecimal; lo que no cabe se pierde.
+  en: Add in hexadecimal; what does not fit is lost.
+explicacion:
+  es: 35 + 4A = 7F. Ver [[sumador-en-cascada]].
+  en: 35 + 4A = 7F. See [[sumador-en-cascada]].

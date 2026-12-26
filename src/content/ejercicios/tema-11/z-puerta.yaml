@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indicadores
+enunciado:
+  es: ¿Con qué puerta se obtiene el indicador Z a partir de los bits del resultado?
+  en: With which gate is the Z flag obtained from the bits of the result?
+opciones:
+- texto:
+    es: NOR
+    en: NOR
+  correcta: true
+  porque:
+    es: Vale 1 solo si todos son 0.
+    en: It is 1 only if all are 0.
+- texto:
+    es: AND
+    en: AND
+  porque:
+    es: Valdría 1 solo si todos son 1.
+    en: It would be 1 only if all are 1.
+- texto:
+    es: OR
+    en: OR
+  porque:
+    es: 'Vale 1 si hay algún 1: justo al revés.'
+    en: 'It is 1 if there is any 1: just the opposite.'
+- texto:
+    es: XOR
+    en: XOR
+  porque:
+    es: Dice si hay un número impar de unos.
+    en: It says whether the number of ones is odd.
+pistas:
+- es: Tiene que valer 1 cuando no hay ningún 1.
+  en: It has to be 1 when there are no ones.
+explicacion:
+  es: Ver [[indicadores]].
+  en: See [[indicadores]].

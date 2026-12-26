@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "A y B entran en un comparador que da 1 si A es mayor que B. Esa señal es la selección de un multiplexor con B en la entrada 0 y A en la 1, que da M.|A and B go into a comparator that gives 1 if A is greater than B. That signal is the selection of a multiplexer with B at input 0 and A at input 1, which gives M."
+piezas:
+  a: { tipo: entrada, nombre: A, en: [0, 0] }
+  b: { tipo: entrada, nombre: B, en: [0, 2] }
+  c: { tipo: bloque, nombre: "", izquierda: ['a:A', 'b:B'], derecha: ['g:A>B'], ancho: 90, en: [1, 4] }
+  m: { tipo: bloque, forma: mux, izquierda: ['i0:0', 'i1:1'], abajo: ['s:'], derecha: ['q:=M'], en: [2, 0.6] }
+cables: [{ de: a, a: m.i1, bits: 8 }, { de: b, a: m.i0, bits: 8 }, { de: a, a: c.a }, { de: b, a: c.b }, { de: c.g, a: m.s }]

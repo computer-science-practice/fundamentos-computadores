@@ -1,0 +1,79 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- desplazador
+- sumador-en-cascada
+enunciado:
+  es: Las cuatro entradas son números naturales de 8 bits. ¿Cuántos bits necesita, como mínimo, la salida
+    del último sumador para que la suma quepa siempre?
+  en: The four inputs are 8-bit natural numbers. How many bits does the output of the last adder need,
+    at least, so that the sum always fits?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'A y B van a un sumador; C y D, a otro. Un tercero suma los dos resultados y un desplazador
+      mueve el total 2 puestos a la derecha: sale F.|A and B go to an adder; C and D, to another. A third
+      one adds both results and a shifter moves the total 2 places to the right: F comes out.'
+    piezas:
+      p:
+        tipo: bloque
+        en:
+        - 0
+        - 0
+        nombre: +
+        izquierda:
+        - a:=A
+        - b:=B
+        derecha:
+        - 'q:'
+      q:
+        tipo: bloque
+        en:
+        - 0
+        - 3
+        nombre: +
+        izquierda:
+        - a:=C
+        - b:=D
+        derecha:
+        - 'q:'
+      t:
+        tipo: bloque
+        en:
+        - 1
+        - 1.5
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      d:
+        tipo: bloque
+        en:
+        - 2
+        - 1.5
+        nombre: '>> 2'
+        izquierda:
+        - 'e:'
+        derecha:
+        - q:=F
+        ancho: 70
+    cables:
+    - de: p.q
+      a: t.a
+    - de: q.q
+      a: t.b
+    - de: t.q
+      a: d.e
+base: 10
+solucion: '10'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 4 × 255 = 1020.
+  en: 4 × 255 = 1020.
+explicacion:
+  es: 1020 < 1024 = 2¹⁰. Ver [[sumador-en-cascada]].
+  en: 1020 < 1024 = 2¹⁰. See [[sumador-en-cascada]].

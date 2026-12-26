@@ -23,7 +23,7 @@ Versión condensada de cada tema, pensada para repasar.
 8. [Puertas lógicas](tema-8/)
 9. [Simplificar con mapas de Karnaugh](tema-9/)
 10. [Bloques que eligen y codifican](tema-10/)
-11. Bloques que calculan
+11. [Bloques que calculan](tema-11/)
 
 ## Circuitos secuenciales
 

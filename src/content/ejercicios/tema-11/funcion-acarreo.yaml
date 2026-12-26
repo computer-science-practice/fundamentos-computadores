@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- sumador-completo
+enunciado:
+  es: Escribe la suma mínima del acarreo de un sumador completo con entradas a, b y c.
+  en: Write the minimal sum of the carry of a full adder with inputs a, b and c.
+variables:
+- a
+- b
+- c
+solucion: ab + ac + bc
+forma: minima
+nombre: r
+pistas:
+- es: Al menos dos unos.
+  en: At least two ones.
+explicacion:
+  es: r = ab + ac + bc. Ver [[sumador-completo]].
+  en: r = ab + ac + bc. See [[sumador-completo]].

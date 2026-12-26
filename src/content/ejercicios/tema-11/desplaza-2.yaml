@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazador
+enunciado:
+  es: Un desplazador de 8 bits mueve 1011 0100 3 puestos a la derecha, rellenando con ceros. ¿Qué sale?
+  en: An 8-bit shifter moves 1011 0100 3 places to the right, filling with zeros. What comes out?
+base: 2
+solucion: 0001 0110
+cifras: 8
+pistas:
+- es: Los que se salen se pierden.
+  en: Those that go out are lost.
+explicacion:
+  es: 180 / 8 = 22. Ver [[desplazador]].
+  en: 180 / 8 = 22. See [[desplazador]].

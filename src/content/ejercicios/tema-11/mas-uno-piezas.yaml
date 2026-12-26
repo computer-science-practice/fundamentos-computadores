@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- semisumador
+- coste-de-un-circuito
+enunciado:
+  es: Para sumar siempre 1 a un número de 8 bits basta un semisumador por columna. ¿Cuántas puertas son,
+    con dos por semisumador?
+  en: To always add 1 to an 8-bit number, one half adder per column is enough. How many gates is that,
+    with two per half adder?
+base: 10
+solucion: '16'
+pistas:
+- es: En cada columna solo llegan el bit y el acarreo.
+  en: Only the bit and the carry reach each column.
+explicacion:
+  es: 8 × 2 = 16. Ver [[semisumador]].
+  en: 8 × 2 = 16. See [[semisumador]].

@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- semisumador
+enunciado:
+  es: Un circuito suma siempre 1 a un número de 4 bits, pqrs. ¿Cuándo cambia el bit p? Escribe la función
+    que vale 1 en ese caso.
+  en: A circuit always adds 1 to a 4-bit number, pqrs. When does bit p change? Write the function that
+    is 1 in that case.
+variables:
+- p
+- q
+- r
+- s
+solucion: qrs
+pistas:
+- es: Tiene que llegarle un acarreo.
+  en: A carry has to reach it.
+explicacion:
+  es: f = qrs. Ver [[semisumador]].
+  en: f = qrs. See [[semisumador]].

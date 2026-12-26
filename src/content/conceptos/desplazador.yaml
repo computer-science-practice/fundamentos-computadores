@@ -1,0 +1,9 @@
+nombre: { es: "Desplazador", en: "Shifter" }
+tipo: definicion
+definicion:
+  es: "Bloque que mueve los bits a la izquierda o a la derecha. Si los puestos son fijos, basta con cruzar los cables."
+  en: "Block that moves the bits left or right. If the number of places is fixed, crossing the wires is enough."
+ejemplo:
+  es: "3X = X + 2X, con un sumador."
+  en: "3X = X + 2X, with one adder."
+relacionados: [desplazamiento, desplazamiento-aritmetico]

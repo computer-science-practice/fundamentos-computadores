@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- alu
+- multiplexor
+enunciado:
+  es: 'Una ALU de un bit elige con un multiplexor de selección pq: 00, a ⊕ b; 01, ab; 10, a + b; 11, a''.
+    ¿Cuánto vale la salida en cada caso?'
+  en: 'A one-bit ALU chooses with a multiplexer of selection pq: 00, a ⊕ b; 01, ab; 10, a + b; 11, a''.
+    What is the output in each case?'
+columnas:
+- p
+- q
+- a
+- b
+- es: Salida
+  en: Output
+filas:
+- - '0'
+  - '0'
+  - '1'
+  - '1'
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - '1'
+  - ?1
+- - '1'
+  - '0'
+  - '0'
+  - '1'
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - '0'
+  - ?0
+- - '0'
+  - '0'
+  - '0'
+  - '1'
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - '1'
+  - ?1
+pistas:
+- es: Primero la operación; después, los datos.
+  en: First the operation; then, the data.
+explicacion:
+  es: Ver [[alu]].
+  en: See [[alu]].

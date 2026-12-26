@@ -1,0 +1,143 @@
+---
+title: 'Tema 11. Bloques que calculan'
+description: 'El sumador, el restador, el comparador, los desplazamientos y la ALU: cómo un circuito hace cuentas.'
+sidebar:
+  label: '11. Bloques que calculan'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Las cuentas de los temas 3 y 4 se hacían a mano, columna a columna. Un circuito hace exactamente lo mismo: una pieza por columna.
+
+## Sumar
+
+<Explica concepto="semisumador">
+
+Sumar dos bits da dos resultados: la cifra **s** y el **acarreo** c. Mirando la tabla, s es un XOR y c, un AND. Ese circuito es un **semisumador**.
+
+| a | b | c | s |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 0 |
+
+</Explica>
+
+<Explica concepto="sumador-completo">
+
+En una columna de en medio llegan **tres** bits: los dos de los números y el acarreo de la columna anterior. El **sumador completo** suma los tres:
+
+- s = a ⊕ b ⊕ c: un número impar de unos.
+- acarreo = ab + ac + bc: al menos dos unos.
+
+<Diagrama nombre="tema-11/completo" />
+
+Aquí s es la suma y r, el acarreo que pasa a la columna siguiente. El acarreo está escrito como (a ⊕ b)c + ab, que es la misma función y aprovecha el XOR de la suma.
+
+</Explica>
+
+<Explica concepto="sumador-en-cascada">
+
+Un **sumador de n bits** son n sumadores completos en fila: el acarreo que sale de uno entra en el siguiente. En la primera columna entra un 0.
+
+<Diagrama nombre="tema-11/cascada" />
+
+En el dibujo la columna de menos peso, la 0, está a la izquierda, al revés que al escribir. El último acarreo, c₄, avisa de que la suma de naturales no cabe.
+
+</Explica>
+
+<Explica concepto="retardo-del-sumador">
+
+El acarreo tiene que recorrer **todas** las columnas, así que un sumador en cascada tarda más cuantos más bits tiene. Con 64 bits es demasiado: los sumadores rápidos gastan más puertas para calcular los acarreos por adelantado.
+
+</Explica>
+
+<Explica concepto="sumador-restador">
+
+Para **restar** no hace falta otro circuito: A − B = A + B' + 1 (tema 4), con B' los bits de B invertidos. Cada bit de B pasa por un XOR con una señal **r**:
+
+- r = 0: b ⊕ 0 = b, y entra un 0 de acarreo. Suma.
+- r = 1: b ⊕ 1 = b', y entra un 1 de acarreo. **Resta.**
+
+La misma r hace las dos cosas: invertir B y sumar el 1.
+
+</Explica>
+
+## Avisos y comparaciones
+
+<Explica concepto="indicadores">
+
+Además del resultado, un circuito que calcula da unos bits que lo describen, los **indicadores** (*flags*):
+
+- **Z** (*zero*): el resultado es 0. Es un NOR de todos sus bits.
+- **N** (*negative*): el resultado es negativo. Es su bit de signo.
+- **C** (*carry*): el acarreo final. En una suma de naturales, no cabe.
+- **V** (*overflow*): desbordamiento con enteros en complemento a 2. En una suma, los dos sumandos tienen el mismo signo y el resultado, el contrario.
+
+**Ejemplo.** Con 4 bits, 0101 + 0100 = 1001: Z = 0, N = 1, C = 0 y V = 1, porque 5 + 4 = 9 no cabe.
+
+</Explica>
+
+<Explica concepto="comparador">
+
+Un **comparador** recibe dos números y dice si A > B, A = B o A \< B. Para saber si son iguales, un XNOR por cada pareja de bits y un AND. Para cuál es mayor se mira desde el bit de más peso: manda la primera pareja distinta.
+
+</Explica>
+
+<Explica concepto="comparar-con-signo">
+
+Hay que saber **qué son** los números. 1100 y 0011, como naturales, son 12 y 3: el primero es mayor. En complemento a 2 son −4 y 3: es menor. Por eso hay comparadores **sin signo** y **con signo**.
+
+Otra forma de comparar es **restar** y mirar los indicadores: si A − B da 0, son iguales.
+
+</Explica>
+
+## Desplazar
+
+<Explica concepto="desplazador">
+
+Desplazar un número fijo de puestos **no necesita puertas**: se conectan los cables corridos y se rellena el hueco. A la izquierda un puesto, por 2; a la derecha, entre 2, rellenando con 0 si es natural y con el signo si es entero.
+
+Con un sumador se hacen otros productos: 3X = X + 2X y 10X = 8X + 2X.
+
+Para elegir cuántos puestos, un multiplexor entre las distintas versiones.
+
+</Explica>
+
+## Todo junto: la ALU
+
+<Explica concepto="alu">
+
+La **unidad aritmético-lógica** (ALU) hace varias operaciones con los mismos dos datos, y una entrada de **operación** dice cuál sale. Por dentro calcula todas a la vez y un multiplexor elige. En este tema se usa esta:
+
+| op | Resultado |
+|---|---|
+| 00 | A + B |
+| 01 | A − B |
+| 10 | A AND B |
+| 11 | A OR B |
+
+<Diagrama nombre="tema-11/alu" />
+
+AND y OR se hacen bit a bit, sin acarreos. Es el corazón del procesador del tema 18.
+
+</Explica>
+
+## Leer un circuito de bloques
+
+<Explica concepto="circuito-de-bloques">
+
+Se lee como uno de puertas: de izquierda a derecha, escribiendo en cada cable **qué número lleva**. Hay que fijarse en la selección de cada multiplexor y en cuántos bits tiene el resultado: lo que no cabe se pierde.
+
+<Diagrama nombre="tema-11/maximo" />
+
+Si A > B sale A; si no, B: M es **el mayor de los dos**. Un comparador y un multiplexor son un "si… si no…" hecho circuito.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 11](../../ejercicios/tema-11/), los números de los buses van en hexadecimal, y el resultado tiene los mismos bits que los datos si no se dice otra cosa.

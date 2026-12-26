@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- desplazador
+enunciado:
+  es: ¿Cuántos sumadores o restadores hacen falta, como mínimo, para calcular 7X con desplazamientos fijos?
+  en: How many adders or subtractors are needed, at least, to calculate 7X with fixed shifts?
+base: 10
+solucion: '1'
+pistas:
+- es: 7 = 8 − 1.
+  en: 7 = 8 − 1.
+explicacion:
+  es: '8X − X: un restador. Con sumas, 4X + 2X + X, harían falta dos. Ver [[desplazador]].'
+  en: '8X − X: one subtractor. With sums, 4X + 2X + X, two would be needed. See [[desplazador]].'

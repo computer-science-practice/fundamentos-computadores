@@ -1,0 +1,6 @@
+nombre: { es: "Leer un circuito de bloques", en: "Reading a block circuit" }
+tipo: metodo
+definicion:
+  es: "De izquierda a derecha, escribir en cada cable el número que lleva, con cuidado de la selección de los multiplexores y del número de bits."
+  en: "From left to right, write on each wire the number it carries, minding the selection of the multiplexers and the number of bits."
+relacionados: [analizar-un-circuito, multiplexor-de-buses]

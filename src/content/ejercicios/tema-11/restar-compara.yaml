@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparar-con-signo
+- indicadores
+enunciado:
+  es: Un circuito calcula A − B y solo mira el indicador Z. ¿Qué puede saber?
+  en: A circuit calculates A − B and only looks at the Z flag. What can it tell?
+opciones:
+- texto:
+    es: Si A y B son cero
+    en: Whether A and B are zero
+  porque:
+    es: Con 5 − 5 también sale Z = 1.
+    en: With 5 − 5 it also gives Z = 1.
+- texto:
+    es: Si A es mayor que B
+    en: Whether A is greater than B
+  porque:
+    es: Para eso hacen falta más indicadores.
+    en: More flags are needed for that.
+- texto:
+    es: Si A y B son iguales
+    en: Whether A and B are equal
+  correcta: true
+  porque:
+    es: A − B = 0 solo si son iguales.
+    en: A − B = 0 only if they are equal.
+- texto:
+    es: Si la resta desborda
+    en: Whether the subtraction overflows
+  porque:
+    es: Eso lo dice V.
+    en: That is what V says.
+pistas:
+- es: ¿Cuándo da 0 una resta?
+  en: When does a subtraction give 0?
+explicacion:
+  es: Ver [[comparar-con-signo]].
+  en: See [[comparar-con-signo]].

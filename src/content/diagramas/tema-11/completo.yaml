@@ -1,0 +1,4 @@
+tipo: circuito
+variables: [a, b, c]
+funciones: { x: "a ⊕ b", s: "x ⊕ c", r: "xc + ab" }
+salidas: [s, r]

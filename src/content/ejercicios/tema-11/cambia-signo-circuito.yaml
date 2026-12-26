@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sumador-restador
+enunciado:
+  es: Con un sumador-restador de 8 bits, ¿qué hay que poner en A, B y r para cambiar de signo un número
+    X?
+  en: With an 8-bit adder-subtractor, what must be put on A, B and r to change the sign of a number X?
+opciones:
+- texto:
+    es: A = X, B = X y r = 1
+    en: A = X, B = X and r = 1
+  porque:
+    es: X − X = 0.
+    en: X − X = 0.
+- texto:
+    es: A = X, B = 0 y r = 1
+    en: A = X, B = 0 and r = 1
+  porque:
+    es: X − 0 = X.
+    en: X − 0 = X.
+- texto:
+    es: A = 0, B = X y r = 0
+    en: A = 0, B = X and r = 0
+  porque:
+    es: 0 + X = X.
+    en: 0 + X = X.
+- texto:
+    es: A = 0, B = X y r = 1
+    en: A = 0, B = X and r = 1
+  correcta: true
+  porque:
+    es: 0 − X = −X.
+    en: 0 − X = −X.
+pistas:
+- es: −X es una resta.
+  en: −X is a subtraction.
+explicacion:
+  es: Ver [[sumador-restador]].
+  en: See [[sumador-restador]].

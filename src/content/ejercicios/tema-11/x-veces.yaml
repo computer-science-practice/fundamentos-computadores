@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desplazador
+enunciado:
+  es: ¿Qué múltiplo de X se calcula con un restador que hace "X desplazado 4 puestos a la izquierda, menos
+    X"?
+  en: Which multiple of X is calculated with a subtractor that does "X shifted 4 places to the left, minus
+    X"?
+base: 10
+solucion: '15'
+pistas:
+- es: 4 puestos multiplican por 2⁴.
+  en: 4 places multiply by 2⁴.
+explicacion:
+  es: 16X − X = 15X. Ver [[desplazador]].
+  en: 16X − X = 15X. See [[desplazador]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- retardo-del-sumador
+enunciado:
+  es: ¿Qué suma de 4 bits hace que un acarreo recorra las cuatro columnas de un sumador en cascada?
+  en: Which 4-bit sum makes a carry travel through all four columns of a ripple-carry adder?
+opciones:
+- texto:
+    es: 0110 + 0001
+    en: 0110 + 0001
+  porque:
+    es: En la primera columna, 0 + 1 no lleva nada.
+    en: In the first column, 0 + 1 carries nothing.
+- texto:
+    es: 1111 + 0001
+    en: 1111 + 0001
+  correcta: true
+  porque:
+    es: El acarreo nace en la primera y pasa por todas.
+    en: The carry is born in the first and passes through all.
+- texto:
+    es: 1010 + 0101
+    en: 1010 + 0101
+  porque:
+    es: No hay ningún acarreo.
+    en: There is no carry at all.
+- texto:
+    es: 1000 + 1000
+    en: 1000 + 1000
+  porque:
+    es: Solo nace uno, en la última.
+    en: Only one is born, in the last.
+pistas:
+- es: Es el peor caso para el retardo.
+  en: It is the worst case for the delay.
+explicacion:
+  es: Ver [[retardo-del-sumador]].
+  en: See [[retardo-del-sumador]].

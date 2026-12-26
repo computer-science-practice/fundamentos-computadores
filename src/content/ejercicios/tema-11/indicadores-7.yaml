@@ -1,0 +1,29 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- indicadores
+- sumador-restador
+enunciado:
+  es: Un restador de 4 bits calcula 0011 − 0110. Completa el resultado y los indicadores.
+  en: A 4-bit subtractor calculates 0011 − 0110. Complete the result and the flags.
+columnas:
+- R
+- Z
+- N
+- V
+filas:
+- - ?1101
+  - ?0
+  - ?1
+  - ?0
+casillas:
+- bin
+- bit
+- bit
+- bit
+pistas:
+- es: V mira si, como enteros en complemento a 2, el resultado cabe.
+  en: V looks at whether, as two's complement integers, the result fits.
+explicacion:
+  es: 'Como enteros: 3 − 6 = −3, que cabe en 4 bits. Ver [[indicadores]].'
+  en: 'As integers: 3 − 6 = −3, which fits in 4 bits. See [[indicadores]].'

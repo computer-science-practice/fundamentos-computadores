@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "Cuatro sumadores completos, SC, en fila. Cada uno suma un bit de A y uno de B y le pasa su acarreo al siguiente, de la columna 0 a la 3. Por abajo salen los bits de la suma.|Four full adders, FA, in a row. Each one adds one bit of A and one of B and passes its carry to the next, from column 0 to column 3. The bits of the sum come out at the bottom."
+piezas:
+  f0: { tipo: bloque, nombre: "SC|FA", arriba: ['a:=a0', 'b:=b0'], abajo: ['s:=s0'], izquierda: ['i:=0'], derecha: ['o:'], ancho: 74, en: [0, 0] }
+  f1: { tipo: bloque, nombre: "SC|FA", arriba: ['a:=a1', 'b:=b1'], abajo: ['s:=s1'], izquierda: ['i:'], derecha: ['o:'], ancho: 74, en: [1, 0] }
+  f2: { tipo: bloque, nombre: "SC|FA", arriba: ['a:=a2', 'b:=b2'], abajo: ['s:=s2'], izquierda: ['i:'], derecha: ['o:'], ancho: 74, en: [2, 0] }
+  f3: { tipo: bloque, nombre: "SC|FA", arriba: ['a:=a3', 'b:=b3'], abajo: ['s:=s3'], izquierda: ['i:'], derecha: ['o:=c4'], ancho: 74, en: [3, 0] }
+cables: [{ de: f0.o, a: f1.i, texto: c1 }, { de: f1.o, a: f2.i, texto: c2 }, { de: f2.o, a: f3.i, texto: c3 }]

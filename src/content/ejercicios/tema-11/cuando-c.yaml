@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- indicadores
+enunciado:
+  es: Se suman dos números naturales con un sumador de 8 bits. ¿Qué indicador dice que el resultado no
+    cabe?
+  en: Two natural numbers are added with an 8-bit adder. Which flag says that the result does not fit?
+opciones:
+- texto:
+    es: Z
+    en: Z
+  porque:
+    es: Dice si el resultado es 0.
+    en: It says whether the result is 0.
+- texto:
+    es: C
+    en: C
+  correcta: true
+  porque:
+    es: Sale un acarreo de la última columna.
+    en: A carry comes out of the last column.
+- texto:
+    es: V
+    en: V
+  porque:
+    es: Ese es para enteros en complemento a 2.
+    en: That one is for two's complement integers.
+- texto:
+    es: N
+    en: N
+  porque:
+    es: Es el primer bit del resultado, sin más.
+    en: It is just the first bit of the result.
+pistas:
+- es: Son naturales, sin signo.
+  en: They are natural numbers, unsigned.
+explicacion:
+  es: Ver [[indicadores]].
+  en: See [[indicadores]].

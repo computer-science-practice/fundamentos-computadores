@@ -1,0 +1,60 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desplazador
+- circuito-de-bloques
+enunciado:
+  es: '"<< k" desplaza k puestos a la izquierda. F es X multiplicado por un número. ¿Por cuál?'
+  en: '"<< k" shifts k places to the left. F is X multiplied by a number. By which one?'
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'X se desplaza 5 puestos a la izquierda y se suma a X: sale F.|X is shifted 5 places
+      to the left and added to X: F comes out.'
+    piezas:
+      x:
+        tipo: entrada
+        en:
+        - 0
+        - 1.5
+        nombre: X
+      d:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: << 5
+        izquierda:
+        - 'e:'
+        derecha:
+        - 'q:'
+        ancho: 70
+      s:
+        tipo: bloque
+        en:
+        - 2
+        - 0
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - q:=F
+    cables:
+    - de: x
+      a: d.e
+      bits: 8
+    - de: d.q
+      a: s.a
+      bits: 8
+    - de: x
+      a: s.b
+      bits: 8
+base: 10
+solucion: '33'
+pistas:
+- es: Un desplazamiento de k puestos multiplica por 2ᵏ.
+  en: A shift of k places multiplies by 2ᵏ.
+explicacion:
+  es: 32 + 1 = 33. Ver [[desplazador]].
+  en: 32 + 1 = 33. See [[desplazador]].

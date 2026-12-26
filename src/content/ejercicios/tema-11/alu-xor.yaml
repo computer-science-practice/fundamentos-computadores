@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- alu
+enunciado:
+  es: Una ALU solo tiene suma, resta, AND y OR. ¿Con qué cuenta se obtiene A ⊕ B, bit a bit?
+  en: An ALU only has addition, subtraction, AND and OR. Which calculation gives A ⊕ B, bit by bit?
+opciones:
+- texto:
+    es: (A OR B) − (A AND B)
+    en: (A OR B) − (A AND B)
+  correcta: true
+  porque:
+    es: Quita del OR los sitios en que las dos son 1.
+    en: It removes from the OR the places where both are 1.
+- texto:
+    es: (A AND B) − (A OR B)
+    en: (A AND B) − (A OR B)
+  porque:
+    es: 'Está al revés: sale negativo.'
+    en: 'It is the wrong way round: it comes out negative.'
+- texto:
+    es: (A + B) OR (A AND B)
+    en: (A + B) OR (A AND B)
+  porque:
+    es: Con A = B = 1 da 3.
+    en: With A = B = 1 it gives 3.
+- texto:
+    es: (A OR B) AND (A AND B)
+    en: (A OR B) AND (A AND B)
+  porque:
+    es: Eso es A AND B.
+    en: That is A AND B.
+pistas:
+- es: El XOR es "alguna, pero no las dos".
+  en: XOR is "either, but not both".
+explicacion:
+  es: Nunca hay que pedir prestado, porque donde el AND tiene un 1 también lo tiene el OR. Ver [[alu]].
+  en: You never have to borrow, because where the AND has a 1 so does the OR. See [[alu]].

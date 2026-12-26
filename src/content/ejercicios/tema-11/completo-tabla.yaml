@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- sumador-completo
+enunciado:
+  es: 'Completa la tabla del sumador completo: r es el acarreo y s, la suma.'
+  en: 'Complete the table of the full adder: r is the carry and s, the sum.'
+columnas:
+- a
+- b
+- c
+- r
+- s
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+- - '0'
+  - '1'
+  - '0'
+  - ?0
+  - ?1
+- - '0'
+  - '1'
+  - '1'
+  - ?1
+  - ?0
+- - '1'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - ?1
+  - ?0
+- - '1'
+  - '1'
+  - '0'
+  - ?1
+  - ?0
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?1
+pistas:
+- es: Cuenta los unos y escribe cuántos hay en binario, rs.
+  en: Count the ones and write how many there are in binary, rs.
+explicacion:
+  es: 1 + 1 + 1 = 11. Ver [[sumador-completo]].
+  en: 1 + 1 + 1 = 11. See [[sumador-completo]].

@@ -1,0 +1,6 @@
+nombre: { es: "Retardo del sumador", en: "Delay of the adder" }
+tipo: regla
+definicion:
+  es: "En un sumador en cascada, el retardo crece con el número de bits, porque el acarreo recorre todas las columnas."
+  en: "In a ripple-carry adder, the delay grows with the number of bits, because the carry travels through all the columns."
+relacionados: [retardo, sumador-en-cascada]

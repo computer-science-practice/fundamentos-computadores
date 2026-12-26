@@ -1,0 +1,86 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- circuito-de-bloques
+- comparador
+enunciado:
+  es: El comparador es sin signo. Completa M, en hexadecimal.
+  en: The comparator is unsigned. Complete M, in hexadecimal.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: A y B entran en un comparador que da 1 si A > B. Esa señal elige en un multiplexor entre
+      A (0) y B (1), y sale M.|A and B go into a comparator that gives 1 if A > B. That signal chooses
+      in a multiplexer between A (0) and B (1), and M comes out.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 2
+        nombre: B
+      c:
+        tipo: bloque
+        en:
+        - 1
+        - 4
+        nombre: ''
+        izquierda:
+        - a:A
+        - b:B
+        derecha:
+        - g:A>B
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 2
+        - 0.6
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - 's:'
+        derecha:
+        - q:=M
+    cables:
+    - de: a
+      a: m.i0
+      bits: 8
+    - de: b
+      a: m.i1
+      bits: 8
+    - de: a
+      a: c.a
+    - de: b
+      a: c.b
+    - de: c.g
+      a: m.s
+columnas:
+- A
+- B
+- M
+filas:
+- - 7A
+  - 9F
+  - ?7A
+- - C3
+  - 3C
+  - ?3C
+- - '01'
+  - FF
+  - ?01
+casillas: hex
+pistas:
+- es: Mira qué sale si A > B y qué sale si no.
+  en: See what comes out if A > B and what comes out if not.
+explicacion:
+  es: M es el menor de los dos. Ver [[circuito-de-bloques]].
+  en: M is the smaller of the two. See [[circuito-de-bloques]].

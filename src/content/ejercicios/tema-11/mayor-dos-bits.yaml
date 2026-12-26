@@ -1,0 +1,24 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- comparador
+- metodo-de-karnaugh
+enunciado:
+  es: 'Un comparador va de la columna de menos peso a la de más. Cada pieza recibe los bits a y b y lo
+    que dijo la anterior, g (1 si hasta ahí A > B). Escribe la suma mínima de su salida: 1 si, contando
+    esta columna, A > B.'
+  en: 'A comparator goes from the least significant column to the most significant. Each part receives
+    the bits a and b and what the previous one said, g (1 if A > B so far). Write the minimal sum of its
+    output: 1 if, counting this column, A > B.'
+variables:
+- a
+- b
+- g
+solucion: ab' + ag + b'g
+forma: minima
+pistas:
+- es: Si a y b son distintos, manda esta columna; si son iguales, manda g.
+  en: If a and b are different, this column decides; if they are equal, g decides.
+explicacion:
+  es: f = ab' + ag + b'g. Ver [[comparador]].
+  en: f = ab' + ag + b'g. See [[comparador]].

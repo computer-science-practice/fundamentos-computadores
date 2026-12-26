@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sumador-en-cascada
+- bcd
+enunciado:
+  es: Se suman dos cifras en BCD con un sumador binario de 4 bits. ¿Cuándo hay que corregir el resultado?
+  en: Two BCD digits are added with a 4-bit binary adder. When does the result have to be corrected?
+opciones:
+- texto:
+    es: 'Nunca: la suma sale en BCD'
+    en: 'Never: the sum comes out in BCD'
+  porque:
+    es: 5 + 7 = 1100 no es una cifra BCD.
+    en: 5 + 7 = 1100 is not a BCD digit.
+- texto:
+    es: Cuando pasa de 9, sumándole 6
+    en: When it exceeds 9, by adding 6
+  correcta: true
+  porque:
+    es: Se saltan las 6 combinaciones que no existen.
+    en: The 6 combinations that do not exist are skipped.
+- texto:
+    es: Cuando pasa de 15, restándole 6
+    en: When it exceeds 15, by subtracting 6
+  porque:
+    es: De 10 a 15 ya está mal.
+    en: From 10 to 15 it is already wrong.
+- texto:
+    es: Siempre, sumándole 6
+    en: Always, by adding 6
+  porque:
+    es: 2 + 3 = 5 ya está bien.
+    en: 2 + 3 = 5 is already right.
+pistas:
+- es: Prueba con 5 + 7.
+  en: Try 5 + 7.
+explicacion:
+  es: '5 + 7 = 1100, y 1100 + 0110 = 1 0010: 12 en BCD. Ver [[sumador-en-cascada]].'
+  en: '5 + 7 = 1100, and 1100 + 0110 = 1 0010: 12 in BCD. See [[sumador-en-cascada]].'

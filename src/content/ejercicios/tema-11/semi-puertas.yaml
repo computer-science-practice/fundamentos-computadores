@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semisumador
+enunciado:
+  es: ¿Qué puertas forman un semisumador?
+  en: Which gates make up a half adder?
+opciones:
+- texto:
+    es: Dos XOR
+    en: Two XORs
+  porque:
+    es: El acarreo de 0 + 1 es 0, y el XOR da 1.
+    en: The carry of 0 + 1 is 0, and the XOR gives 1.
+- texto:
+    es: Un NAND y un OR
+    en: A NAND and an OR
+  porque:
+    es: El acarreo saldría negado.
+    en: The carry would come out negated.
+- texto:
+    es: Un XOR y un AND
+    en: An XOR and an AND
+  correcta: true
+  porque:
+    es: El XOR da la cifra y el AND, el acarreo.
+    en: The XOR gives the digit and the AND, the carry.
+- texto:
+    es: Un OR y un AND
+    en: An OR and an AND
+  porque:
+    es: Con 1 + 1 la cifra es 0, y el OR da 1.
+    en: With 1 + 1 the digit is 0, and the OR gives 1.
+pistas:
+- es: Mira la tabla de 1 + 1.
+  en: Look at the table of 1 + 1.
+explicacion:
+  es: Ver [[semisumador]].
+  en: See [[semisumador]].

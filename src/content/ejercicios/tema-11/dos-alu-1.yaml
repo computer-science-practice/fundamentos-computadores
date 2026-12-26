@@ -1,0 +1,89 @@
+tipo: numero
+dificultad: media
+conceptos:
+- alu
+- circuito-de-bloques
+enunciado:
+  es: 'La ALU hace: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B. ¿Cuánto vale F con A = 36, B =
+    1B, C = 0F, op1 = 00 y op2 = 10? Datos en hexadecimal, de 8 bits.'
+  en: 'The ALU does: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B. What is F with A = 36, B = 1B,
+    C = 0F, op1 = 00 and op2 = 10? Data in hexadecimal, 8 bits.'
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Una ALU con operación op1 opera A y B. Su resultado y C entran en otra ALU con operación
+      op2, que da F.|An ALU with operation op1 operates on A and B. Its result and C go into another ALU
+      with operation op2, which gives F.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 3
+        nombre: B
+      c:
+        tipo: entrada
+        en:
+        - 0
+        - 6
+        nombre: C
+      u:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        forma: alu
+        nombre: ALU
+        izquierda:
+        - 'a:'
+        - 'b:'
+        abajo:
+        - o:=op1
+        derecha:
+        - 'r:'
+        alto: 92
+        ancho: 76
+      v:
+        tipo: bloque
+        en:
+        - 2
+        - 2.5
+        forma: alu
+        nombre: ALU
+        izquierda:
+        - 'a:'
+        - 'b:'
+        abajo:
+        - o:=op2
+        derecha:
+        - r:=F
+        alto: 92
+        ancho: 76
+    cables:
+    - de: a
+      a: u.a
+      bits: 8
+    - de: b
+      a: u.b
+      bits: 8
+    - de: u.r
+      a: v.a
+      bits: 8
+    - de: c
+      a: v.b
+      bits: 8
+base: 16
+solucion: '01'
+cifras: 2
+pistas:
+- es: Calcula primero lo que sale de la ALU de la izquierda.
+  en: First work out what comes out of the ALU on the left.
+explicacion:
+  es: 51; F = 01. Ver [[alu]].
+  en: 51; F = 01. See [[alu]].

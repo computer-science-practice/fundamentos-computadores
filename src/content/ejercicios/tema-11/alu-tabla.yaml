@@ -1,0 +1,53 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- alu
+- indicadores
+enunciado:
+  es: 'La ALU hace: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B.
+
+
+    Completa el resultado R, en hexadecimal y con 8 bits, y el indicador Z.'
+  en: 'The ALU does: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B.
+
+
+    Complete the result R, in hexadecimal and with 8 bits, and the Z flag.'
+columnas:
+- A
+- B
+- op
+- R
+- Z
+filas:
+- - 0F
+  - F0
+  - '10'
+  - ?00
+  - ?1
+- - 0F
+  - F0
+  - '11'
+  - ?FF
+  - ?0
+- - '80'
+  - '80'
+  - '00'
+  - ?00
+  - ?1
+- - '42'
+  - '24'
+  - '01'
+  - ?1E
+  - ?0
+casillas:
+- hex
+- hex
+- bin
+- hex
+- bit
+pistas:
+- es: Z vale 1 si el resultado, ya con 8 bits, es 0.
+  en: Z is 1 if the result, already with 8 bits, is 0.
+explicacion:
+  es: '80 + 80 = 100₁₆ → 00: Z = 1. Ver [[indicadores]].'
+  en: '80 + 80 = 100₁₆ → 00: Z = 1. See [[indicadores]].'

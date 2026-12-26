@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- sumador-en-cascada
+enunciado:
+  es: Un sumador de 8 bits recibe 9C y 7F (en hexadecimal). ¿Qué suma da, con 8 bits?
+  en: An 8-bit adder receives 9C and 7F (in hexadecimal). What sum does it give, with 8 bits?
+base: 16
+solucion: 1B
+cifras: 2
+pistas:
+- es: Suma en hexadecimal; lo que no cabe se pierde.
+  en: Add in hexadecimal; what does not fit is lost.
+explicacion:
+  es: 9C + 7F = 11B → 1B. Ver [[sumador-en-cascada]].
+  en: 9C + 7F = 11B → 1B. See [[sumador-en-cascada]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- alu
+enunciado:
+  es: 'La ALU hace: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B. ¿Qué sale con A = 50, B = 21 y
+    op = 01? Datos en hexadecimal, de 8 bits.'
+  en: 'The ALU does: op = 00, A + B; 01, A − B; 10, A AND B; 11, A OR B. What comes out with A = 50, B
+    = 21 and op = 01? Data in hexadecimal, 8 bits.'
+base: 16
+solucion: 2F
+cifras: 2
+pistas:
+- es: Resta en hexadecimal.
+  en: Subtract in hexadecimal.
+explicacion:
+  es: 50 − 21 = 2F. Ver [[alu]].
+  en: 50 − 21 = 2F. See [[alu]].

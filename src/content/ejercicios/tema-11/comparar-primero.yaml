@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- comparador
+enunciado:
+  es: Al comparar 10110 con 10101, como naturales, ¿qué columna decide? Cuenta desde la izquierda, empezando
+    en 1.
+  en: When comparing 10110 with 10101, as natural numbers, which column decides? Count from the left,
+    starting at 1.
+base: 10
+solucion: '4'
+pistas:
+- es: La primera en que son distintos.
+  en: The first one where they are different.
+explicacion:
+  es: '101 es igual en los dos; en la cuarta, 1 frente a 0: el primero es mayor. Ver [[comparador]].'
+  en: '101 is the same in both; in the fourth, 1 against 0: the first is greater. See [[comparador]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sumador-restador
+enunciado:
+  es: En un sumador-restador, ¿qué hace la señal r = 1?
+  en: In an adder-subtractor, what does the signal r = 1 do?
+opciones:
+- texto:
+    es: Invierte B y mete un 1 de acarreo
+    en: It inverts B and puts in a carry of 1
+  correcta: true
+  porque:
+    es: A + B' + 1 = A − B.
+    en: A + B' + 1 = A − B.
+- texto:
+    es: Intercambia A y B antes de sumar
+    en: It swaps A and B before adding
+  porque:
+    es: La suma saldría igual.
+    en: The sum would be the same.
+- texto:
+    es: Invierte los bits del resultado
+    en: It inverts the bits of the result
+  porque:
+    es: Se invierte B, antes de sumar.
+    en: B is inverted, before adding.
+- texto:
+    es: Quita 1 al resultado de la suma
+    en: It takes 1 away from the sum
+  porque:
+    es: Se suma 1, y además se invierte B.
+    en: 1 is added, and B is also inverted.
+pistas:
+- es: Es la resta del tema 4.
+  en: It is the subtraction from topic 4.
+explicacion:
+  es: Ver [[sumador-restador]].
+  en: See [[sumador-restador]].

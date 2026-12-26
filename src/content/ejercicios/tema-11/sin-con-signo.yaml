@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparar-con-signo
+enunciado:
+  es: A = 1000 0000 y B = 0111 1111. ¿Qué dicen un comparador sin signo y otro con signo?
+  en: A = 1000 0000 and B = 0111 1111. What do an unsigned comparator and a signed one say?
+opciones:
+- texto:
+    es: Los dos, A > B
+    en: Both, A > B
+  porque:
+    es: Con signo, A es negativo.
+    en: Signed, A is negative.
+- texto:
+    es: Sin signo, A < B; con signo, A > B
+    en: Unsigned, A < B; signed, A > B
+  porque:
+    es: 'Es al revés: el primer 1 pesa 128 o −128.'
+    en: 'It is the other way round: the first 1 weighs 128 or −128.'
+- texto:
+    es: Los dos, A < B
+    en: Both, A < B
+  porque:
+    es: Sin signo, A es 128.
+    en: Unsigned, A is 128.
+- texto:
+    es: Sin signo, A > B; con signo, A < B
+    en: Unsigned, A > B; signed, A < B
+  correcta: true
+  porque:
+    es: 128 > 127, pero −128 < 127.
+    en: 128 > 127, but −128 < 127.
+pistas:
+- es: Pasa cada uno a decimal de las dos maneras.
+  en: Turn each one into decimal both ways.
+explicacion:
+  es: Ver [[comparar-con-signo]].
+  en: See [[comparar-con-signo]].

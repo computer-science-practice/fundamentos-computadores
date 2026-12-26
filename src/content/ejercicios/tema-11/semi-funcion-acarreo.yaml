@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- semisumador
+enunciado:
+  es: Escribe la función del acarreo de un semisumador con entradas a y b.
+  en: Write the function of the carry of a half adder with inputs a and b.
+variables:
+- a
+- b
+solucion: ab
+nombre: c
+pistas:
+- es: Solo se lleva con 1 + 1.
+  en: You only carry with 1 + 1.
+explicacion:
+  es: c = ab. Ver [[semisumador]].
+  en: c = ab. See [[semisumador]].

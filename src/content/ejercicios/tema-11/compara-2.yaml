@@ -1,0 +1,22 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- comparador
+- comparar-con-signo
+enunciado:
+  es: Un comparador de enteros en complemento a 2 recibe A = 1001 y B = 0111. Completa sus salidas.
+  en: A two's complement integer comparator receives A = 1001 and B = 0111. Complete its outputs.
+columnas:
+- A > B
+- A = B
+- A < B
+filas:
+- - ?0
+  - ?0
+  - ?1
+pistas:
+- es: Pasa los dos a decimal.
+  en: Turn both into decimal.
+explicacion:
+  es: −7 < 7. Ver [[comparar-con-signo]].
+  en: −7 < 7. See [[comparar-con-signo]].

@@ -1,0 +1,100 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- circuito-de-bloques
+- comparador
+enunciado:
+  es: Todo está en hexadecimal, sin signo y con 8 bits; el sumador pierde el acarreo final. Completa F.
+  en: Everything is in hexadecimal, unsigned and with 8 bits; the adder loses the final carry. Complete
+    F.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: A y B van a un sumador, que da S. Un comparador da 1 si S > 50. Un multiplexor saca S
+      (0) o 50 (1) como F.|A and B go to an adder, which gives S. A comparator gives 1 if S > 50. A multiplexer
+      outputs S (0) or 50 (1) as F.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 3
+        nombre: B
+      s:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      c:
+        tipo: bloque
+        en:
+        - 2
+        - 3.4
+        nombre: ''
+        izquierda:
+        - a:X
+        - b:Y=50
+        derecha:
+        - g:X>Y
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 3
+        - 0.4
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1=50
+        abajo:
+        - 's:'
+        derecha:
+        - q:=F
+    cables:
+    - de: a
+      a: s.a
+      bits: 8
+    - de: b
+      a: s.b
+      bits: 8
+    - de: s.q
+      a: m.i0
+      bits: 8
+      texto: S
+    - de: s.q
+      a: c.a
+    - de: c.g
+      a: m.s
+columnas:
+- A
+- B
+- F
+filas:
+- - '28'
+  - '28'
+  - ?50
+- - 4F
+  - '02'
+  - ?50
+- - C0
+  - '60'
+  - ?20
+casillas: hex
+pistas:
+- es: Calcula S con 8 bits y compáralo con el límite.
+  en: Work out S with 8 bits and compare it with the limit.
+explicacion:
+  es: S = 50, 51, 20. El circuito no deja pasar de 50, pero falla si la suma desborda. Ver [[circuito-de-bloques]].
+  en: S = 50, 51, 20. The circuit does not let it go over 50, but it fails if the sum overflows. See [[circuito-de-bloques]].

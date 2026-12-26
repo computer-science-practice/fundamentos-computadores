@@ -1,0 +1,6 @@
+nombre: { es: "Sumador-restador", en: "Adder-subtractor" }
+tipo: definicion
+definicion:
+  es: "Sumador con un XOR en cada bit de B. Con r = 1 invierte B y mete un 1 de acarreo: A + B' + 1 = A − B."
+  en: "Adder with an XOR on each bit of B. With r = 1 it inverts B and puts in a carry of 1: A + B' + 1 = A − B."
+relacionados: [resta-como-suma, o-exclusiva]

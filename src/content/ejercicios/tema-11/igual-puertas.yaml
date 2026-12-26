@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparador
+enunciado:
+  es: ¿Qué puerta dice si dos bits son iguales?
+  en: Which gate says whether two bits are equal?
+opciones:
+- texto:
+    es: XOR
+    en: XOR
+  porque:
+    es: Vale 1 si son distintos.
+    en: It is 1 if they are different.
+- texto:
+    es: AND
+    en: AND
+  porque:
+    es: Con 00 da 0.
+    en: With 00 it gives 0.
+- texto:
+    es: NOR
+    en: NOR
+  porque:
+    es: Con 11 da 0.
+    en: With 11 it gives 0.
+- texto:
+    es: XNOR
+    en: XNOR
+  correcta: true
+  porque:
+    es: Vale 1 con 00 y con 11.
+    en: It is 1 with 00 and with 11.
+pistas:
+- es: Mira qué pasa con 00 y con 11.
+  en: See what happens with 00 and with 11.
+explicacion:
+  es: Un XNOR por pareja y un AND con todos. Ver [[comparador]].
+  en: One XNOR per pair and an AND with all of them. See [[comparador]].

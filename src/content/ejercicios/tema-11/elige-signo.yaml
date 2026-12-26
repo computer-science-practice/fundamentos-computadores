@@ -1,0 +1,86 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- comparar-con-signo
+- circuito-de-bloques
+enunciado:
+  es: El comparador es de enteros en complemento a 2. Completa M, en hexadecimal.
+  en: The comparator is for two's complement integers. Complete M, in hexadecimal.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: A y B entran en un comparador que da 1 si A > B. Esa señal elige en un multiplexor entre
+      B (0) y A (1), y sale M.|A and B go into a comparator that gives 1 if A > B. That signal chooses
+      in a multiplexer between B (0) and A (1), and M comes out.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 2
+        nombre: B
+      c:
+        tipo: bloque
+        en:
+        - 1
+        - 4
+        nombre: ''
+        izquierda:
+        - a:A
+        - b:B
+        derecha:
+        - g:A>B
+        ancho: 90
+      m:
+        tipo: bloque
+        en:
+        - 2
+        - 0.6
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - 's:'
+        derecha:
+        - q:=M
+    cables:
+    - de: a
+      a: m.i1
+      bits: 8
+    - de: b
+      a: m.i0
+      bits: 8
+    - de: a
+      a: c.a
+    - de: b
+      a: c.b
+    - de: c.g
+      a: m.s
+columnas:
+- A
+- B
+- M
+filas:
+- - F0
+  - 0F
+  - ?0F
+- - 7F
+  - '80'
+  - ?7F
+- - FF
+  - FE
+  - ?FF
+casillas: hex
+pistas:
+- es: Si la primera cifra es 8 o más, el número es negativo.
+  en: If the first digit is 8 or more, the number is negative.
+explicacion:
+  es: F0 = −16, 80 = −128, FF = −1, FE = −2. Ver [[comparar-con-signo]].
+  en: F0 = −16, 80 = −128, FF = −1, FE = −2. See [[comparar-con-signo]].

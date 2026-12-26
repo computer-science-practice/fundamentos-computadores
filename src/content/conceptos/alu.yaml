@@ -1,0 +1,7 @@
+nombre: { es: "Unidad aritmético-lógica", en: "Arithmetic logic unit" }
+tipo: definicion
+definicion:
+  es: "Bloque que hace varias operaciones con dos datos; una entrada elige cuál sale. Da también indicadores."
+  en: "Block that performs several operations with two pieces of data; an input chooses which one comes out. It also gives flags."
+alias: { es: ["ALU"], en: ["ALU"] }
+relacionados: [indicadores, multiplexor-de-buses]

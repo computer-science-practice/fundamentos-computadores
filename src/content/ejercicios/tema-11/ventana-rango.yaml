@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- comparador
+- circuito-de-bloques
+enunciado:
+  es: x vale 1 si T > 25 e y, si T > 14, con T natural. Escribe con x e y la función que vale 1 cuando
+    T está entre 15 y 25, los dos incluidos.
+  en: x is 1 if T > 25 and y, if T > 14, with T a natural number. Write with x and y the function that
+    is 1 when T is between 15 and 25, both included.
+variables:
+- x
+- y
+solucion: x'y
+pistas:
+- es: Tiene que pasar de 14 y no pasar de 25.
+  en: It has to be over 14 and not over 25.
+explicacion:
+  es: f = x'y. Ver [[comparador]].
+  en: f = x'y. See [[comparador]].

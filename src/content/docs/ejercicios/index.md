@@ -25,3 +25,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 8. [Puertas lógicas](tema-8/) · [examen](tema-8/examen/)
 9. [Simplificar con mapas de Karnaugh](tema-9/) · [examen](tema-9/examen/)
 10. [Bloques que eligen y codifican](tema-10/) · [examen](tema-10/examen/)
+11. [Bloques que calculan](tema-11/) · [examen](tema-11/examen/)

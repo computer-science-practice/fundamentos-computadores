@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- circuito-de-bloques
+- indicadores
+enunciado:
+  es: Se quiere que una suma de naturales de 8 bits dé FF cuando no cabe. ¿Qué señal va a la selección
+    de un multiplexor entre la suma (0) y FF (1)?
+  en: A sum of 8-bit natural numbers should give FF when it does not fit. Which signal goes to the selection
+    of a multiplexer between the sum (0) and FF (1)?
+opciones:
+- texto:
+    es: El acarreo final del sumador, C
+    en: The final carry of the adder, C
+  correcta: true
+  porque:
+    es: Vale 1 justo cuando pasa de 255.
+    en: It is 1 exactly when it exceeds 255.
+- texto:
+    es: El primer bit del resultado, N
+    en: The first bit of the result, N
+  porque:
+    es: 40 + 40 = 80 cabe y tiene N = 1.
+    en: 40 + 40 = 80 fits and has N = 1.
+- texto:
+    es: El indicador de cero del resultado, Z
+    en: The zero flag of the result, Z
+  porque:
+    es: 80 + 81 no cabe y no da 0.
+    en: 80 + 81 does not fit and does not give 0.
+- texto:
+    es: El desbordamiento con signo, V
+    en: The signed overflow, V
+  porque:
+    es: 40 + 40 = 80 cabe como natural y tiene V = 1.
+    en: 40 + 40 = 80 fits as a natural number and has V = 1.
+pistas:
+- es: Los datos son naturales.
+  en: The data are natural numbers.
+explicacion:
+  es: Esa suma "con tope" se usa al aclarar una foto. Ver [[indicadores]].
+  en: That "capped" sum is used when brightening a photo. See [[indicadores]].

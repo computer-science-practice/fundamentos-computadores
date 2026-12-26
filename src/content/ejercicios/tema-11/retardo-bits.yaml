@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- retardo-del-sumador
+enunciado:
+  es: ¿Qué le pasa al retardo de un sumador en cascada si se duplica el número de bits?
+  en: What happens to the delay of a ripple-carry adder if the number of bits is doubled?
+opciones:
+- texto:
+    es: Se duplica, más o menos
+    en: It roughly doubles
+  correcta: true
+  porque:
+    es: El acarreo recorre el doble de columnas.
+    en: The carry travels through twice as many columns.
+- texto:
+    es: Se multiplica por cuatro
+    en: It is multiplied by four
+  porque:
+    es: El camino crece con el número de columnas, no con su cuadrado.
+    en: The path grows with the number of columns, not with its square.
+- texto:
+    es: Se reduce a la mitad
+    en: It is halved
+  porque:
+    es: Hay más columnas, no menos.
+    en: There are more columns, not fewer.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Los bits se suman a la vez, pero los acarreos no.
+    en: The bits are added at the same time, but the carries are not.
+pistas:
+- es: Sigue el camino del acarreo.
+  en: Follow the path of the carry.
+explicacion:
+  es: Ver [[retardo-del-sumador]].
+  en: See [[retardo-del-sumador]].

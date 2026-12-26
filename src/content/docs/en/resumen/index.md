@@ -23,7 +23,7 @@ A condensed version of each topic, for revision.
 8. [Logic gates](tema-8/)
 9. [Simplifying with Karnaugh maps](tema-9/)
 10. [Blocks that select and encode](tema-10/)
-11. Blocks that compute
+11. [Blocks that compute](tema-11/)
 
 ## Sequential circuits
 
