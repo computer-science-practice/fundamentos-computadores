@@ -1,0 +1,15 @@
+---
+title: Exercises
+description: Interactive exercises for Computer Fundamentals.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Besides multiple choice, in many you write the answer yourself: a binary
+number, a logic function, the cells of a table or a timing diagram. They are checked instantly and tell you what is wrong. Binary numbers can
+be written with or without spaces, and a negation as `a'` or as `!a`.
+
+## Representing information
+
+1. [What a computer is](tema-1/) · [exam](tema-1/examen/)

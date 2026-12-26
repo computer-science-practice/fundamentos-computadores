@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-integrado
+enunciado:
+  es: ¿Cómo se llama un chip que lleva dentro el procesador, la memoria y la entrada y salida?
+  en: What is a chip called that contains the processor, the memory and the input and output?
+opciones:
+- texto:
+    es: Transistor
+    en: Transistor
+  porque:
+    es: Es una sola de sus piezas diminutas.
+    en: It is just one of its tiny parts.
+- texto:
+    es: Bus
+    en: Bus
+  porque:
+    es: Es un grupo de cables.
+    en: It is a group of wires.
+- texto:
+    es: Microprocesador
+    en: Microprocessor
+  porque:
+    es: Ese lleva solo el procesador.
+    en: That one contains only the processor.
+- texto:
+    es: Microcontrolador
+    en: Microcontroller
+  correcta: true
+  porque:
+    es: Es un computador completo en un chip.
+    en: It is a complete computer on a chip.
+pistas:
+- es: Es el que riega el invernadero.
+  en: It is the one that waters the greenhouse.
+explicacion:
+  es: Un microcontrolador es un [[circuito-integrado|circuito integrado]] con el computador entero.
+  en: A microcontroller is an [[circuito-integrado|integrated circuit]] with the whole computer.

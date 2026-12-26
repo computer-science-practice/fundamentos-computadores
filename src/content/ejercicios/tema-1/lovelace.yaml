@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- historia-del-computador
+enunciado:
+  es: ¿Por qué se recuerda a Ada Lovelace?
+  en: Why is Ada Lovelace remembered?
+opciones:
+- texto:
+    es: Publicó un programa para una máquina que no existía
+    en: She published a program for a machine that did not exist
+  correcta: true
+  porque:
+    es: En 1843, para la máquina programable de Babbage.
+    en: In 1843, for Babbage's programmable machine.
+- texto:
+    es: Inventó el transistor
+    en: She invented the transistor
+  porque:
+    es: Es de 1947.
+    en: It dates from 1947.
+- texto:
+    es: Construyó el primer computador electrónico
+    en: She built the first electronic computer
+  porque:
+    es: El ENIAC es de un siglo después.
+    en: ENIAC came a century later.
+- texto:
+    es: Publicó el álgebra de los ceros y unos
+    en: She published the algebra of zeros and ones
+  porque:
+    es: Fue George Boole.
+    en: That was George Boole.
+pistas:
+- es: Vivió en el siglo de los engranajes.
+  en: She lived in the century of gears.
+explicacion:
+  es: Ver la [[historia-del-computador|historia del computador]].
+  en: See the [[historia-del-computador|history of the computer]].

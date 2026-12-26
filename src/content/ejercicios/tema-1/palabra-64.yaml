@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- byte
+enunciado:
+  es: ¿Qué quiere decir que un procesador es de 64 bits?
+  en: What does it mean that a processor is 64-bit?
+opciones:
+- texto:
+    es: Que maneja de una vez grupos de 64 bits
+    en: It handles groups of 64 bits at once
+  correcta: true
+  porque:
+    es: Es el tamaño de su palabra.
+    en: That is its word size.
+- texto:
+    es: Que tiene 64 instrucciones
+    en: It has 64 instructions
+  porque:
+    es: El número de instrucciones no tiene que ver.
+    en: The number of instructions has nothing to do with it.
+- texto:
+    es: Que su memoria tiene 64 bits
+    en: Its memory has 64 bits
+  porque:
+    es: Serían solo 8 bytes.
+    en: That would be only 8 bytes.
+- texto:
+    es: Que ejecuta 64 programas a la vez
+    en: It runs 64 programs at the same time
+  porque:
+    es: Tampoco tiene que ver con los programas.
+    en: It has nothing to do with programs either.
+pistas:
+- es: Se refiere al tamaño de la palabra.
+  en: It refers to the word size.
+explicacion:
+  es: Una palabra es el grupo de bits que el procesador maneja de una vez; un [[byte]] son 8.
+  en: A word is the group of bits that the processor handles at once; a [[byte]] is 8.

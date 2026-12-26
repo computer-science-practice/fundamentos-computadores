@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- historia-del-computador
+enunciado:
+  es: ¿En qué orden se usaron para construir computadores?
+  en: In what order were they used to build computers?
+opciones:
+- texto:
+    es: Circuitos integrados, transistores sueltos, válvulas
+    en: Integrated circuits, separate transistors, vacuum tubes
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: Válvulas, circuitos integrados, transistores sueltos
+    en: Vacuum tubes, integrated circuits, separate transistors
+  porque:
+    es: 'Un circuito integrado reúne muchos transistores: llegó después.'
+    en: 'An integrated circuit gathers many transistors: it came later.'
+- texto:
+    es: Válvulas, transistores sueltos, circuitos integrados
+    en: Vacuum tubes, separate transistors, integrated circuits
+  correcta: true
+  porque:
+    es: Años 40, finales de los 50 y años 60.
+    en: The 1940s, the late 1950s and the 1960s.
+- texto:
+    es: Transistores sueltos, válvulas, circuitos integrados
+    en: Separate transistors, vacuum tubes, integrated circuits
+  porque:
+    es: Las válvulas son anteriores.
+    en: Vacuum tubes came first.
+pistas:
+- es: Cada pieza era más pequeña que la anterior.
+  en: Each part was smaller than the previous one.
+explicacion:
+  es: Es el resumen de la [[historia-del-computador|historia]] por la pieza que hacía de interruptor.
+  en: It is the summary of the [[historia-del-computador|history]] through the part that acted as the
+    switch.

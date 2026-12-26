@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analogico-y-digital
+enunciado:
+  es: ¿Cuál de estos aparatos muestra su medida de forma analógica?
+  en: Which of these devices shows its measurement in an analogue way?
+opciones:
+- texto:
+    es: Una balanza con una aguja que gira
+    en: A scale with a turning needle
+  correcta: true
+  porque:
+    es: La aguja puede quedarse en cualquier punto.
+    en: The needle can stop at any point.
+- texto:
+    es: Un marcador de goles
+    en: A goal scoreboard
+  porque:
+    es: No hay medio gol.
+    en: There is no such thing as half a goal.
+- texto:
+    es: Un contador de visitantes
+    en: A visitor counter
+  porque:
+    es: Solo cuenta números enteros.
+    en: It only counts whole numbers.
+- texto:
+    es: Un reloj de pantalla que marca 10:42
+    en: A clock with a display showing 10:42
+  porque:
+    es: Salta de un minuto al siguiente.
+    en: It jumps from one minute to the next.
+pistas:
+- es: ¿Cuál puede marcar un valor entre dos cualesquiera?
+  en: Which one can show a value between any two?
+explicacion:
+  es: Lo [[analogico-y-digital|analógico]] toma cualquier valor intermedio; lo digital, solo valores separados.
+  en: '[[analogico-y-digital|Analogue]] quantities take any value in between; digital ones, only separate
+    values.'

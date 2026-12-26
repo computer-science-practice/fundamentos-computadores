@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- byte
+enunciado:
+  es: ¿Cuántos bits hay en 40 bytes?
+  en: How many bits are there in 40 bytes?
+base: 10
+solucion: '320'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Un byte son 8 bits.
+  en: A byte is 8 bits.
+explicacion:
+  es: 40 × 8 = 320 bits. Un [[byte]] son 8 bits.
+  en: 40 × 8 = 320 bits. A [[byte]] is 8 bits.

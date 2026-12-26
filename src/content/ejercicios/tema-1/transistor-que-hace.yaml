@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transistor
+enunciado:
+  es: En un chip, un transistor hace de…
+  en: In a chip, a transistor acts as a…
+opciones:
+- texto:
+    es: interruptor
+    en: switch
+  correcta: true
+  porque:
+    es: Una tensión decide si pasa la corriente.
+    en: A voltage decides whether the current flows.
+- texto:
+    es: pantalla
+    en: screen
+  porque:
+    es: No muestra nada.
+    en: It does not show anything.
+- texto:
+    es: pila
+    en: battery
+  porque:
+    es: No da energía.
+    en: It does not supply energy.
+- texto:
+    es: reloj
+    en: clock
+  porque:
+    es: El ritmo lo marca otra señal.
+    en: Another signal sets the pace.
+pistas:
+- es: Antes lo hacían las válvulas y, antes aún, los engranajes.
+  en: Vacuum tubes used to do it and, even before, gears.
+explicacion:
+  es: Un [[transistor]] es un interruptor sin partes móviles.
+  en: A [[transistor]] is a switch with no moving parts.

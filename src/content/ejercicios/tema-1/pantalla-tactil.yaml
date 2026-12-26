@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrada-y-salida
+enunciado:
+  es: ¿Cuáles de estos dispositivos son a la vez de entrada y de salida? Marca todos.
+  en: Which of these devices are both input and output? Select all of them.
+opciones:
+- texto:
+    es: Un disco
+    en: A disk
+  correcta: true
+  porque:
+    es: Se lee y se escribe.
+    en: It is read and written.
+- texto:
+    es: Una impresora sin escáner
+    en: A printer without a scanner
+  porque:
+    es: Recibe lo que hay que imprimir.
+    en: It receives what has to be printed.
+- texto:
+    es: Una pantalla táctil
+    en: A touch screen
+  correcta: true
+  porque:
+    es: Enseña y también recoge los toques.
+    en: It displays and also picks up touches.
+- texto:
+    es: Un altavoz
+    en: A speaker
+  porque:
+    es: Solo recibe sonido del computador.
+    en: It only receives sound from the computer.
+- texto:
+    es: Un sensor de luz
+    en: A light sensor
+  porque:
+    es: Solo envía medidas al computador.
+    en: It only sends measurements to the computer.
+pistas:
+- es: Para cada uno, mira si los datos van, vienen o las dos cosas.
+  en: For each one, see whether data go, come or both.
+explicacion:
+  es: '[[entrada-y-salida|Entrada]] es lo que llega al computador y salida, lo que sale de él; hay dispositivos
+    que hacen las dos.'
+  en: '[[entrada-y-salida|Input]] is what reaches the computer and output, what leaves it; some devices
+    do both.'

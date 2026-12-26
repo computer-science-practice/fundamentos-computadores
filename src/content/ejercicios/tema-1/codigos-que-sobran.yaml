@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: Con 7 bits se quieren numerar 100 butacas, cada una con un código. ¿Cuántos códigos quedan sin usar?
+  en: With 7 bits you want to number 100 seats, each with one code. How many codes are left unused?
+base: 10
+solucion: '28'
+pistas:
+- es: Cuenta primero cuántos códigos hay en total.
+  en: First count how many codes there are in total.
+explicacion:
+  es: Hay 2⁷ = 128 [[combinaciones-de-bits|combinaciones]], y 128 − 100 = 28.
+  en: There are 2⁷ = 128 [[combinaciones-de-bits|combinations]], and 128 − 100 = 28.

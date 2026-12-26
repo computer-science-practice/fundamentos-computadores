@@ -1,0 +1,10 @@
+nombre: { es: "Historia del computador", en: "History of the computer" }
+tipo: definicion
+definicion:
+  es: "Se cuenta por la pieza que hace de interruptor: engranajes, válvulas de vacío, transistores, circuitos integrados y microprocesadores."
+  en: "It is told through the part that acts as the switch: gears, vacuum tubes, transistors, integrated circuits and microprocessors."
+ejemplo:
+  es: "ENIAC, 1945; transistor, 1947; circuito integrado, 1958; Intel 4004, 1971."
+  en: "ENIAC, 1945; transistor, 1947; integrated circuit, 1958; Intel 4004, 1971."
+alias: { es: ["ENIAC", "válvulas de vacío", "Babbage", "Ada Lovelace"], en: ["ENIAC", "vacuum tubes", "Babbage", "Ada Lovelace"] }
+relacionados: [transistor, programa-almacenado]

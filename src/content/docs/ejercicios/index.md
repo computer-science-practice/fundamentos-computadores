@@ -1,0 +1,15 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Fundamentos de Computadores.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Además de los de tipo test, en muchos escribes tú la respuesta: un
+número en binario, una función lógica, las casillas de una tabla o de un cronograma. Se corrigen al momento y dicen qué falla. Los números
+binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'` o como `!a`.
+
+## Representar la información
+
+1. [Qué es un computador](tema-1/) · [examen](tema-1/examen/)

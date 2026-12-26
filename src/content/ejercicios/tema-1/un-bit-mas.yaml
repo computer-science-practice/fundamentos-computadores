@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: Un código tiene 6 bits. Si se le añade uno más, ¿qué pasa con el número de combinaciones?
+  en: A code has 6 bits. If one more is added, what happens to the number of combinations?
+opciones:
+- texto:
+    es: Se multiplica por 7
+    en: It is multiplied by 7
+  porque:
+    es: 7 es el número de bits que quedan.
+    en: 7 is the resulting number of bits.
+- texto:
+    es: Aumenta en 1
+    en: It goes up by 1
+  porque:
+    es: Aumenta en 1 el número de bits, no el de combinaciones.
+    en: The number of bits goes up by 1, not that of combinations.
+- texto:
+    es: Se duplica
+    en: It doubles
+  correcta: true
+  porque:
+    es: Cada combinación de antes puede llevar delante un 0 o un 1.
+    en: Each previous combination can have a 0 or a 1 in front.
+- texto:
+    es: Aumenta en 2
+    en: It goes up by 2
+  porque:
+    es: El bit nuevo tiene 2 valores, pero se combinan con todos los anteriores.
+    en: The new bit has 2 values, but they combine with all the previous ones.
+pistas:
+- es: Compara 2⁶ con 2⁷.
+  en: Compare 2⁶ with 2⁷.
+explicacion:
+  es: '2⁷ = 2 × 2⁶: cada bit duplica las [[combinaciones-de-bits|combinaciones]].'
+  en: '2⁷ = 2 × 2⁶: each bit doubles the [[combinaciones-de-bits|combinations]].'

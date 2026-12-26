@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "La entrada, con el sensor y los botones, está unida al procesador. El procesador está unido a la memoria en los dos sentidos, y a la salida, con el motor y la pantalla.|The input, with the sensor and the buttons, is connected to the processor. The processor is connected to the memory in both directions, and to the output, with the motor and the screen."
+piezas:
+  e: { tipo: bloque, nombre: "Entrada\n(sensores, teclado)|Input\n(sensors, keyboard)", derecha: ['s:'], en: [0, 0], ancho: 150 }
+  p: { tipo: bloque, nombre: "Procesador|Processor", izquierda: ['e:'], derecha: ['s:'], abajo: ['a:', 'b:'], en: [1, 0], ancho: 130 }
+  s: { tipo: bloque, nombre: "Salida\n(motor, pantalla)|Output\n(motor, screen)", izquierda: ['e:'], en: [2, 0], ancho: 140 }
+  m: { tipo: bloque, nombre: "Memoria\n(programa y datos)|Memory\n(program and data)", arriba: ['a:', 'b:'], en: [1, 4], ancho: 150 }
+cables: [{ de: e.s, a: p.e, flecha: true }, { de: p.s, a: s.e, flecha: true }, { de: p.a, a: m.a, flecha: true }, { de: m.b, a: p.b, flecha: true }]

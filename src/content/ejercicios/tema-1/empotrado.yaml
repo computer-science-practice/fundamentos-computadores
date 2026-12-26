@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- computador
+enunciado:
+  es: ¿Cuál de estos es un computador empotrado?
+  en: Which of these is an embedded computer?
+opciones:
+- texto:
+    es: Una linterna con un botón
+    en: A torch with a button
+  porque:
+    es: No ejecuta ningún programa.
+    en: It does not execute any program.
+- texto:
+    es: El que regula el lavado en una lavadora
+    en: The one that controls the washing in a washing machine
+  correcta: true
+  porque:
+    es: Va dentro de otro aparato y se dedica solo a él.
+    en: It sits inside another device and serves only that device.
+- texto:
+    es: Un ordenador portátil
+    en: A laptop
+  porque:
+    es: Sirve para cualquier cosa y no es parte de otro aparato.
+    en: It serves any purpose and is not part of another device.
+- texto:
+    es: El motor de un ventilador con un interruptor
+    en: The motor of a fan with a switch
+  porque:
+    es: No hay ningún programa.
+    en: There is no program.
+pistas:
+- es: Busca un aparato que siga un programa y que no se llame "ordenador".
+  en: Look for a device that follows a program and is not called a "computer".
+explicacion:
+  es: Un [[computador]] empotrado va dentro de otro aparato y se dedica a él.
+  en: An embedded [[computador|computer]] sits inside another device and serves it.

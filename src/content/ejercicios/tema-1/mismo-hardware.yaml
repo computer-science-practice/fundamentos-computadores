@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- programa-almacenado
+- computador
+enunciado:
+  es: 'Dos placas idénticas, con el mismo microcontrolador, hacen cosas distintas: una abre una puerta
+    y la otra riega. ¿En qué se diferencian?'
+  en: 'Two identical boards, with the same microcontroller, do different things: one opens a door and
+    the other waters. How do they differ?'
+opciones:
+- texto:
+    es: En las instrucciones que entiende su procesador
+    en: In the instructions their processor understands
+  porque:
+    es: Mismo procesador, mismas instrucciones. Cambia la lista que siguen.
+    en: Same processor, same instructions. The list they follow is what changes.
+- texto:
+    es: En cómo están conectados sus transistores
+    en: In how their transistors are connected
+  porque:
+    es: El enunciado dice que son idénticas.
+    en: The question says they are identical.
+- texto:
+    es: 'En nada: tienen que hacer lo mismo'
+    en: 'In nothing: they must do the same'
+  porque:
+    es: Un computador hace lo que dice su programa.
+    en: A computer does what its program says.
+- texto:
+    es: En lo que hay escrito en su memoria
+    en: In what is written in their memory
+  correcta: true
+  porque:
+    es: El programa está en la memoria, y es lo único que cambia.
+    en: The program is in memory, and it is the only thing that changes.
+pistas:
+- es: Son iguales por fuera y por dentro… salvo en una cosa que se puede reescribir.
+  en: They are the same outside and inside… except for one thing that can be rewritten.
+explicacion:
+  es: Con el [[programa-almacenado|programa almacenado]], cambiar lo que hace la máquina es cambiar el
+    contenido de la memoria.
+  en: With the [[programa-almacenado|stored program]], changing what the machine does means changing the
+    content of memory.

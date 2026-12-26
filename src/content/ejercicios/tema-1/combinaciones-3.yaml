@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: ¿Cuántas combinaciones distintas hay con 7 bits?
+  en: How many different combinations are there with 7 bits?
+base: 10
+solucion: '128'
+pistas:
+- es: Cada bit que se añade duplica las que había.
+  en: Each bit you add doubles the ones there were.
+explicacion:
+  es: Con 7 bits hay 2⁷ = 128 [[combinaciones-de-bits|combinaciones]].
+  en: With 7 bits there are 2⁷ = 128 [[combinaciones-de-bits|combinations]].

@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: Un código lleva unos bits para la hilera (6 hileras) y, detrás, otros para la planta dentro de la
+    hilera (hasta 200 plantas). ¿Cuántos bits tiene como mínimo el código entero?
+  en: A code has some bits for the row (6 rows) followed by others for the plant within the row (up to
+    200 plants). How many bits does the whole code have at least?
+base: 10
+solucion: '11'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 'Son dos grupos separados: calcula los bits de cada uno.'
+  en: 'They are two separate groups: work out the bits of each one.'
+explicacion:
+  es: 'Hilera: 2³ = 8 ≥ 6, 3 bits. Planta: 2⁸ = 256 ≥ 200, 8 bits. En total, 11. Ver [[combinaciones-de-bits]].'
+  en: 'Row: 2³ = 8 ≥ 6, 3 bits. Plant: 2⁸ = 256 ≥ 200, 8 bits. In total, 11. See [[combinaciones-de-bits]].'

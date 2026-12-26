@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ley-de-moore
+- combinaciones-de-bits
+enunciado:
+  es: Si los transistores de un chip se duplican cada dos años, ¿por cuánto se multiplican en 10 años?
+  en: If the transistors on a chip double every two years, by how much are they multiplied in 10 years?
+base: 10
+solucion: '32'
+pistas:
+- es: Cuenta primero cuántas veces se duplican.
+  en: First count how many times they double.
+explicacion:
+  es: 'En 10 años hay 5 duplicaciones: 2⁵ = 32. Es la [[ley-de-moore|ley de Moore]].'
+  en: 'In 10 years there are 5 doublings: 2⁵ = 32. It is [[ley-de-moore|Moore''s law]].'

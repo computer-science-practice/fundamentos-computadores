@@ -1,0 +1,66 @@
+---
+title: Fundamentos de Computadores
+description: Material de refuerzo para entender cómo funciona un computador por dentro (números en binario, álgebra de Boole, circuitos combinacionales y secuenciales y un procesador sencillo) para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Un computador solo sabe hacer una cosa: combinar ceros y unos, muy deprisa. Con eso suma, guarda una foto, espera a que pulses una tecla
+y decide qué hacer después. Esta asignatura explica cómo, desde un solo bit hasta un procesador completo.
+
+El camino tiene cinco partes: **representar** números y textos con ceros y unos; los **circuitos combinacionales**, que calculan; los
+**circuitos secuenciales**, que además recuerdan; cómo se juntan los dos para **seguir un algoritmo**, y el **computador**, con un procesador
+pequeño que se programa en la propia página.
+
+Un mismo ejemplo recorre los temas: un invernadero automático que mide la temperatura, abre las ventanas y riega solo. No hace falta saber
+nada antes: basta con sumar, restar, multiplicar y dividir. Si ya conoces la [lógica de
+enunciados](https://computer-science-practice.github.io/logica/), el tema 7 te sonará.
+
+Según la universidad, esta materia tiene otros nombres, como "Estructura de Computadores", "Tecnología de Computadores" o "Sistemas
+Digitales", o se reparte entre varias asignaturas. El contenido también puede variar: compáralo con la guía docente de la tuya.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos resueltos y dibujos de los circuitos.
+- **Conceptos**: una ficha por definición, regla o método. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Representar la información
+
+1. [Qué es un computador](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+2. Sistemas de numeración y cambios de base
+3. Números naturales en binario
+4. Números enteros
+5. Números con decimales: coma fija y coma flotante
+6. Texto, imagen, sonido y otros códigos
+
+### Circuitos combinacionales
+
+7. Álgebra de Boole y funciones lógicas
+8. Puertas lógicas
+9. Simplificar con mapas de Karnaugh
+10. Bloques que eligen y codifican
+11. Bloques que calculan
+
+### Circuitos secuenciales
+
+12. Memoria y reloj: los biestables
+13. Registros, contadores y memoria RAM
+14. Grafos de estados
+15. Del grafo al circuito
+
+### De los circuitos al procesador
+
+16. Controlador y camino de datos
+17. Algoritmos hechos circuito
+
+### El computador
+
+18. Un procesador sencillo
+19. Programar en lenguaje máquina y ensamblador
+20. Cómo se mejora un computador
+

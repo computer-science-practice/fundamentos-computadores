@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- programa-almacenado
+enunciado:
+  es: En una máquina de Von Neumann, ¿dónde está el programa mientras se ejecuta?
+  en: In a von Neumann machine, where is the program while it is running?
+opciones:
+- texto:
+    es: En una memoria aparte, solo para instrucciones
+    en: In a separate memory, only for instructions
+  porque:
+    es: En esta máquina la memoria es común.
+    en: In this machine the memory is shared.
+- texto:
+    es: En los cables que unen las piezas
+    en: In the cables that join the parts
+  porque:
+    es: Así era antes de que se guardara en la memoria.
+    en: That is how it was before it was kept in memory.
+- texto:
+    es: En la misma memoria que los datos
+    en: In the same memory as the data
+  correcta: true
+  porque:
+    es: Las instrucciones se guardan igual que cualquier dato.
+    en: Instructions are stored like any other data.
+- texto:
+    es: En los dispositivos de entrada
+    en: In the input devices
+  porque:
+    es: Por ahí llegan los datos, pero no se quedan.
+    en: Data arrive there, but do not stay.
+pistas:
+- es: Cambiar de programa en ella es escribir otra cosa.
+  en: Changing the program in it means writing something else.
+explicacion:
+  es: Es la idea del [[programa-almacenado|programa almacenado]].
+  en: That is the idea of the [[programa-almacenado|stored program]].

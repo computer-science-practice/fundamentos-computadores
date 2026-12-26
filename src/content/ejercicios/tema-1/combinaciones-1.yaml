@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: ¿Cuántas combinaciones distintas hay con 3 bits?
+  en: How many different combinations are there with 3 bits?
+base: 10
+solucion: '8'
+pistas:
+- es: Cada bit que se añade duplica las que había.
+  en: Each bit you add doubles the ones there were.
+explicacion:
+  es: Con 3 bits hay 2³ = 8 [[combinaciones-de-bits|combinaciones]].
+  en: With 3 bits there are 2³ = 8 [[combinaciones-de-bits|combinations]].

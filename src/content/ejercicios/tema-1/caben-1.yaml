@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- multiplos-del-byte
+- byte
+enunciado:
+  es: ¿Cuántas medidas de 32 bits caben en una memoria de 2 KiB?
+  en: How many 32-bit measurements fit in a 2 KiB memory?
+base: 10
+solucion: '512'
+pistas:
+- es: Pasa las dos cantidades a bytes.
+  en: Turn both amounts into bytes.
+- es: 32 bits son 4 bytes.
+  en: 32 bits is 4 bytes.
+explicacion:
+  es: '2 KiB = 2048 bytes y cada medida ocupa 4 bytes: 2048 / 4 = 512. Ver [[multiplos-del-byte|los múltiplos]].'
+  en: '2 KiB = 2048 bytes and each measurement takes 4 bytes: 2048 / 4 = 512. See [[multiplos-del-byte|the
+    multiples]].'

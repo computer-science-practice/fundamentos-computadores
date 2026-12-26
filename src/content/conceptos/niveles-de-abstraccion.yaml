@@ -1,0 +1,10 @@
+nombre: { es: "Niveles de abstracción", en: "Levels of abstraction" }
+tipo: definicion
+definicion:
+  es: "Forma de dominar la complejidad: cada nivel se construye con piezas del de abajo y esconde cómo están hechas."
+  en: "Way of mastering complexity: each level is built with parts from the one below and hides how they are made."
+ejemplo:
+  es: "Quien conecta registros no piensa en transistores."
+  en: "Whoever connects registers does not think about transistors."
+alias: { es: ["abstracción"], en: ["abstraction"] }
+relacionados: [transistor, procesador]

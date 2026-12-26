@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- memoria
+- programa-almacenado
+enunciado:
+  es: Un microcontrolador sigue regando igual después de un corte de luz. ¿Dónde tiene que estar guardado
+    su programa?
+  en: A microcontroller goes on watering just the same after a power cut. Where must its program be stored?
+opciones:
+- texto:
+    es: En una memoria que no se borra sin corriente
+    en: In a memory that is not erased without power
+  correcta: true
+  porque:
+    es: Si no, al volver la luz no sabría qué hacer.
+    en: Otherwise, when the power came back it would not know what to do.
+- texto:
+    es: 'En ningún sitio: lo lleva el reloj'
+    en: 'Nowhere: the clock carries it'
+  porque:
+    es: El reloj solo marca el ritmo.
+    en: The clock only sets the pace.
+- texto:
+    es: En los sensores
+    en: In the sensors
+  porque:
+    es: Son dispositivos de entrada.
+    en: They are input devices.
+- texto:
+    es: En la memoria principal, que se borra al apagar
+    en: In main memory, which is erased when switched off
+  porque:
+    es: Se habría perdido con el corte.
+    en: It would have been lost with the cut.
+pistas:
+- es: Compara la memoria principal con el almacenamiento.
+  en: Compare main memory with storage.
+explicacion:
+  es: La [[memoria]] principal se borra; el programa tiene que estar en un almacenamiento que lo conserve.
+  en: Main [[memoria|memory]] is erased; the program has to be in storage that keeps it.

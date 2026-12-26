@@ -1,0 +1,44 @@
+---
+title: Summary
+description: Computer Fundamentals summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, for revision.
+
+## Representing information
+
+1. [What a computer is](tema-1/)
+2. Number systems and base conversion
+3. Natural numbers in binary
+4. Integers
+5. Numbers with a fractional part: fixed and floating point
+6. Text, images, sound and other codes
+
+## Combinational circuits
+
+7. Boolean algebra and logic functions
+8. Logic gates
+9. Simplifying with Karnaugh maps
+10. Blocks that select and encode
+11. Blocks that compute
+
+## Sequential circuits
+
+12. Memory and clock: flip-flops
+13. Registers, counters and RAM
+14. State graphs
+15. From graph to circuit
+
+## From circuits to the processor
+
+16. Controller and datapath
+17. Algorithms turned into circuits
+
+## The computer
+
+18. A simple processor
+19. Programming in machine code and assembly
+20. How computers are made faster

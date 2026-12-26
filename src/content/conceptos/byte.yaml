@@ -1,0 +1,14 @@
+nombre: { es: "Byte", en: "Byte" }
+tipo: definicion
+definicion:
+  es: "Grupo de 8 bits. Es la unidad en que se mide la memoria; se abrevia B."
+  en: "Group of 8 bits. It is the unit in which memory is measured; it is abbreviated B."
+formula: "1 B = 8 b"
+ejemplo:
+  es: "100 Mb/s son 12,5 MB/s."
+  en: "100 Mb/s is 12.5 MB/s."
+alias: { es: ["octeto", "palabra"], en: ["octet", "word"] }
+relacionados: [bit, multiplos-del-byte]
+errores:
+  - es: "Confundir Mb (megabits) con MB (megabytes)."
+    en: "Confusing Mb (megabits) with MB (megabytes)."

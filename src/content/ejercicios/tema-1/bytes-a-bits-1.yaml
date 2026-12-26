@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- byte
+enunciado:
+  es: ¿Cuántos bits hay en 6 bytes?
+  en: How many bits are there in 6 bytes?
+base: 10
+solucion: '48'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Un byte son 8 bits.
+  en: A byte is 8 bits.
+explicacion:
+  es: 6 × 8 = 48 bits. Un [[byte]] son 8 bits.
+  en: 6 × 8 = 48 bits. A [[byte]] is 8 bits.

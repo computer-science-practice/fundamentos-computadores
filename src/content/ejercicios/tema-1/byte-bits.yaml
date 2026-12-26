@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- byte
+enunciado:
+  es: ¿Cuántos bits tiene un byte?
+  en: How many bits are there in a byte?
+base: 10
+solucion: '8'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Es la unidad en que se mide la memoria.
+  en: It is the unit in which memory is measured.
+explicacion:
+  es: Un [[byte]] son 8 bits.
+  en: A [[byte]] is 8 bits.

@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- byte
+- multiplos-del-byte
+enunciado:
+  es: ¿Cuántos segundos tarda en bajar un archivo de 150 MB por una conexión de 80 Mb/s, si va siempre
+    a esa velocidad?
+  en: How many seconds does it take to download a 150 MB file over an 80 Mb/s connection, if it always
+    runs at that speed?
+base: 10
+solucion: '15'
+unidad:
+  es: s
+  en: s
+pistas:
+- es: El archivo está en bytes y la velocidad, en bits.
+  en: The file is in bytes and the speed, in bits.
+explicacion:
+  es: 150 MB × 8 = 1200 Mb, y 1200 / 80 = 15 s. Un [[byte]] son 8 bits.
+  en: 150 MB × 8 = 1200 Mb, and 1200 / 80 = 15 s. A [[byte]] is 8 bits.

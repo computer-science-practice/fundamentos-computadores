@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-de-abstraccion
+enunciado:
+  es: ¿Cuál es el orden correcto, de lo más pequeño a lo más grande?
+  en: Which is the right order, from smallest to largest?
+opciones:
+- texto:
+    es: Transistor, puerta, bloque, procesador
+    en: Transistor, gate, block, processor
+  correcta: true
+  porque:
+    es: Cada uno se construye con el anterior.
+    en: Each one is built with the previous one.
+- texto:
+    es: Transistor, puerta, procesador, bloque
+    en: Transistor, gate, processor, block
+  porque:
+    es: El procesador se hace con bloques.
+    en: The processor is made with blocks.
+- texto:
+    es: Transistor, bloque, puerta, procesador
+    en: Transistor, block, gate, processor
+  porque:
+    es: Los bloques se hacen con puertas.
+    en: Blocks are made with gates.
+- texto:
+    es: Puerta, transistor, bloque, procesador
+    en: Gate, transistor, block, processor
+  porque:
+    es: Las puertas se hacen con transistores.
+    en: Gates are made with transistors.
+pistas:
+- es: Empieza por el interruptor.
+  en: Start with the switch.
+explicacion:
+  es: Son los [[niveles-de-abstraccion|niveles]] de un computador, de abajo arriba.
+  en: They are the [[niveles-de-abstraccion|levels]] of a computer, from the bottom up.

@@ -1,0 +1,13 @@
+nombre: { es: "Computador", en: "Computer" }
+tipo: definicion
+definicion:
+  es: "Máquina que recibe datos, los transforma siguiendo un programa que se puede cambiar y entrega un resultado."
+  en: "Machine that receives data, transforms them by following a program that can be changed and delivers a result."
+ejemplo:
+  es: "El microcontrolador que lee la temperatura del invernadero y abre las ventanas."
+  en: "The microcontroller that reads the greenhouse temperature and opens the windows."
+alias: { es: ["ordenador", "computadora", "sistema empotrado"], en: ["embedded system"] }
+relacionados: [procesador, memoria, entrada-y-salida]
+errores:
+  - es: "Pensar que solo es un computador lo que tiene pantalla y teclado."
+    en: "Thinking that only something with a screen and a keyboard is a computer."

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hardware-y-software
+enunciado:
+  es: ¿Cuál de estas cosas es software?
+  en: Which of these things is software?
+opciones:
+- texto:
+    es: La regla que decide a qué hora se riega
+    en: The rule that decides when to water
+  correcta: true
+  porque:
+    es: 'Es parte de un programa: se puede cambiar sin tocar ninguna pieza.'
+    en: 'It is part of a program: it can be changed without touching any part.'
+- texto:
+    es: El motor que abre la ventana
+    en: The motor that opens the window
+  porque:
+    es: Es una pieza física.
+    en: It is a physical part.
+- texto:
+    es: La memoria donde se guarda el programa
+    en: The memory where the program is kept
+  porque:
+    es: El programa es software, pero la memoria es un chip.
+    en: The program is software, but the memory is a chip.
+- texto:
+    es: El cable del sensor
+    en: The sensor cable
+  porque:
+    es: Es una pieza física.
+    en: It is a physical part.
+pistas:
+- es: ¿Cuál se puede copiar y mandar por correo?
+  en: Which one can be copied and sent by email?
+explicacion:
+  es: El [[hardware-y-software|software]] son los programas y los datos; lo que los guarda es hardware.
+  en: '[[hardware-y-software|Software]] is programs and data; what holds them is hardware.'

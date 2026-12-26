@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplos-del-byte
+enunciado:
+  es: ¿Cuántos bytes son 5 KiB?
+  en: How many bytes are 5 KiB?
+base: 10
+solucion: '5120'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: La "i" de KiB avisa de que es un múltiplo binario.
+  en: The "i" in KiB tells you that it is a binary multiple.
+explicacion:
+  es: 1 KiB = 2¹⁰ B = 1024 B, así que son 5 × 1024 = 5120 bytes. Ver [[multiplos-del-byte|los múltiplos]].
+  en: 1 KiB = 2¹⁰ B = 1024 B, so it is 5 × 1024 = 5120 bytes. See [[multiplos-del-byte|the multiples]].

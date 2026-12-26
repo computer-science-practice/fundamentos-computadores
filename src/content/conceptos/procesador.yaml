@@ -1,0 +1,7 @@
+nombre: { es: "Procesador", en: "Processor" }
+tipo: definicion
+definicion:
+  es: "Parte del computador que ejecuta las instrucciones, una tras otra, al ritmo del reloj."
+  en: "Part of the computer that executes the instructions, one after another, at the pace of the clock."
+alias: { es: ["CPU", "unidad central de proceso"], en: ["CPU", "central processing unit"] }
+relacionados: [memoria, programa-almacenado]

@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ley-de-moore
+- combinaciones-de-bits
+enunciado:
+  es: Según la ley de Moore (se duplican cada dos años), ¿cuántos años hacen falta para que un chip tenga
+    64 veces más transistores?
+  en: According to Moore's law (they double every two years), how many years does it take for a chip to
+    have 64 times as many transistors?
+base: 10
+solucion: '12'
+unidad:
+  es: años
+  en: years
+pistas:
+- es: ¿Cuántas veces hay que duplicar para llegar a 64?
+  en: How many times do you have to double to reach 64?
+explicacion:
+  es: '64 = 2⁶, seis duplicaciones de dos años: 12 años. Es la [[ley-de-moore|ley de Moore]].'
+  en: '64 = 2⁶, six doublings of two years each: 12 years. It is [[ley-de-moore|Moore''s law]].'

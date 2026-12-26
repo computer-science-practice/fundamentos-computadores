@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: media
+conceptos:
+- byte
+- multiplos-del-byte
+enunciado:
+  es: Una conexión baja 40 Mb cada segundo. ¿Cuántos MB son?
+  en: A connection downloads 40 Mb each second. How many MB is that?
+base: 10
+solucion: '5'
+unidad:
+  es: MB
+  en: MB
+pistas:
+- es: 'Fíjate en las mayúsculas: b es bit y B es byte.'
+  en: 'Watch the capitals: b is bit and B is byte.'
+explicacion:
+  es: 'Son megabits, y cada byte tiene 8 bits: 40 / 8 = 5 MB. Ver [[byte]].'
+  en: 'They are megabits, and each byte has 8 bits: 40 / 8 = 5 MB. See [[byte]].'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- analogico-y-digital
+enunciado:
+  es: ¿Por qué se puede copiar mil veces un archivo de música sin que pierda calidad, y una cinta de casete
+    no?
+  en: Why can a music file be copied a thousand times without losing quality, while a cassette tape cannot?
+opciones:
+- texto:
+    es: Porque la cinta también es digital, pero más antigua
+    en: Because the tape is also digital, but older
+  porque:
+    es: La cinta de casete guarda una señal analógica.
+    en: A cassette tape stores an analogue signal.
+- texto:
+    es: Porque la copia reconoce cada bit y lo escribe limpio
+    en: Because copying recognises each bit and writes it clean
+  correcta: true
+  porque:
+    es: Un pequeño error en la tensión no cambia un 0 por un 1.
+    en: A small error in the voltage does not turn a 0 into a 1.
+- texto:
+    es: Porque el archivo guarda el sonido sin perder ningún detalle
+    en: Because the file keeps the sound without losing any detail
+  porque:
+    es: Al digitalizar sí se pierde detalle; lo que no se degrada es la copia.
+    en: Digitising does lose detail; what does not degrade is the copy.
+- texto:
+    es: Porque el archivo ocupa menos
+    en: Because the file takes up less space
+  porque:
+    es: El tamaño no evita los errores.
+    en: Size does not prevent errors.
+pistas:
+- es: En la cinta, cada pequeño error se copia también.
+  en: On the tape, each small error is copied too.
+explicacion:
+  es: 'Es la ventaja de lo [[analogico-y-digital|digital]]: se copia sin degradarse.'
+  en: 'It is the advantage of [[analogico-y-digital|digital]] data: they are copied without degrading.'

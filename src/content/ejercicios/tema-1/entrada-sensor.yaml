@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entrada-y-salida
+enunciado:
+  es: Un sensor de humedad clavado en la tierra, ¿qué es para el computador del invernadero?
+  en: 'A moisture sensor stuck in the soil: what is it for the greenhouse computer?'
+opciones:
+- texto:
+    es: Parte de la memoria
+    en: Part of the memory
+  porque:
+    es: 'No guarda datos: los mide.'
+    en: 'It does not store data: it measures them.'
+- texto:
+    es: Un dispositivo de salida
+    en: An output device
+  porque:
+    es: De salida sería la válvula del agua, que recibe una orden.
+    en: Output would be the water valve, which receives an order.
+- texto:
+    es: Software
+    en: Software
+  porque:
+    es: Es una pieza física.
+    en: It is a physical part.
+- texto:
+    es: Un dispositivo de entrada
+    en: An input device
+  correcta: true
+  porque:
+    es: Lleva un dato hacia el computador.
+    en: It carries data into the computer.
+pistas:
+- es: ¿En qué sentido viaja el dato, visto desde el computador?
+  en: Which way does the data travel, seen from the computer?
+explicacion:
+  es: '[[entrada-y-salida|Entrada y salida]] se nombran desde el punto de vista del computador.'
+  en: '[[entrada-y-salida|Input and output]] are named from the computer''s point of view.'

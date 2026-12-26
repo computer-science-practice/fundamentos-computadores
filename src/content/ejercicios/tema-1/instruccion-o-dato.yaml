@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- programa-almacenado
+- memoria
+enunciado:
+  es: En una máquina de Von Neumann, en la dirección 40 está guardado 0101 0010. ¿Es una instrucción o
+    un dato?
+  en: In a von Neumann machine, address 40 holds 0101 0010. Is it an instruction or data?
+opciones:
+- texto:
+    es: Un dato, porque está en la memoria
+    en: Data, because it is in memory
+  porque:
+    es: En la memoria están las dos cosas.
+    en: Both things are in memory.
+- texto:
+    es: No se puede saber mirando solo esos bits
+    en: You cannot tell just by looking at those bits
+  correcta: true
+  porque:
+    es: Depende de si el procesador la lee para ejecutarla o para usarla.
+    en: It depends on whether the processor reads it to execute it or to use it.
+- texto:
+    es: Un dato, porque es un número
+    en: Data, because it is a number
+  porque:
+    es: Las instrucciones se guardan también como bits.
+    en: Instructions are stored as bits too.
+- texto:
+    es: Una instrucción, porque empieza por 0
+    en: An instruction, because it starts with 0
+  porque:
+    es: Los datos también pueden empezar por 0.
+    en: Data can also start with 0.
+pistas:
+- es: Un bit no dice lo que significa.
+  en: A bit does not say what it means.
+explicacion:
+  es: En el [[programa-almacenado|programa almacenado]], instrucciones y datos comparten [[memoria]] y
+    tienen el mismo aspecto.
+  en: In the [[programa-almacenado|stored program]], instructions and data share [[memoria|memory]] and
+    look the same.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- bit
+- analogico-y-digital
+enunciado:
+  es: ¿Por qué los circuitos usan dos niveles de tensión y no diez?
+  en: Why do circuits use two voltage levels instead of ten?
+opciones:
+- texto:
+    es: Porque los números decimales no se pueden representar
+    en: Because decimal numbers cannot be represented
+  porque:
+    es: Se pueden representar con bits, como se verá.
+    en: They can be represented with bits, as you will see.
+- texto:
+    es: Porque con dos niveles se guarda más información en cada cable
+    en: Because two levels carry more information on each wire
+  porque:
+    es: 'Al revés: con dos niveles cada cable lleva menos.'
+    en: 'The opposite: with two levels each wire carries less.'
+- texto:
+    es: Porque la electricidad solo puede estar encendida o apagada
+    en: Because electricity can only be on or off
+  porque:
+    es: La tensión puede tomar cualquier valor; se eligen dos zonas.
+    en: The voltage can take any value; two zones are chosen.
+- texto:
+    es: Porque dos niveles se distinguen bien aunque haya ruido
+    en: Because two levels are easy to tell apart even with noise
+  correcta: true
+  porque:
+    es: Con diez, una interferencia pequeña cambiaría una cifra por la de al lado.
+    en: With ten, a small interference would turn one digit into the next.
+pistas:
+- es: Piensa en lo que pasa cuando la tensión se estropea un poco.
+  en: Think about what happens when the voltage is slightly spoiled.
+explicacion:
+  es: Un [[bit]] solo necesita distinguir "bajo" de "alto".
+  en: A [[bit]] only needs to tell "low" from "high".

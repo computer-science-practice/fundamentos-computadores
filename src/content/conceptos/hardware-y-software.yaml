@@ -1,0 +1,9 @@
+nombre: { es: "Hardware y software", en: "Hardware and software" }
+tipo: definicion
+definicion:
+  es: "El hardware es la parte física; el software, los programas y sus datos."
+  en: "Hardware is the physical part; software, the programs and their data."
+ejemplo:
+  es: "El motor de la ventana es hardware; la regla que decide cuándo abrirla, software."
+  en: "The window motor is hardware; the rule that decides when to open it, software."
+relacionados: [computador]

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- niveles-de-abstraccion
+enunciado:
+  es: Un fabricante cambia los transistores de sus sumadores por otros más rápidos. ¿Qué tiene que hacer
+    quien usa esos sumadores para construir procesadores?
+  en: A manufacturer replaces the transistors of its adders with faster ones. What must whoever uses those
+    adders to build processors do?
+opciones:
+- texto:
+    es: Nada, si por fuera son iguales
+    en: Nothing, if they are the same outside
+  correcta: true
+  porque:
+    es: El nivel de abajo esconde cómo está hecho.
+    en: The level below hides how it is made.
+- texto:
+    es: Aprender cómo funcionan los transistores nuevos
+    en: Learn how the new transistors work
+  porque:
+    es: Justo eso es lo que evita trabajar por niveles.
+    en: That is precisely what working in levels avoids.
+- texto:
+    es: Rehacer su diseño, porque ha cambiado una pieza
+    en: Redo the design, because a part has changed
+  porque:
+    es: Ha cambiado por dentro; por fuera es igual.
+    en: It has changed inside; outside it is the same.
+- texto:
+    es: Cambiar los programas
+    en: Change the programs
+  porque:
+    es: Están varios niveles más arriba.
+    en: They are several levels above.
+pistas:
+- es: ¿Qué necesita saber de una pieza quien solo la conecta?
+  en: What does someone who only connects a part need to know about it?
+explicacion:
+  es: 'Es la ventaja de los [[niveles-de-abstraccion|niveles]]: un cambio interno no sube al nivel siguiente.'
+  en: 'It is the advantage of [[niveles-de-abstraccion|levels]]: an internal change does not reach the
+    next level.'

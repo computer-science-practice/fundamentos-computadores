@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- analogico-y-digital
+enunciado:
+  es: ¿Verdadero o falso? Al pasar una medida analógica a digital se pierde detalle.
+  en: True or false? When an analogue measurement is turned into a digital one, detail is lost.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué hace con 21,43 °C un termómetro que solo marca décimas?
+  en: What does a thermometer that only shows tenths do with 21.43 °C?
+explicacion:
+  es: 'Lo [[analogico-y-digital|digital]] solo tiene unos valores fijos: lo que cae entre dos se redondea.'
+  en: '[[analogico-y-digital|Digital]] data only have certain fixed values: what falls between two is
+    rounded.'

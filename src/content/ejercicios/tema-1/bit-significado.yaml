@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bit
+enunciado:
+  es: ¿Verdadero o falso? Un bit que vale 1 significa siempre "encendido".
+  en: True or false? A bit equal to 1 always means "on".
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Quién decide lo que significa un bit?
+  en: Who decides what a bit means?
+explicacion:
+  es: 'El significado de un [[bit]] hay que acordarlo: puede ser "encendido", "cerrado" o "negativo".'
+  en: 'The meaning of a [[bit]] has to be agreed: it may be "on", "closed" or "negative".'

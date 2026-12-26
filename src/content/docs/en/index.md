@@ -1,0 +1,66 @@
+---
+title: Computer Fundamentals
+description: Study material for understanding how a computer works inside (binary numbers, Boolean algebra, combinational and sequential circuits and a simple processor) for Computer Science degree students.
+tableOfContents: false
+---
+
+A computer can do only one thing: combine zeros and ones, very fast. With that it adds, stores a photo, waits for you to press a key and
+decides what to do next. This subject explains how, from a single bit to a complete processor.
+
+The journey has five parts: **representing** numbers and texts with zeros and ones; **combinational circuits**, which compute;
+**sequential circuits**, which also remember; how the two come together to **follow an algorithm**; and the **computer**, with a small
+processor that you program on the page itself.
+
+A single example runs through the topics: an automatic greenhouse that measures the temperature, opens the windows and waters by itself. You
+do not need to know anything beforehand: adding, subtracting, multiplying and dividing is enough. If you already know [propositional
+logic](https://computer-science-practice.github.io/logica/en/), topic 7 will sound familiar.
+
+Depending on the university, this subject has other names, such as "Estructura de Computadores", "Tecnología de Computadores" or "Sistemas
+Digitales" in Spanish, or is split into several subjects. The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with worked examples and drawings of the circuits.
+- **Concepts**: one card per definition, rule or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### Representing information
+
+1. [What a computer is](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+2. Number systems and base conversion
+3. Natural numbers in binary
+4. Integers
+5. Numbers with a fractional part: fixed and floating point
+6. Text, images, sound and other codes
+
+### Combinational circuits
+
+7. Boolean algebra and logic functions
+8. Logic gates
+9. Simplifying with Karnaugh maps
+10. Blocks that select and encode
+11. Blocks that compute
+
+### Sequential circuits
+
+12. Memory and clock: flip-flops
+13. Registers, counters and RAM
+14. State graphs
+15. From graph to circuit
+
+### From circuits to the processor
+
+16. Controller and datapath
+17. Algorithms turned into circuits
+
+### The computer
+
+18. A simple processor
+19. Programming in machine code and assembly
+20. How computers are made faster
+

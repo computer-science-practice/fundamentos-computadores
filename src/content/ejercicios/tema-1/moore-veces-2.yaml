@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ley-de-moore
+- combinaciones-de-bits
+enunciado:
+  es: Si los transistores de un chip se duplican cada dos años, ¿por cuánto se multiplican en 16 años?
+  en: If the transistors on a chip double every two years, by how much are they multiplied in 16 years?
+base: 10
+solucion: '256'
+pistas:
+- es: Cuenta primero cuántas veces se duplican.
+  en: First count how many times they double.
+explicacion:
+  es: 'En 16 años hay 8 duplicaciones: 2⁸ = 256. Es la [[ley-de-moore|ley de Moore]].'
+  en: 'In 16 years there are 8 doublings: 2⁸ = 256. It is [[ley-de-moore|Moore''s law]].'

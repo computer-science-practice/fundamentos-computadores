@@ -1,0 +1,12 @@
+nombre: { es: "Ley de Moore", en: "Moore's law" }
+tipo: regla
+definicion:
+  es: "Observación: el número de transistores de un chip se duplica cada dos años, más o menos."
+  en: "Observation: the number of transistors on a chip doubles every two years, more or less."
+ejemplo:
+  es: "En 20 años, diez duplicaciones: 2¹⁰ = 1024 veces más."
+  en: "In 20 years, ten doublings: 2¹⁰ = 1024 times as many."
+relacionados: [transistor]
+errores:
+  - es: "Tomarla por una ley física: el ritmo se está frenando."
+    en: "Taking it for a law of physics: the pace is slowing down."

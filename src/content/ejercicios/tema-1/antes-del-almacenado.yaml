@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- programa-almacenado
+enunciado:
+  es: ¿Qué había que hacer para cambiar de programa en los primeros computadores electrónicos, antes del
+    programa almacenado?
+  en: What had to be done to change the program in the first electronic computers, before the stored program?
+opciones:
+- texto:
+    es: Fabricar otro chip
+    en: Make another chip
+  porque:
+    es: Los chips llegaron más tarde.
+    en: Chips came later.
+- texto:
+    es: 'Nada: hacían siempre lo mismo'
+    en: 'Nothing: they always did the same'
+  porque:
+    es: Se podían reprogramar, pero con mucho trabajo.
+    en: They could be reprogrammed, but with a lot of work.
+- texto:
+    es: Cambiar las conexiones a mano
+    en: Change the connections by hand
+  correcta: true
+  porque:
+    es: Podía llevar días.
+    en: It could take days.
+- texto:
+    es: Escribirlo en la memoria
+    en: Write it in memory
+  porque:
+    es: Eso es lo que permitió el programa almacenado.
+    en: That is what the stored program made possible.
+pistas:
+- es: El programa no estaba en la memoria.
+  en: The program was not in memory.
+explicacion:
+  es: El [[programa-almacenado|programa almacenado]] cambió días de cables por escribir en la memoria.
+  en: The [[programa-almacenado|stored program]] replaced days of cabling with writing to memory.

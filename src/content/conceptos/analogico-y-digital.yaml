@@ -1,0 +1,12 @@
+nombre: { es: "Analógico y digital", en: "Analogue and digital" }
+tipo: definicion
+definicion:
+  es: "Lo analógico toma cualquier valor intermedio; lo digital, solo unos valores fijos y separados."
+  en: "Analogue quantities take any value in between; digital ones, only certain fixed, separate values."
+ejemplo:
+  es: "Un termómetro de mercurio es analógico; uno de pantalla, digital."
+  en: "A mercury thermometer is analogue; one with a display, digital."
+relacionados: [bit]
+errores:
+  - es: "Creer que digital es siempre más exacto: al digitalizar se pierde detalle."
+    en: "Believing that digital is always more accurate: digitising loses detail."

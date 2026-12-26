@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- multiplos-del-byte
+- byte
+enunciado:
+  es: ¿Cuántas medidas de 16 bits caben en una memoria de 8 KiB?
+  en: How many 16-bit measurements fit in a 8 KiB memory?
+base: 10
+solucion: '4096'
+pistas:
+- es: Pasa las dos cantidades a bytes.
+  en: Turn both amounts into bytes.
+- es: 16 bits son 2 bytes.
+  en: 16 bits is 2 bytes.
+explicacion:
+  es: '8 KiB = 8192 bytes y cada medida ocupa 2 bytes: 8192 / 2 = 4096. Ver [[multiplos-del-byte|los múltiplos]].'
+  en: '8 KiB = 8192 bytes and each measurement takes 2 bytes: 8192 / 2 = 4096. See [[multiplos-del-byte|the
+    multiples]].'

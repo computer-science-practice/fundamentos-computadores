@@ -1,0 +1,13 @@
+nombre: { es: "Memoria", en: "Memory" }
+tipo: definicion
+definicion:
+  es: "Conjunto de casillas numeradas que guardan el programa y los datos. El número de una casilla es su dirección."
+  en: "Set of numbered boxes that hold the program and the data. The number of a box is its address."
+ejemplo:
+  es: "En la dirección 5 puede haber un 80."
+  en: "Address 5 may hold an 80."
+alias: { es: ["memoria principal", "dirección", "contenido"], en: ["main memory", "address", "content"] }
+relacionados: [byte, programa-almacenado]
+errores:
+  - es: "Confundir la dirección de una casilla con lo que guarda."
+    en: "Confusing the address of a box with what it holds."

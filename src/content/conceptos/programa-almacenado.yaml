@@ -1,0 +1,7 @@
+nombre: { es: "Programa almacenado", en: "Stored program" }
+tipo: definicion
+definicion:
+  es: "Idea de guardar las instrucciones en la memoria, junto con los datos: cambiar de programa es escribir otra cosa en ella."
+  en: "Idea of keeping the instructions in memory, together with the data: changing the program means writing something else in it."
+alias: { es: ["máquina de Von Neumann", "arquitectura de Von Neumann"], en: ["von Neumann machine", "von Neumann architecture"] }
+relacionados: [memoria, procesador]

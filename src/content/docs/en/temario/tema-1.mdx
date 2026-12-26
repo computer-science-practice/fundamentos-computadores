@@ -1,0 +1,193 @@
+---
+title: 'Topic 1. What a computer is'
+description: 'What a computer does, what it is made of, why it works with zeros and ones, what a bit and a byte are, and how we got here.'
+sidebar:
+  label: '1. What a computer is'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+In a greenhouse someone has to check the thermometer, open the windows if it is hot and water when the soil is dry. A person can do it, every day at all hours. Or it can be
+done by a device the size of a coin that costs a couple of euros. That device is a computer, and in this subject you will see how it works inside, without leaving any box closed.
+
+## What a computer is
+
+<Explica concepto="computador">
+
+A **computer** is a machine that receives data, transforms them by following a **program** and delivers a result. A **program** is a list of instructions that the machine knows how to execute.
+
+What sets it apart from any other machine is that the program **can be changed**. An old thermostat only knows how to turn the heating on and off. The same computer that waters the greenhouse today can, with another program, open a garage or count visitors.
+
+By this definition there are computers in many more places than on a desk: in the phone, the car, the washing machine, the router and the remote control of a door. Those that sit inside another device and serve only that device are called **embedded**, and they are the vast majority.
+
+</Explica>
+
+<Explica concepto="hardware-y-software">
+
+**Hardware** is the physical part: chips, cables, screen. **Software** is the programs and their data. Hardware can be touched and does not change; software is copied, deleted and updated.
+
+This subject is about hardware, up to the exact point where it meets software: the instructions a processor understands.
+
+</Explica>
+
+## What it is made of
+
+Every computer, from the wristwatch to the data centre, has the same three kinds of parts.
+
+<Diagrama nombre="tema-1/partes" />
+
+<Explica concepto="procesador">
+
+The **processor** (or **CPU**) is the part that executes the instructions: it adds, compares and decides which one comes next. It moves to the beat of a **clock**, a signal that sets the pace. A 3 GHz processor receives three billion beats per second.
+
+</Explica>
+
+<Explica concepto="memoria">
+
+**Memory** holds the program and the data while they are being used. You can picture it as a very long street of numbered boxes: the number of a box is its **address**, and inside is its **content**. They must not be confused: box 5 can contain an 80.
+
+**Main memory** is fast, but it is erased when the power goes off. For keeping things for years there is **storage**: a disk, a card. It is bigger and slower.
+
+</Explica>
+
+<Explica concepto="entrada-y-salida">
+
+**Input and output** devices (or **peripherals**) connect the computer with the outside. A temperature sensor is input; the motor of a window, output; a touch screen is both at once.
+
+Input and output are always named **from the computer's point of view**: what goes into it and what comes out of it.
+
+</Explica>
+
+The three parts communicate through **buses**: groups of wires that they share.
+
+<Explica concepto="programa-almacenado">
+
+In the first electronic computers, changing the program meant changing cables by hand, and it could take days. The idea that solved it is the **stored program**: the instructions are kept in memory, just like the data. Changing the program means writing something else in memory.
+
+It is described in a 1945 report by John von Neumann, which is why a computer with a processor, a single memory for instructions and data, and input and output is called a **von Neumann machine**. Almost all of today's computers descend from it.
+
+</Explica>
+
+## Why zeros and ones
+
+<Explica concepto="analogico-y-digital">
+
+An **analogue** quantity can take any value in between: the height of the mercury in a thermometer, the sound of a voice. A **digital** one only takes certain fixed, separate values: a thermometer with a display shows 21.4 or 21.5, but nothing in the middle.
+
+Going from analogue to digital **loses** detail. In exchange, digital data are copied without degrading, and that is their strength: the copy of a copy of a photo file is identical to the original, and the photocopy of a photocopy is not.
+
+</Explica>
+
+And why exactly two values, instead of the ten we are used to? Because that is the easiest to tell apart. Inside a chip, a 0 is a low voltage and a 1, a high one. Electrical noise always spoils the voltage a little, but as long as a low one does not come to look high, the data stay intact. With ten levels, the differences would be much smaller and any interference would turn a 6 into a 7.
+
+<Explica concepto="bit">
+
+A **bit** is the smallest unit of information: something that is **0 or 1**. The name comes from *binary digit*.
+
+One bit answers a yes-or-no question: is the window open? What the 1 means is not told by the bit: it has to be agreed. It may be "open", "on" or "negative".
+
+</Explica>
+
+<Explica concepto="combinaciones-de-bits">
+
+With one bit there are two combinations. With two bits, four: 00, 01, 10 and 11. Each bit you add **doubles** the ones there were, because each of them can get a 0 or a 1 in front. With **n bits** there are
+
+2 × 2 × … × 2 = **2ⁿ combinations**
+
+| Bits | 1 | 2 | 3 | 4 | 8 | 10 | 16 |
+|---|---|---|---|---|---|---|---|
+| Combinations | 2 | 4 | 8 | 16 | 256 | 1024 | 65,536 |
+
+The real question is usually the opposite one: **how many bits are needed** to tell a certain number of things apart? You look for the first n with 2ⁿ greater than or equal to that number.
+
+**Example.** The greenhouse has 20 trays and each one needs a different code. With 4 bits there are 16 codes, which are not enough. With 5 bits there are 32: 12 are left over, but **5 bits** are needed.
+
+</Explica>
+
+<Explica concepto="byte">
+
+A **byte** is **8 bits**. It is the unit in which memory is measured: almost always, each address holds one byte. It is abbreviated **B**, and the bit, **b**: a 100 Mb/s connection does not download 100 MB each second, but 12.5.
+
+A **word** is the group of bits that a processor handles at once: 8, 16, 32 or 64 depending on the model. That is what "a 64-bit processor" refers to.
+
+</Explica>
+
+<Explica concepto="multiplos-del-byte">
+
+For large amounts there are two families of prefixes, and they are often confused:
+
+| Decimal | Value | Binary | Value |
+|---|---|---|---|
+| kilobyte (kB) | 1000 B | kibibyte (KiB) | 2¹⁰ = 1024 B |
+| megabyte (MB) | 1000² B | mebibyte (MiB) | 2²⁰ = 1,048,576 B |
+| gigabyte (GB) | 1000³ B | gibibyte (GiB) | 2³⁰ = 1,073,741,824 B |
+
+The binary ones exist because memory is counted in powers of 2. In practice many people, and some programs, say "a meg" for both.
+
+**Example.** A 500 GB disk has 500,000,000,000 bytes. A program that divides by 2³⁰ shows 466, and if it also calls that "GB", 34 seem to be missing. Nothing is missing: it is the same amount measured with another unit.
+
+</Explica>
+
+## How we got here
+
+<Explica concepto="transistor">
+
+The **transistor** is the part everything else is built with. It is a **switch with no moving parts**: a voltage at one of its terminals lets the current flow or not between the other two. As the voltage that controls it can come from another transistor, some switches move others, and that is enough to compute.
+
+A current processor has billions of them, each one smaller than many viruses.
+
+</Explica>
+
+<Explica concepto="circuito-integrado">
+
+An **integrated circuit** or **chip** is a sheet of silicon in which all the transistors and their connections are made at once. A whole processor on a single chip is a **microprocessor**. If the memory and the input and output are on the same chip too, it is a **microcontroller**: the complete computer that fits on a coin and waters the greenhouse.
+
+</Explica>
+
+<Explica concepto="historia-del-computador">
+
+The story is usually told through the part that acted as the switch:
+
+| Period | Switch | What changed |
+|---|---|---|
+| 19th century | Gears | Charles Babbage designs a programmable machine, which he never got to build. Ada Lovelace publishes a program for it in 1843 |
+| 1940s and 50s | Vacuum tubes | ENIAC, from 1945, has about 18,000 and fills a room. In 1948 the first stored program runs in Manchester |
+| Late 1950s | Separate transistors | Invented in 1947. They are smaller, use less power and fail less often |
+| From the 60s | Integrated circuits | The first is from 1958. Many transistors in one piece |
+| From the 70s | Microprocessors | The Intel 4004, from 1971, is the first one sold: 2300 transistors. With them comes the personal computer |
+
+The mathematics was already there: George Boole had published his algebra in the middle of the 19th century, and in 1937 Claude Shannon showed that it could be used to design circuits with switches.
+
+</Explica>
+
+<Explica concepto="ley-de-moore">
+
+In 1965 Gordon Moore observed that the number of transistors on a chip doubled at a regular pace; ten years later he adjusted it to **every two years, more or less**. This is **Moore's law**. It is not a law of nature, but an observation that became the goal of a whole industry.
+
+Doubling many times is a huge amount: in 20 years there are ten doublings, and 2¹⁰ = 1024. The pace is slowing down, because transistors are approaching the size of a few atoms.
+
+</Explica>
+
+## The floors of a computer
+
+<Explica concepto="niveles-de-abstraccion">
+
+Nobody understands billions of transistors at once. People work in **levels**: each one is built with the parts of the level below and **hides** how they are made.
+
+| Level | Built with | Topics |
+|---|---|---|
+| Logic gates | Transistors | 7, 8 and 9 |
+| Blocks: adders, registers | Gates | 10 to 15 |
+| Processor | Blocks | 16, 17 and 18 |
+| Machine code and assembly | Instructions of the processor | 19 |
+| Languages such as Java or C | Simpler instructions | Other subjects |
+
+Whoever programs in Java does not think about registers, and whoever connects registers does not think about transistors. This is called **abstraction**.
+
+</Explica>
+
+## Practice
+
+The [exercises for topic 1](../../ejercicios/tema-1/) ask mostly about ideas, and in some you have to count bits and bytes. In the next topic, zeros and ones start to be numbers.

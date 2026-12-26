@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- multiplos-del-byte
+enunciado:
+  es: ¿Cuál de estas cantidades es mayor?
+  en: Which of these amounts is the largest?
+opciones:
+- texto:
+    es: 1 KiB
+    en: 1 KiB
+  correcta: true
+  porque:
+    es: Son 1024 bytes.
+    en: It is 1024 bytes.
+- texto:
+    es: 1 kB
+    en: 1 kB
+  porque:
+    es: Son 1000 bytes.
+    en: It is 1000 bytes.
+- texto:
+    es: 1000 bytes
+    en: 1000 bytes
+  porque:
+    es: Es lo mismo que 1 kB.
+    en: It is the same as 1 kB.
+- texto:
+    es: 1000 bits
+    en: 1000 bits
+  porque:
+    es: Son solo 125 bytes.
+    en: It is only 125 bytes.
+pistas:
+- es: Pásalas todas a bytes.
+  en: Turn them all into bytes.
+explicacion:
+  es: Los [[multiplos-del-byte|múltiplos]] binarios (con "i") van de 1024 en 1024.
+  en: Binary [[multiplos-del-byte|multiples]] (with an "i") go up by factors of 1024.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- procesador
+- memoria
+enunciado:
+  es: ¿Por dónde viaja una instrucción desde la memoria hasta el procesador?
+  en: How does an instruction travel from memory to the processor?
+opciones:
+- texto:
+    es: Por un bus
+    en: Over a bus
+  correcta: true
+  porque:
+    es: Es el grupo de cables que comparten las piezas.
+    en: It is the group of wires that the parts share.
+- texto:
+    es: Por el reloj
+    en: Over the clock
+  porque:
+    es: El reloj solo marca el ritmo.
+    en: The clock only sets the pace.
+- texto:
+    es: Por un periférico
+    en: Through a peripheral
+  porque:
+    es: Los periféricos comunican con el exterior.
+    en: Peripherals connect with the outside.
+- texto:
+    es: 'No viaja: el procesador ya la lleva dentro'
+    en: 'It does not travel: the processor already contains it'
+  porque:
+    es: El programa está en la memoria.
+    en: The program is in memory.
+pistas:
+- es: Son cables compartidos.
+  en: They are shared wires.
+explicacion:
+  es: El [[procesador]] y la [[memoria]] se comunican por buses.
+  en: The [[procesador|processor]] and the [[memoria|memory]] communicate through buses.

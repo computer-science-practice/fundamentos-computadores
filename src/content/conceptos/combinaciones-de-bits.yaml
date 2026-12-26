@@ -1,0 +1,13 @@
+nombre: { es: "Combinaciones de n bits", en: "Combinations of n bits" }
+tipo: regla
+definicion:
+  es: "Con n bits hay 2ⁿ combinaciones distintas. Para distinguir N cosas hace falta el primer n con 2ⁿ ≥ N."
+  en: "With n bits there are 2ⁿ different combinations. To tell N things apart you need the first n with 2ⁿ ≥ N."
+formula: "2ⁿ ≥ N"
+ejemplo:
+  es: "Para 20 bandejas: 2⁴ = 16 no llega; 2⁵ = 32, sí. Hacen falta 5 bits."
+  en: "For 20 trays: 2⁴ = 16 is not enough; 2⁵ = 32 is. You need 5 bits."
+relacionados: [bit]
+errores:
+  - es: "Multiplicar en lugar de elevar: con 5 bits no hay 10 combinaciones, sino 32."
+    en: "Multiplying instead of raising to a power: with 5 bits there are not 10 combinations, but 32."

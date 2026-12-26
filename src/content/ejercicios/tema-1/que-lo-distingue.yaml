@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- computador
+enunciado:
+  es: ¿Qué distingue a un computador de una máquina como un termostato antiguo?
+  en: What sets a computer apart from a machine such as an old thermostat?
+opciones:
+- texto:
+    es: Que su programa se puede cambiar
+    en: Its program can be changed
+  correcta: true
+  porque:
+    es: Con otro programa, la misma máquina hace otra cosa.
+    en: With another program, the same machine does something else.
+- texto:
+    es: Que nunca se equivoca
+    en: It never makes mistakes
+  porque:
+    es: Ejecuta al pie de la letra un programa que puede estar mal.
+    en: It executes to the letter a program that may be wrong.
+- texto:
+    es: Que funciona con electricidad
+    en: It runs on electricity
+  porque:
+    es: Muchos termostatos también, y no son computadores.
+    en: So do many thermostats, and they are not computers.
+- texto:
+    es: Que tiene pantalla
+    en: It has a screen
+  porque:
+    es: La mayoría de los computadores no la tienen.
+    en: Most computers do not have one.
+pistas:
+- es: Piensa en qué puede hacer mañana que no haga hoy.
+  en: Think of what it can do tomorrow that it does not do today.
+explicacion:
+  es: Un [[computador]] sigue un programa, y ese programa se puede cambiar sin cambiar la máquina.
+  en: A [[computador|computer]] follows a program, and that program can be changed without changing the
+    machine.

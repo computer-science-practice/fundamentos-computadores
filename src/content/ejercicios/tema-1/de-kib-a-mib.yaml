@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- multiplos-del-byte
+enunciado:
+  es: ¿Cuántos KiB hay en 3 MiB?
+  en: How many KiB are there in 3 MiB?
+base: 10
+solucion: '3072'
+unidad:
+  es: KiB
+  en: KiB
+pistas:
+- es: De un múltiplo binario al siguiente se multiplica por 1024.
+  en: From one binary multiple to the next you multiply by 1024.
+explicacion:
+  es: 1 MiB = 2²⁰ B = 2¹⁰ KiB, así que son 3 × 1024 = 3072 KiB. Ver [[multiplos-del-byte|los múltiplos]].
+  en: 1 MiB = 2²⁰ B = 2¹⁰ KiB, so it is 3 × 1024 = 3072 KiB. See [[multiplos-del-byte|the multiples]].

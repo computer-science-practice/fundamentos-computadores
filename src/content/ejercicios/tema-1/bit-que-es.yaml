@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bit
+enunciado:
+  es: ¿Qué puede valer un bit?
+  en: What values can a bit have?
+opciones:
+- texto:
+    es: De 0 a 255
+    en: From 0 to 255
+  porque:
+    es: Son los valores que caben en un byte.
+    en: Those are the values that fit in a byte.
+- texto:
+    es: De 0 a 8
+    en: From 0 to 8
+  porque:
+    es: Ocho son los bits que tiene un byte.
+    en: Eight is the number of bits in a byte.
+- texto:
+    es: Cualquier cifra del 0 al 9
+    en: Any digit from 0 to 9
+  porque:
+    es: Eso es una cifra decimal.
+    en: That is a decimal digit.
+- texto:
+    es: 0 o 1
+    en: 0 or 1
+  correcta: true
+  porque:
+    es: Son sus dos únicos valores.
+    en: Those are its only two values.
+pistas:
+- es: Su nombre viene de "cifra binaria".
+  en: Its name comes from "binary digit".
+explicacion:
+  es: Un [[bit]] vale 0 o 1.
+  en: A [[bit]] is 0 or 1.

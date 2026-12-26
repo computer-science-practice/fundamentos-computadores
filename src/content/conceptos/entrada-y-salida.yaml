@@ -1,0 +1,10 @@
+nombre: { es: "Entrada y salida", en: "Input and output" }
+tipo: definicion
+definicion:
+  es: "Dispositivos que comunican el computador con el exterior, nombrados desde el punto de vista del computador."
+  en: "Devices that connect the computer with the outside, named from the computer's point of view."
+ejemplo:
+  es: "Un sensor es de entrada; un motor, de salida; una pantalla táctil, de las dos."
+  en: "A sensor is input; a motor, output; a touch screen, both."
+alias: { es: ["periféricos", "E/S"], en: ["peripherals", "I/O"] }
+relacionados: [computador]

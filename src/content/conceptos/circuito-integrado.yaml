@@ -1,0 +1,10 @@
+nombre: { es: "Circuito integrado", en: "Integrated circuit" }
+tipo: definicion
+definicion:
+  es: "Lámina de silicio con muchos transistores y sus conexiones, fabricados a la vez."
+  en: "Sheet of silicon with many transistors and their connections, made at once."
+ejemplo:
+  es: "Un microprocesador es un procesador en un chip; un microcontrolador lleva además la memoria y la entrada y salida."
+  en: "A microprocessor is a processor on one chip; a microcontroller also includes the memory and the input and output."
+alias: { es: ["chip", "microprocesador", "microcontrolador"], en: ["chip", "microprocessor", "microcontroller"] }
+relacionados: [transistor]

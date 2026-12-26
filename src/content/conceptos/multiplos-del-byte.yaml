@@ -1,0 +1,8 @@
+nombre: { es: "Múltiplos del byte", en: "Multiples of the byte" }
+tipo: definicion
+definicion:
+  es: "Los decimales van de 1000 en 1000 (kB, MB, GB); los binarios, de 1024 en 1024 (KiB, MiB, GiB)."
+  en: "Decimal ones go up by factors of 1000 (kB, MB, GB); binary ones, by factors of 1024 (KiB, MiB, GiB)."
+formula: "1 KiB = 2¹⁰ B, 1 MiB = 2²⁰ B, 1 GiB = 2³⁰ B"
+alias: { es: ["kilobyte", "kibibyte", "megabyte", "mebibyte", "gigabyte", "gibibyte"], en: ["kilobyte", "kibibyte", "megabyte", "mebibyte", "gigabyte", "gibibyte"] }
+relacionados: [byte]

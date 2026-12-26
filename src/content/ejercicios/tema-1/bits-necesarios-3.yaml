@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: Hay que dar un código distinto, solo con ceros y unos, a 100 taquillas. ¿Cuántos bits necesita cada
+    código como mínimo?
+  en: You have to give a different code, using only zeros and ones, to 100 lockers. How many bits does
+    each code need at least?
+base: 10
+solucion: '7'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Busca la primera potencia de 2 que no se quede corta.
+  en: Look for the first power of 2 that is not too small.
+explicacion:
+  es: '2⁶ = 64 no llega a 100; 2⁷ = 128, sí. Hacen falta 7 bits: con n bits hay 2ⁿ [[combinaciones-de-bits|combinaciones]].'
+  en: '2⁶ = 64 is less than 100; 2⁷ = 128 is enough. You need 7 bits: with n bits there are 2ⁿ [[combinaciones-de-bits|combinations]].'

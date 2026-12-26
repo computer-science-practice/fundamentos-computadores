@@ -1,0 +1,193 @@
+---
+title: 'Tema 1. Qué es un computador'
+description: 'Qué hace un computador, de qué partes está hecho, por qué trabaja con ceros y unos, qué es un bit y un byte, y cómo se ha llegado hasta aquí.'
+sidebar:
+  label: '1. Qué es un computador'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+En un invernadero hay que mirar el termómetro, abrir las ventanas si hace calor y regar cuando la tierra está seca. Lo puede hacer una persona, todos los días a todas horas. O lo
+puede hacer un aparato del tamaño de una moneda que cuesta un par de euros. Ese aparato es un computador, y en esta asignatura vas a ver cómo funciona por dentro, sin dejar ninguna caja cerrada.
+
+## Qué es un computador
+
+<Explica concepto="computador">
+
+Un **computador** (u ordenador) es una máquina que recibe datos, los transforma siguiendo un **programa** y entrega un resultado. Un **programa** es una lista de instrucciones que la máquina sabe ejecutar.
+
+Lo que lo distingue de cualquier otra máquina es que el programa **se puede cambiar**. Un termostato antiguo solo sabe encender y apagar la calefacción. El mismo computador que hoy riega el invernadero, con otro programa, puede abrir un garaje o contar visitantes.
+
+Con esta definición hay computadores en muchos más sitios que en una mesa: en el móvil, el coche, la lavadora, el router y el mando de una puerta. Los que van dentro de otro aparato y se dedican solo a él se llaman **empotrados**, y son la inmensa mayoría.
+
+</Explica>
+
+<Explica concepto="hardware-y-software">
+
+El **hardware** es la parte física: chips, cables, pantalla. El **software** son los programas y sus datos. El hardware se puede tocar y no cambia; el software se copia, se borra y se actualiza.
+
+Esta asignatura trata del hardware, hasta el punto exacto en que se encuentra con el software: las instrucciones que entiende un procesador.
+
+</Explica>
+
+## De qué partes está hecho
+
+Todo computador, del reloj de pulsera al centro de datos, tiene las mismas tres clases de piezas.
+
+<Diagrama nombre="tema-1/partes" />
+
+<Explica concepto="procesador">
+
+El **procesador** (o **CPU**) es la parte que ejecuta las instrucciones: suma, compara y decide cuál es la siguiente. Va a golpe de **reloj**, una señal que marca el ritmo. Un procesador de 3 GHz recibe tres mil millones de golpes por segundo.
+
+</Explica>
+
+<Explica concepto="memoria">
+
+La **memoria** guarda el programa y los datos mientras se usan. Se puede imaginar como una calle muy larga de casillas numeradas: el número de una casilla es su **dirección**, y dentro está su **contenido**. No hay que confundirlos: la casilla 5 puede contener un 80.
+
+La **memoria principal** es rápida, pero se borra al quitar la corriente. Para guardar cosas durante años está el **almacenamiento**: un disco, una tarjeta. Es más grande y más lento.
+
+</Explica>
+
+<Explica concepto="entrada-y-salida">
+
+Los dispositivos de **entrada y salida** (o **periféricos**) comunican el computador con el exterior. Un sensor de temperatura es de entrada; el motor de una ventana, de salida; una pantalla táctil es las dos cosas a la vez.
+
+Entrada y salida se dicen siempre **desde el punto de vista del computador**: lo que entra en él y lo que sale de él.
+
+</Explica>
+
+Las tres piezas se comunican por **buses**: grupos de cables que comparten.
+
+<Explica concepto="programa-almacenado">
+
+En los primeros computadores electrónicos, cambiar de programa era cambiar cables a mano, y podía llevar días. La idea que lo arregló es el **programa almacenado**: las instrucciones se guardan en la memoria, igual que los datos. Cambiar de programa es escribir otra cosa en la memoria.
+
+Se describe en un informe de John von Neumann de 1945, y por eso a un computador con un procesador, una memoria común para instrucciones y datos y una entrada y salida se le llama **máquina de Von Neumann**. Casi todos los de hoy descienden de ella.
+
+</Explica>
+
+## Por qué ceros y unos
+
+<Explica concepto="analogico-y-digital">
+
+Una magnitud **analógica** puede tomar cualquier valor intermedio: la altura del mercurio de un termómetro, el sonido de una voz. Una **digital** solo toma unos valores fijos, separados: un termómetro de pantalla marca 21,4 o 21,5, pero nada entre medias.
+
+Al pasar de analógico a digital **se pierde** detalle. A cambio, lo digital se copia sin que se degrade, y ahí está su fuerza: la copia de una copia de una foto es idéntica a la original, y la fotocopia de una fotocopia no lo es.
+
+</Explica>
+
+¿Y por qué justo dos valores, y no los diez a los que estamos acostumbrados? Porque es lo más fácil de distinguir. Dentro de un chip, un 0 es una tensión baja y un 1, una alta. El ruido eléctrico siempre estropea un poco la tensión, pero mientras una baja no llegue a parecer alta, el dato sigue intacto. Con diez niveles, las diferencias serían mucho más pequeñas y cualquier interferencia convertiría un 6 en un 7.
+
+<Explica concepto="bit">
+
+Un **bit** es la unidad mínima de información: algo que vale **0 o 1**. El nombre viene de *binary digit*, cifra binaria.
+
+Con un bit se responde a una pregunta de sí o no: ¿está abierta la ventana? Qué significa el 1 no lo dice el bit: hay que acordarlo. Puede ser "abierta", "encendido" o "negativo".
+
+</Explica>
+
+<Explica concepto="combinaciones-de-bits">
+
+Con un bit hay dos combinaciones. Con dos bits, cuatro: 00, 01, 10 y 11. Cada bit que se añade **duplica** las que había, porque a cada una se le puede poner delante un 0 o un 1. Con **n bits** hay
+
+2 × 2 × … × 2 = **2ⁿ combinaciones**
+
+| Bits | 1 | 2 | 3 | 4 | 8 | 10 | 16 |
+|---|---|---|---|---|---|---|---|
+| Combinaciones | 2 | 4 | 8 | 16 | 256 | 1024 | 65 536 |
+
+La pregunta de verdad suele ser la contraria: **¿cuántos bits hacen falta** para distinguir cierto número de cosas? Se busca el primer n con 2ⁿ mayor o igual que ese número.
+
+**Ejemplo.** El invernadero tiene 20 bandejas y cada una necesita un código distinto. Con 4 bits hay 16 códigos y no llegan. Con 5 bits hay 32: sobran 12, pero hacen falta **5 bits**.
+
+</Explica>
+
+<Explica concepto="byte">
+
+Un **byte** son **8 bits**. Es la unidad en que se mide la memoria: casi siempre, cada dirección guarda un byte. Se abrevia **B**, y el bit, **b**: una conexión de 100 Mb/s no baja 100 MB cada segundo, sino 12,5.
+
+Una **palabra** es el grupo de bits que un procesador maneja de una vez: 8, 16, 32 o 64 según el modelo. Cuando se dice "un procesador de 64 bits" se habla de eso.
+
+</Explica>
+
+<Explica concepto="multiplos-del-byte">
+
+Para cantidades grandes hay dos familias de prefijos, y se confunden a menudo:
+
+| Decimales | Valor | Binarios | Valor |
+|---|---|---|---|
+| kilobyte (kB) | 1000 B | kibibyte (KiB) | 2¹⁰ = 1024 B |
+| megabyte (MB) | 1000² B | mebibyte (MiB) | 2²⁰ = 1 048 576 B |
+| gigabyte (GB) | 1000³ B | gibibyte (GiB) | 2³⁰ = 1 073 741 824 B |
+
+Los binarios existen porque la memoria se cuenta en potencias de 2. En la práctica mucha gente, y algunos programas, dicen "un mega" para las dos cosas.
+
+**Ejemplo.** Un disco de 500 GB tiene 500 000 000 000 bytes. Un programa que divide entre 2³⁰ enseña 466, y si además lo llama "GB" parece que faltan 34. No falta nada: es la misma cantidad medida con otra unidad.
+
+</Explica>
+
+## Cómo se ha llegado hasta aquí
+
+<Explica concepto="transistor">
+
+El **transistor** es la pieza con que se construye todo lo demás. Es un **interruptor sin partes móviles**: una tensión en uno de sus terminales deja pasar o no la corriente entre los otros dos. Como la tensión que lo gobierna puede venir de otro transistor, unos interruptores mueven a otros, y con eso se calcula.
+
+Un procesador actual tiene miles de millones, cada uno más pequeño que muchos virus.
+
+</Explica>
+
+<Explica concepto="circuito-integrado">
+
+Un **circuito integrado** o **chip** es una lámina de silicio en la que se fabrican a la vez todos los transistores y sus conexiones. Un procesador entero en un solo chip es un **microprocesador**. Si en el mismo chip van también la memoria y la entrada y salida, es un **microcontrolador**: el computador completo que cabe en una moneda y riega el invernadero.
+
+</Explica>
+
+<Explica concepto="historia-del-computador">
+
+La historia se suele contar por la pieza que hacía de interruptor:
+
+| Época | Interruptor | Lo que cambió |
+|---|---|---|
+| Siglo XIX | Engranajes | Charles Babbage diseña una máquina programable, que no llegó a construir. Ada Lovelace publica en 1843 un programa para ella |
+| Años 40 y 50 | Válvulas de vacío | El ENIAC, de 1945, tiene unas 18 000 y ocupa una sala. En 1948 funciona en Mánchester el primer programa almacenado |
+| Finales de los 50 | Transistores sueltos | Se inventan en 1947. Son más pequeños, gastan menos y se estropean menos |
+| Desde los 60 | Circuitos integrados | El primero es de 1958. Muchos transistores en una pieza |
+| Desde los 70 | Microprocesadores | El Intel 4004, de 1971, es el primero que se vende: 2300 transistores. Con ellos llega el ordenador personal |
+
+Las matemáticas ya estaban: George Boole había publicado su álgebra a mediados del siglo XIX, y en 1937 Claude Shannon demostró que servía para diseñar circuitos con interruptores.
+
+</Explica>
+
+<Explica concepto="ley-de-moore">
+
+En 1965 Gordon Moore observó que el número de transistores de un chip se duplicaba a un ritmo regular; diez años después lo ajustó a **cada dos años, más o menos**. Es la **ley de Moore**. No es una ley de la naturaleza, sino una observación que se convirtió en el objetivo de toda una industria.
+
+Duplicar muchas veces es muchísimo: en 20 años hay diez duplicaciones, y 2¹⁰ = 1024. El ritmo se va frenando, porque los transistores se acercan al tamaño de unos pocos átomos.
+
+</Explica>
+
+## Los pisos de un computador
+
+<Explica concepto="niveles-de-abstraccion">
+
+Nadie entiende miles de millones de transistores de una vez. Se trabaja por **niveles**: cada uno se construye con las piezas del de abajo y **esconde** cómo están hechas.
+
+| Nivel | Se construye con | Temas |
+|---|---|---|
+| Puertas lógicas | Transistores | 7, 8 y 9 |
+| Bloques: sumadores, registros | Puertas | 10 a 15 |
+| Procesador | Bloques | 16, 17 y 18 |
+| Lenguaje máquina y ensamblador | Instrucciones del procesador | 19 |
+| Lenguajes como Java o C | Instrucciones más sencillas | Otras asignaturas |
+
+Quien programa en Java no piensa en registros, y quien conecta registros no piensa en transistores. A eso se le llama **abstracción**.
+
+</Explica>
+
+## Para practicar
+
+Los [ejercicios del tema 1](../../ejercicios/tema-1/) preguntan sobre todo por las ideas, y en algunos hay que contar bits y bytes. En el tema siguiente, los ceros y unos empiezan a ser números.

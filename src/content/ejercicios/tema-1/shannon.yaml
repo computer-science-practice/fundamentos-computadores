@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- historia-del-computador
+enunciado:
+  es: ¿Qué relacionó Claude Shannon en 1937?
+  en: What did Claude Shannon connect in 1937?
+opciones:
+- texto:
+    es: El transistor con el circuito integrado
+    en: The transistor with the integrated circuit
+  porque:
+    es: Los dos se inventaron más tarde.
+    en: Both were invented later.
+- texto:
+    es: Los engranajes de Babbage con la electricidad
+    en: Babbage's gears with electricity
+  porque:
+    es: La máquina de Babbage era mecánica y no se llegó a construir.
+    en: Babbage's machine was mechanical and was never built.
+- texto:
+    es: El álgebra de Boole con los circuitos de interruptores
+    en: Boolean algebra with switching circuits
+  correcta: true
+  porque:
+    es: Mostró que esa matemática servía para diseñarlos.
+    en: He showed that this mathematics could be used to design them.
+- texto:
+    es: El programa con la memoria
+    en: The program with the memory
+  porque:
+    es: El programa almacenado se describe en 1945.
+    en: The stored program was described in 1945.
+pistas:
+- es: Unió unas matemáticas del siglo anterior con algo eléctrico.
+  en: He joined some mathematics from the previous century with something electrical.
+explicacion:
+  es: 'Es un momento clave de la [[historia-del-computador|historia]]: la lógica se vuelve circuito.'
+  en: 'It is a key moment in the [[historia-del-computador|history]]: logic becomes a circuit.'

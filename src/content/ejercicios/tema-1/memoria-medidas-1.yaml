@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- byte
+- memoria
+enunciado:
+  es: Un sensor guarda una medida de 4 bytes cada 15 minutos. ¿Cuántos bytes ocupa un día entero?
+  en: A sensor stores a measurement of 4 bytes every 15 minutes. How many bytes does a whole day take
+    up?
+base: 10
+solucion: '384'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Cuenta primero las medidas de una hora.
+  en: First count the measurements in an hour.
+explicacion:
+  es: En una hora hay 4 medidas; en un día, 96. A 4 bytes cada una, 384 [[byte|bytes]].
+  en: In an hour there are 4 measurements; in a day, 96. At 4 bytes each, 384 [[byte|bytes]].

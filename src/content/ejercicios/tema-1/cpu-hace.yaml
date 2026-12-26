@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- procesador
+enunciado:
+  es: ¿Qué hace el procesador?
+  en: What does the processor do?
+opciones:
+- texto:
+    es: Convierte la temperatura en un número
+    en: It turns the temperature into a number
+  porque:
+    es: Eso lo hace el sensor, que es de entrada.
+    en: The sensor does that, and it is an input device.
+- texto:
+    es: Ejecuta las instrucciones del programa
+    en: It executes the instructions of the program
+  correcta: true
+  porque:
+    es: Suma, compara y decide cuál es la siguiente.
+    en: It adds, compares and decides which one is next.
+- texto:
+    es: Guarda los datos cuando se apaga el equipo
+    en: It keeps the data when the machine is off
+  porque:
+    es: De eso se encarga el almacenamiento, como un disco.
+    en: Storage, such as a disk, takes care of that.
+- texto:
+    es: Escribe los programas
+    en: It writes the programs
+  porque:
+    es: Los escriben personas; el procesador los ejecuta.
+    en: People write them; the processor executes them.
+pistas:
+- es: Es la parte activa del computador.
+  en: It is the active part of the computer.
+explicacion:
+  es: El [[procesador]] ejecuta instrucciones, una tras otra, al ritmo del reloj.
+  en: The [[procesador|processor]] executes instructions, one after another, at the pace of the clock.

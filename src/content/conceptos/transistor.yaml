@@ -1,0 +1,6 @@
+nombre: { es: "Transistor", en: "Transistor" }
+tipo: definicion
+definicion:
+  es: "Interruptor sin partes móviles: una tensión en un terminal deja pasar o no la corriente entre los otros dos."
+  en: "Switch with no moving parts: a voltage at one terminal lets the current flow or not between the other two."
+relacionados: [circuito-integrado, ley-de-moore]

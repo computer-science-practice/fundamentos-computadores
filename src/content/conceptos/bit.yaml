@@ -1,0 +1,10 @@
+nombre: { es: "Bit", en: "Bit" }
+tipo: definicion
+definicion:
+  es: "Unidad mínima de información: algo que vale 0 o 1. Lo que significa cada valor hay que acordarlo."
+  en: "Smallest unit of information: something that is 0 or 1. What each value means has to be agreed."
+ejemplo:
+  es: "1, ventana abierta; 0, cerrada."
+  en: "1, window open; 0, closed."
+alias: { es: ["cifra binaria"], en: ["binary digit"] }
+relacionados: [combinaciones-de-bits, byte]

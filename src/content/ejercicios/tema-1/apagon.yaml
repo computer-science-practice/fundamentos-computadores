@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria
+enunciado:
+  es: Se va la luz. ¿Qué se pierde?
+  en: The power goes off. What is lost?
+opciones:
+- texto:
+    es: Lo que había en el disco
+    en: What was on the disk
+  porque:
+    es: El almacenamiento conserva los datos sin corriente.
+    en: Storage keeps the data without power.
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: La memoria principal se borra.
+    en: Main memory is erased.
+- texto:
+    es: Todo lo que había en el computador
+    en: Everything in the computer
+  porque:
+    es: El almacenamiento no se borra.
+    en: Storage is not erased.
+- texto:
+    es: Lo que había en la memoria principal
+    en: What was in main memory
+  correcta: true
+  porque:
+    es: Necesita corriente para conservar los datos.
+    en: It needs power to keep its data.
+pistas:
+- es: Una de las dos memorias es rápida, pero olvidadiza.
+  en: One of the two memories is fast, but forgetful.
+explicacion:
+  es: La [[memoria]] principal se borra al quitar la corriente; el almacenamiento, no.
+  en: Main [[memoria|memory]] is erased when the power goes off; storage is not.

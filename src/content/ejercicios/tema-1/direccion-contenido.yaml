@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria
+enunciado:
+  es: En la dirección 12 de una memoria hay guardado un 30. ¿Qué es el 12?
+  en: Address 12 of a memory holds a 30. What is the 12?
+opciones:
+- texto:
+    es: El dato
+    en: The data
+  porque:
+    es: El dato es el 30.
+    en: The data is the 30.
+- texto:
+    es: El número de la casilla
+    en: The number of the box
+  correcta: true
+  porque:
+    es: La dirección dice dónde está el dato.
+    en: The address says where the data is.
+- texto:
+    es: La suma de lo guardado
+    en: The sum of what is stored
+  porque:
+    es: Las direcciones no dependen de lo que hay dentro.
+    en: Addresses do not depend on what is inside.
+- texto:
+    es: El tamaño de la memoria
+    en: The size of the memory
+  porque:
+    es: De la memoria solo se sabe que tiene, al menos, una casilla 12.
+    en: All we know about the memory is that it has at least a box 12.
+pistas:
+- es: Una memoria es como una calle con números en las puertas.
+  en: A memory is like a street with numbers on the doors.
+explicacion:
+  es: En la [[memoria]], la dirección es el número de la casilla; el contenido, lo que guarda.
+  en: In [[memoria|memory]], the address is the number of the box; the content, what it holds.

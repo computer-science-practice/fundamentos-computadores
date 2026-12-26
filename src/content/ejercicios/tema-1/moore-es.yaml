@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-moore
+enunciado:
+  es: ¿Qué es la ley de Moore?
+  en: What is Moore's law?
+opciones:
+- texto:
+    es: Una regla sobre el precio de la memoria
+    en: A rule about the price of memory
+  porque:
+    es: Habla de transistores.
+    en: It is about transistors.
+- texto:
+    es: Una observación sobre los transistores que caben en un chip
+    en: An observation about the transistors that fit on a chip
+  correcta: true
+  porque:
+    es: Se duplica cada dos años, más o menos.
+    en: It doubles every two years, more or less.
+- texto:
+    es: Una norma que obliga a los fabricantes
+    en: A regulation that manufacturers must follow
+  porque:
+    es: Nadie está obligado a cumplirla.
+    en: Nobody is obliged to follow it.
+- texto:
+    es: Una ley de la física que obliga a los chips a mejorar
+    en: A law of physics that forces chips to improve
+  porque:
+    es: No hay nada en la naturaleza que lo asegure.
+    en: Nothing in nature guarantees it.
+pistas:
+- es: La palabra "ley" engaña un poco.
+  en: The word "law" is a bit misleading.
+explicacion:
+  es: La [[ley-de-moore|ley de Moore]] es una observación, y su ritmo se está frenando.
+  en: '[[ley-de-moore|Moore''s law]] is an observation, and its pace is slowing down.'

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- combinaciones-de-bits
+enunciado:
+  es: ¿Cuántas combinaciones distintas hay con 6 bits?
+  en: How many different combinations are there with 6 bits?
+base: 10
+solucion: '64'
+pistas:
+- es: Cada bit que se añade duplica las que había.
+  en: Each bit you add doubles the ones there were.
+explicacion:
+  es: Con 6 bits hay 2⁶ = 64 [[combinaciones-de-bits|combinaciones]].
+  en: With 6 bits there are 2⁶ = 64 [[combinaciones-de-bits|combinations]].

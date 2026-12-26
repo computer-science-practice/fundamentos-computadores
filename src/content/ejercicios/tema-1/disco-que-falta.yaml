@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- multiplos-del-byte
+enunciado:
+  es: Un disco se vende como de 1 TB (1000⁴ bytes) y un programa dice que tiene unos 931 "GB". ¿Qué ha
+    pasado?
+  en: A disk is sold as 1 TB (1000⁴ bytes) and a program says it has about 931 "GB". What happened?
+opciones:
+- texto:
+    es: El disco tiene menos bytes de los que dice
+    en: The disk has fewer bytes than it claims
+  porque:
+    es: 'Tiene los mismos: cambia la unidad.'
+    en: 'It has the same number: the unit changes.'
+- texto:
+    es: Faltan los bytes que ocupa el propio programa
+    en: The bytes taken up by the program itself are missing
+  porque:
+    es: Un programa no ocupa 69 GB, y la diferencia sale exacta al cambiar de unidad.
+    en: A program does not take up 69 GB, and the difference is exactly the change of unit.
+- texto:
+    es: El programa cuenta en GiB, aunque escriba GB
+    en: The program counts in GiB, although it writes GB
+  correcta: true
+  porque:
+    es: 1000⁴ / 2³⁰ es algo más de 931.
+    en: 1000⁴ / 2³⁰ is a little over 931.
+- texto:
+    es: El programa cuenta en bits
+    en: The program counts in bits
+  porque:
+    es: Saldría un número ocho veces mayor.
+    en: That would give a number eight times larger.
+pistas:
+- es: Divide entre 1000³ y después entre 2³⁰.
+  en: Divide by 1000³ and then by 2³⁰.
+explicacion:
+  es: 'Es la misma cantidad con otra unidad: ver [[multiplos-del-byte|los múltiplos del byte]].'
+  en: 'It is the same amount with another unit: see [[multiplos-del-byte|the multiples of the byte]].'

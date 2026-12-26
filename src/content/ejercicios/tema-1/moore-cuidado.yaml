@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-moore
+- transistor
+enunciado:
+  es: ¿Por qué se frena la ley de Moore?
+  en: Why is Moore's law slowing down?
+opciones:
+- texto:
+    es: Porque un transistor ya mide pocos átomos
+    en: Because a transistor is only a few atoms wide
+  correcta: true
+  porque:
+    es: Ya no se pueden reducir al mismo ritmo.
+    en: They can no longer shrink at the same pace.
+- texto:
+    es: Porque Moore se equivocó en sus cálculos
+    en: Because Moore made a mistake in his calculations
+  porque:
+    es: La observación se cumplió durante décadas.
+    en: The observation held for decades.
+- texto:
+    es: Porque los bits ocupan cada vez más
+    en: Because bits take up more and more space
+  porque:
+    es: Un bit sigue siendo un bit.
+    en: A bit is still a bit.
+- texto:
+    es: Porque nadie necesita chips mejores
+    en: Because nobody needs better chips
+  porque:
+    es: Se siguen pidiendo chips con más transistores.
+    en: Chips with more transistors are still in demand.
+pistas:
+- es: Nada puede dividirse por la mitad para siempre.
+  en: Nothing can be halved for ever.
+explicacion:
+  es: La [[ley-de-moore|ley de Moore]] es una observación, con límites físicos.
+  en: '[[ley-de-moore|Moore''s law]] is an observation, with physical limits.'

@@ -1,0 +1,44 @@
+---
+title: Resumen
+description: Resúmenes de Fundamentos de Computadores para repasar.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Versión condensada de cada tema, pensada para repasar.
+
+## Representar la información
+
+1. [Qué es un computador](tema-1/)
+2. Sistemas de numeración y cambios de base
+3. Números naturales en binario
+4. Números enteros
+5. Números con decimales: coma fija y coma flotante
+6. Texto, imagen, sonido y otros códigos
+
+## Circuitos combinacionales
+
+7. Álgebra de Boole y funciones lógicas
+8. Puertas lógicas
+9. Simplificar con mapas de Karnaugh
+10. Bloques que eligen y codifican
+11. Bloques que calculan
+
+## Circuitos secuenciales
+
+12. Memoria y reloj: los biestables
+13. Registros, contadores y memoria RAM
+14. Grafos de estados
+15. Del grafo al circuito
+
+## De los circuitos al procesador
+
+16. Controlador y camino de datos
+17. Algoritmos hechos circuito
+
+## El computador
+
+18. Un procesador sencillo
+19. Programar en lenguaje máquina y ensamblador
+20. Cómo se mejora un computador
