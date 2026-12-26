@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- codigos-sobrantes
+enunciado:
+  es: Al simplificar, desde el código sobrante 11 se va siempre a 11. ¿Qué pasa si un fallo lleva allí
+    al circuito?
+  en: When simplifying, the unused code 11 always goes to 11. What happens if a fault takes the circuit
+    there?
+opciones:
+- texto:
+    es: Vuelve solo al estado inicial
+    en: It returns to the initial state by itself
+  porque:
+    es: No hay ninguna flecha que lo saque.
+    en: No arrow takes it out.
+- texto:
+    es: Se quema
+    en: It burns out
+  porque:
+    es: Solo deja de hacer lo que debía.
+    en: It just stops doing what it should.
+- texto:
+    es: Se queda atrapado hasta la puesta a cero
+    en: It is trapped until the reset
+  correcta: true
+  porque:
+    es: Conviene elegir las X para que haya salida.
+    en: It is best to choose the X so that there is a way out.
+- texto:
+    es: 'Nada: los indiferentes no cuentan'
+    en: 'Nothing: don''t cares do not matter'
+  porque:
+    es: El circuito construido hace algo concreto en cada caso.
+    en: The circuit as built does something specific in each case.
+pistas:
+- es: Sigue la flecha una y otra vez.
+  en: Follow the arrow again and again.
+explicacion:
+  es: Ver [[codigos-sobrantes]].
+  en: See [[codigos-sobrantes]].

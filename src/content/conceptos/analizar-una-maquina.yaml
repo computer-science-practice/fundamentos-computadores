@@ -1,0 +1,6 @@
+nombre: { es: "Analizar una máquina de estados", en: "Analysing a state machine" }
+tipo: metodo
+definicion:
+  es: "Del circuito, las funciones; de ellas, la tabla de transiciones; y de la tabla, el grafo, sin los estados inalcanzables."
+  en: "From the circuit, the functions; from them, the transition table; and from the table, the graph, without the unreachable states."
+relacionados: [analizar-un-circuito, grafo-de-estados]

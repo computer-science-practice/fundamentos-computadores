@@ -1,0 +1,42 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tabla-de-transiciones
+enunciado:
+  es: Con E0 = 00, E1 = 01, E2 = 10, E3 = 11. El circuito está en 01. ¿Qué código tendrá en el ciclo siguiente?
+  en: With E0 = 00, E1 = 01, E2 = 10, E3 = 11. The circuit is in 01. What code will it have in the next
+    cycle?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '0'
+      E1:
+        salida: '1'
+      E2:
+        salida: '1'
+      E3:
+        salida: '0'
+    arcos:
+    - de: E0
+      a: E0
+      si: '0'
+    - de: E0
+      a: E1
+      si: '1'
+    - de: E1
+      a: E2
+    - de: E2
+      a: E3
+    - de: E3
+      a: E0
+base: 2
+solucion: '10'
+cifras: 2
+pistas:
+- es: 01 es E1.
+  en: 01 is E1.
+explicacion:
+  es: De E1 se va siempre a E2, que es 10. Ver [[tabla-de-transiciones]].
+  en: From E1 it always goes to E2, which is 10. See [[tabla-de-transiciones]].

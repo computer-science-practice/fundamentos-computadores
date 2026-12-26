@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- partes-de-una-maquina
+- modelo-de-mealy
+enunciado:
+  es: Una salida es z = q1 · x. ¿Qué modelo es?
+  en: An output is z = q1 · x. Which model is it?
+opciones:
+- texto:
+    es: Moore, porque z depende del estado
+    en: Moore, because z depends on the state
+  porque:
+    es: Tendría que depender solo de él.
+    en: It would have to depend only on it.
+- texto:
+    es: Mealy, porque z depende de la entrada
+    en: Mealy, because z depends on the input
+  correcta: true
+  porque:
+    es: Si x cambia a mitad de ciclo, z también.
+    en: If x changes in the middle of a cycle, so does z.
+- texto:
+    es: 'Ninguno: falta q0'
+    en: 'Neither: q0 is missing'
+  porque:
+    es: Una función no tiene por qué usar todas.
+    en: A function does not have to use them all.
+- texto:
+    es: Los dos a la vez
+    en: Both at once
+  porque:
+    es: En Moore la x no puede aparecer.
+    en: In Moore x cannot appear.
+pistas:
+- es: Busca la x.
+  en: Look for the x.
+explicacion:
+  es: Ver [[partes-de-una-maquina]].
+  en: See [[partes-de-una-maquina]].

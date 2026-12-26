@@ -1,0 +1,6 @@
+nombre: { es: "Entradas de los biestables D", en: "Inputs of the D flip-flops" }
+tipo: regla
+definicion:
+  es: "Con biestables D, la entrada de cada uno es su bit del estado siguiente: una función del estado y las entradas."
+  en: "With D flip-flops, the input of each one is its bit of the next state: a function of the state and the inputs."
+relacionados: [biestable-d, metodo-de-karnaugh, tabla-de-transiciones]

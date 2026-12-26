@@ -1,0 +1,9 @@
+nombre: { es: "Códigos sobrantes", en: "Unused codes" }
+tipo: definicion
+definicion:
+  es: "Los que no corresponden a ningún estado. Se tratan como indiferentes, comprobando que el circuito pueda volver desde ellos."
+  en: "Those that match no state. They are treated as don't cares, checking that the circuit can get back from them."
+ejemplo:
+  es: "3 estados con 2 biestables: sobra el 11."
+  en: "3 states with 2 flip-flops: 11 is unused."
+relacionados: [indiferentes, codificar-los-estados]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-de-una-maquina
+enunciado:
+  es: ¿Qué parte de una máquina de estados lleva el reloj?
+  en: Which part of a state machine has the clock?
+opciones:
+- texto:
+    es: El circuito del estado siguiente
+    en: The next-state circuit
+  porque:
+    es: 'Es combinacional: calcula todo el rato.'
+    en: 'It is combinational: it computes all the time.'
+- texto:
+    es: Las tres
+    en: All three
+  porque:
+    es: Solo hacen falta flancos donde se guarda.
+    en: Edges are only needed where something is stored.
+- texto:
+    es: El circuito de la salida
+    en: The output circuit
+  porque:
+    es: También es combinacional.
+    en: It is combinational too.
+- texto:
+    es: El registro de estado
+    en: The state register
+  correcta: true
+  porque:
+    es: Es la única con memoria.
+    en: It is the only one with memory.
+pistas:
+- es: ¿Cuál guarda?
+  en: Which one stores?
+explicacion:
+  es: Ver [[partes-de-una-maquina]].
+  en: See [[partes-de-una-maquina]].

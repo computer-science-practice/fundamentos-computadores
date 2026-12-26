@@ -1,0 +1,103 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-transiciones
+enunciado:
+  es: Completa la tabla de transiciones con E0 = 00, E1 = 01, E2 = 10. En las filas que sobran, escribe
+    X.
+  en: Complete the transition table with E0 = 00, E1 = 01, E2 = 10. In the unused rows, write X.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0: {}
+      E1: {}
+      E2: {}
+    arcos:
+    - de: E0
+      a: E0
+      si: '0'
+      salida: '0'
+    - de: E0
+      a: E1
+      si: '1'
+      salida: '0'
+    - de: E1
+      a: E2
+      si: '0'
+      salida: '0'
+    - de: E1
+      a: E1
+      si: '1'
+      salida: '0'
+    - de: E2
+      a: E0
+      si: '0'
+      salida: '0'
+    - de: E2
+      a: E1
+      si: '1'
+      salida: '1'
+columnas:
+- q1
+- q0
+- x
+- D1
+- D0
+- z
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - ?1
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - ?0
+  - ?1
+  - ?0
+- - '1'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - ?X
+  - ?X
+  - ?X
+- - '1'
+  - '1'
+  - '1'
+  - ?X
+  - ?X
+  - ?X
+pistas:
+- es: Busca el código del estado actual, sigue la flecha y escribe el código del estado al que llega.
+  en: Find the code of the current state, follow the arrow and write the code of the state it arrives
+    at.
+explicacion:
+  es: 'Cada fila es una flecha: D1, D0 es el código de destino. Ver [[tabla-de-transiciones]].'
+  en: 'Each row is an arrow: D1, D0 is the destination code. See [[tabla-de-transiciones]].'

@@ -1,0 +1,57 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- tabla-de-transiciones
+enunciado:
+  es: Completa la tabla de transiciones con A = 0, B = 1.
+  en: Complete the transition table with A = 0, B = 1.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+    - de: A
+      a: B
+      si: '1'
+    - de: B
+      a: A
+      si: '0'
+    - de: B
+      a: B
+      si: '1'
+columnas:
+- q
+- x
+- D
+- z
+filas:
+- - '0'
+  - '0'
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - ?1
+  - ?0
+- - '1'
+  - '0'
+  - ?0
+  - ?1
+- - '1'
+  - '1'
+  - ?1
+  - ?1
+pistas:
+- es: Busca el código del estado actual, sigue la flecha y escribe el código del estado al que llega.
+  en: Find the code of the current state, follow the arrow and write the code of the state it arrives
+    at.
+explicacion:
+  es: 'Cada fila es una flecha: D es el código de destino. Ver [[tabla-de-transiciones]].'
+  en: 'Each row is an arrow: D is the destination code. See [[tabla-de-transiciones]].'

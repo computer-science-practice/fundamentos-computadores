@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Una máquina con 3 biestables, 1 bit de entrada y 2 de salida se hace con una ROM. ¿Cuántos bits
+    tiene cada palabra?
+  en: A machine with 3 flip-flops, 1 input bit and 2 output bits is made with a ROM. How many bits does
+    each word have?
+base: 10
+solucion: '5'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: La palabra son el estado siguiente y la salida.
+  en: The word is the next state and the output.
+explicacion:
+  es: 3 + 2 = 5. Ver [[tamano-de-la-rom-de-estados]].
+  en: 3 + 2 = 5. See [[tamano-de-la-rom-de-estados]].

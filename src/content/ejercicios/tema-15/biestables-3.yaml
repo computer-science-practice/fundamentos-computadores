@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-los-estados
+enunciado:
+  es: ¿Cuántos biestables hacen falta, como mínimo, para 9 estados?
+  en: How many flip-flops are needed, at least, for 9 states?
+base: 10
+solucion: '4'
+pistas:
+- es: 2ᵏ tiene que llegar al número de estados.
+  en: 2ᵏ must reach the number of states.
+explicacion:
+  es: 2⁴ = 16; 2³ = 8 no llega. Ver [[codificar-los-estados]].
+  en: 2⁴ = 16; 2³ = 8 is not enough. See [[codificar-los-estados]].

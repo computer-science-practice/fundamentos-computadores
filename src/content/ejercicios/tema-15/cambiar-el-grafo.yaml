@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maquina-con-rom
+enunciado:
+  es: Hay que cambiar una flecha de un grafo hecho con ROM. ¿Qué se toca?
+  en: An arrow of a graph made with a ROM has to be changed. What is modified?
+opciones:
+- texto:
+    es: El número de biestables
+    en: The number of flip-flops
+  porque:
+    es: Los estados son los mismos.
+    en: The states are the same.
+- texto:
+    es: La frecuencia del reloj
+    en: The clock frequency
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: El contenido de la ROM
+    en: The contents of the ROM
+  correcta: true
+  porque:
+    es: El circuito queda igual.
+    en: The circuit stays the same.
+- texto:
+    es: Las puertas de D1 y D0
+    en: The gates of D1 and D0
+  porque:
+    es: Con ROM no las hay.
+    en: With a ROM there are none.
+pistas:
+- es: ¿Dónde está escrita la tabla?
+  en: Where is the table written?
+explicacion:
+  es: Ver [[maquina-con-rom]].
+  en: See [[maquina-con-rom]].

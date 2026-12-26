@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "Una ROM recibe como dirección el estado y la entrada s. De su dato, dos bits van al registro de estado, cuya salida vuelve a la dirección, y el otro es la salida r.|A ROM receives the state and input s as its address. Of its data, two bits go to the state register, whose output goes back to the address, and the other one is output r."
+piezas:
+  s: { tipo: entrada, nombre: s, en: [0, 1.4] }
+  m: { tipo: bloque, nombre: ROM, izquierda: ['q:q1 q0', 's:s'], derecha: ['d:D1 D0', 'r:r'], ancho: 150, alto: 80, en: [1, 0] }
+  e: { tipo: bloque, nombre: "Estado|State", izquierda: ['e:'], derecha: ['s:'], reloj: true, ancho: 80, alto: 56, en: [2, -0.5] }
+  r: { tipo: salida, nombre: r, en: [3, 1.6] }
+cables: [{ de: s, a: m.s }, { de: m.d, a: e.e, bits: 2 }, { de: e.s, a: m.q, bits: 2 }, { de: m.r, a: r }]

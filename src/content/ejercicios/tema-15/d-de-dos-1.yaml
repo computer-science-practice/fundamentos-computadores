@@ -1,0 +1,40 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- entradas-de-los-biestables
+enunciado:
+  es: Con P = 0, I = 1. Escribe la suma de productos mínima de D, en función de q, x.
+  en: With P = 0, I = 1. Write the minimum sum of products of D, as a function of q, x.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      P:
+        salida: '0'
+      I:
+        salida: '1'
+    arcos:
+    - de: P
+      a: P
+      si: '0'
+    - de: P
+      a: I
+      si: '1'
+    - de: I
+      a: I
+      si: '0'
+    - de: I
+      a: P
+      si: '1'
+variables:
+- q
+- x
+solucion: q'x + qx'
+forma: minima
+nombre: D
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+explicacion:
+  es: 'D vale 1 en las filas 1, 2: D = q''x + qx''. Ver [[entradas-de-los-biestables]].'
+  en: 'D is 1 in rows 1, 2: D = q''x + qx''. See [[entradas-de-los-biestables]].'

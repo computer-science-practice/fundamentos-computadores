@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tabla-de-transiciones
+enunciado:
+  es: ¿Cuántas filas tiene la tabla de transiciones de una máquina con 2 biestables y 2 entradas de un
+    bit?
+  en: How many rows does the transition table of a machine with 2 flip-flops and 2 one-bit inputs have?
+base: 10
+solucion: '16'
+pistas:
+- es: Como una tabla de verdad de cuatro variables.
+  en: Like a truth table with four variables.
+explicacion:
+  es: 2 × 2 × 2 × 2 = 16. Ver [[tabla-de-transiciones]].
+  en: 2 × 2 × 2 × 2 = 16. See [[tabla-de-transiciones]].

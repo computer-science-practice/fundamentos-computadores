@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- analizar-una-maquina
+enunciado:
+  es: Una máquina con dos biestables D tiene D1 = q1 + q0x y D0 = q0 + x, y empieza en 00. ¿A cuántos
+    estados puede llegar, contando el inicial?
+  en: A machine with two D flip-flops has D1 = q1 + q0x and D0 = q0 + x, and starts in 00. How many states
+    can it reach, counting the initial one?
+base: 10
+solucion: '3'
+pistas:
+- es: Empieza en 00 y sigue las dos flechas de cada estado nuevo.
+  en: Start in 00 and follow the two arrows of each new state.
+explicacion:
+  es: 00, 01, 11. Ver [[analizar-una-maquina]].
+  en: 00, 01, 11. See [[analizar-una-maquina]].

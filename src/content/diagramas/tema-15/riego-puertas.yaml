@@ -1,0 +1,3 @@
+tipo: circuito
+variables: [q1, q0, s]
+funciones: { D1: "q1'q0 + q1q0'", D0: "q0's + q1q0'" }

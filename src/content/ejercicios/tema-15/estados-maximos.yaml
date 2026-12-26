@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-los-estados
+enunciado:
+  es: ¿Cuántos estados distintos puede tener, como mucho, una máquina con 5 biestables?
+  en: How many different states can a machine with 5 flip-flops have, at most?
+base: 10
+solucion: '32'
+pistas:
+- es: Un código por estado.
+  en: One code per state.
+explicacion:
+  es: 2⁵ = 32. Ver [[codificar-los-estados]].
+  en: 2⁵ = 32. See [[codificar-los-estados]].

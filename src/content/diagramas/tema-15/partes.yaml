@@ -1,0 +1,9 @@
+tipo: circuito
+descripcion: "La entrada y el estado entran en el bloque del estado siguiente. Su resultado entra en el registro de estado, y la salida del registro va al bloque de la salida y vuelve al del estado siguiente.|The input and the state go into the next-state block. Its result goes into the state register, and the output of the register goes to the output block and back to the next-state one."
+piezas:
+  x: { tipo: entrada, nombre: x, en: [0, 0] }
+  s: { tipo: bloque, nombre: "Estado siguiente|Next state", izquierda: ['a:', 'b:'], derecha: ['q:'], ancho: 140, en: [1, 0] }
+  r: { tipo: bloque, nombre: "Estado|State", izquierda: ['e:'], derecha: ['s:'], reloj: true, ancho: 80, alto: 56, en: [2, 0] }
+  o: { tipo: bloque, nombre: "Salida|Output", izquierda: ['a:'], derecha: ['q:'], ancho: 80, alto: 56, en: [3, 0] }
+  z: { tipo: salida, nombre: z, en: [4, 0.3] }
+cables: [{ de: x, a: s.a }, { de: s.q, a: r.e, bits: 2 }, { de: r.s, a: o.a, bits: 2 }, { de: r.s, a: s.b }, { de: o.q, a: z }]

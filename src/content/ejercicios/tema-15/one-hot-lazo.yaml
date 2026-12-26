@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- un-biestable-por-estado
+enunciado:
+  es: Con un biestable por estado, a A llega su propio lazo con x' y una flecha de B con x. ¿Cuál es la
+    D de A? Escribe a y b para los biestables de A y B.
+  en: With one flip-flop per state, A receives its own loop with x' and an arrow from B with x. What is
+    the D of A? Write a and b for the flip-flops of A and B.
+variables:
+- a
+- b
+- x
+solucion: ax' + bx
+forma: suma
+nombre: D
+pistas:
+- es: El lazo también es una flecha que llega.
+  en: The loop is also an arrow that arrives.
+explicacion:
+  es: Ver [[un-biestable-por-estado]].
+  en: See [[un-biestable-por-estado]].

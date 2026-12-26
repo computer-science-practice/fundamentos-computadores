@@ -1,0 +1,6 @@
+nombre: { es: "Tabla de transiciones", en: "Transition table" }
+tipo: definicion
+definicion:
+  es: "Tabla de estados con los códigos: con el estado actual y las entradas, el estado siguiente y la salida, en bits."
+  en: "State table with the codes: from the current state and the inputs, the next state and the output, in bits."
+relacionados: [tabla-de-estados, tabla-de-verdad, entradas-de-los-biestables]

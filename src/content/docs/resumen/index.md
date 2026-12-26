@@ -30,7 +30,7 @@ Versión condensada de cada tema, pensada para repasar.
 12. [Memoria y reloj: los biestables](tema-12/)
 13. [Registros, contadores y memoria RAM](tema-13/)
 14. [Grafos de estados](tema-14/)
-15. Del grafo al circuito
+15. [Del grafo al circuito](tema-15/)
 
 ## De los circuitos al procesador
 

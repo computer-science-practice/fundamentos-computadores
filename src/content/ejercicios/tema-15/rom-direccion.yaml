@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maquina-con-rom
+enunciado:
+  es: En una máquina de estados con ROM, ¿qué forma la dirección?
+  en: In a state machine with a ROM, what forms the address?
+opciones:
+- texto:
+    es: El estado siguiente y la salida
+    en: The next state and the output
+  porque:
+    es: Eso es lo que hay en cada palabra.
+    en: That is what each word contains.
+- texto:
+    es: El estado actual y las entradas
+    en: The current state and the inputs
+  correcta: true
+  porque:
+    es: Una dirección por fila de la tabla.
+    en: One address per row of the table.
+- texto:
+    es: Solo las entradas
+    en: Only the inputs
+  porque:
+    es: La ROM no recordaría dónde está.
+    en: The ROM would not remember where it is.
+- texto:
+    es: Un contador
+    en: A counter
+  porque:
+    es: Solo en máquinas que recorren siempre lo mismo.
+    en: Only in machines that always follow the same path.
+pistas:
+- es: ¿Qué hay a la izquierda en la tabla?
+  en: What is on the left of the table?
+explicacion:
+  es: Ver [[maquina-con-rom]].
+  en: See [[maquina-con-rom]].

@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: media
+conceptos:
+- maquina-con-rom
+- tabla-de-transiciones
+enunciado:
+  es: Un grafo tiene 8 estados, una entrada x y una salida z de 4 bits. Está hecho con una ROM de dirección
+    q2 q1 q0 x y palabra D2 D1 D0 z. Del estado 5, con x = 1, se va al 2, y la salida del estado 5 es
+    1001. ¿Qué palabra hay en esa dirección, en hexadecimal?
+  en: A graph has 8 states, an input x and a 4-bit output z. It is made with a ROM with address q2 q1
+    q0 x and word D2 D1 D0 z. From state 5, with x = 1, it goes to 2, and the output of state 5 is 1001.
+    Which word is at that address, in hexadecimal?
+base: 16
+solucion: '29'
+cifras: 2
+pistas:
+- es: 'La palabra tiene 7 bits: el estado siguiente y la salida.'
+  en: 'The word has 7 bits: the next state and the output.'
+explicacion:
+  es: 010 1001 = 29₁₆, en la dirección 1011. Ver [[maquina-con-rom]].
+  en: 010 1001 = 29₁₆, at address 1011. See [[maquina-con-rom]].

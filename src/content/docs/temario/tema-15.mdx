@@ -1,0 +1,141 @@
+---
+title: 'Tema 15. Del grafo al circuito'
+description: 'Construir un grafo de estados: biestables para el estado, puertas o una ROM para lo demás. Y el camino contrario, de un circuito a su grafo.'
+sidebar:
+  label: '15. Del grafo al circuito'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El grafo del tema 14 dice qué hace el riego. Falta construirlo, y ya están todas las piezas: biestables para recordar el estado y un circuito combinacional para decidir el siguiente.
+
+## La forma del circuito
+
+<Explica concepto="partes-de-una-maquina">
+
+Toda máquina de estados tiene tres partes:
+
+- El **registro de estado**: biestables D que guardan el estado actual.
+- El **estado siguiente**: un circuito combinacional que, con el estado y las entradas, calcula qué se guardará en el flanco.
+- La **salida**: otro circuito combinacional. En Moore solo mira el estado; en Mealy, también las entradas.
+
+<Diagrama nombre="tema-15/partes" />
+
+</Explica>
+
+<Explica concepto="codificar-los-estados">
+
+Los biestables guardan bits, así que a cada estado se le da un **código**. Con k biestables hay 2ᵏ códigos: para n estados hacen falta los suficientes para que **2ᵏ ≥ n**. Al estado inicial se le suele dar el 0, que es lo que deja la puesta a cero.
+
+**Ejemplo.** El riego tiene cuatro estados: dos biestables, q1 y q0, con E0 = 00, E1 = 01, E2 = 10 y E3 = 11. Con cinco estados harían falta tres.
+
+</Explica>
+
+## De la tabla a las puertas
+
+<Explica concepto="tabla-de-transiciones">
+
+La **tabla de transiciones** es la tabla de estados con los códigos. A la izquierda, el estado actual y las entradas; a la derecha, el estado siguiente y la salida. Tiene una fila por combinación, como una tabla de verdad.
+
+| q1 | q0 | s | D1 | D0 | r |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 1 | 0 |
+| 0 | 1 | 0 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 1 | 1 |
+| 1 | 0 | 1 | 1 | 1 | 1 |
+| 1 | 1 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 0 | 0 | 0 |
+
+</Explica>
+
+<Explica concepto="entradas-de-los-biestables">
+
+Un biestable D guarda lo que tiene en su entrada. Por eso, para que después valga el bit que se quiere, basta con ponerle ese bit: **D es el estado siguiente**. D1 y D0 son funciones normales de q1, q0 y s, y se simplifican con un mapa de Karnaugh.
+
+**Ejemplo.** En el riego:
+
+- D1 = q1'q0 + q1q0'
+- D0 = q0's + q1q0'
+- r = q1'q0 + q1q0'
+
+La salida r es la misma función que D1: se construye una sola vez.
+
+<Diagrama nombre="tema-15/riego-puertas" />
+
+D1 y D0 van a los dos biestables, y de ellos salen q1 y q0.
+
+</Explica>
+
+<Explica concepto="codigos-sobrantes">
+
+Si sobran códigos, no corresponden a ningún estado: en la tabla, sus filas llevan **X** y sirven de indiferentes.
+
+**Ejemplo.** Un semáforo tiene tres estados: verde 00, ámbar 01 y rojo 10. Del ámbar va al rojo, así que D1 vale 1 en las filas 01·; con las filas 11· indiferentes, D1 = q0, y no q1'q0.
+
+Al simplificar, cada X acaba valiendo 0 o 1. Conviene mirar **a dónde se iría desde el código sobrante**, por si un fallo eléctrico llevara a él: tiene que poder volver a un estado de verdad.
+
+</Explica>
+
+<Explica concepto="construir-una-maquina">
+
+Los pasos, del grafo al circuito:
+
+1. **Codifica** los estados.
+2. Escribe la **tabla de transiciones**, con X en los códigos sobrantes.
+3. **Simplifica** cada D y cada salida.
+4. Dibuja las puertas y los biestables, con el mismo reloj y la puesta a cero.
+
+</Explica>
+
+## Con una ROM
+
+<Explica concepto="maquina-con-rom">
+
+La tabla de transiciones también se puede guardar **entera en una ROM**. El estado y las entradas forman la **dirección**; cada palabra guarda el estado siguiente y las salidas. No hay que simplificar nada, y para cambiar el grafo basta con cambiar la ROM.
+
+<Diagrama nombre="tema-15/con-rom" />
+
+**Ejemplo.** En el riego, la dirección es q1 q0 s y la palabra, D1 D0 r. Son las filas de la tabla, en orden y en hexadecimal: 0, 2, 5, 5, 7, 7, 0, 0.
+
+</Explica>
+
+<Explica concepto="tamano-de-la-rom-de-estados">
+
+Con k biestables, e bits de entrada y m de salida, la ROM tiene **2ᵏ⁺ᵉ palabras de k + m bits**.
+
+**Ejemplo.** El riego: 2³ palabras de 3 bits, 24 en total. Con 6 estados (k = 3), 2 entradas y 4 salidas: 2⁵ = 32 palabras de 7 bits, 224.
+
+Se cuentan todas las direcciones, también las de los códigos sobrantes: la ROM las tiene aunque no se usen.
+
+</Explica>
+
+## El camino contrario
+
+<Explica concepto="analizar-una-maquina">
+
+De un circuito a su grafo:
+
+1. Escribe la función de cada D y de la salida.
+2. Rellena la tabla de transiciones, fila a fila.
+3. Dibuja un estado por código y sigue las filas.
+4. Descarta los estados a los que **no se puede llegar** desde el inicial.
+
+**Ejemplo.** Un biestable con D = q ⊕ x y salida z = q. Con x = 0 se queda como está; con x = 1 cambia. La salida dice si ha llegado un número impar de unos.
+
+</Explica>
+
+<Explica concepto="un-biestable-por-estado">
+
+Otra forma de codificar es usar **un biestable por estado**: siempre hay uno solo a 1. Gasta más biestables, pero cada función sale directa del grafo: D de un estado es la suma de las flechas que llegan a él. Se usa mucho cuando los biestables sobran.
+
+**Ejemplo.** En el riego, con q0 a q3: D0 = q0s' + q3, D1 = q0s, D2 = q1, D3 = q2 y r = q1 + q2.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 15](../../ejercicios/tema-15/), q1 q0 es el código del estado, con q1 el de más peso, y las variables se escriben en el orden q1, q0 y entradas.

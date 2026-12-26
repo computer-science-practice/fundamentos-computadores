@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maquina-con-rom
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Una máquina pasa de 2 a 6 bits de entrada, y en cada estado solo se mira uno. ¿Qué le pasa a su
+    ROM?
+  en: A machine goes from 2 to 6 input bits, and in each state only one is looked at. What happens to
+    its ROM?
+opciones:
+- texto:
+    es: Tiene 4 palabras más
+    en: It has 4 more words
+  porque:
+    es: 'No se suman: se multiplican.'
+    en: 'They are not added: they multiply.'
+- texto:
+    es: Cada palabra tiene 4 bits más
+    en: Each word has 4 more bits
+  porque:
+    es: Las entradas no van en la palabra.
+    en: The inputs are not in the word.
+- texto:
+    es: Se multiplica por 16, casi toda repetida
+    en: It is multiplied by 16, nearly all repeated
+  correcta: true
+  porque:
+    es: Cada entrada nueva la duplica, se use o no.
+    en: Each new input doubles it, whether used or not.
+- texto:
+    es: 'Queda igual: solo se mira una entrada'
+    en: 'It stays the same: only one input is looked at'
+  porque:
+    es: Las seis van a la dirección.
+    en: All six go to the address.
+pistas:
+- es: Cada bit de dirección duplica las palabras.
+  en: Each address bit doubles the words.
+explicacion:
+  es: Se arregla eligiendo la entrada con un multiplexor que manda el estado. Ver [[tamano-de-la-rom-de-estados]].
+  en: It is solved by choosing the input with a multiplexer controlled by the state. See [[tamano-de-la-rom-de-estados]].

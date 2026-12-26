@@ -51,7 +51,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 12. [Memoria y reloj: los biestables](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. [Registros, contadores y memoria RAM](temario/tema-13/) · [resumen](resumen/tema-13/) · [ejercicios](ejercicios/tema-13/) · [examen](ejercicios/tema-13/examen/)
 14. [Grafos de estados](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/) · [examen](ejercicios/tema-14/examen/)
-15. Del grafo al circuito
+15. [Del grafo al circuito](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
 
 ### De los circuitos al procesador
 

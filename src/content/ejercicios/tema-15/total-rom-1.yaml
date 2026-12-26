@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Una máquina con 2 biestables, 2 bits de entrada y 1 de salida se hace con una ROM. ¿Cuántos bits
+    guarda en total?
+  en: A machine with 2 flip-flops, 2 input bits and 1 output bit is made with a ROM. How many bits does
+    it store in all?
+base: 10
+solucion: '48'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Palabras por bits de cada una.
+  en: Words times bits in each one.
+explicacion:
+  es: 2⁴ × (2 + 1) = 16 × 3 = 48. Ver [[tamano-de-la-rom-de-estados]].
+  en: 2⁴ × (2 + 1) = 16 × 3 = 48. See [[tamano-de-la-rom-de-estados]].

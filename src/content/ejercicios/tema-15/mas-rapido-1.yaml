@@ -1,0 +1,23 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- periodo-minimo
+- partes-de-una-maquina
+enunciado:
+  es: En una máquina de estados, el biestable tarda 2 ns en cambiar su salida y necesita la entrada quieta
+    1 ns antes del flanco. Cada puerta tarda 1 ns, y el camino más largo del estado siguiente tiene 3.
+    ¿Cuál es el periodo mínimo?
+  en: In a state machine, the flip-flop takes 2 ns to change its output and needs its input steady for
+    1 ns before the edge. Each gate takes 1 ns, and the longest path of the next state has 3. What is
+    the minimum period?
+base: 10
+solucion: '6'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: 'Del estado al estado: biestable, puertas y margen.'
+  en: 'From state to state: flip-flop, gates and margin.'
+explicacion:
+  es: 2 + 3 × 1 + 1 = 6. Ver [[periodo-minimo]].
+  en: 2 + 3 × 1 + 1 = 6. See [[periodo-minimo]].

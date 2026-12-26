@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- entradas-de-los-biestables
+enunciado:
+  es: Con biestables D, ¿qué hay que poner en la entrada D1?
+  en: With D flip-flops, what must be put on input D1?
+opciones:
+- texto:
+    es: Un 1 si el bit tiene que cambiar
+    en: A 1 if the bit has to change
+  porque:
+    es: Eso sería con un biestable T.
+    en: That would be with a T flip-flop.
+- texto:
+    es: El bit 1 del estado siguiente
+    en: Bit 1 of the next state
+  correcta: true
+  porque:
+    es: Lo que haya se guarda en el flanco.
+    en: Whatever is there is stored at the edge.
+- texto:
+    es: El bit 1 del estado actual
+    en: Bit 1 of the current state
+  porque:
+    es: El estado no cambiaría nunca.
+    en: The state would never change.
+- texto:
+    es: La salida del circuito
+    en: The output of the circuit
+  porque:
+    es: La salida es otra función.
+    en: The output is another function.
+pistas:
+- es: ¿Qué hace un biestable D en el flanco?
+  en: What does a D flip-flop do at the edge?
+explicacion:
+  es: Ver [[entradas-de-los-biestables]].
+  en: See [[entradas-de-los-biestables]].

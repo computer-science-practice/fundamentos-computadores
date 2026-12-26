@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Una máquina con 4 biestables, 1 bit de entrada y 4 de salida se hace con una ROM. ¿Cuántos bits
+    guarda en total?
+  en: A machine with 4 flip-flops, 1 input bit and 4 output bits is made with a ROM. How many bits does
+    it store in all?
+base: 10
+solucion: '256'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Palabras por bits de cada una.
+  en: Words times bits in each one.
+explicacion:
+  es: 2⁵ × (4 + 4) = 32 × 8 = 256. Ver [[tamano-de-la-rom-de-estados]].
+  en: 2⁵ × (4 + 4) = 32 × 8 = 256. See [[tamano-de-la-rom-de-estados]].

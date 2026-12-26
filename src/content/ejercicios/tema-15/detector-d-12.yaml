@@ -1,0 +1,80 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- entradas-de-los-biestables
+- metodo-de-karnaugh
+enunciado:
+  es: Con E0 = 00, E1 = 01, E2 = 10. Escribe la suma de productos mínima de D1, en función de q1, q0,
+    b, s. Los códigos sobrantes son indiferentes.
+  en: With E0 = 00, E1 = 01, E2 = 10. Write the minimum sum of products of D1, as a function of q1, q0,
+    b, s. The unused codes are don't cares.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '00'
+      E1:
+        salida: '01'
+      E2:
+        salida: '11'
+    arcos:
+    - de: E0
+      a: E0
+      si: '00'
+    - de: E0
+      a: E1
+      si: '01'
+    - de: E0
+      a: E0
+      si: '10'
+    - de: E0
+      a: E0
+      si: '11'
+    - de: E1
+      a: E1
+      si: '00'
+    - de: E1
+      a: E2
+      si: '01'
+    - de: E1
+      a: E0
+      si: '10'
+    - de: E1
+      a: E1
+      si: '11'
+    - de: E2
+      a: E2
+      si: '00'
+    - de: E2
+      a: E2
+      si: '01'
+    - de: E2
+      a: E1
+      si: '10'
+    - de: E2
+      a: E2
+      si: '11'
+variables:
+- q1
+- q0
+- b
+- s
+solucion: q1b' + q1s + q0b's
+forma: minima
+nombre: D1
+indiferentes:
+- 12
+- 13
+- 14
+- 15
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+- es: Pasa la columna a un mapa de Karnaugh.
+  en: Turn the column into a Karnaugh map.
+explicacion:
+  es: 'D1 vale 1 en las filas 5, 8, 9, 11, con 12, 13, 14, 15 indiferentes: D1 = q1b'' + q1s + q0b''s.
+    Ver [[entradas-de-los-biestables]].'
+  en: 'D1 is 1 in rows 5, 8, 9, 11, with 12, 13, 14, 15 as don''t cares: D1 = q1b'' + q1s + q0b''s. See
+    [[entradas-de-los-biestables]].'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- un-biestable-por-estado
+- puesta-a-cero
+enunciado:
+  es: Con un biestable por estado, ¿basta con poner todos a cero al empezar?
+  en: With one flip-flop per state, is it enough to reset them all at the start?
+opciones:
+- texto:
+    es: Sí, si el reloj está parado
+    en: Yes, if the clock is stopped
+  porque:
+    es: El reloj no cambia los códigos.
+    en: The clock does not change the codes.
+- texto:
+    es: 'No: el del estado inicial tiene que valer 1'
+    en: 'No: that of the initial state must be 1'
+  correcta: true
+  porque:
+    es: Todo a 0 no es ningún estado.
+    en: All at 0 is no state.
+- texto:
+    es: 'No: tienen que valer todos 1'
+    en: 'No: they must all be 1'
+  porque:
+    es: Siempre hay uno solo a 1.
+    en: Exactly one is always at 1.
+- texto:
+    es: 'Sí: 00…0 es siempre el estado inicial'
+    en: 'Yes: 00…0 is always the initial state'
+  porque:
+    es: Eso pasa con la codificación en binario.
+    en: That happens with binary encoding.
+pistas:
+- es: ¿Cuántos biestables están a 1 en cada momento?
+  en: How many flip-flops are at 1 at any moment?
+explicacion:
+  es: Ver [[un-biestable-por-estado]].
+  en: See [[un-biestable-por-estado]].

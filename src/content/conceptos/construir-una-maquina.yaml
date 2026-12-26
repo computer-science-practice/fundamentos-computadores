@@ -1,0 +1,6 @@
+nombre: { es: "Construir una máquina de estados", en: "Building a state machine" }
+tipo: metodo
+definicion:
+  es: "Codificar, escribir la tabla de transiciones, simplificar cada D y cada salida, y dibujar puertas y biestables."
+  en: "Encode, write the transition table, simplify each D and each output, and draw gates and flip-flops."
+relacionados: [codificar-los-estados, tabla-de-transiciones, entradas-de-los-biestables]

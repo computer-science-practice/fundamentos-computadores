@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codigos-sobrantes
+- analizar-una-maquina
+enunciado:
+  es: En el semáforo del temario, D1 = q0 y D0 = q1'q0'x. Un fallo lo deja en 11, que no es ningún estado.
+    ¿A qué código va en el flanco siguiente?
+  en: In the traffic light from the notes, D1 = q0 and D0 = q1'q0'x. A fault leaves it in 11, which is
+    no state. Which code does it go to at the next edge?
+base: 2
+solucion: '10'
+cifras: 2
+pistas:
+- es: Sustituye q1 = 1 y q0 = 1.
+  en: Substitute q1 = 1 and q0 = 1.
+explicacion:
+  es: 'D1 = 1 y D0 = 0: va al rojo, 10, y sigue con normalidad. Ver [[codigos-sobrantes]].'
+  en: 'D1 = 1 and D0 = 0: it goes to red, 10, and carries on normally. See [[codigos-sobrantes]].'

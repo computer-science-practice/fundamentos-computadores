@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- un-biestable-por-estado
+enunciado:
+  es: Con un biestable por estado, ¿cuántos biestables necesita un grafo de 10 estados?
+  en: With one flip-flop per state, how many flip-flops does a 10-state graph need?
+base: 10
+solucion: '10'
+pistas:
+- es: Uno para cada uno.
+  en: One for each.
+explicacion:
+  es: Con el mínimo serían 4. Ver [[un-biestable-por-estado]].
+  en: With the minimum it would be 4. See [[un-biestable-por-estado]].

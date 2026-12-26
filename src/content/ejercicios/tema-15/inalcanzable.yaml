@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analizar-una-maquina
+enunciado:
+  es: ¿Verdadero o falso? Un estado al que no llega ninguna flecha desde el inicial se puede quitar del
+    grafo sin que cambie lo que hace.
+  en: True or false? A state that no path from the initial one reaches can be removed from the graph without
+    changing what it does.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Estará alguna vez el circuito en él?
+  en: Will the circuit ever be in it?
+explicacion:
+  es: Nunca se pasa por él. Ver [[analizar-una-maquina]].
+  en: It is never visited. See [[analizar-una-maquina]].

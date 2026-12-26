@@ -1,0 +1,12 @@
+nombre: { es: "Tamaño de la ROM de una máquina de estados", en: "ROM size of a state machine" }
+tipo: regla
+definicion:
+  es: "Con k biestables, e bits de entrada y m de salida: 2ᵏ⁺ᵉ palabras de k + m bits."
+  en: "With k flip-flops, e input bits and m output bits: 2ᵏ⁺ᵉ words of k + m bits."
+ejemplo:
+  es: "k = 2, e = 1, m = 1: 8 × 3."
+  en: "k = 2, e = 1, m = 1: 8 × 3."
+relacionados: [maquina-con-rom, tamano-de-una-rom]
+errores:
+  - es: "Contar solo los estados que se usan, en vez de todas las direcciones."
+    en: "Counting only the states in use, instead of all the addresses."

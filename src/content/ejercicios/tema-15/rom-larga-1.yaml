@@ -1,0 +1,114 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- maquina-con-rom
+- tabla-de-transiciones
+enunciado:
+  es: 'Un ventilador con tres velocidades: b baja una y s la sube; la salida z1 z0 mueve el motor. Con
+    E0 = 00, E1 = 01, E2 = 10, se hace con una ROM. La dirección es q1 q0 b s y la palabra, D1 D0 z1 z0.
+    Escribe su contenido en hexadecimal. En las direcciones que sobran hay un 0.'
+  en: 'A fan with three speeds: b lowers it and s raises it; output z1 z0 drives the motor. With E0 =
+    00, E1 = 01, E2 = 10, it is made with a ROM. The address is q1 q0 b s and the word, D1 D0 z1 z0. Write
+    its contents in hexadecimal. The unused addresses hold a 0.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '00'
+      E1:
+        salida: '01'
+      E2:
+        salida: '11'
+    arcos:
+    - de: E0
+      a: E0
+      si: '00'
+    - de: E0
+      a: E1
+      si: '01'
+    - de: E0
+      a: E0
+      si: '10'
+    - de: E0
+      a: E0
+      si: '11'
+    - de: E1
+      a: E1
+      si: '00'
+    - de: E1
+      a: E2
+      si: '01'
+    - de: E1
+      a: E0
+      si: '10'
+    - de: E1
+      a: E1
+      si: '11'
+    - de: E2
+      a: E2
+      si: '00'
+    - de: E2
+      a: E2
+      si: '01'
+    - de: E2
+      a: E1
+      si: '10'
+    - de: E2
+      a: E2
+      si: '11'
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '0000'
+  - ?0
+  - '1000'
+  - ?B
+- - '0001'
+  - ?4
+  - '1001'
+  - ?B
+- - '0010'
+  - ?0
+  - '1010'
+  - ?7
+- - '0011'
+  - ?0
+  - '1011'
+  - ?B
+- - '0100'
+  - ?5
+  - '1100'
+  - ?0
+- - '0101'
+  - ?9
+  - '1101'
+  - ?0
+- - '0110'
+  - ?1
+  - '1110'
+  - ?0
+- - '0111'
+  - ?5
+  - '1111'
+  - ?0
+casillas:
+- texto
+- hex
+- texto
+- hex
+pistas:
+- es: Escribe la palabra en binario y pásala a hexadecimal, contando desde la derecha.
+  en: Write the word in binary and turn it into hexadecimal, counting from the right.
+explicacion:
+  es: 'En binario: 0000, 0100, 0000, 0000, 0101, 1001, 0001, 0101, 1011, 1011, 0111, 1011, 0000, 0000,
+    0000, 0000. Ver [[maquina-con-rom]].'
+  en: 'In binary: 0000, 0100, 0000, 0000, 0101, 1001, 0001, 0101, 1011, 1011, 0111, 1011, 0000, 0000,
+    0000, 0000. See [[maquina-con-rom]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- construir-una-maquina
+enunciado:
+  es: ¿Qué se hace justo después de codificar los estados?
+  en: What is done right after encoding the states?
+opciones:
+- texto:
+    es: Los mapas de Karnaugh
+    en: The Karnaugh maps
+  porque:
+    es: Se sacan de la tabla.
+    en: They come from the table.
+- texto:
+    es: El grafo
+    en: The graph
+  porque:
+    es: Es lo primero.
+    en: It comes first.
+- texto:
+    es: El dibujo de las puertas
+    en: The drawing of the gates
+  porque:
+    es: Es lo último.
+    en: It comes last.
+- texto:
+    es: La tabla de transiciones
+    en: The transition table
+  correcta: true
+  porque:
+    es: Con los códigos ya se puede escribir en bits.
+    en: With the codes it can now be written in bits.
+pistas:
+- es: Hacen falta las filas para poder simplificar.
+  en: The rows are needed before simplifying.
+explicacion:
+  es: Ver [[construir-una-maquina]].
+  en: See [[construir-una-maquina]].

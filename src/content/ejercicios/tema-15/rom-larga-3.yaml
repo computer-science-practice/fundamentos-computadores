@@ -1,0 +1,99 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- maquina-con-rom
+- tabla-de-transiciones
+enunciado:
+  es: Las entradas son a y b, en ese orden. Con A = 00, B = 01, C = 10, se hace con una ROM. La dirección
+    es q1 q0 a b y la palabra, D1 D0 z. Escribe su contenido en hexadecimal. En las direcciones que sobran
+    hay un 0.
+  en: The inputs are a and b, in that order. With A = 00, B = 01, C = 10, it is made with a ROM. The address
+    is q1 q0 a b and the word, D1 D0 z. Write its contents in hexadecimal. The unused addresses hold a
+    0.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+      C:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: '00'
+    - de: A
+      a: B
+      si: '01'
+    - de: A
+      a: C
+      si: 1X
+    - de: B
+      a: B
+      si: X1
+    - de: B
+      a: A
+      si: X0
+    - de: C
+      a: A
+      si: 0X
+    - de: C
+      a: C
+      si: 1X
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '0000'
+  - ?0
+  - '1000'
+  - ?1
+- - '0001'
+  - ?2
+  - '1001'
+  - ?1
+- - '0010'
+  - ?4
+  - '1010'
+  - ?5
+- - '0011'
+  - ?4
+  - '1011'
+  - ?5
+- - '0100'
+  - ?1
+  - '1100'
+  - ?0
+- - '0101'
+  - ?3
+  - '1101'
+  - ?0
+- - '0110'
+  - ?1
+  - '1110'
+  - ?0
+- - '0111'
+  - ?3
+  - '1111'
+  - ?0
+casillas:
+- texto
+- hex
+- texto
+- hex
+pistas:
+- es: Escribe la palabra en binario y pásala a hexadecimal, contando desde la derecha.
+  en: Write the word in binary and turn it into hexadecimal, counting from the right.
+explicacion:
+  es: 'En binario: 000, 010, 100, 100, 001, 011, 001, 011, 001, 001, 101, 101, 000, 000, 000, 000. Ver
+    [[maquina-con-rom]].'
+  en: 'In binary: 000, 010, 100, 100, 001, 011, 001, 011, 001, 001, 101, 101, 000, 000, 000, 000. See
+    [[maquina-con-rom]].'

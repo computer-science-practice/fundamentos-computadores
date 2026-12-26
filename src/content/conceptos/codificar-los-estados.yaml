@@ -1,0 +1,12 @@
+nombre: { es: "Codificar los estados", en: "Encoding the states" }
+tipo: metodo
+definicion:
+  es: "Dar a cada estado un código de k bits, con 2ᵏ mayor o igual que el número de estados."
+  en: "Giving each state a k-bit code, with 2ᵏ greater than or equal to the number of states."
+ejemplo:
+  es: "5 estados: 3 biestables."
+  en: "5 states: 3 flip-flops."
+relacionados: [partes-de-una-maquina, combinaciones-de-bits, un-biestable-por-estado]
+errores:
+  - es: "Usar tantos biestables como estados cuando se pide el mínimo."
+    en: "Using as many flip-flops as states when the minimum is asked for."

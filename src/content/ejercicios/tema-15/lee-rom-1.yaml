@@ -1,0 +1,59 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- maquina-con-rom
+- recorrer-un-grafo
+enunciado:
+  es: 'Una ROM de 8 palabras de 3 bits hace una máquina de estados. La dirección es q1 q0 x y la palabra,
+    D1 D0 z. Contiene, desde la dirección 0: 2, 4, 1, 5, 6, 0, 3, 7 (en hexadecimal). Empieza en 00. Completa
+    el estado (q1 q0) y la salida.'
+  en: 'A ROM of 8 words of 3 bits makes a state machine. The address is q1 q0 x and the word, D1 D0 z.
+    It contains, from address 0: 2, 4, 1, 5, 6, 0, 3, 7 (in hexadecimal). It starts in 00. Complete the
+    state (q1 q0) and the output.'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - x
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+- - q1 q0
+  - '00'
+  - ?01
+  - ?10
+  - ?00
+  - ?01
+  - ?10
+  - ?11
+- - z
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, junta q1 q0 y x para tener la dirección.
+  en: In each cycle, put q1 q0 and x together to get the address.
+- es: De la palabra, los dos primeros bits son el estado del ciclo siguiente; el último, la salida de
+    este.
+  en: In the word, the first two bits are the state in the next cycle; the last one, the output in this
+    one.
+explicacion:
+  es: 'Direcciones: 0, 3, 5, 0, 3, 4, 7. Ver [[maquina-con-rom]].'
+  en: 'Addresses: 0, 3, 5, 0, 3, 4, 7. See [[maquina-con-rom]].'

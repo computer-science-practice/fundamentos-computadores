@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-de-una-maquina
+- modelo-de-moore
+enunciado:
+  es: En una máquina de Moore, ¿qué entra en el circuito de la salida?
+  en: In a Moore machine, what goes into the output circuit?
+opciones:
+- texto:
+    es: El estado siguiente
+    en: The next state
+  porque:
+    es: Iría un ciclo adelantada.
+    en: It would be one cycle early.
+- texto:
+    es: El estado y las entradas
+    en: The state and the inputs
+  porque:
+    es: Eso es Mealy.
+    en: That is Mealy.
+- texto:
+    es: Solo el estado
+    en: Only the state
+  correcta: true
+  porque:
+    es: La salida no mira las entradas.
+    en: The output does not look at the inputs.
+- texto:
+    es: Solo las entradas
+    en: Only the inputs
+  porque:
+    es: Entonces no harían falta estados.
+    en: Then no states would be needed.
+pistas:
+- es: Recuerda dónde se escribe la salida en el grafo.
+  en: Remember where the output is written in the graph.
+explicacion:
+  es: Ver [[partes-de-una-maquina]].
+  en: See [[partes-de-una-maquina]].

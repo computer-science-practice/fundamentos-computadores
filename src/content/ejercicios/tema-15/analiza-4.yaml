@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- analizar-una-maquina
+enunciado:
+  es: Esta es la parte combinacional de una máquina con biestables D. Completa su tabla de transiciones.
+  en: This is the combinational part of a machine with D flip-flops. Complete its transition table.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - q
+    - a
+    - b
+    funciones:
+      D: a + qb'
+columnas:
+- q
+- a
+- b
+- D
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - ?1
+- - '0'
+  - '1'
+  - '1'
+  - ?1
+- - '1'
+  - '0'
+  - '0'
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - ?0
+- - '1'
+  - '1'
+  - '0'
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+pistas:
+- es: Escribe la función de cada D y calcula fila a fila.
+  en: Write the function of each D and work it out row by row.
+explicacion:
+  es: D = a + qb'. Ver [[analizar-una-maquina]].
+  en: D = a + qb'. See [[analizar-una-maquina]].

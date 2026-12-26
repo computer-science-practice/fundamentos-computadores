@@ -1,0 +1,6 @@
+nombre: { es: "Partes de una máquina de estados", en: "Parts of a state machine" }
+tipo: definicion
+definicion:
+  es: "El registro de estado, el circuito combinacional que calcula el estado siguiente y el que calcula la salida."
+  en: "The state register, the combinational circuit that works out the next state and the one that works out the output."
+relacionados: [maquina-de-estados, registro, circuito-combinacional]

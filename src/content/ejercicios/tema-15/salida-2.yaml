@@ -1,0 +1,62 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- construir-una-maquina
+- metodo-de-karnaugh
+enunciado:
+  es: Con E0 = 00, E1 = 01, E2 = 10, E3 = 11. Escribe la suma de productos mínima de z, en función de
+    q1, q0, x.
+  en: With E0 = 00, E1 = 01, E2 = 10, E3 = 11. Write the minimum sum of products of z, as a function of
+    q1, q0, x.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '0'
+      E1:
+        salida: '0'
+      E2:
+        salida: '1'
+      E3:
+        salida: '1'
+    arcos:
+    - de: E0
+      a: E0
+      si: '0'
+    - de: E0
+      a: E1
+      si: '1'
+    - de: E1
+      a: E0
+      si: '0'
+    - de: E1
+      a: E2
+      si: '1'
+    - de: E2
+      a: E3
+      si: '0'
+    - de: E2
+      a: E2
+      si: '1'
+    - de: E3
+      a: E0
+      si: '0'
+    - de: E3
+      a: E2
+      si: '1'
+variables:
+- q1
+- q0
+- x
+solucion: q1
+forma: minima
+nombre: z
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+- es: Pasa la columna a un mapa de Karnaugh.
+  en: Turn the column into a Karnaugh map.
+explicacion:
+  es: 'z vale 1 en las filas 4, 5, 6, 7: z = q1. Ver [[construir-una-maquina]].'
+  en: 'z is 1 in rows 4, 5, 6, 7: z = q1. See [[construir-una-maquina]].'

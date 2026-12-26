@@ -1,0 +1,62 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- entradas-de-los-biestables
+- metodo-de-karnaugh
+enunciado:
+  es: Con E0 = 00, E1 = 01, E2 = 10, E3 = 11. Escribe la suma de productos mínima de D1, en función de
+    q1, q0, s.
+  en: With E0 = 00, E1 = 01, E2 = 10, E3 = 11. Write the minimum sum of products of D1, as a function
+    of q1, q0, s.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '0'
+      E1:
+        salida: '0'
+      E2:
+        salida: '0'
+      E3:
+        salida: '1'
+    arcos:
+    - de: E0
+      a: E3
+      si: '0'
+    - de: E0
+      a: E1
+      si: '1'
+    - de: E1
+      a: E0
+      si: '0'
+    - de: E1
+      a: E2
+      si: '1'
+    - de: E2
+      a: E1
+      si: '0'
+    - de: E2
+      a: E3
+      si: '1'
+    - de: E3
+      a: E2
+      si: '0'
+    - de: E3
+      a: E0
+      si: '1'
+variables:
+- q1
+- q0
+- s
+solucion: q1'q0's' + q1'q0s + q1q0's + q1q0s'
+forma: minima
+nombre: D1
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+- es: Pasa la columna a un mapa de Karnaugh.
+  en: Turn the column into a Karnaugh map.
+explicacion:
+  es: 'D1 vale 1 en las filas 0, 3, 5, 6: D1 = q1''q0''s'' + q1''q0s + q1q0''s + q1q0s''. Ver [[entradas-de-los-biestables]].'
+  en: 'D1 is 1 in rows 0, 3, 5, 6: D1 = q1''q0''s'' + q1''q0s + q1q0''s + q1q0s''. See [[entradas-de-los-biestables]].'

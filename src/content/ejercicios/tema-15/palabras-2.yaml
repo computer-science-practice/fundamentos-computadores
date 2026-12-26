@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Una máquina con 3 biestables, 1 bit de entrada y 2 de salida se hace con una ROM. ¿Cuántas palabras
+    tiene?
+  en: A machine with 3 flip-flops, 1 input bit and 2 output bits is made with a ROM. How many words does
+    it have?
+base: 10
+solucion: '16'
+pistas:
+- es: La dirección son el estado y la entrada.
+  en: The address is the state and the input.
+explicacion:
+  es: 2⁴ = 16. Ver [[tamano-de-la-rom-de-estados]].
+  en: 2⁴ = 16. See [[tamano-de-la-rom-de-estados]].

@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- analizar-una-maquina
+enunciado:
+  es: Una máquina con biestables D tiene D1 = q1'q0 + q1x, D0 = q0'. Completa su tabla de transiciones.
+  en: A machine with D flip-flops has D1 = q1'q0 + q1x, D0 = q0'. Complete its transition table.
+columnas:
+- q1
+- q0
+- x
+- D1
+- D0
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+- - '0'
+  - '1'
+  - '0'
+  - ?1
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - ?1
+  - ?0
+- - '1'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?0
+pistas:
+- es: Escribe la función de cada D y calcula fila a fila.
+  en: Write the function of each D and work it out row by row.
+explicacion:
+  es: D1 = q1'q0 + q1x; D0 = q0'. Ver [[analizar-una-maquina]].
+  en: D1 = q1'q0 + q1x; D0 = q0'. See [[analizar-una-maquina]].

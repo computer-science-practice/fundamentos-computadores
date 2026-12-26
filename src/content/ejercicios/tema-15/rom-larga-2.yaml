@@ -1,0 +1,100 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- maquina-con-rom
+- tabla-de-transiciones
+enunciado:
+  es: Es un detector de 1011, de Mealy. Con E0 = 00, E1 = 01, E2 = 10, E3 = 11, se hace con una ROM. La
+    dirección es q1 q0 x y la palabra, D1 D0 z. Escribe su contenido en hexadecimal.
+  en: It is a Mealy detector of 1011. With E0 = 00, E1 = 01, E2 = 10, E3 = 11, it is made with a ROM.
+    The address is q1 q0 x and the word, D1 D0 z. Write its contents in hexadecimal.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        en:
+        - 0
+        - 0
+      E1:
+        en:
+        - 1.3
+        - 0
+      E2:
+        en:
+        - 1.3
+        - 1.3
+      E3:
+        en:
+        - 2.6
+        - 0.65
+    arcos:
+    - de: E0
+      a: E0
+      si: '0'
+      salida: '0'
+    - de: E0
+      a: E1
+      si: '1'
+      salida: '0'
+    - de: E1
+      a: E2
+      si: '0'
+      salida: '0'
+    - de: E1
+      a: E1
+      si: '1'
+      salida: '0'
+    - de: E2
+      a: E0
+      si: '0'
+      salida: '0'
+    - de: E2
+      a: E3
+      si: '1'
+      salida: '0'
+    - de: E3
+      a: E2
+      si: '0'
+      salida: '0'
+    - de: E3
+      a: E1
+      si: '1'
+      salida: '1'
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '000'
+  - ?0
+  - '100'
+  - ?0
+- - '001'
+  - ?2
+  - '101'
+  - ?6
+- - '010'
+  - ?4
+  - '110'
+  - ?4
+- - '011'
+  - ?2
+  - '111'
+  - ?3
+casillas:
+- texto
+- hex
+- texto
+- hex
+pistas:
+- es: Escribe la palabra en binario y pásala a hexadecimal, contando desde la derecha.
+  en: Write the word in binary and turn it into hexadecimal, counting from the right.
+explicacion:
+  es: 'En binario: 000, 010, 100, 010, 000, 110, 100, 011. Ver [[maquina-con-rom]].'
+  en: 'In binary: 000, 010, 100, 010, 000, 110, 100, 011. See [[maquina-con-rom]].'

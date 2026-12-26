@@ -1,0 +1,63 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- entradas-de-los-biestables
+- metodo-de-karnaugh
+enunciado:
+  es: Con A = 00, B = 01, C = 10. Escribe la suma de productos mínima de D1, en función de q1, q0, a,
+    b. Los códigos sobrantes son indiferentes.
+  en: With A = 00, B = 01, C = 10. Write the minimum sum of products of D1, as a function of q1, q0, a,
+    b. The unused codes are don't cares.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+      C:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: '00'
+    - de: A
+      a: B
+      si: '01'
+    - de: A
+      a: C
+      si: 1X
+    - de: B
+      a: B
+      si: X1
+    - de: B
+      a: A
+      si: X0
+    - de: C
+      a: A
+      si: 0X
+    - de: C
+      a: C
+      si: 1X
+variables:
+- q1
+- q0
+- a
+- b
+solucion: q0'a
+forma: minima
+nombre: D1
+indiferentes:
+- 12
+- 13
+- 14
+- 15
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+- es: Pasa la columna a un mapa de Karnaugh.
+  en: Turn the column into a Karnaugh map.
+explicacion:
+  es: 'D1 vale 1 en las filas 2, 3, 10, 11, con 12, 13, 14, 15 indiferentes: D1 = q0''a. Ver [[entradas-de-los-biestables]].'
+  en: 'D1 is 1 in rows 2, 3, 10, 11, with 12, 13, 14, 15 as don''t cares: D1 = q0''a. See [[entradas-de-los-biestables]].'

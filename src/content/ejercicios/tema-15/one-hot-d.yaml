@@ -1,0 +1,23 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- un-biestable-por-estado
+enunciado:
+  es: 'Con un biestable por estado, al estado C llegan dos flechas: de A con x y de B sin condición. ¿Cuál
+    es su D? Escribe a, b y c para los biestables de A, B y C.'
+  en: 'With one flip-flop per state, two arrows arrive at state C: from A with x and from B with no condition.
+    What is its D? Write a, b and c for the flip-flops of A, B and C.'
+variables:
+- a
+- b
+- c
+- x
+solucion: ax + b
+forma: suma
+nombre: D
+pistas:
+- es: Una flecha es "estar en su origen y que se cumpla la condición".
+  en: An arrow is "being at its origin and the condition holding".
+explicacion:
+  es: Un producto por flecha. Ver [[un-biestable-por-estado]].
+  en: One product per arrow. See [[un-biestable-por-estado]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codificar-los-estados
+- puesta-a-cero
+enunciado:
+  es: ¿Por qué se le suele dar el código 0 al estado inicial?
+  en: Why is the initial state usually given code 0?
+opciones:
+- texto:
+    es: La puesta a cero deja ahí el circuito
+    en: The reset leaves the circuit there
+  correcta: true
+  porque:
+    es: Todos los biestables quedan a 0.
+    en: All the flip-flops end up at 0.
+- texto:
+    es: Las funciones salen siempre mínimas
+    en: The functions always come out minimal
+  porque:
+    es: Depende del grafo.
+    en: It depends on the graph.
+- texto:
+    es: Con otro código no funcionaría
+    en: It would not work with another code
+  porque:
+    es: Sí, pero habría que cargar ese código al empezar.
+    en: It would, but that code would have to be loaded at the start.
+- texto:
+    es: El 0 gasta menos biestables
+    en: 0 uses fewer flip-flops
+  porque:
+    es: Todos los códigos tienen los mismos bits.
+    en: All the codes have the same bits.
+pistas:
+- es: ¿Qué valen los biestables tras la puesta a cero?
+  en: What do the flip-flops hold after a reset?
+explicacion:
+  es: Ver [[codificar-los-estados]].
+  en: See [[codificar-los-estados]].

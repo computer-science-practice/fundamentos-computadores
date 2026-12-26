@@ -1,0 +1,9 @@
+nombre: { es: "Máquina de estados con ROM", en: "State machine with a ROM" }
+tipo: metodo
+definicion:
+  es: "La dirección son el estado y las entradas; la palabra, el estado siguiente y las salidas."
+  en: "The address is the state and the inputs; the word, the next state and the outputs."
+relacionados: [funcion-con-rom, tabla-de-transiciones, tamano-de-la-rom-de-estados]
+errores:
+  - es: "Cambiar el orden de los bits: hay que respetar el que se diga en la dirección y en la palabra."
+    en: "Changing the order of the bits: the stated one must be kept in the address and in the word."

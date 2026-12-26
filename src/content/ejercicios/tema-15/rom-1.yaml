@@ -1,0 +1,68 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- maquina-con-rom
+- tabla-de-transiciones
+enunciado:
+  es: Con V = 00, A = 01, R = 10, se hace con una ROM. La dirección es q1 q0 x y la palabra, D1 D0 z.
+    Escribe su contenido en hexadecimal. En las direcciones que sobran hay un 0.
+  en: With V = 00, A = 01, R = 10, it is made with a ROM. The address is q1 q0 x and the word, D1 D0 z.
+    Write its contents in hexadecimal. The unused addresses hold a 0.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      V:
+        salida: '0'
+      A:
+        salida: '0'
+      R:
+        salida: '1'
+    arcos:
+    - de: V
+      a: V
+      si: '0'
+    - de: V
+      a: A
+      si: '1'
+    - de: A
+      a: R
+    - de: R
+      a: V
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '000'
+  - ?0
+  - '100'
+  - ?1
+- - '001'
+  - ?2
+  - '101'
+  - ?1
+- - '010'
+  - ?4
+  - '110'
+  - ?0
+- - '011'
+  - ?4
+  - '111'
+  - ?0
+casillas:
+- texto
+- hex
+- texto
+- hex
+pistas:
+- es: Escribe la palabra en binario y pásala a hexadecimal, contando desde la derecha.
+  en: Write the word in binary and turn it into hexadecimal, counting from the right.
+explicacion:
+  es: 'En binario: 000, 010, 100, 100, 001, 001, 000, 000. Ver [[maquina-con-rom]].'
+  en: 'In binary: 000, 010, 100, 100, 001, 001, 000, 000. See [[maquina-con-rom]].'

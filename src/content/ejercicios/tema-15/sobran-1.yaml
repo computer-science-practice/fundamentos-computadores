@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codigos-sobrantes
+enunciado:
+  es: Un grafo de 5 estados se codifica con el mínimo de biestables. ¿Cuántos códigos sobran?
+  en: A graph with 5 states is encoded with the minimum number of flip-flops. How many codes are left
+    over?
+base: 10
+solucion: '3'
+pistas:
+- es: ¿Cuántos códigos hay en total?
+  en: How many codes are there in all?
+explicacion:
+  es: 8 − 5 = 3. Ver [[codigos-sobrantes]].
+  en: 8 − 5 = 3. See [[codigos-sobrantes]].

@@ -1,0 +1,7 @@
+nombre: { es: "Un biestable por estado", en: "One flip-flop per state" }
+tipo: definicion
+definicion:
+  es: "Codificación en que cada estado tiene su biestable y siempre hay uno solo a 1."
+  en: "Encoding in which each state has its own flip-flop and exactly one is always at 1."
+alias: { es: ["one-hot"], en: ["one-hot encoding"] }
+relacionados: [codificar-los-estados, descodificador]

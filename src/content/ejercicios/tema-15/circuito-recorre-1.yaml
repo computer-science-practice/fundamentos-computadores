@@ -1,0 +1,66 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- analizar-una-maquina
+- recorrer-un-grafo
+enunciado:
+  es: D1 y D0 van a dos biestables D, de los que salen q1 y q0. Empieza en 00. Completa el estado (q1
+    q0) y la salida z.
+  en: D1 and D0 go to two D flip-flops, from which q1 and q0 come out. It starts in 00. Complete the state
+    (q1 q0) and output z.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - q1
+    - q0
+    - x
+    funciones:
+      D1: q0x
+      D0: q1'x
+      z: q1q0'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - x
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+- - q1 q0
+  - '00'
+  - ?01
+  - ?11
+  - ?00
+  - ?01
+  - ?11
+  - ?10
+- - z
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+casillas: texto
+titulos: true
+pistas:
+- es: Escribe D1, D0 y z como funciones.
+  en: Write D1, D0 and z as functions.
+- es: Con la tabla de transiciones hecha, el recorrido es rápido.
+  en: With the transition table done, walking through it is quick.
+explicacion:
+  es: D1 = q0x; D0 = q1'x; z = q1q0'. Ver [[analizar-una-maquina]].
+  en: D1 = q0x; D0 = q1'x; z = q1q0'. See [[analizar-una-maquina]].

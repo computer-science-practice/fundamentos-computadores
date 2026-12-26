@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codigos-sobrantes
+enunciado:
+  es: ¿Qué se escribe en las filas de un código que no es de ningún estado?
+  en: What is written in the rows of a code that belongs to no state?
+opciones:
+- texto:
+    es: El código del estado inicial, obligatoriamente
+    en: The code of the initial state, necessarily
+  porque:
+    es: Es una opción segura, pero no obligada.
+    en: It is a safe option, but not a compulsory one.
+- texto:
+    es: 'Nada: esas filas se borran'
+    en: 'Nothing: those rows are erased'
+  porque:
+    es: En el mapa las casillas siguen ahí.
+    en: The cells are still there in the map.
+- texto:
+    es: El mismo código, para que se quede
+    en: The same code, so that it stays
+  porque:
+    es: Si cayera ahí, no saldría nunca.
+    en: If it fell there, it would never leave.
+- texto:
+    es: X, porque el circuito no debería estar ahí
+    en: X, because the circuit should not be there
+  correcta: true
+  porque:
+    es: Sirven de indiferentes.
+    en: They act as don't cares.
+pistas:
+- es: Como los casos que no pasan nunca, en el tema 9.
+  en: Like the cases that never happen, in topic 9.
+explicacion:
+  es: Ver [[codigos-sobrantes]].
+  en: See [[codigos-sobrantes]].

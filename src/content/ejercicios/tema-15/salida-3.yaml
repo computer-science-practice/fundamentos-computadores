@@ -1,0 +1,43 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- construir-una-maquina
+- metodo-de-karnaugh
+enunciado:
+  es: Con A = 0, B = 1. Escribe la suma de productos mínima de z, en función de q, x.
+  en: With A = 0, B = 1. Write the minimum sum of products of z, as a function of q, x.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A: {}
+      B: {}
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+      salida: '0'
+    - de: A
+      a: B
+      si: '1'
+      salida: '1'
+    - de: B
+      a: A
+      si: '0'
+      salida: '0'
+    - de: B
+      a: B
+      si: '1'
+      salida: '0'
+variables:
+- q
+- x
+solucion: q'x
+forma: minima
+nombre: z
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+explicacion:
+  es: 'z vale 1 en las filas 1: z = q''x. Ver [[construir-una-maquina]].'
+  en: 'z is 1 in rows 1: z = q''x. See [[construir-una-maquina]].'

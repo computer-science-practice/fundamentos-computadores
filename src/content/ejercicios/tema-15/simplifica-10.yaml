@@ -1,0 +1,47 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- entradas-de-los-biestables
+- metodo-de-karnaugh
+enunciado:
+  es: Con A = 0, B = 1. Escribe la suma de productos mínima de D, en función de q, s, r.
+  en: With A = 0, B = 1. Write the minimum sum of products of D, as a function of q, s, r.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: 0X
+    - de: A
+      a: B
+      si: '10'
+    - de: A
+      a: A
+      si: '11'
+    - de: B
+      a: B
+      si: X0
+    - de: B
+      a: A
+      si: X1
+variables:
+- q
+- s
+- r
+solucion: qr' + sr'
+forma: minima
+nombre: D
+pistas:
+- es: Escribe antes la tabla de transiciones.
+  en: Write the transition table first.
+- es: Pasa la columna a un mapa de Karnaugh.
+  en: Turn the column into a Karnaugh map.
+explicacion:
+  es: 'D vale 1 en las filas 2, 4, 6: D = qr'' + sr''. Ver [[entradas-de-los-biestables]].'
+  en: 'D is 1 in rows 2, 4, 6: D = qr'' + sr''. See [[entradas-de-los-biestables]].'
