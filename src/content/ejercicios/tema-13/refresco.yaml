@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sram-y-dram
+enunciado:
+  es: Una DRAM refresca todas sus filas cada 64 ms y tiene 8192 filas, repartidas por igual. ¿Cada cuántos
+    microsegundos refresca una?
+  en: A DRAM refreshes all its rows every 64 ms and has 8192 rows, evenly spread. Every how many microseconds
+    does it refresh one?
+base: 10
+solucion: 7,8125
+unidad:
+  es: µs
+  en: µs
+pistas:
+- es: 64 ms son 64 000 µs.
+  en: 64 ms is 64,000 µs.
+explicacion:
+  es: 64 000 ÷ 8192 = 7,8125. Ver [[sram-y-dram]].
+  en: 64,000 ÷ 8192 = 7.8125. See [[sram-y-dram]].

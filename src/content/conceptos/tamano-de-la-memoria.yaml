@@ -1,0 +1,9 @@
+nombre: { es: "Tamaño de la memoria", en: "Memory size" }
+tipo: regla
+definicion:
+  es: "Con n bits de dirección hay 2ⁿ palabras; por los bits de cada una, el total."
+  en: "With n address bits there are 2ⁿ words; times the bits of each one, the total."
+ejemplo:
+  es: "16 bits y palabras de 1 byte: 64 KiB."
+  en: "16 bits and 1-byte words: 64 KiB."
+relacionados: [tamano-de-una-rom, multiplos-del-byte]

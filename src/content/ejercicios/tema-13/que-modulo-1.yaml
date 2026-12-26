@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ampliar-la-memoria
+- descodificador
+enunciado:
+  es: Una memoria de 64 K palabras (16 bits de dirección) se hace con módulos de 16 K, elegidos con los
+    bits de más peso y numerados desde 0. ¿En qué módulo está la dirección 2F40 (en hexadecimal)?
+  en: A memory of 64 K words (16 address bits) is made with 16 K modules, chosen with the most significant
+    bits and numbered from 0. In which module is address 2F40 (in hexadecimal)?
+base: 10
+solucion: '0'
+pistas:
+- es: Un módulo usa 14 bits; quedan 2 para elegir.
+  en: A module uses 14 bits; 2 are left to choose.
+explicacion:
+  es: '2F40 = 0010 1111 0100 0000: 00 = 0. Ver [[ampliar-la-memoria]].'
+  en: '2F40 = 0010 1111 0100 0000: 00 = 0. See [[ampliar-la-memoria]].'

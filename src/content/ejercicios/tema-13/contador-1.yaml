@@ -1,0 +1,52 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- contador
+enunciado:
+  es: Un contador de 3 bits tiene puesta a cero, clr, que actúa en el flanco y manda sobre todo, y permiso
+    para contar, en. Completa su valor, en decimal.
+  en: A 3-bit counter has a reset, clr, which acts at the edge and overrides everything, and an enable
+    to count, en. Complete its value, in decimal.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - en
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+- - clr
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+- - C
+  - '5'
+  - ?6
+  - ?7
+  - ?7
+  - ?0
+  - ?0
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Lo que se manda en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 'C: 5 6 7 7 0 0 1. Ver [[contador]].'
+  en: 'C: 5 6 7 7 0 0 1. See [[contador]].'

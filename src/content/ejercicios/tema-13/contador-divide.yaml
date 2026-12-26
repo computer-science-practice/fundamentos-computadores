@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- contador
+enunciado:
+  es: El bit de menos peso de un contador, ¿cómo cambia?
+  en: How does the least significant bit of a counter change?
+opciones:
+- texto:
+    es: Uno de cada dos flancos
+    en: At one edge out of two
+  porque:
+    es: Eso hace el bit siguiente.
+    en: That is what the next bit does.
+- texto:
+    es: Solo al volver a cero
+    en: Only when returning to zero
+  porque:
+    es: Ese es el bit de más peso, y también cambia a mitad de cuenta.
+    en: That is the most significant bit, and it also changes halfway through.
+- texto:
+    es: En todos los flancos
+    en: At every edge
+  correcta: true
+  porque:
+    es: '0, 1, 0, 1…: la mitad de la frecuencia del reloj.'
+    en: '0, 1, 0, 1…: half the frequency of the clock.'
+- texto:
+    es: 'Nunca: vale siempre 0'
+    en: 'Never: it is always 0'
+  porque:
+    es: Entonces solo habría números pares.
+    en: Then there would only be even numbers.
+pistas:
+- es: Escribe 0, 1, 2, 3 en binario.
+  en: Write 0, 1, 2, 3 in binary.
+explicacion:
+  es: Los números alternan par e impar. Ver [[contador]].
+  en: Numbers alternate between even and odd. See [[contador]].

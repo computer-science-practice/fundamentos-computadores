@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-ram
+- memoria-rom
+enunciado:
+  es: ¿En qué se diferencian la RAM y la ROM?
+  en: How do RAM and ROM differ?
+opciones:
+- texto:
+    es: La RAM se puede escribir y se borra al apagar
+    en: RAM can be written and is erased when switched off
+  correcta: true
+  porque:
+    es: La ROM, ni una cosa ni la otra.
+    en: ROM, neither one nor the other.
+- texto:
+    es: La RAM tiene direcciones y la ROM, no
+    en: RAM has addresses and ROM does not
+  porque:
+    es: Las tienen las dos.
+    en: Both have them.
+- texto:
+    es: La RAM es de solo lectura
+    en: RAM is read-only
+  porque:
+    es: Esa es la ROM.
+    en: That is ROM.
+- texto:
+    es: La RAM guarda números y la ROM, programas
+    en: RAM stores numbers and ROM, programs
+  porque:
+    es: Las dos guardan bits, sean lo que sean.
+    en: Both store bits, whatever they are.
+pistas:
+- es: Piensa en qué pasa al apagar.
+  en: Think about what happens when switching off.
+explicacion:
+  es: Ver [[memoria-ram]].
+  en: See [[memoria-ram]].

@@ -1,0 +1,36 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- acumulador
+enunciado:
+  es: En cada flanco, S ← S + X. Completa S, en decimal.
+  en: At each edge, S ← S + X. Complete S, in decimal.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - X
+  - '21'
+  - '24'
+  - '19'
+  - '22'
+  - '0'
+- - S
+  - '0'
+  - ?21
+  - ?45
+  - ?64
+  - ?86
+casillas: dec
+titulos: true
+pistas:
+- es: Lo que se manda en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 0 + 21 + 24 + 19 + 22 = 86. Ver [[acumulador]].
+  en: 0 + 21 + 24 + 19 + 22 = 86. See [[acumulador]].

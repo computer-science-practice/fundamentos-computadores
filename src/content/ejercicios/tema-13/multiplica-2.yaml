@@ -1,0 +1,47 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- acumulador
+- registro-de-desplazamiento
+- multiplicacion-binaria
+enunciado:
+  es: 'En cada flanco, a la vez: si el último bit de B es 1, P ← P + A; A ← 2 · A; B ← B ÷ 2, sin decimales.
+    Completa los tres, en decimal.'
+  en: 'At each edge, at once: if the last bit of B is 1, P ← P + A; A ← 2 · A; B ← B ÷ 2, without decimals.
+    Complete all three, in decimal.'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - A
+  - '7'
+  - ?14
+  - ?28
+  - ?56
+  - ?112
+- - B
+  - '11'
+  - ?5
+  - ?2
+  - ?1
+  - ?0
+- - P
+  - '0'
+  - ?7
+  - ?21
+  - ?21
+  - ?77
+casillas: dec
+titulos: true
+pistas:
+- es: El último bit de B es 1 si B es impar.
+  en: The last bit of B is 1 if B is odd.
+explicacion:
+  es: 'P acaba en 7 × 11 = 77: es la multiplicación del tema 3, en un sumador y cuatro ciclos. Ver [[acumulador]].'
+  en: 'P ends at 7 × 11 = 77: it is the multiplication from topic 3, with one adder and four cycles. See
+    [[acumulador]].'

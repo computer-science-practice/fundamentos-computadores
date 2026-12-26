@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro-de-desplazamiento
+enunciado:
+  es: ¿Para qué sirve un registro de desplazamiento en una comunicación por un solo cable?
+  en: What is a shift register for in communication over a single wire?
+opciones:
+- texto:
+    es: Para guardar muchos números distintos
+    en: To store many different numbers
+  porque:
+    es: Eso es una memoria.
+    en: That is a memory.
+- texto:
+    es: Para sacar los bits de un número de uno en uno
+    en: To send out the bits of a number one by one
+  correcta: true
+  porque:
+    es: En cada ciclo sale uno.
+    en: One comes out in each cycle.
+- texto:
+    es: Para mandar todos los bits a la vez
+    en: To send all the bits at once
+  porque:
+    es: Con un solo cable no se puede.
+    en: With a single wire that is impossible.
+- texto:
+    es: Para sumar los bits que van llegando
+    en: To add up the bits as they arrive
+  porque:
+    es: Eso haría un contador con permiso.
+    en: That is what a counter with enable would do.
+pistas:
+- es: Un cable lleva un bit en cada ciclo.
+  en: A wire carries one bit in each cycle.
+explicacion:
+  es: Ver [[registro-de-desplazamiento]].
+  en: See [[registro-de-desplazamiento]].

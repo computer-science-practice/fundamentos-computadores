@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- contador-modulo-n
+enunciado:
+  es: ¿Cuántos biestables necesita, como mínimo, un contador módulo 100?
+  en: How many flip-flops does a modulo-100 counter need, at least?
+base: 10
+solucion: '7'
+pistas:
+- es: Tiene que poder escribir el 99.
+  en: It has to be able to write 99.
+explicacion:
+  es: 2⁶ = 64 no llega; 2⁷ = 128. Ver [[contador-modulo-n]].
+  en: 2⁶ = 64 is not enough; 2⁷ = 128. See [[contador-modulo-n]].

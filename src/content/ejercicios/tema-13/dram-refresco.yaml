@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sram-y-dram
+enunciado:
+  es: ¿Por qué hay que refrescar la DRAM?
+  en: Why does DRAM have to be refreshed?
+opciones:
+- texto:
+    es: Porque se calienta al usarla
+    en: Because it heats up when used
+  porque:
+    es: Refrescar no es enfriar.
+    en: Refreshing is not cooling.
+- texto:
+    es: Porque se llena y hay que vaciarla
+    en: Because it fills up and has to be emptied
+  porque:
+    es: Refrescar conserva los datos, no los borra.
+    en: Refreshing keeps the data, it does not erase them.
+- texto:
+    es: Porque sus datos cambian con el reloj
+    en: Because its data change with the clock
+  porque:
+    es: Cambian al escribir.
+    en: They change when written.
+- texto:
+    es: Porque sus condensadores se descargan solos
+    en: Because its capacitors discharge by themselves
+  correcta: true
+  porque:
+    es: Hay que leer y volver a escribir cada dato.
+    en: Each piece of data has to be read and written again.
+pistas:
+- es: Mira cómo guarda cada bit.
+  en: Look at how it stores each bit.
+explicacion:
+  es: Ver [[sram-y-dram]].
+  en: See [[sram-y-dram]].

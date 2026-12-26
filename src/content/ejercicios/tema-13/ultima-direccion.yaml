@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ampliar-la-memoria
+- tamano-de-la-memoria
+enunciado:
+  es: Una memoria de 1 K × 8 ocupa direcciones seguidas a partir de la 2000 (en hexadecimal). ¿Cuál es
+    la última?
+  en: A 1 K × 8 memory takes up consecutive addresses starting at 2000 (in hexadecimal). What is the last
+    one?
+base: 16
+solucion: 23FF
+cifras: 4
+pistas:
+- es: 1 K son 400 direcciones en hexadecimal.
+  en: 1 K is 400 addresses in hexadecimal.
+explicacion:
+  es: 2000 + 400 − 1 = 23FF. Ver [[ampliar-la-memoria]].
+  en: 2000 + 400 − 1 = 23FF. See [[ampliar-la-memoria]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ampliar-la-memoria
+enunciado:
+  es: Dos módulos de 1 K × 8 forman una memoria de 1 K × 16. ¿Cómo se conecta la dirección?
+  en: Two 1 K × 8 modules form a 1 K × 16 memory. How is the address connected?
+opciones:
+- texto:
+    es: Al segundo le llega la dirección más 1
+    en: The second receives the address plus 1
+  porque:
+    es: Las dos mitades están en la misma dirección.
+    en: Both halves are at the same address.
+- texto:
+    es: La misma dirección a los dos
+    en: The same address to both
+  correcta: true
+  porque:
+    es: Cada uno da la mitad del dato.
+    en: Each one gives half of the data.
+- texto:
+    es: Un bit de la dirección elige uno de los dos
+    en: One address bit picks one of the two
+  porque:
+    es: Así se haría 2 K × 8.
+    en: That would make 2 K × 8.
+- texto:
+    es: La mitad de los bits a cada uno
+    en: Half of the bits to each
+  porque:
+    es: Cada módulo necesita los 10 bits.
+    en: Each module needs all 10 bits.
+pistas:
+- es: Hay que leer los dos a la vez.
+  en: Both have to be read at once.
+explicacion:
+  es: Ver [[ampliar-la-memoria]].
+  en: See [[ampliar-la-memoria]].

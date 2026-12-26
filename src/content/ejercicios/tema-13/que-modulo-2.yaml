@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ampliar-la-memoria
+- descodificador
+enunciado:
+  es: Una memoria de 64 K palabras (16 bits de dirección) se hace con módulos de 16 K, elegidos con los
+    bits de más peso y numerados desde 0. ¿En qué módulo está la dirección B123 (en hexadecimal)?
+  en: A memory of 64 K words (16 address bits) is made with 16 K modules, chosen with the most significant
+    bits and numbered from 0. In which module is address B123 (in hexadecimal)?
+base: 10
+solucion: '2'
+pistas:
+- es: Un módulo usa 14 bits; quedan 2 para elegir.
+  en: A module uses 14 bits; 2 are left to choose.
+explicacion:
+  es: 'B123 = 1011 0001 0010 0011: 10 = 2. Ver [[ampliar-la-memoria]].'
+  en: 'B123 = 1011 0001 0010 0011: 10 = 2. See [[ampliar-la-memoria]].'

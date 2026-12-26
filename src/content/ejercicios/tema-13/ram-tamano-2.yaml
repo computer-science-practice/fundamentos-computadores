@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-la-memoria
+enunciado:
+  es: ¿Cuántos KiB guarda una memoria con 12 bits de dirección y palabras de 2 bytes?
+  en: How many KiB does a memory with 12 address bits and 2-byte words store?
+base: 10
+solucion: '8'
+unidad:
+  es: KiB
+  en: KiB
+pistas:
+- es: 1 KiB = 2¹⁰ bytes.
+  en: 1 KiB = 2¹⁰ bytes.
+explicacion:
+  es: 2¹² × 2 = 8192 bytes. Ver [[tamano-de-la-memoria]].
+  en: 2¹² × 2 = 8192 bytes. See [[tamano-de-la-memoria]].

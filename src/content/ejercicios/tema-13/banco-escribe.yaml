@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- banco-de-registros
+enunciado:
+  es: Un banco de 4 registros guarda R0 = 11, R1 = 22, R2 = 33 y R3 = 44 (en hexadecimal). En un flanco
+    se lee el 3, se lee el 1 y se escribe su suma en el 1. ¿Cómo queda?
+  en: A file of 4 registers stores R0 = 11, R1 = 22, R2 = 33 and R3 = 44 (in hexadecimal). At one edge,
+    3 is read, 1 is read and their sum is written in 1. What does it look like afterwards?
+columnas:
+- R0
+- R1
+- R2
+- R3
+filas:
+- - ?11
+  - ?66
+  - ?33
+  - ?44
+casillas: hex
+pistas:
+- es: R1 ← R3 + R1.
+  en: R1 ← R3 + R1.
+explicacion:
+  es: 44 + 22 = 66. Ver [[banco-de-registros]].
+  en: 44 + 22 = 66. See [[banco-de-registros]].

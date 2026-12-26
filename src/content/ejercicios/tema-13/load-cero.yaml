@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- registro-con-carga
+enunciado:
+  es: Un registro guarda 7C, en su entrada hay un 09 y load = 0. ¿Qué guarda después del flanco?
+  en: A register stores 7C, its input has a 09 and load = 0. What does it store after the edge?
+base: 16
+solucion: 7C
+cifras: 2
+pistas:
+- es: Sin carga no cambia.
+  en: Without load it does not change.
+explicacion:
+  es: Ver [[registro-con-carga]].
+  en: See [[registro-con-carga]].

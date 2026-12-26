@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- transferencia-entre-registros
+enunciado:
+  es: En un flanco se hacen A ← B y B ← A, y en el siguiente, otra vez. ¿Cómo quedan A y B?
+  en: At one edge A ← B and B ← A are done, and at the next one, again. How do A and B end up?
+opciones:
+- texto:
+    es: Los dos a cero
+    en: Both at zero
+  porque:
+    es: No se borra nada.
+    en: Nothing is erased.
+- texto:
+    es: Los dos con el valor de B
+    en: Both with the value of B
+  porque:
+    es: Así sería si fueran una detrás de otra.
+    en: That would be if they were done one after another.
+- texto:
+    es: Como al principio
+    en: As at the beginning
+  correcta: true
+  porque:
+    es: Se intercambian dos veces.
+    en: They are swapped twice.
+- texto:
+    es: Intercambiados
+    en: Swapped
+  porque:
+    es: Eso es tras un solo flanco.
+    en: That is after a single edge.
+pistas:
+- es: Cada flanco los intercambia.
+  en: Each edge swaps them.
+explicacion:
+  es: Ver [[transferencia-entre-registros]].
+  en: See [[transferencia-entre-registros]].

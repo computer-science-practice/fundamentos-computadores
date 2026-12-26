@@ -1,0 +1,20 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- transferencia-entre-registros
+enunciado:
+  es: A = 6 y B = 9. En un flanco se hace A ← A + B. ¿Cómo quedan?
+  en: A = 6 and B = 9. At one edge, A ← A + B is done. What are they afterwards?
+columnas:
+- A
+- B
+filas:
+- - ?15
+  - ?9
+casillas: dec
+pistas:
+- es: Solo cambia el que está a la izquierda de la flecha.
+  en: Only the one to the left of the arrow changes.
+explicacion:
+  es: 6 + 9 = 15. Ver [[transferencia-entre-registros]].
+  en: 6 + 9 = 15. See [[transferencia-entre-registros]].

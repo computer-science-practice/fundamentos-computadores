@@ -1,0 +1,45 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- contador
+- contador-modulo-n
+enunciado:
+  es: Un contador módulo 10 suma 1 si s = 1 y resta 1 si s = 0; antes del 0 está el 9. Completa su valor,
+    en decimal.
+  en: A modulo-10 counter adds 1 if s = 1 and subtracts 1 if s = 0; before 0 comes 9. Complete its value,
+    in decimal.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - s
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - C
+  - '1'
+  - ?0
+  - ?9
+  - ?0
+  - ?1
+  - ?2
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Lo que se manda en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 'C: 1 0 9 0 1 2 1. Ver [[contador]].'
+  en: 'C: 1 0 9 0 1 2 1. See [[contador]].'

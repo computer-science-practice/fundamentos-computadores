@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- registro-de-desplazamiento
+enunciado:
+  es: Un número de 16 bits se manda por un solo cable, un bit en cada ciclo, con un reloj de 2 MHz. ¿Cuántos
+    microsegundos tarda?
+  en: A 16-bit number is sent over a single wire, one bit in each cycle, with a 2 MHz clock. How many
+    microseconds does it take?
+base: 10
+solucion: '8'
+unidad:
+  es: µs
+  en: µs
+pistas:
+- es: El periodo de 2 MHz es medio microsegundo.
+  en: The period of 2 MHz is half a microsecond.
+explicacion:
+  es: 16 × 0,5 = 8. Ver [[registro-de-desplazamiento]].
+  en: 16 × 0.5 = 8. See [[registro-de-desplazamiento]].

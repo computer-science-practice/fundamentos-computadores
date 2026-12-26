@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- contador-modulo-n
+enunciado:
+  es: Un contador módulo 10 vale 7. ¿Cuánto vale tras 5 flancos?
+  en: A modulo-10 counter is at 7. What is it after 5 edges?
+base: 10
+solucion: '2'
+pistas:
+- es: El último valor es 9; después viene el 0.
+  en: The last value is 9; then comes 0.
+explicacion:
+  es: 7 → 8 → 9 → 0 → 1 → 2. Ver [[contador-modulo-n]].
+  en: 7 → 8 → 9 → 0 → 1 → 2. See [[contador-modulo-n]].

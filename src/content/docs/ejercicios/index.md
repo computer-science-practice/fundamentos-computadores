@@ -30,3 +30,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 ## Circuitos secuenciales
 
 12. [Memoria y reloj: los biestables](tema-12/) · [examen](tema-12/examen/)
+13. [Registros, contadores y memoria RAM](tema-13/) · [examen](tema-13/examen/)

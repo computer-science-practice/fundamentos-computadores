@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-la-memoria
+enunciado:
+  es: Una memoria tiene 20 bits de dirección y palabras de 2 bytes. ¿Cuántos MiB guarda?
+  en: A memory has 20 address bits and 2-byte words. How many MiB does it store?
+base: 10
+solucion: '2'
+unidad:
+  es: MiB
+  en: MiB
+pistas:
+- es: 2²⁰ bytes son 1 MiB.
+  en: 2²⁰ bytes is 1 MiB.
+explicacion:
+  es: 2²⁰ × 2 bytes. Ver [[tamano-de-la-memoria]].
+  en: 2²⁰ × 2 bytes. See [[tamano-de-la-memoria]].

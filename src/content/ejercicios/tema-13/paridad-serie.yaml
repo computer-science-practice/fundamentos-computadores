@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- registro
+- o-exclusiva
+enunciado:
+  es: Un biestable guarda P ← P ⊕ x y empieza en 0. Llegan por x, uno por ciclo, los bits de un byte.
+    ¿Qué guarda al final?
+  en: A flip-flop stores P ← P ⊕ x and starts at 0. The bits of a byte arrive through x, one per cycle.
+    What does it store at the end?
+opciones:
+- texto:
+    es: El último bit que ha llegado
+    en: The last bit that arrived
+  porque:
+    es: Eso sería P ← x.
+    en: That would be P ← x.
+- texto:
+    es: El bit de paridad par del byte
+    en: The even parity bit of the byte
+  correcta: true
+  porque:
+    es: 'Cambia con cada 1: acaba en 1 si son impares.'
+    en: 'It toggles with each 1: it ends at 1 if they are odd.'
+- texto:
+    es: Cuántos unos tiene el byte
+    en: How many ones the byte has
+  porque:
+    es: Un biestable solo guarda un bit.
+    en: A flip-flop only stores one bit.
+- texto:
+    es: Un 1 si ha llegado algún uno
+    en: A 1 if any one has arrived
+  porque:
+    es: Eso sería P ← P + x, con un OR.
+    en: That would be P ← P + x, with an OR.
+pistas:
+- es: ¿Qué hace P cada vez que llega un 1?
+  en: What does P do each time a 1 arrives?
+explicacion:
+  es: El XOR de todos los bits, con una sola puerta. Ver [[registro]].
+  en: The XOR of all the bits, with a single gate. See [[registro]].

@@ -1,0 +1,52 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- memoria-ram
+- contador
+- acumulador
+enunciado:
+  es: 'Un contador C da la dirección de una RAM, que se lee en el mismo ciclo, y un acumulador hace S
+    ← S + M[C]. La RAM guarda, desde la dirección 0: 3, 7, 2, 9, 4, 1, 8, 6. Completa C, lo leído y S,
+    en decimal.'
+  en: 'A counter C gives the address of a RAM, which is read in the same cycle, and an accumulator does
+    S ← S + M[C]. The RAM stores, from address 0: 3, 7, 2, 9, 4, 1, 8, 6. Complete C, what is read and
+    S, in decimal.'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - C
+  - '0'
+  - ?1
+  - ?2
+  - ?3
+  - ?4
+  - ?5
+- - M[C]
+  - ?3
+  - ?7
+  - ?2
+  - ?9
+  - ?4
+  - ?1
+- - S
+  - '0'
+  - ?3
+  - ?10
+  - ?12
+  - ?21
+  - ?25
+casillas: dec
+titulos: true
+pistas:
+- es: S va un ciclo por detrás de lo que se lee.
+  en: S is one cycle behind what is read.
+explicacion:
+  es: 'Así se suma una lista entera: 3 + 7 + 2 + 9 + 4 = 25. Ver [[acumulador]].'
+  en: 'That is how a whole list is added: 3 + 7 + 2 + 9 + 4 = 25. See [[acumulador]].'

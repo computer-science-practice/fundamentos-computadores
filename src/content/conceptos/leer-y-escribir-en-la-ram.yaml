@@ -1,0 +1,9 @@
+nombre: { es: "Leer y escribir en la RAM", en: "Reading and writing RAM" }
+tipo: metodo
+definicion:
+  es: "Con W = 0 sale el dato de la dirección; con W = 1 se guarda en ella el dato de entrada y se pierde el que había."
+  en: "With W = 0 the data at the address come out; with W = 1 the input data are stored there and the old data are lost."
+ejemplo:
+  es: "M[3] ← 5"
+  en: "M[3] ← 5"
+relacionados: [memoria-ram]

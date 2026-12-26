@@ -1,0 +1,52 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- leer-y-escribir-en-la-ram
+enunciado:
+  es: 'Una RAM de 4 palabras guarda, desde la dirección 0: 01, 02, 03, 04. En cada ciclo se hace una operación.
+    ¿Qué se lee en cada ciclo con W = 0?'
+  en: 'A 4-word RAM stores, from address 0: 01, 02, 03, 04. One operation is done in each cycle. What
+    is read in each cycle with W = 0?'
+columnas:
+- es: Ciclo
+  en: Cycle
+- es: Dirección
+  en: Address
+- W
+- es: Dato de entrada
+  en: Input data
+- es: Se lee
+  en: Read
+filas:
+- - '1'
+  - '1'
+  - '1'
+  - AA
+  - —
+- - '2'
+  - '1'
+  - '1'
+  - BB
+  - —
+- - '3'
+  - '1'
+  - '0'
+  - CC
+  - ?BB
+- - '4'
+  - '0'
+  - '0'
+  - DD
+  - ?01
+- - '5'
+  - '2'
+  - '0'
+  - EE
+  - ?03
+casillas: hex
+pistas:
+- es: Apunta cómo va quedando la memoria.
+  en: Write down how the memory changes.
+explicacion:
+  es: Al final, la memoria guarda 01, BB, 03, 04. Ver [[leer-y-escribir-en-la-ram]].
+  en: At the end, the memory stores 01, BB, 03, 04. See [[leer-y-escribir-en-la-ram]].

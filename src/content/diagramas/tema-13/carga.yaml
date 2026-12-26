@@ -1,0 +1,7 @@
+tipo: circuito
+descripcion: "Un registro R de 8 bits con entrada X, señal de carga, reloj y salida R.|An 8-bit register R with input X, a load signal, clock and output R."
+piezas:
+  x: { tipo: entrada, nombre: X, en: [0, 0.3] }
+  r: { tipo: bloque, nombre: R, izquierda: ['e:'], derecha: ['s:'], abajo: ['l:=load'], reloj: true, ancho: 74, alto: 56, en: [1, 0] }
+  s: { tipo: salida, nombre: R, en: [2, 0.3] }
+cables: [{ de: x, a: r.e, bits: 8 }, { de: r.s, a: s, bits: 8 }]

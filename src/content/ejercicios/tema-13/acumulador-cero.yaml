@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- acumulador
+- puesta-a-cero
+enunciado:
+  es: Antes de sumar una nueva serie de datos con un acumulador, ¿qué hay que hacer?
+  en: Before adding a new series of data with an accumulator, what must be done?
+opciones:
+- texto:
+    es: Poner su registro a cero
+    en: Reset its register
+  correcta: true
+  porque:
+    es: Si no, se arrastra la suma anterior.
+    en: Otherwise, the previous sum is carried along.
+- texto:
+    es: Cambiar el sumador
+    en: Change the adder
+  porque:
+    es: El circuito es el mismo.
+    en: The circuit is the same.
+- texto:
+    es: Cargar el primer dato en X dos veces
+    en: Put the first piece of data on X twice
+  porque:
+    es: Se sumaría dos veces.
+    en: It would be added twice.
+- texto:
+    es: Parar el reloj
+    en: Stop the clock
+  porque:
+    es: Parado no guarda nada.
+    en: Stopped, it stores nothing.
+pistas:
+- es: 'S ← S + X: ¿con qué S se empieza?'
+  en: 'S ← S + X: which S do you start with?'
+explicacion:
+  es: Ver [[acumulador]].
+  en: See [[acumulador]].

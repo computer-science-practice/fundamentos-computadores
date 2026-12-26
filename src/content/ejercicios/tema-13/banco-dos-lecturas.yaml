@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- banco-de-registros
+- multiplexor-de-buses
+enunciado:
+  es: Un banco de 8 registros deja leer dos a la vez. ¿Cuántos multiplexores de 8 entradas (de bus) tiene?
+  en: A file of 8 registers lets you read two at once. How many 8-input (bus) multiplexers does it have?
+base: 10
+solucion: '2'
+pistas:
+- es: Cada lectura elige por su cuenta.
+  en: Each read chooses on its own.
+explicacion:
+  es: Uno por salida de lectura. Ver [[banco-de-registros]].
+  en: One per read output. See [[banco-de-registros]].

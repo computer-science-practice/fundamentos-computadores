@@ -1,0 +1,118 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- registro-con-carga
+enunciado:
+  es: Completa los dos registros.
+  en: Complete both registers.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: X entra en el registro A, con carga la. La salida de A entra en el registro B, con carga
+      lb.|X goes into register A, with load la. The output of A goes into register B, with load lb.
+    piezas:
+      x:
+        tipo: entrada
+        en:
+        - 0
+        - 0.3
+        nombre: X
+      a:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: A
+        izquierda:
+        - 'e:'
+        derecha:
+        - 's:'
+        reloj: true
+        ancho: 74
+        alto: 56
+        abajo:
+        - l:=la
+      b:
+        tipo: bloque
+        en:
+        - 2
+        - 0
+        nombre: B
+        izquierda:
+        - 'e:'
+        derecha:
+        - 's:'
+        reloj: true
+        ancho: 74
+        alto: 56
+        abajo:
+        - l:=lb
+      s:
+        tipo: salida
+        en:
+        - 3
+        - 0.3
+        nombre: B
+    cables:
+    - de: x
+      a: a.e
+      bits: 8
+    - de: a.s
+      a: b.e
+      bits: 8
+    - de: b.s
+      a: s
+      bits: 8
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - X
+  - A0
+  - B1
+  - C2
+  - D3
+  - E4
+  - F5
+- - la
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+- - lb
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+- - A
+  - '00'
+  - ?A0
+  - ?A0
+  - ?C2
+  - ?D3
+  - ?E4
+- - B
+  - '00'
+  - ?00
+  - ?A0
+  - ?A0
+  - ?C2
+  - ?C2
+casillas: hex
+titulos: true
+pistas:
+- es: B copia el A de su mismo ciclo, no el nuevo.
+  en: B copies the A of its own cycle, not the new one.
+explicacion:
+  es: B guarda el valor que A tenía antes del flanco. Ver [[registro-con-carga]].
+  en: B stores the value A had before the edge. See [[registro-con-carga]].

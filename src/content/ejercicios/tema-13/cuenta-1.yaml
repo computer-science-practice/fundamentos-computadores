@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- contador
+enunciado:
+  es: Un contador de 4 bits vale 1101. ¿Cuánto vale tras 4 flancos?
+  en: A 4-bit counter is at 1101. What is it after 4 edges?
+base: 2
+solucion: '0001'
+cifras: 4
+pistas:
+- es: Después de 1111 viene 0000.
+  en: After 1111 comes 0000.
+explicacion:
+  es: 13 → 14 → 15 → 0 → 1. Ver [[contador]].
+  en: 13 → 14 → 15 → 0 → 1. See [[contador]].

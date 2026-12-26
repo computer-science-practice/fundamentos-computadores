@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- contador-modulo-n
+- comparador
+enunciado:
+  es: Un contador módulo 12 vuelve a 0 en el flanco siguiente a que su comparador dé 1. ¿Con qué número
+    compara?
+  en: A modulo-12 counter returns to 0 at the edge after its comparator gives 1. Which number does it
+    compare with?
+base: 10
+solucion: '11'
+pistas:
+- es: Pasa por 0, 1, … y el último es…
+  en: It goes through 0, 1, … and the last one is…
+explicacion:
+  es: De 0 a 11 hay 12 valores. Ver [[contador-modulo-n]].
+  en: From 0 to 11 there are 12 values. See [[contador-modulo-n]].

@@ -1,0 +1,6 @@
+nombre: { es: "Contador", en: "Counter" }
+tipo: definicion
+definicion:
+  es: "Registro que suma 1 en cada flanco. Con n bits va de 0 a 2ⁿ − 1 y vuelve a 0."
+  en: "Register that adds 1 at each edge. With n bits it goes from 0 to 2ⁿ − 1 and returns to 0."
+relacionados: [contador-modulo-n, registro]

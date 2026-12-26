@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ampliar-la-memoria
+enunciado:
+  es: Una memoria de 16 bits de dirección tiene cuatro módulos iguales, elegidos con los dos bits de más
+    peso. ¿Cuál es la primera dirección del módulo 2, en hexadecimal?
+  en: A memory with 16 address bits has four equal modules, chosen with the two most significant bits.
+    What is the first address of module 2, in hexadecimal?
+base: 16
+solucion: '8000'
+cifras: 4
+pistas:
+- es: 10 y catorce ceros.
+  en: 10 and fourteen zeros.
+explicacion:
+  es: 1000 0000 0000 0000₂ = 8000₁₆. Ver [[ampliar-la-memoria]].
+  en: 1000 0000 0000 0000₂ = 8000₁₆. See [[ampliar-la-memoria]].

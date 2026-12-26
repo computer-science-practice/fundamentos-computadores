@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- banco-de-registros
+enunciado:
+  es: En un banco de 8 registros, ¿cuántos bits hacen falta para decir cuál se lee?
+  en: In a file of 8 registers, how many bits are needed to say which one is read?
+base: 10
+solucion: '3'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Se numeran de 0 a 7.
+  en: They are numbered 0 to 7.
+explicacion:
+  es: 2³ = 8. Ver [[banco-de-registros]].
+  en: 2³ = 8. See [[banco-de-registros]].

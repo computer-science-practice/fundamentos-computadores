@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- contador-modulo-n
+- periodo-y-frecuencia
+enunciado:
+  es: Un contador da una vuelta por segundo con un reloj de 1 MHz. ¿Cuántos biestables tiene, como mínimo?
+  en: A counter completes one turn per second with a 1 MHz clock. How many flip-flops does it have, at
+    least?
+base: 10
+solucion: '20'
+pistas:
+- es: 2¹⁰ es algo más de mil.
+  en: 2¹⁰ is a little over a thousand.
+explicacion:
+  es: 2¹⁹ = 524 288 no llega al millón; 2²⁰ = 1 048 576, sí. Ver [[contador-modulo-n]].
+  en: 2¹⁹ = 524,288 does not reach a million; 2²⁰ = 1,048,576 does. See [[contador-modulo-n]].

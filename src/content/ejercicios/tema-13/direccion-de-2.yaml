@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-la-memoria
+enunciado:
+  es: Una memoria guarda 32 KiB en palabras de 4 bytes. ¿Cuántos bits de dirección necesita?
+  en: A memory stores 32 KiB in 4-byte words. How many address bits does it need?
+base: 10
+solucion: '13'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Calcula antes cuántas palabras son.
+  en: Work out first how many words that is.
+explicacion:
+  es: 32 × 1024 ÷ 4 = 8192 = 2¹³. Ver [[tamano-de-la-memoria]].
+  en: 32 × 1024 ÷ 4 = 8,192 = 2¹³. See [[tamano-de-la-memoria]].

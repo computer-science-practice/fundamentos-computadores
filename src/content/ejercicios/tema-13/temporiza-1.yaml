@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- contador-modulo-n
+- periodo-y-frecuencia
+enunciado:
+  es: Con un reloj de 20 MHz se quiere una señal que se active cada 1 milisegundo. ¿De qué módulo tiene
+    que ser el contador?
+  en: With a 20 MHz clock you want a signal that is activated every 1 millisecond. What modulus must the
+    counter have?
+base: 10
+solucion: '20000'
+pistas:
+- es: ¿Cuántos ciclos caben en ese tiempo?
+  en: How many cycles fit in that time?
+explicacion:
+  es: 20 000 000 × 0,001 = 20 000. Ver [[contador-modulo-n]].
+  en: 20,000,000 × 0.001 = 20,000. See [[contador-modulo-n]].

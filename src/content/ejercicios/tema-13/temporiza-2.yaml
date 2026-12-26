@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- contador-modulo-n
+- periodo-y-frecuencia
+enunciado:
+  es: Con un reloj de 8 MHz se quiere una señal que se active cada 10 milisegundos. ¿De qué módulo tiene
+    que ser el contador?
+  en: With a 8 MHz clock you want a signal that is activated every 10 milliseconds. What modulus must
+    the counter have?
+base: 10
+solucion: '80000'
+pistas:
+- es: ¿Cuántos ciclos caben en ese tiempo?
+  en: How many cycles fit in that time?
+explicacion:
+  es: 8 000 000 × 0,01 = 80 000. Ver [[contador-modulo-n]].
+  en: 8,000,000 × 0.01 = 80,000. See [[contador-modulo-n]].

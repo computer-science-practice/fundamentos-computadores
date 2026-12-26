@@ -1,0 +1,126 @@
+---
+title: 'Tema 13. Registros, contadores y memoria RAM'
+description: 'Varios biestables juntos: registros que guardan un número, contadores y la memoria RAM, con sus direcciones y su tamaño.'
+sidebar:
+  label: '13. Registros, contadores y memoria RAM'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Un biestable guarda un bit. La temperatura del invernadero tiene ocho. Con ocho biestables en fila y el mismo reloj ya se guarda entera, y con miles, la memoria de un computador.
+
+## Registros
+
+<Explica concepto="registro">
+
+Un **registro** de n bits son **n biestables D** con el mismo reloj. En cada flanco guarda un número entero de una vez.
+
+</Explica>
+
+<Explica concepto="registro-con-carga">
+
+Lo normal es que tenga una señal de **carga** (*load*): si vale 1, en el flanco guarda lo que hay en su entrada; si vale 0, conserva lo que tenía. Es el biestable con permiso del tema 12, repetido.
+
+<Diagrama nombre="tema-13/carga" />
+
+| Ciclo | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| X | 1A | 2B | 3C | 4D | 5E |
+| load | 1 | 0 | 0 | 1 | 0 |
+| R | 00 | 1A | 1A | 1A | 4D |
+
+Como siempre, el efecto se ve **en el ciclo siguiente**: la carga del ciclo 4 aparece en el 5.
+
+</Explica>
+
+<Explica concepto="transferencia-entre-registros">
+
+Lo que pasa en un flanco se escribe con una flecha: **R ← X** es "R guarda X"; **A ← A + B**, "A guarda la suma". Si hay varias en el mismo ciclo, todas usan los valores **de antes** del flanco. Por eso A ← B y B ← A, a la vez, **intercambian** los dos.
+
+</Explica>
+
+<Explica concepto="acumulador">
+
+Un registro cuya salida vuelve a la entrada a través de un sumador es un **acumulador**: S ← S + X suma un dato nuevo en cada ciclo.
+
+<Diagrama nombre="tema-13/acumulador" />
+
+Empezando en 0 y con 21, 24 y 19, S vale 21, 45 y 64. Con un solo sumador se suman todas las temperaturas que se quiera: se cambia **circuito por tiempo**.
+
+</Explica>
+
+<Explica concepto="registro-de-desplazamiento">
+
+En un **registro de desplazamiento** los bits pasan de un biestable al siguiente en cada flanco. Entra un bit por un lado y sale otro por el contrario. Sirve para mandar un número por **un solo cable**, bit a bit, y para juntarlo al otro lado.
+
+</Explica>
+
+<Explica concepto="banco-de-registros">
+
+Un **banco de registros** reúne varios registros iguales, numerados. Se dice **qué número** leer, y sale por un multiplexor, y **qué número** escribir, que un descodificador convierte en la señal de carga de uno solo. El procesador del tema 18 tiene uno con cuatro.
+
+</Explica>
+
+## Contadores
+
+<Explica concepto="contador">
+
+Un **contador** es un registro que en cada flanco guarda **su valor más 1**. Con n bits cuenta de 0 a 2ⁿ − 1 y **vuelve a 0**. Suele tener puesta a cero, permiso para contar y carga, para empezar en otro número.
+
+</Explica>
+
+<Explica concepto="contador-modulo-n">
+
+Para contar solo hasta donde se quiera se compara con el último valor y, al llegar, se vuelve a 0. Un **contador módulo n** pasa por n valores, de 0 a n − 1.
+
+**Ejemplo.** Módulo 10: 0, 1, … 8, 9, 0, 1… Es una cifra de un reloj digital. Y sirve para medir el tiempo: con un reloj de 50 MHz, un contador módulo 50 000 000 da una vuelta por segundo.
+
+</Explica>
+
+## La memoria RAM
+
+<Explica concepto="memoria-ram">
+
+La **RAM** guarda muchos números y se puede **leer y escribir**. Cada **palabra** tiene su **dirección**, como los buzones de un portal. Se tarda lo mismo en llegar a cualquiera. Al apagar, **se borra**: en eso se distingue de la ROM.
+
+</Explica>
+
+<Explica concepto="leer-y-escribir-en-la-ram">
+
+Tiene una entrada de dirección, una de dato, una salida de dato y una señal de **escritura** (*write*, W). Se escribe M[d] para la palabra de la dirección d.
+
+- **Leer** (W = 0): sale M[d]. No cambia nada.
+- **Escribir** (W = 1): M[d] ← dato, en el flanco. Lo que había **se pierde**, y las demás palabras no cambian.
+
+</Explica>
+
+<Explica concepto="tamano-de-la-memoria">
+
+Como en la ROM: con n bits de dirección hay **2ⁿ palabras** de m bits.
+
+**Ejemplo.** 16 bits de dirección y palabras de 1 byte: 65 536 bytes, **64 KiB**. Para 4 GiB hacen falta 32.
+
+</Explica>
+
+<Explica concepto="ampliar-la-memoria">
+
+Con módulos pequeños se hace una memoria grande:
+
+- **Palabras más anchas**: varios módulos reciben la **misma dirección** y cada uno da una parte del dato.
+- **Más palabras**: los bits de más peso de la dirección van a un descodificador que **enciende un solo módulo**, y los demás bits van a todos.
+
+**Ejemplo.** Para 32 K × 16 con módulos de 16 K × 8: dos para el ancho por dos para la cantidad, **4** en total.
+
+</Explica>
+
+<Explica concepto="sram-y-dram">
+
+Hay dos formas de fabricar la RAM. La **SRAM** guarda cada bit en un latch: rápida, pero ocupa mucho. La **DRAM**, en un condensador diminuto que se descarga solo y hay que **refrescar** cada poco: más lenta y mucho más barata. La memoria principal es DRAM; las cachés del tema 20, SRAM.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 13](../../ejercicios/tema-13/), las tablas por ciclos se leen como los cronogramas: lo que se manda en un ciclo se ve en el siguiente. Los datos van en hexadecimal si no se dice otra cosa.

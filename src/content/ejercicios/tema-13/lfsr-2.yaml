@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- registro-de-desplazamiento
+- o-exclusiva
+enunciado:
+  es: 'Un registro de desplazamiento de 4 bits vale 1000. En cada flanco los bits pasan a la derecha,
+    y por la izquierda entra el XOR de dos de los bits de antes: los dos últimos. Completa su valor.'
+  en: 'A 4-bit shift register is at 1000. At each edge the bits move right, and the XOR of two of the
+    earlier bits goes in on the left: the last two. Complete its value.'
+columnas:
+- es: Flanco
+  en: Edge
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - es: Registro
+    en: Register
+  - ?0100
+  - ?0010
+  - ?1001
+  - ?1100
+  - ?0110
+casillas: bin
+titulos: true
+pistas:
+- es: Calcula el XOR antes de mover los bits.
+  en: Work out the XOR before moving the bits.
+explicacion:
+  es: 1000 → 0100 → 0010 → 1001 → 1100 → 0110. Así se generan números que parecen al azar. Ver [[registro-de-desplazamiento]].
+  en: 1000 → 0100 → 0010 → 1001 → 1100 → 0110. This is how random-looking numbers are generated. See [[registro-de-desplazamiento]].

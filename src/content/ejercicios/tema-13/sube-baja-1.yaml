@@ -1,0 +1,45 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- contador
+- contador-modulo-n
+enunciado:
+  es: Un contador módulo 8 suma 1 si s = 1 y resta 1 si s = 0; antes del 0 está el 7. Completa su valor,
+    en decimal.
+  en: A modulo-8 counter adds 1 if s = 1 and subtracts 1 if s = 0; before 0 comes 7. Complete its value,
+    in decimal.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - s
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+- - C
+  - '6'
+  - ?7
+  - ?0
+  - ?1
+  - ?0
+  - ?7
+  - ?0
+casillas: dec
+titulos: true
+pistas:
+- es: Lo que se manda en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 'C: 6 7 0 1 0 7 0. Ver [[contador]].'
+  en: 'C: 6 7 0 1 0 7 0. See [[contador]].'

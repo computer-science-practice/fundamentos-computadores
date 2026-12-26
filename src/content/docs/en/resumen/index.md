@@ -28,7 +28,7 @@ A condensed version of each topic, for revision.
 ## Sequential circuits
 
 12. [Memory and clock: flip-flops](tema-12/)
-13. Registers, counters and RAM
+13. [Registers, counters and RAM](tema-13/)
 14. State graphs
 15. From graph to circuit
 

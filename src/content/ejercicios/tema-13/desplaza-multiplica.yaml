@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- registro-de-desplazamiento
+- desplazamiento
+enunciado:
+  es: Un registro de desplazamiento de 8 bits vale 0000 0101. Tras cuatro flancos, entrando ceros por
+    la derecha, ¿qué número natural guarda?
+  en: An 8-bit shift register is at 0000 0101. After four edges, with zeros going in on the right, which
+    natural number does it store?
+base: 10
+solucion: '80'
+pistas:
+- es: Cada paso a la izquierda multiplica por 2.
+  en: Each step to the left multiplies by 2.
+explicacion:
+  es: 5 × 2⁴ = 80. Ver [[registro-de-desplazamiento]].
+  en: 5 × 2⁴ = 80. See [[registro-de-desplazamiento]].

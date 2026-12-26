@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- acumulador
+enunciado:
+  es: 'Para sumar 8 números hay dos opciones: un acumulador, que tarda 8 ciclos, o 7 sumadores en árbol,
+    que lo hacen en uno solo más largo. ¿Qué se gana con el acumulador?'
+  en: 'To add 8 numbers there are two options: an accumulator, which takes 8 cycles, or 7 adders in a
+    tree, which do it in a single longer cycle. What is gained with the accumulator?'
+opciones:
+- texto:
+    es: 'Nada: hacen lo mismo y cuestan igual'
+    en: 'Nothing: they do the same and cost the same'
+  porque:
+    es: Uno tiene un sumador y el otro, siete.
+    en: One has one adder and the other, seven.
+- texto:
+    es: Más velocidad, a cambio de más circuito
+    en: More speed, in exchange for more circuit
+  porque:
+    es: Eso es el árbol de sumadores.
+    en: That is the tree of adders.
+- texto:
+    es: Más exactitud en el resultado
+    en: More accuracy in the result
+  porque:
+    es: La suma es la misma.
+    en: The sum is the same.
+- texto:
+    es: Menos circuito, a cambio de más ciclos
+    en: Less circuit, in exchange for more cycles
+  correcta: true
+  porque:
+    es: Un sumador y un registro bastan para cualquier cantidad de números.
+    en: One adder and one register are enough for any amount of numbers.
+pistas:
+- es: Cuenta los sumadores.
+  en: Count the adders.
+explicacion:
+  es: Es una elección que aparece en todo el diseño de computadores. Ver [[acumulador]].
+  en: It is a choice that appears throughout computer design. See [[acumulador]].

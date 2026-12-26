@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- banco-de-registros
+enunciado:
+  es: ¿Qué hace el descodificador de un banco de registros?
+  en: What does the decoder of a register file do?
+opciones:
+- texto:
+    es: Suma el contenido de dos registros
+    en: It adds the contents of two registers
+  porque:
+    es: Para eso hay una ALU.
+    en: There is an ALU for that.
+- texto:
+    es: Pone todos los registros a cero
+    en: It resets all the registers
+  porque:
+    es: Eso lo hace la puesta a cero.
+    en: The reset does that.
+- texto:
+    es: Activa la carga de un solo registro
+    en: It activates the load of a single register
+  correcta: true
+  porque:
+    es: El del número que se quiere escribir.
+    en: That of the number to be written.
+- texto:
+    es: Elige qué registro se lee
+    en: It picks which register is read
+  porque:
+    es: Eso lo hace un multiplexor.
+    en: A multiplexer does that.
+pistas:
+- es: De un número a una sola señal encendida.
+  en: From a number to a single lit signal.
+explicacion:
+  es: Ver [[banco-de-registros]].
+  en: See [[banco-de-registros]].

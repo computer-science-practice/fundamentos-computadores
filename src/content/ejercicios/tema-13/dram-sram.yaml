@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sram-y-dram
+enunciado:
+  es: ¿Qué memoria se usa para los varios gigabytes de la memoria principal?
+  en: Which memory is used for the several gigabytes of main memory?
+opciones:
+- texto:
+    es: DRAM
+    en: DRAM
+  correcta: true
+  porque:
+    es: Es mucho más barata por bit.
+    en: It is much cheaper per bit.
+- texto:
+    es: SRAM
+    en: SRAM
+  porque:
+    es: 'Es más rápida, pero ocupa mucho: se usa en las cachés.'
+    en: 'It is faster, but takes up a lot of space: it is used in caches.'
+- texto:
+    es: ROM
+    en: ROM
+  porque:
+    es: No se puede escribir.
+    en: It cannot be written.
+- texto:
+    es: Un banco de registros
+    en: A register file
+  porque:
+    es: Solo tiene unos pocos.
+    en: It only has a few.
+pistas:
+- es: Hacen falta muchos bits baratos.
+  en: Many cheap bits are needed.
+explicacion:
+  es: Ver [[sram-y-dram]].
+  en: See [[sram-y-dram]].

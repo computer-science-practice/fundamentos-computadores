@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- registro-de-desplazamiento
+- o-exclusiva
+enunciado:
+  es: En un registro de desplazamiento entra siempre el XOR de dos de sus bits. ¿Qué pasa si empieza en
+    0000?
+  en: In a shift register the XOR of two of its bits always goes in. What happens if it starts at 0000?
+opciones:
+- texto:
+    es: Alterna entre 0000 y 1111
+    en: It alternates between 0000 and 1111
+  porque:
+    es: En cada flanco solo entra un bit.
+    en: Only one bit goes in at each edge.
+- texto:
+    es: Se queda en 0000 para siempre
+    en: It stays at 0000 forever
+  correcta: true
+  porque:
+    es: '0 ⊕ 0 = 0: nunca entra un 1.'
+    en: '0 ⊕ 0 = 0: a 1 never goes in.'
+- texto:
+    es: Al primer flanco vale 1000
+    en: At the first edge it is 1000
+  porque:
+    es: Entraría un 1 con XNOR, no con XOR.
+    en: A 1 would go in with XNOR, not with XOR.
+- texto:
+    es: Pasa por todos los valores
+    en: It goes through all the values
+  porque:
+    es: Eso, casi, si empieza en otro.
+    en: It nearly does, if it starts at another one.
+pistas:
+- es: Calcula el XOR de dos ceros.
+  en: Work out the XOR of two zeros.
+explicacion:
+  es: Por eso se empieza en otro valor. Ver [[registro-de-desplazamiento]].
+  en: That is why it starts at another value. See [[registro-de-desplazamiento]].

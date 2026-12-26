@@ -1,0 +1,126 @@
+---
+title: 'Topic 13. Registers, counters and RAM'
+description: 'Several flip-flops together: registers that store a number, counters and RAM, with its addresses and its size.'
+sidebar:
+  label: '13. Registers, counters and RAM'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+A flip-flop stores one bit. The temperature of the greenhouse has eight. With eight flip-flops in a row and the same clock the whole of it is stored, and with thousands, the memory of a computer.
+
+## Registers
+
+<Explica concepto="registro">
+
+An n-bit **register** is **n D flip-flops** with the same clock. At each edge it stores a whole number at once.
+
+</Explica>
+
+<Explica concepto="registro-con-carga">
+
+It usually has a **load** signal: if it is 1, at the edge it stores what is at its input; if it is 0, it keeps what it had. It is the flip-flop with enable from topic 12, repeated.
+
+<Diagrama nombre="tema-13/carga" />
+
+| Cycle | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| X | 1A | 2B | 3C | 4D | 5E |
+| load | 1 | 0 | 0 | 1 | 0 |
+| R | 00 | 1A | 1A | 1A | 4D |
+
+As always, the effect is seen **in the next cycle**: the load in cycle 4 appears in cycle 5.
+
+</Explica>
+
+<Explica concepto="transferencia-entre-registros">
+
+What happens at an edge is written with an arrow: **R ← X** is "R stores X"; **A ← A + B**, "A stores the sum". If there are several in the same cycle, they all use the values from **before** the edge. That is why A ← B and B ← A, at the same time, **swap** the two.
+
+</Explica>
+
+<Explica concepto="acumulador">
+
+A register whose output goes back to its input through an adder is an **accumulator**: S ← S + X adds a new piece of data in each cycle.
+
+<Diagrama nombre="tema-13/acumulador" />
+
+Starting at 0 and with 21, 24 and 19, S is 21, 45 and 64. With a single adder you can add as many temperatures as you like: **circuit is traded for time**.
+
+</Explica>
+
+<Explica concepto="registro-de-desplazamiento">
+
+In a **shift register** the bits move from one flip-flop to the next at each edge. One bit goes in on one side and another comes out on the opposite one. It is used to send a number over **a single wire**, bit by bit, and to put it back together on the other side.
+
+</Explica>
+
+<Explica concepto="banco-de-registros">
+
+A **register file** gathers several equal registers, numbered. You say **which number** to read, and it comes out through a multiplexer, and **which number** to write, which a decoder turns into the load signal of just one. The processor in topic 18 has one with four.
+
+</Explica>
+
+## Counters
+
+<Explica concepto="contador">
+
+A **counter** is a register that at each edge stores **its value plus 1**. With n bits it counts from 0 to 2ⁿ − 1 and **returns to 0**. It usually has a reset, an enable to count and a load, to start at another number.
+
+</Explica>
+
+<Explica concepto="contador-modulo-n">
+
+To count only as far as you want, compare with the last value and, on reaching it, go back to 0. A **modulo-n counter** goes through n values, from 0 to n − 1.
+
+**Example.** Modulo 10: 0, 1, … 8, 9, 0, 1… It is one digit of a digital clock. And it is used to measure time: with a 50 MHz clock, a counter modulo 50,000,000 completes one turn per second.
+
+</Explica>
+
+## RAM
+
+<Explica concepto="memoria-ram">
+
+**RAM** stores many numbers and can be **read and written**. Each **word** has its **address**, like the letterboxes of a building. It takes the same time to reach any of them. When switched off, **it is erased**: that is how it differs from ROM.
+
+</Explica>
+
+<Explica concepto="leer-y-escribir-en-la-ram">
+
+It has an address input, a data input, a data output and a **write** signal, W. M[d] is written for the word at address d.
+
+- **Read** (W = 0): M[d] comes out. Nothing changes.
+- **Write** (W = 1): M[d] ← data, at the edge. What was there **is lost**, and the other words do not change.
+
+</Explica>
+
+<Explica concepto="tamano-de-la-memoria">
+
+As with ROM: with n address bits there are **2ⁿ words** of m bits.
+
+**Example.** 16 address bits and 1-byte words: 65,536 bytes, **64 KiB**. For 4 GiB, 32 are needed.
+
+</Explica>
+
+<Explica concepto="ampliar-la-memoria">
+
+A large memory is made with small modules:
+
+- **Wider words**: several modules receive the **same address** and each one gives part of the data.
+- **More words**: the most significant bits of the address go to a decoder that **switches on a single module**, and the other bits go to all of them.
+
+**Example.** For 32 K × 16 with 16 K × 8 modules: two for the width times two for the quantity, **4** in all.
+
+</Explica>
+
+<Explica concepto="sram-y-dram">
+
+There are two ways of making RAM. **SRAM** stores each bit in a latch: fast, but it takes up a lot of space. **DRAM**, in a tiny capacitor that discharges by itself and has to be **refreshed** every so often: slower and much cheaper. Main memory is DRAM; the caches in topic 20, SRAM.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 13](../../ejercicios/tema-13/), the tables by cycles are read like timing diagrams: what is ordered in one cycle is seen in the next. Data are in hexadecimal unless stated otherwise.

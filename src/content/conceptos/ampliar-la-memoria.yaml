@@ -1,0 +1,9 @@
+nombre: { es: "Ampliar la memoria", en: "Expanding memory" }
+tipo: metodo
+definicion:
+  es: "Para palabras más anchas, módulos con la misma dirección; para más palabras, un descodificador con los bits de más peso enciende uno."
+  en: "For wider words, modules with the same address; for more words, a decoder with the most significant bits switches one on."
+ejemplo:
+  es: "32 K × 16 con módulos de 16 K × 8: 4."
+  en: "32 K × 16 with 16 K × 8 modules: 4."
+relacionados: [tamano-de-la-memoria, descodificador]

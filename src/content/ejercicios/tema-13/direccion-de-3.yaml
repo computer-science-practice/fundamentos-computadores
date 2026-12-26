@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-la-memoria
+enunciado:
+  es: Una memoria guarda 256 KiB en palabras de 2 bytes. ¿Cuántos bits de dirección necesita?
+  en: A memory stores 256 KiB in 2-byte words. How many address bits does it need?
+base: 10
+solucion: '17'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Calcula antes cuántas palabras son.
+  en: Work out first how many words that is.
+explicacion:
+  es: 256 × 1024 ÷ 2 = 131 072 = 2¹⁷. Ver [[tamano-de-la-memoria]].
+  en: 256 × 1024 ÷ 2 = 131,072 = 2¹⁷. See [[tamano-de-la-memoria]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- contador
+enunciado:
+  es: ¿Cuál es el valor más alto de un contador de 8 bits?
+  en: What is the highest value of an 8-bit counter?
+base: 10
+solucion: '255'
+pistas:
+- es: Empieza en 0.
+  en: It starts at 0.
+explicacion:
+  es: 2⁸ − 1 = 255. Ver [[contador]].
+  en: 2⁸ − 1 = 255. See [[contador]].

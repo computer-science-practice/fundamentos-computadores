@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ampliar-la-memoria
+enunciado:
+  es: ¿Cuántos módulos de 4 K × 8 hacen falta para una memoria de 4 K × 32?
+  en: How many 4 K × 8 modules are needed for a 4 K × 32 memory?
+base: 10
+solucion: '4'
+pistas:
+- es: Solo cambia el ancho.
+  en: Only the width changes.
+explicacion:
+  es: 32 ÷ 8 = 4. Ver [[ampliar-la-memoria]].
+  en: 32 ÷ 8 = 4. See [[ampliar-la-memoria]].

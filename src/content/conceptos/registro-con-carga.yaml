@@ -1,0 +1,10 @@
+nombre: { es: "Registro con carga", en: "Register with load" }
+tipo: definicion
+definicion:
+  es: "Registro que en el flanco guarda su entrada solo si la señal de carga vale 1; si no, conserva lo que tenía."
+  en: "Register that stores its input at the edge only if the load signal is 1; if not, it keeps what it had."
+alias: { es: ["load"], en: ["load"] }
+relacionados: [registro, biestable-con-permiso]
+errores:
+  - es: "Poner el valor nuevo en el mismo ciclo de la carga: se ve en el siguiente."
+    en: "Writing the new value in the same cycle as the load: it is seen in the next one."

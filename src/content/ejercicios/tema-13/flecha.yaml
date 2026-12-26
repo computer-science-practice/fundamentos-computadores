@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transferencia-entre-registros
+enunciado:
+  es: ¿Qué significa A ← A + B?
+  en: What does A ← A + B mean?
+opciones:
+- texto:
+    es: B guarda la suma de A y B
+    en: B stores the sum of A and B
+  porque:
+    es: Guarda el que está a la izquierda de la flecha.
+    en: The one to the left of the arrow stores.
+- texto:
+    es: A y B se intercambian
+    en: A and B are swapped
+  porque:
+    es: Para eso harían falta dos flechas.
+    en: Two arrows would be needed for that.
+- texto:
+    es: A guarda la suma de A y B
+    en: A stores the sum of A and B
+  correcta: true
+  porque:
+    es: Con los valores de antes del flanco.
+    en: With the values from before the edge.
+- texto:
+    es: A es igual que A + B
+    en: A is equal to A + B
+  porque:
+    es: 'No es una igualdad: es lo que se guarda.'
+    en: 'It is not an equality: it is what gets stored.'
+pistas:
+- es: La flecha apunta al que guarda.
+  en: The arrow points to the one that stores.
+explicacion:
+  es: Ver [[transferencia-entre-registros]].
+  en: See [[transferencia-entre-registros]].

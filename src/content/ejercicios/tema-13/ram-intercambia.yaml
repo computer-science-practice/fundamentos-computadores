@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- leer-y-escribir-en-la-ram
+- registro
+enunciado:
+  es: 'Una RAM guarda, desde la dirección 0: 9, 4, 6, 1. T y U son registros. En cuatro ciclos seguidos
+    se hace T ← M[0], U ← M[3], M[0] ← U y M[3] ← T. ¿Cómo queda la memoria?'
+  en: 'A RAM stores, from address 0: 9, 4, 6, 1. T and U are registers. In four consecutive cycles T ←
+    M[0], U ← M[3], M[0] ← U and M[3] ← T are done. What does the memory look like afterwards?'
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+filas:
+- - ?1
+  - ?4
+  - ?6
+  - ?9
+casillas: dec
+pistas:
+- es: Apunta T y U tras los dos primeros ciclos.
+  en: Write down T and U after the first two cycles.
+explicacion:
+  es: 'T = 9 y U = 1: se intercambian las palabras 0 y 3. Ver [[leer-y-escribir-en-la-ram]].'
+  en: 'T = 9 and U = 1: words 0 and 3 are swapped. See [[leer-y-escribir-en-la-ram]].'

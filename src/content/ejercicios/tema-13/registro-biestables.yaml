@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- registro
+enunciado:
+  es: ¿Cuántos biestables tiene un registro de 16 bits?
+  en: How many flip-flops does a 16-bit register have?
+base: 10
+solucion: '16'
+pistas:
+- es: Uno por bit.
+  en: One per bit.
+explicacion:
+  es: Ver [[registro]].
+  en: See [[registro]].

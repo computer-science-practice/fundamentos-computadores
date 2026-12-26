@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- registro-con-carga
+enunciado:
+  es: Completa lo que guarda el registro R.
+  en: Complete what register R stores.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - X
+  - '12'
+  - '34'
+  - '56'
+  - '78'
+  - 9A
+- - load
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+- - R
+  - '00'
+  - ?00
+  - ?34
+  - ?34
+  - ?78
+casillas: hex
+titulos: true
+pistas:
+- es: Lo que se manda en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: Solo guarda tras los ciclos con load = 1. Ver [[registro-con-carga]].
+  en: It only stores after the cycles with load = 1. See [[registro-con-carga]].

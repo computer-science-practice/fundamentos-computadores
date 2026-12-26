@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- contador
+- contador-modulo-n
+enunciado:
+  es: 'Un contador de 4 bits vale 10 y cuenta en todos los flancos, salvo que valga 12: entonces carga
+    un 5. Completa su valor, en decimal.'
+  en: 'A 4-bit counter is at 10 and counts at every edge, unless it is at 12: then it loads a 5. Complete
+    its value, in decimal.'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - C
+  - '10'
+  - ?11
+  - ?12
+  - ?5
+  - ?6
+  - ?7
+  - ?8
+  - ?9
+casillas: dec
+titulos: true
+pistas:
+- es: Cuando está en 12, el siguiente es 5.
+  en: When it is at 12, the next one is 5.
+explicacion:
+  es: 10, 11, 12, 5, 6… Ver [[contador]].
+  en: 10, 11, 12, 5, 6… See [[contador]].

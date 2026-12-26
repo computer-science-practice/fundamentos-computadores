@@ -28,7 +28,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Circuitos secuenciales
 
 12. [Memoria y reloj: los biestables](tema-12/)
-13. Registros, contadores y memoria RAM
+13. [Registros, contadores y memoria RAM](tema-13/)
 14. Grafos de estados
 15. Del grafo al circuito
 

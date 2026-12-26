@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- leer-y-escribir-en-la-ram
+enunciado:
+  es: Por un fallo, la señal W de una RAM vale siempre 1. ¿Qué pasa al intentar leer una dirección?
+  en: Because of a fault, the W signal of a RAM is always 1. What happens when trying to read an address?
+opciones:
+- texto:
+    es: Se lee la dirección siguiente
+    en: The next address is read
+  porque:
+    es: La dirección no depende de W.
+    en: The address does not depend on W.
+- texto:
+    es: Se borra la memoria entera
+    en: The whole memory is erased
+  porque:
+    es: Solo cambia la palabra de la dirección.
+    en: Only the word at the address changes.
+- texto:
+    es: Se lee bien, pero más despacio
+    en: It is read correctly, but more slowly
+  porque:
+    es: 'W no cambia la velocidad: manda escribir.'
+    en: 'W does not change the speed: it orders a write.'
+- texto:
+    es: Se escribe el dato de entrada
+    en: The input data are written
+  correcta: true
+  porque:
+    es: En cada flanco se machaca una palabra.
+    en: At each edge a word is overwritten.
+pistas:
+- es: W = 1 significa escribir.
+  en: W = 1 means write.
+explicacion:
+  es: Ver [[leer-y-escribir-en-la-ram]].
+  en: See [[leer-y-escribir-en-la-ram]].

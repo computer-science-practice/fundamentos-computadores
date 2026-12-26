@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- registro-de-desplazamiento
+enunciado:
+  es: Un registro de desplazamiento de 4 bits vale 0000. En cada flanco entra un bit por la derecha y
+    los demás pasan a la izquierda. Entran, en este orden, 1, 0, 1, 1. Completa su valor tras cada flanco.
+  en: 'A 4-bit shift register is at 0000. At each edge a bit goes in on the right and the others move
+    left. These go in, in this order: 1, 0, 1, 1. Complete its value after each edge.'
+columnas:
+- es: Flanco
+  en: Edge
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - es: Registro
+    en: Register
+  - ?0001
+  - ?0010
+  - ?0101
+  - ?1011
+casillas: bin
+titulos: true
+pistas:
+- es: De uno en uno.
+  en: One at a time.
+explicacion:
+  es: 0000 → 0001 → 0010 → 0101 → 1011. Ver [[registro-de-desplazamiento]].
+  en: 0000 → 0001 → 0010 → 0101 → 1011. See [[registro-de-desplazamiento]].

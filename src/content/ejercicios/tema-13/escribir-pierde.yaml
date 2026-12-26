@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leer-y-escribir-en-la-ram
+enunciado:
+  es: Se escribe un dato en una dirección de la RAM que ya tenía otro. ¿Qué pasa con el que había?
+  en: A piece of data is written at an address of the RAM that already had another. What happens to the
+    old one?
+opciones:
+- texto:
+    es: Se suma al nuevo
+    en: It is added to the new one
+  porque:
+    es: Escribir no suma.
+    en: Writing does not add.
+- texto:
+    es: Pasa a la dirección siguiente
+    en: It moves to the next address
+  porque:
+    es: Las demás palabras no cambian.
+    en: The other words do not change.
+- texto:
+    es: Vuelve al apagar y encender
+    en: It comes back after switching off and on
+  porque:
+    es: Al apagar se borra todo.
+    en: Everything is erased when switched off.
+- texto:
+    es: Se pierde
+    en: It is lost
+  correcta: true
+  porque:
+    es: Cada palabra guarda un solo dato.
+    en: Each word stores a single piece of data.
+pistas:
+- es: En un buzón solo cabe una cosa.
+  en: Only one thing fits in each letterbox.
+explicacion:
+  es: Ver [[leer-y-escribir-en-la-ram]].
+  en: See [[leer-y-escribir-en-la-ram]].

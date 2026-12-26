@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ampliar-la-memoria
+enunciado:
+  es: Una dirección de 16 bits puede llegar a 64 K palabras. Hay instalados tres módulos de 8 K × 16 y
+    uno de 32 K × 16. ¿Cuántas K palabras quedan libres para ampliar?
+  en: A 16-bit address can reach 64 K words. Three 8 K × 16 modules and one 32 K × 16 module are installed.
+    How many K words are left for expansion?
+base: 10
+solucion: '8'
+unidad:
+  es: K
+  en: K
+pistas:
+- es: Suma lo que ya hay.
+  en: Add up what is already there.
+explicacion:
+  es: 64 − 3 × 8 − 32 = 8. Ver [[ampliar-la-memoria]].
+  en: 64 − 3 × 8 − 32 = 8. See [[ampliar-la-memoria]].

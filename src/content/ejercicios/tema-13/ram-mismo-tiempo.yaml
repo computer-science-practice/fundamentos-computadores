@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-ram
+enunciado:
+  es: ¿Verdadero o falso? En una RAM se tarda más en leer la última dirección que la primera.
+  en: True or false? In a RAM it takes longer to read the last address than the first one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: No hay que pasar por las anteriores.
+  en: There is no need to go through the earlier ones.
+explicacion:
+  es: El descodificador llega a cualquiera en el mismo tiempo. Ver [[memoria-ram]].
+  en: The decoder reaches any of them in the same time. See [[memoria-ram]].

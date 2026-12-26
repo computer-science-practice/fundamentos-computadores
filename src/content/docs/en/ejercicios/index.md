@@ -30,3 +30,4 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 ## Sequential circuits
 
 12. [Memory and clock: flip-flops](tema-12/) · [exam](tema-12/examen/)
+13. [Registers, counters and RAM](tema-13/) · [exam](tema-13/examen/)

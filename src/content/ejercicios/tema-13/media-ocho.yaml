@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- acumulador
+- desplazamiento
+enunciado:
+  es: Un acumulador suma 8 temperaturas de 8 bits sin signo. ¿Cuántos bits necesita S para que nunca se
+    desborde?
+  en: An accumulator adds 8 unsigned 8-bit temperatures. How many bits does S need so that it never overflows?
+base: 10
+solucion: '11'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: La suma mayor es 8 × 255.
+  en: The greatest sum is 8 × 255.
+explicacion:
+  es: 8 × 255 = 2040, que cabe en 11 bits (hasta 2047). Ver [[acumulador]].
+  en: 8 × 255 = 2040, which fits in 11 bits (up to 2047). See [[acumulador]].

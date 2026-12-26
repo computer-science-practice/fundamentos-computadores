@@ -1,0 +1,12 @@
+nombre: { es: "Transferencia entre registros", en: "Register transfer" }
+tipo: definicion
+definicion:
+  es: "Lo que guarda un registro en un flanco, escrito con una flecha. Las de un mismo ciclo usan los valores anteriores al flanco."
+  en: "What a register stores at an edge, written with an arrow. Those in the same cycle use the values before the edge."
+ejemplo:
+  es: "A ← B, B ← A: se intercambian."
+  en: "A ← B, B ← A: they swap."
+relacionados: [registro-con-carga, acumulador]
+errores:
+  - es: "Hacerlas una detrás de otra, como en un programa."
+    en: "Doing them one after another, as in a program."

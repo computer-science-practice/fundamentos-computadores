@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- transferencia-entre-registros
+enunciado:
+  es: En cada flanco, A ← B y B ← A + B. Completa los dos, en decimal.
+  en: At each edge, A ← B and B ← A + B. Complete both, in decimal.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - A
+  - '0'
+  - ?1
+  - ?1
+  - ?2
+  - ?3
+  - ?5
+  - ?8
+- - B
+  - '1'
+  - ?1
+  - ?2
+  - ?3
+  - ?5
+  - ?8
+  - ?13
+casillas: dec
+titulos: true
+pistas:
+- es: La suma usa el A y el B de ese ciclo.
+  en: The sum uses the A and B of that cycle.
+explicacion:
+  es: 'Cada número es la suma de los dos anteriores: es la sucesión de Fibonacci. Ver [[transferencia-entre-registros]].'
+  en: 'Each number is the sum of the previous two: it is the Fibonacci sequence. See [[transferencia-entre-registros]].'

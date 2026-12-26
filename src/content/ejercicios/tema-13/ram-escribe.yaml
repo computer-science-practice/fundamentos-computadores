@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- leer-y-escribir-en-la-ram
+enunciado:
+  es: 'Una RAM de 4 palabras guarda, desde la dirección 0: 4A, 00, 17, C3 (en hexadecimal). Se escribe
+    un 2F en la dirección 1. ¿Cómo queda?'
+  en: 'A 4-word RAM stores, from address 0: 4A, 00, 17, C3 (in hexadecimal). A 2F is written at address
+    1. What does it look like afterwards?'
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+filas:
+- - ?4A
+  - ?2F
+  - ?17
+  - ?C3
+casillas: hex
+pistas:
+- es: Solo cambia una palabra.
+  en: Only one word changes.
+explicacion:
+  es: M[1] ← 2F. Ver [[leer-y-escribir-en-la-ram]].
+  en: M[1] ← 2F. See [[leer-y-escribir-en-la-ram]].

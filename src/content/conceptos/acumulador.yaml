@@ -1,0 +1,6 @@
+nombre: { es: "Acumulador", en: "Accumulator" }
+tipo: definicion
+definicion:
+  es: "Registro que en cada flanco guarda su valor más un dato nuevo: S ← S + X."
+  en: "Register that at each edge stores its value plus a new piece of data: S ← S + X."
+relacionados: [transferencia-entre-registros, sumador-en-cascada]

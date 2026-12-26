@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- banco-de-registros
+- registro
+enunciado:
+  es: Un banco tiene 16 registros de 32 bits. ¿Cuántos biestables son?
+  en: A register file has 16 registers of 32 bits. How many flip-flops is that?
+base: 10
+solucion: '512'
+pistas:
+- es: Registros por bits de cada uno.
+  en: Registers times bits in each one.
+explicacion:
+  es: 16 × 32 = 512. Ver [[banco-de-registros]].
+  en: 16 × 32 = 512. See [[banco-de-registros]].

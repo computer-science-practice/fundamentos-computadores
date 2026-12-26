@@ -1,0 +1,6 @@
+nombre: { es: "SRAM y DRAM", en: "SRAM and DRAM" }
+tipo: definicion
+definicion:
+  es: "SRAM guarda cada bit en un latch: rápida y cara. DRAM, en un condensador que hay que refrescar: barata y más lenta."
+  en: "SRAM stores each bit in a latch: fast and expensive. DRAM, in a capacitor that has to be refreshed: cheap and slower."
+relacionados: [memoria-ram, latch-sr]

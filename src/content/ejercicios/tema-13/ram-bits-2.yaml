@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-la-memoria
+enunciado:
+  es: ¿Cuántos bits de dirección necesita una memoria de 4096 palabras?
+  en: How many address bits does a memory of 4096 words need?
+base: 10
+solucion: '12'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 2ⁿ palabras.
+  en: 2ⁿ words.
+explicacion:
+  es: 2¹² = 4096. Ver [[tamano-de-la-memoria]].
+  en: 2¹² = 4096. See [[tamano-de-la-memoria]].

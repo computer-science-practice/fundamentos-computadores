@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- contador-modulo-n
+enunciado:
+  es: Un contador módulo 6 avanza solo cuando otro módulo 10 vuelve a 0. ¿Cuántos flancos tardan los dos
+    en volver a 0 a la vez?
+  en: A modulo-6 counter advances only when another modulo-10 one returns to 0. How many edges do they
+    take to be back at 0 at the same time?
+base: 10
+solucion: '60'
+pistas:
+- es: Son las unidades y las decenas de los segundos.
+  en: They are the units and tens of the seconds.
+explicacion:
+  es: 6 × 10 = 60. Ver [[contador-modulo-n]].
+  en: 6 × 10 = 60. See [[contador-modulo-n]].

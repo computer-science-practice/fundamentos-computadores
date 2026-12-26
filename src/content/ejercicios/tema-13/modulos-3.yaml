@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ampliar-la-memoria
+enunciado:
+  es: ¿Cuántos módulos de 64 K × 8 hacen falta para una memoria de 256 K × 8?
+  en: How many 64 K × 8 modules are needed for a 256 K × 8 memory?
+base: 10
+solucion: '4'
+pistas:
+- es: Calcula cuántos para el ancho y cuántos para la cantidad.
+  en: Work out how many for the width and how many for the quantity.
+explicacion:
+  es: 1 × 4 = 4. Ver [[ampliar-la-memoria]].
+  en: 1 × 4 = 4. See [[ampliar-la-memoria]].

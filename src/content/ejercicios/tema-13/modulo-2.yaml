@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- contador-modulo-n
+enunciado:
+  es: Un contador módulo 6 vale 4. ¿Cuánto vale tras 3 flancos?
+  en: A modulo-6 counter is at 4. What is it after 3 edges?
+base: 10
+solucion: '1'
+pistas:
+- es: El último valor es 5; después viene el 0.
+  en: The last value is 5; then comes 0.
+explicacion:
+  es: 4 → 5 → 0 → 1. Ver [[contador-modulo-n]].
+  en: 4 → 5 → 0 → 1. See [[contador-modulo-n]].

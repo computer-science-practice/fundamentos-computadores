@@ -1,0 +1,22 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- transferencia-entre-registros
+enunciado:
+  es: A = 5, B = 9 y C = 2. En un mismo flanco se hacen A ← B, B ← A y C ← A + B. ¿Cómo quedan?
+  en: A = 5, B = 9 and C = 2. At the same edge, A ← B, B ← A and C ← A + B are done. What are they afterwards?
+columnas:
+- A
+- B
+- C
+filas:
+- - ?9
+  - ?5
+  - ?14
+casillas: dec
+pistas:
+- es: Todas usan los valores de antes.
+  en: They all use the earlier values.
+explicacion:
+  es: A = 9, B = 5, C = 14. Ver [[transferencia-entre-registros]].
+  en: A = 9, B = 5, C = 14. See [[transferencia-entre-registros]].

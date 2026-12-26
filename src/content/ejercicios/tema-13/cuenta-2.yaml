@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- contador
+enunciado:
+  es: Un contador de 3 bits vale 110. ¿Cuánto vale tras 4 flancos?
+  en: A 3-bit counter is at 110. What is it after 4 edges?
+base: 2
+solucion: '010'
+cifras: 3
+pistas:
+- es: Después de 111 viene 000.
+  en: After 111 comes 000.
+explicacion:
+  es: 6 → 7 → 0 → 1 → 2. Ver [[contador]].
+  en: 6 → 7 → 0 → 1 → 2. See [[contador]].

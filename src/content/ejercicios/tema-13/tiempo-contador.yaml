@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- contador-modulo-n
+- periodo-y-frecuencia
+enunciado:
+  es: Un contador módulo 1000 recibe un reloj de 1 MHz. ¿Cuántas vueltas completas da en un segundo?
+  en: A modulo-1000 counter receives a 1 MHz clock. How many full turns does it complete in one second?
+base: 10
+solucion: '1000'
+pistas:
+- es: 1 MHz es un millón de flancos por segundo.
+  en: 1 MHz is a million edges per second.
+explicacion:
+  es: 1 000 000 ÷ 1000 = 1000. Ver [[contador-modulo-n]].
+  en: 1,000,000 ÷ 1000 = 1000. See [[contador-modulo-n]].

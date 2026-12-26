@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-la-memoria
+enunciado:
+  es: ¿Cuántos KiB guarda una memoria con 10 bits de dirección y palabras de 1 byte?
+  en: How many KiB does a memory with 10 address bits and 1-byte words store?
+base: 10
+solucion: '1'
+unidad:
+  es: KiB
+  en: KiB
+pistas:
+- es: 1 KiB = 2¹⁰ bytes.
+  en: 1 KiB = 2¹⁰ bytes.
+explicacion:
+  es: 2¹⁰ × 1 = 1024 bytes. Ver [[tamano-de-la-memoria]].
+  en: 2¹⁰ × 1 = 1024 bytes. See [[tamano-de-la-memoria]].

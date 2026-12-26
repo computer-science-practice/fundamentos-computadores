@@ -1,0 +1,56 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- registro-de-desplazamiento
+- registro-con-carga
+enunciado:
+  es: Un registro de 4 bits carga X si load = 1. Si no, con d = 1 pasa sus bits a la derecha y entra un
+    0 por la izquierda. En otro caso no cambia. Completa R.
+  en: A 4-bit register loads X if load = 1. Otherwise, with d = 1 it moves its bits right and a 0 goes
+    in on the left. In any other case it does not change. Complete R.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - X
+  - '0011'
+  - '1000'
+  - '0101'
+  - '1100'
+  - '1001'
+  - —
+- - load
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - —
+- - d
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - —
+- - R
+  - '1111'
+  - ?0111
+  - ?1000
+  - ?0100
+  - ?0010
+  - ?1001
+casillas: bin
+titulos: true
+pistas:
+- es: Mira primero load; solo si es 0, mira d.
+  en: Look at load first; only if it is 0, look at d.
+explicacion:
+  es: 1111 → 0111 → 1000 → 0100 → 0010 → 1001. Ver [[registro-de-desplazamiento]].
+  en: 1111 → 0111 → 1000 → 0100 → 0010 → 1001. See [[registro-de-desplazamiento]].

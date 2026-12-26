@@ -1,0 +1,7 @@
+nombre: { es: "Memoria RAM", en: "RAM" }
+tipo: definicion
+definicion:
+  es: "Memoria que se puede leer y escribir en cualquier dirección. Se borra al apagar."
+  en: "Memory that can be read and written at any address. It is erased when switched off."
+alias: { es: ["RAM"], en: ["random-access memory"] }
+relacionados: [memoria-rom, leer-y-escribir-en-la-ram]

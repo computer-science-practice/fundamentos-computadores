@@ -1,0 +1,103 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- acumulador
+- registro-con-carga
+enunciado:
+  es: Completa S, en hexadecimal y con 8 bits.
+  en: Complete S, in hexadecimal and with 8 bits.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Un sumador suma X y la salida del registro S, y su resultado entra en S, con carga load.|An
+      adder adds X and the output of register S, and its result goes into S, with load.
+    piezas:
+      x:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: X
+      s:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      r:
+        tipo: bloque
+        en:
+        - 2
+        - 0
+        nombre: S
+        izquierda:
+        - 'e:'
+        derecha:
+        - 's:'
+        reloj: true
+        ancho: 74
+        alto: 56
+        abajo:
+        - l:=load
+      o:
+        tipo: salida
+        en:
+        - 3
+        - 0.6
+        nombre: S
+    cables:
+    - de: x
+      a: s.a
+      bits: 8
+    - de: s.q
+      a: r.e
+      bits: 8
+    - de: r.s
+      a: o
+      bits: 8
+    - de: r.s
+      a: s.b
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - X
+  - '40'
+  - '33'
+  - '52'
+  - '60'
+  - '08'
+  - '02'
+- - load
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+- - S
+  - '20'
+  - ?60
+  - ?60
+  - ?B2
+  - ?12
+  - ?1A
+casillas: hex
+titulos: true
+pistas:
+- es: Lo que se manda en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: S ← S + X solo si load = 1. Ver [[acumulador]].
+  en: S ← S + X only if load = 1. See [[acumulador]].

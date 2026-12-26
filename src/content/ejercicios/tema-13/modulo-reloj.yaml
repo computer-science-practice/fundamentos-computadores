@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- contador-modulo-n
+enunciado:
+  es: ¿De qué módulo es el contador de los minutos de un reloj?
+  en: What is the modulus of the minutes counter of a clock?
+base: 10
+solucion: '60'
+pistas:
+- es: Va de 0 a 59.
+  en: It goes from 0 to 59.
+explicacion:
+  es: 60 valores. Ver [[contador-modulo-n]].
+  en: 60 values. See [[contador-modulo-n]].

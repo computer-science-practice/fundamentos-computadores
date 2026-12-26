@@ -1,0 +1,125 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- acumulador
+- multiplexor-de-buses
+enunciado:
+  es: Completa R, en hexadecimal y con 8 bits.
+  en: Complete R, in hexadecimal and with 8 bits.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Un multiplexor con selección s elige entre X (0) y la suma de R e Y (1), y va al registro
+      R.|A multiplexer with selection s chooses between X (0) and the sum of R and Y (1), and goes to
+      register R.
+    piezas:
+      y:
+        tipo: entrada
+        en:
+        - 0
+        - 3
+        nombre: Y
+      s:
+        tipo: bloque
+        en:
+        - 1
+        - 2.2
+        nombre: +
+        izquierda:
+        - 'a:'
+        - 'b:'
+        derecha:
+        - 'q:'
+      m:
+        tipo: bloque
+        en:
+        - 2
+        - 0.5
+        forma: mux
+        izquierda:
+        - i0:0=X
+        - i1:1
+        abajo:
+        - s:=s
+        derecha:
+        - 'q:'
+      r:
+        tipo: bloque
+        en:
+        - 3
+        - 0.5
+        nombre: R
+        izquierda:
+        - 'e:'
+        derecha:
+        - 's:'
+        reloj: true
+        ancho: 74
+        alto: 56
+      o:
+        tipo: salida
+        en:
+        - 4
+        - 1
+        nombre: R
+    cables:
+    - de: y
+      a: s.a
+      bits: 8
+    - de: s.q
+      a: m.i1
+      bits: 8
+    - de: m.q
+      a: r.e
+      bits: 8
+    - de: r.s
+      a: o
+      bits: 8
+    - de: r.s
+      a: s.b
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - X
+  - '80'
+  - '01'
+  - '02'
+  - 7F
+  - '33'
+  - '44'
+- - Y
+  - '80'
+  - '90'
+  - '21'
+  - '05'
+  - '01'
+  - 0F
+- - s
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+- - R
+  - '00'
+  - ?80
+  - ?10
+  - ?02
+  - ?07
+  - ?08
+casillas: hex
+titulos: true
+pistas:
+- es: Escribe qué guarda R con s = 0 y con s = 1.
+  en: Write what R stores with s = 0 and with s = 1.
+explicacion:
+  es: 's = 0: R ← X. s = 1: R ← R + Y. Ver [[acumulador]].'
+  en: 's = 0: R ← X. s = 1: R ← R + Y. See [[acumulador]].'

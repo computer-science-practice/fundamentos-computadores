@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- leer-y-escribir-en-la-ram
+enunciado:
+  es: 'Una RAM de 4 palabras guarda, desde la dirección 0: 4A, 00, 17, C3 (en hexadecimal). Con dirección
+    11 y W = 0, ¿qué sale?'
+  en: 'A 4-word RAM stores, from address 0: 4A, 00, 17, C3 (in hexadecimal). With address 11 and W = 0,
+    what comes out?'
+base: 16
+solucion: C3
+cifras: 2
+pistas:
+- es: 11 es la dirección 3.
+  en: 11 is address 3.
+explicacion:
+  es: M[3] = C3. Ver [[leer-y-escribir-en-la-ram]].
+  en: M[3] = C3. See [[leer-y-escribir-en-la-ram]].

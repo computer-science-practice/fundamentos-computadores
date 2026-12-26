@@ -1,0 +1,9 @@
+nombre: { es: "Registro de desplazamiento", en: "Shift register" }
+tipo: definicion
+definicion:
+  es: "Registro en que cada bit pasa al biestable de al lado en cada flanco; entra uno por un extremo y sale otro por el contrario."
+  en: "Register in which each bit moves to the next flip-flop at each edge; one goes in at one end and another comes out at the opposite one."
+ejemplo:
+  es: "1011, entrando 0 por la derecha → 0110"
+  en: "1011, with 0 going in on the right → 0110"
+relacionados: [registro, desplazador]

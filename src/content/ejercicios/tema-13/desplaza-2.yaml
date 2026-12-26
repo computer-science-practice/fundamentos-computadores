@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- registro-de-desplazamiento
+enunciado:
+  es: Un registro de desplazamiento vale 0110. Entra un 1 por la izquierda y los demás pasan a la derecha.
+    ¿Cuánto vale tras un flanco?
+  en: A shift register is at 0110. A 1 goes in on the left and the others move right. What is it after
+    one edge?
+base: 2
+solucion: '1011'
+cifras: 4
+pistas:
+- es: El del otro extremo sale y se pierde.
+  en: The one at the other end goes out and is lost.
+explicacion:
+  es: 0110 → 1011. Ver [[registro-de-desplazamiento]].
+  en: 0110 → 1011. See [[registro-de-desplazamiento]].

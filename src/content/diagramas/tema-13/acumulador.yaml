@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "Acumulador: un sumador suma X y la salida del registro S, y su resultado entra en S.|Accumulator: an adder adds X and the output of register S, and its result goes into S."
+piezas:
+  x: { tipo: entrada, nombre: X, en: [0, 0] }
+  s: { tipo: bloque, nombre: "+", izquierda: ['a:', 'b:'], derecha: ['q:'], en: [1, 0] }
+  r: { tipo: bloque, nombre: S, izquierda: ['e:'], derecha: ['s:'], reloj: true, ancho: 74, alto: 56, en: [2, 0] }
+  o: { tipo: salida, nombre: S, en: [3, 0.6] }
+cables: [{ de: x, a: s.a, bits: 8 }, { de: s.q, a: r.e, bits: 8 }, { de: r.s, a: o, bits: 8 }, { de: r.s, a: s.b }]

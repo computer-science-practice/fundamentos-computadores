@@ -1,0 +1,6 @@
+nombre: { es: "Registro", en: "Register" }
+tipo: definicion
+definicion:
+  es: "Conjunto de n biestables D con el mismo reloj que guarda un número de n bits."
+  en: "Set of n D flip-flops with the same clock that stores an n-bit number."
+relacionados: [biestable-d, registro-con-carga]

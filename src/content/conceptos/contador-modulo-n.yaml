@@ -1,0 +1,12 @@
+nombre: { es: "Contador módulo n", en: "Modulo-n counter" }
+tipo: definicion
+definicion:
+  es: "Contador que pasa por n valores, de 0 a n − 1, y vuelve a empezar."
+  en: "Counter that goes through n values, from 0 to n − 1, and starts again."
+ejemplo:
+  es: "Módulo 10: después del 9, el 0."
+  en: "Modulo 10: after 9, 0."
+relacionados: [contador, comparador]
+errores:
+  - es: "Hacerlo llegar hasta n."
+    en: "Making it reach n."

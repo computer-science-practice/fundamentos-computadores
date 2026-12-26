@@ -1,0 +1,6 @@
+nombre: { es: "Banco de registros", en: "Register file" }
+tipo: definicion
+definicion:
+  es: "Conjunto de registros numerados: un multiplexor elige el que se lee y un descodificador, el que se escribe."
+  en: "Set of numbered registers: a multiplexer picks the one to read and a decoder, the one to write."
+relacionados: [registro, multiplexor-de-buses, descodificador]
