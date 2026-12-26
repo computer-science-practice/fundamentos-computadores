@@ -1,0 +1,75 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-estados
+- una-flecha-por-caso
+enunciado:
+  es: Pasa a tabla el grafo. En las flechas, primero a y después b.
+  en: Turn the graph into a table. On the arrows, first a and then b.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+      C:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: '00'
+    - de: A
+      a: B
+      si: '01'
+    - de: A
+      a: C
+      si: 1X
+    - de: B
+      a: B
+      si: X1
+    - de: B
+      a: A
+      si: X0
+    - de: C
+      a: A
+      si: 0X
+    - de: C
+      a: C
+      si: 1X
+columnas:
+- es: Estado
+  en: State
+- ab = 00
+- ab = 01
+- ab = 10
+- ab = 11
+- es: Salida
+  en: Output
+filas:
+- - A
+  - ?A
+  - ?B
+  - ?C
+  - ?C
+  - ?0
+- - B
+  - ?A
+  - ?B
+  - ?A
+  - ?B
+  - ?1
+- - C
+  - ?A
+  - ?A
+  - ?C
+  - ?C
+  - ?1
+casillas: texto
+pistas:
+- es: Una X llena dos casillas.
+  en: An X fills two cells.
+explicacion:
+  es: '"1X" va en las columnas 10 y 11. Ver [[tabla-de-estados]].'
+  en: '"1X" goes in columns 10 and 11. See [[tabla-de-estados]].'

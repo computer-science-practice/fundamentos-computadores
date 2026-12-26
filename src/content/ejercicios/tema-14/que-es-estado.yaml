@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado
+enunciado:
+  es: ¿Qué es el estado de un circuito?
+  en: What is the state of a circuit?
+opciones:
+- texto:
+    es: El número de puertas que tiene
+    en: The number of gates it has
+  porque:
+    es: Eso no cambia mientras funciona.
+    en: That does not change while it works.
+- texto:
+    es: Lo que recuerda en un momento dado
+    en: What it remembers at a given moment
+  correcta: true
+  porque:
+    es: Por eso la misma entrada puede tener efectos distintos.
+    en: That is why the same input can have different effects.
+- texto:
+    es: El valor de sus entradas
+    en: The value of its inputs
+  porque:
+    es: Las entradas llegan de fuera; el estado está dentro.
+    en: Inputs come from outside; the state is inside.
+- texto:
+    es: Si está encendido o apagado
+    en: Whether it is switched on or off
+  porque:
+    es: Un circuito encendido puede estar en muchos estados.
+    en: A circuit that is on can be in many states.
+pistas:
+- es: ¿Qué guarda en sus biestables?
+  en: What does it store in its flip-flops?
+explicacion:
+  es: Ver [[estado]].
+  en: See [[estado]].

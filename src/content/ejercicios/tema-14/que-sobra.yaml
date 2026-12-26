@@ -1,0 +1,63 @@
+tipo: test
+dificultad: media
+conceptos:
+- una-flecha-por-caso
+enunciado:
+  es: Las entradas son a y b, en ese orden. ¿Qué problema tiene este grafo?
+  en: The inputs are a and b, in that order. What is wrong with this graph?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+      C:
+        salida: '0'
+    arcos:
+    - de: A
+      a: B
+      si: 1X
+    - de: A
+      a: C
+      si: X1
+    - de: A
+      a: A
+      si: '00'
+    - de: B
+      a: A
+    - de: C
+      a: A
+opciones:
+- texto:
+    es: Desde A, con 11, valen dos flechas
+    en: From A, with 11, two arrows apply
+  correcta: true
+  porque:
+    es: No se sabe si ir a B o a C.
+    en: There is no telling whether to go to B or C.
+- texto:
+    es: Desde A, con 00, no hay flecha
+    en: From A, with 00, there is no arrow
+  porque:
+    es: Es el lazo.
+    en: It is the loop.
+- texto:
+    es: Desde B faltan casos
+    en: From B some cases are missing
+  porque:
+    es: Su flecha se sigue siempre.
+    en: Its arrow is always followed.
+- texto:
+    es: Desde A, con 10, no hay flecha
+    en: From A, with 10, there is no arrow
+  porque:
+    es: La de 1X.
+    en: The one with 1X.
+pistas:
+- es: Escribe los casos que cubre cada flecha.
+  en: Write the cases each arrow covers.
+explicacion:
+  es: '1X es 10 y 11; X1 es 01 y 11: el 11 está en las dos. Ver [[una-flecha-por-caso]].'
+  en: '1X is 10 and 11; X1 is 01 and 11: 11 is in both. See [[una-flecha-por-caso]].'

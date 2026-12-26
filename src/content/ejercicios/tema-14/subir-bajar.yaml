@@ -1,0 +1,41 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-estados
+- contador
+enunciado:
+  es: Un contador de 0 a 3 sube si s = 1 y baja si s = 0, y da la vuelta por los dos lados. El número
+    de cada estado es el valor, y la salida, ese valor con 2 bits. Completa la tabla.
+  en: A counter from 0 to 3 goes up if s = 1 and down if s = 0, and wraps around on both sides. The number
+    of each state is the value, and the output, that value with 2 bits. Complete the table.
+columnas:
+- es: Estado
+  en: State
+- s = 0
+- s = 1
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E3
+  - ?E1
+  - ?00
+- - E1
+  - ?E0
+  - ?E2
+  - ?01
+- - E2
+  - ?E1
+  - ?E3
+  - ?10
+- - E3
+  - ?E2
+  - ?E0
+  - ?11
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Antes del 0 está el 3 y después del 3, el 0. Ver [[tabla-de-estados]].
+  en: Before 0 comes 3 and after 3, 0. See [[tabla-de-estados]].

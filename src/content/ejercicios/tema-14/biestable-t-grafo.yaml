@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-estados
+- biestable-t
+enunciado:
+  es: Un biestable T cambia si t = 1. A es "guarda un 0" y B, "guarda un 1". Completa su tabla de estados.
+  en: A T flip-flop changes if t = 1. A is "it stores a 0" and B, "it stores a 1". Complete its state
+    table.
+columnas:
+- es: Estado
+  en: State
+- t = 0
+- t = 1
+- es: Salida
+  en: Output
+filas:
+- - A
+  - ?A
+  - ?B
+  - ?0
+- - B
+  - ?B
+  - ?A
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Con t = 0 se queda; con t = 1 pasa al otro. Ver [[tabla-de-estados]].
+  en: With t = 0 it stays; with t = 1 it moves to the other one. See [[tabla-de-estados]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-de-estados
+enunciado:
+  es: De un estado sale una flecha que vuelve a él mismo con un 0. ¿Qué pasa si llegan cinco ceros seguidos?
+  en: An arrow leaves a state and returns to it with a 0. What happens if five zeros in a row arrive?
+opciones:
+- texto:
+    es: Avanza cinco estados
+    en: It moves forward five states
+  porque:
+    es: El lazo vuelve al mismo.
+    en: The loop returns to the same one.
+- texto:
+    es: El circuito se bloquea para siempre
+    en: The circuit locks up forever
+  porque:
+    es: Saldrá con un 1.
+    en: It will leave with a 1.
+- texto:
+    es: Sigue en ese estado los cinco ciclos
+    en: It stays in that state for all five cycles
+  correcta: true
+  porque:
+    es: En cada uno se sigue el lazo.
+    en: The loop is followed in each one.
+- texto:
+    es: Se sale al segundo cero
+    en: It leaves at the second zero
+  porque:
+    es: La flecha no cuenta cuántas veces se ha seguido.
+    en: The arrow does not count how many times it has been followed.
+pistas:
+- es: Sigue la flecha cinco veces.
+  en: Follow the arrow five times.
+explicacion:
+  es: Ver [[grafo-de-estados]].
+  en: See [[grafo-de-estados]].

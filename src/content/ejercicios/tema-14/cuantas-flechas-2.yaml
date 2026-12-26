@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- una-flecha-por-caso
+enunciado:
+  es: Un grafo tiene 4 estados y dos entradas de un bit. ¿Cuántos casos (estado y entrada) hay que decidir?
+  en: A graph has 4 states and two inputs of one bit. How many cases (state and input) have to be decided?
+base: 10
+solucion: '16'
+pistas:
+- es: Los casos de cada estado, por los estados.
+  en: The cases of each state, times the states.
+explicacion:
+  es: 4 × 4 = 16. Ver [[una-flecha-por-caso]].
+  en: 4 × 4 = 16. See [[una-flecha-por-caso]].

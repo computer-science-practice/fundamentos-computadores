@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- modelo-de-mealy
+enunciado:
+  es: Un grafo de Mealy tiene 5 estados y una entrada de 2 bits. ¿Cuántas casillas tiene su tabla de estados?
+  en: A Mealy graph has 5 states and a 2-bit input. How many cells does its state table have?
+base: 10
+solucion: '20'
+pistas:
+- es: Una por estado y caso.
+  en: One per state and case.
+explicacion:
+  es: 5 × 4 = 20, cada una con su estado siguiente y su salida. Ver [[modelo-de-mealy]].
+  en: 5 × 4 = 20, each with its next state and its output. See [[modelo-de-mealy]].

@@ -1,0 +1,45 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- detector-de-secuencias
+- disenar-un-grafo
+enunciado:
+  es: 'Moore: la salida vale 1 cuando acaba de llegar 0010, con solapamiento. El número de cada estado
+    es cuántos bits se llevan acertados. Completa la tabla.'
+  en: 'Moore: the output is 1 when 0010 has just arrived, with overlap. The number of each state is how
+    many bits have been matched. Complete the table.'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E1
+  - ?E0
+  - ?0
+- - E1
+  - ?E2
+  - ?E0
+  - ?0
+- - E2
+  - ?E2
+  - ?E3
+  - ?0
+- - E3
+  - ?E4
+  - ?E0
+  - ?0
+- - E4
+  - ?E2
+  - ?E0
+  - ?1
+casillas: texto
+pistas:
+- es: Escribe lo que ha llegado y busca el final más largo con el que empieza la secuencia.
+  en: Write what has arrived and look for the longest ending that the sequence starts with.
+explicacion:
+  es: Al fallar, mira si lo último que ha llegado sirve de comienzo. Ver [[detector-de-secuencias]].
+  en: On failure, see whether the last bits are a useful beginning. See [[detector-de-secuencias]].

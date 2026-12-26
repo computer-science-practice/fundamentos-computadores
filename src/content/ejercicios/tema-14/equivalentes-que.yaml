@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estados-equivalentes
+enunciado:
+  es: ¿Para qué se buscan estados equivalentes?
+  en: Why do you look for equivalent states?
+opciones:
+- texto:
+    es: Para que no falte ninguna flecha
+    en: So that no arrow is missing
+  porque:
+    es: Eso es otra comprobación.
+    en: That is a different check.
+- texto:
+    es: Para que el circuito dé otra salida
+    en: To make the circuit give another output
+  porque:
+    es: Tiene que hacer lo mismo que antes.
+    en: It must do the same as before.
+- texto:
+    es: Para juntarlos y tener menos
+    en: To merge them and have fewer
+  correcta: true
+  porque:
+    es: El circuito hace lo mismo con menos memoria.
+    en: The circuit does the same with less memory.
+- texto:
+    es: Para pasar de Moore a Mealy
+    en: To go from Moore to Mealy
+  porque:
+    es: Se buscan en los dos modelos.
+    en: You look for them in both models.
+pistas:
+- es: Desde fuera no se distinguen.
+  en: They cannot be told apart from outside.
+explicacion:
+  es: Ver [[estados-equivalentes]].
+  en: See [[estados-equivalentes]].

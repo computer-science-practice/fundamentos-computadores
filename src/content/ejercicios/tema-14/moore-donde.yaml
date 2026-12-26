@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-moore
+enunciado:
+  es: ¿De qué depende la salida en el modelo de Moore?
+  en: What does the output depend on in the Moore model?
+opciones:
+- texto:
+    es: Solo de la entrada
+    en: Only on the input
+  porque:
+    es: Sería un circuito combinacional.
+    en: That would be a combinational circuit.
+- texto:
+    es: Del número de ciclos
+    en: On the number of cycles
+  porque:
+    es: Solo si el estado los cuenta.
+    en: Only if the state counts them.
+- texto:
+    es: Del estado y de la entrada
+    en: On the state and the input
+  porque:
+    es: Eso es Mealy.
+    en: That is Mealy.
+- texto:
+    es: Solo del estado
+    en: Only on the state
+  correcta: true
+  porque:
+    es: Por eso va dentro del círculo.
+    en: That is why it goes inside the circle.
+pistas:
+- es: ¿Dónde se escribe la salida?
+  en: Where is the output written?
+explicacion:
+  es: Ver [[modelo-de-moore]].
+  en: See [[modelo-de-moore]].

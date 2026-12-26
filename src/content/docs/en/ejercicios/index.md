@@ -31,3 +31,4 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 
 12. [Memory and clock: flip-flops](tema-12/) · [exam](tema-12/examen/)
 13. [Registers, counters and RAM](tema-13/) · [exam](tema-13/examen/)
+14. [State graphs](tema-14/) · [exam](tema-14/examen/)

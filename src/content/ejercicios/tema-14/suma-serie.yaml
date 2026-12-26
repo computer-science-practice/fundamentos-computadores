@@ -1,0 +1,36 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- modelo-de-mealy
+- sumador-completo
+enunciado:
+  es: 'Mealy: dos números llegan a la vez, bit a bit, empezando por los de menos peso. La salida es su
+    suma, también bit a bit. En N no se lleva nada y en L se lleva 1. Escribe estado y salida, como "N/0".'
+  en: 'Mealy: two numbers arrive at once, bit by bit, starting with the least significant ones. The output
+    is their sum, also bit by bit. In N there is no carry and in L the carry is 1. Write state and output,
+    as in "N/0".'
+columnas:
+- es: Estado
+  en: State
+- ab = 00
+- ab = 01
+- ab = 10
+- ab = 11
+filas:
+- - N
+  - ?N/0
+  - ?N/1
+  - ?N/1
+  - ?L/0
+- - L
+  - ?N/1
+  - ?L/0
+  - ?L/0
+  - ?L/1
+casillas: texto
+pistas:
+- es: En L se suma uno más.
+  en: In L one more is added.
+explicacion:
+  es: Es el sumador completo, con el acarreo guardado en el estado. Ver [[modelo-de-mealy]].
+  en: It is the full adder, with the carry stored in the state. See [[modelo-de-mealy]].

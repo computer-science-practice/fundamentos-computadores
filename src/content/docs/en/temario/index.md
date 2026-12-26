@@ -29,7 +29,7 @@ A full explanation of each topic in the subject.
 
 12. [Memory and clock: flip-flops](tema-12/)
 13. [Registers, counters and RAM](tema-13/)
-14. State graphs
+14. [State graphs](tema-14/)
 15. From graph to circuit
 
 ## From circuits to the processor

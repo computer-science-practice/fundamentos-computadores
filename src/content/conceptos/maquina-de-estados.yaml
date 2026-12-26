@@ -1,0 +1,7 @@
+nombre: { es: "Máquina de estados", en: "Finite-state machine" }
+tipo: definicion
+definicion:
+  es: "Circuito con un número fijo de estados que en cada ciclo pasa de uno a otro según sus entradas. Empieza en el estado inicial."
+  en: "Circuit with a fixed number of states that in each cycle moves from one to another depending on its inputs. It starts in the initial state."
+alias: { es: ["autómata finito", "FSM"], en: ["FSM", "state machine"] }
+relacionados: [estado, grafo-de-estados]

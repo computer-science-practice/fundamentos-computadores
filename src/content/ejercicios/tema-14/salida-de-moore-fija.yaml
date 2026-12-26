@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- modelo-de-moore
+enunciado:
+  es: En un grafo de Moore de 6 estados y salidas de 2 bits, ¿cuántos bits de salida hay que escribir
+    en total?
+  en: In a Moore graph with 6 states and 2-bit outputs, how many output bits have to be written in all?
+base: 10
+solucion: '12'
+pistas:
+- es: Una salida por estado.
+  en: One output per state.
+explicacion:
+  es: '6 × 2 = 12. En Mealy, con una entrada, serían 24: una salida por flecha. Ver [[modelo-de-moore]].'
+  en: '6 × 2 = 12. In Mealy, with one input, there would be 24: one output per arrow. See [[modelo-de-moore]].'

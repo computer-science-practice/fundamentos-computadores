@@ -1,0 +1,65 @@
+tipo: test
+dificultad: media
+conceptos:
+- una-flecha-por-caso
+enunciado:
+  es: ¿Qué le falta a este grafo, si la entrada es de un bit?
+  en: What is missing in this graph, if the input is one bit?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '0'
+      C:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+    - de: A
+      a: B
+      si: '1'
+    - de: B
+      a: C
+      si: '1'
+    - de: C
+      a: C
+      si: '1'
+    - de: C
+      a: A
+      si: '0'
+opciones:
+- texto:
+    es: La flecha de A con 1
+    en: The arrow from A with 1
+  porque:
+    es: Va a B.
+    en: It goes to B.
+- texto:
+    es: La flecha de C con 0
+    en: The arrow from C with 0
+  porque:
+    es: Va a A.
+    en: It goes to A.
+- texto:
+    es: La flecha de B con 0
+    en: The arrow from B with 0
+  correcta: true
+  porque:
+    es: No se dice a dónde se va.
+    en: It does not say where to go.
+- texto:
+    es: Nada, está completo
+    en: Nothing, it is complete
+  porque:
+    es: 'Cuenta: de cada estado salen dos casos.'
+    en: 'Count: each state has two cases.'
+pistas:
+- es: Dos casos por estado.
+  en: Two cases per state.
+explicacion:
+  es: De B solo sale la del 1. Ver [[una-flecha-por-caso]].
+  en: Only the one with 1 leaves B. See [[una-flecha-por-caso]].

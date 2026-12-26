@@ -29,7 +29,7 @@ Explicación completa de cada tema de la asignatura.
 
 12. [Memoria y reloj: los biestables](tema-12/)
 13. [Registros, contadores y memoria RAM](tema-13/)
-14. Grafos de estados
+14. [Grafos de estados](tema-14/)
 15. Del grafo al circuito
 
 ## De los circuitos al procesador

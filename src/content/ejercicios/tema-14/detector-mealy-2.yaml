@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- detector-de-secuencias
+- modelo-de-mealy
+enunciado:
+  es: 'Mealy: la salida vale 1 en el ciclo en que llega el último bit de 010, con solapamiento. El número
+    de cada estado es cuántos bits se llevan acertados. Escribe estado y salida, como "E0/0".'
+  en: 'Mealy: the output is 1 in the cycle in which the last bit of 010 arrives, with overlap. The number
+    of each state is how many bits have been matched. Write state and output, as in "E0/0".'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+filas:
+- - E0
+  - ?E1/0
+  - ?E0/0
+- - E1
+  - ?E1/0
+  - ?E2/0
+- - E2
+  - ?E1/1
+  - ?E0/0
+casillas: texto
+pistas:
+- es: 'No hace falta un estado para "completa": se avisa en la flecha.'
+  en: 'No state is needed for "complete": it is signalled on the arrow.'
+explicacion:
+  es: Al completarla se aprovecha el final que sirva para la siguiente. Ver [[detector-de-secuencias]].
+  en: On completing it, the ending that is useful for the next one is kept. See [[detector-de-secuencias]].

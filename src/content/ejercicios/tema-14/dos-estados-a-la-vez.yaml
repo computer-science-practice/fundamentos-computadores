@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- estado
+enunciado:
+  es: ¿Verdadero o falso? Un circuito puede estar en dos estados a la vez si recibe dos entradas.
+  en: True or false? A circuit can be in two states at once if it receives two inputs.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuántos números guarda un registro en un ciclo?
+  en: How many numbers does a register store in one cycle?
+explicacion:
+  es: En cada ciclo está en uno solo, tenga las entradas que tenga. Ver [[estado]].
+  en: In each cycle it is in just one, however many inputs it has. See [[estado]].

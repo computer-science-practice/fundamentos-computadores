@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- estado
+- registro-de-desplazamiento
+enunciado:
+  es: Un circuito tiene que recordar los tres últimos bits recibidos, sean los que sean. ¿Cuántos estados
+    tiene, si empieza como si hubieran sido 000?
+  en: A circuit has to remember the last three bits received, whatever they are. How many states does
+    it have, if it starts as if they had been 000?
+base: 10
+solucion: '8'
+pistas:
+- es: ¿Cuántas combinaciones de 3 bits hay?
+  en: How many combinations of 3 bits are there?
+explicacion:
+  es: 2³ = 8. Es un registro de desplazamiento de 3 bits. Ver [[estado]].
+  en: 2³ = 8. It is a 3-bit shift register. See [[estado]].

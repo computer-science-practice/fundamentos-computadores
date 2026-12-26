@@ -1,0 +1,77 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- recorrer-un-grafo
+enunciado:
+  es: Recorre el grafo y completa los estados y la salida.
+  en: Walk through the graph and complete the states and the output.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+      C:
+        salida: '0'
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+    - de: A
+      a: B
+      si: '1'
+    - de: B
+      a: B
+      si: '0'
+    - de: B
+      a: C
+      si: '1'
+    - de: C
+      a: A
+      si: '0'
+    - de: C
+      a: C
+      si: '1'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - x
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+- - es: Estado
+    en: State
+  - A
+  - ?A
+  - ?B
+  - ?B
+  - ?C
+  - ?C
+- - es: Salida
+    en: Output
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: El estado nuevo se ve en el ciclo siguiente.
+  en: The new state is seen in the next cycle.
+explicacion:
+  es: A → A → B → B → C → C. Ver [[recorrer-un-grafo]].
+  en: A → A → B → B → C → C. See [[recorrer-un-grafo]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- moore-o-mealy
+enunciado:
+  es: La salida de un circuito abre una válvula y la entrada cambia varias veces dentro de un ciclo. ¿Qué
+    modelo conviene?
+  en: The output of a circuit opens a valve and the input changes several times within a cycle. Which
+    model is preferable?
+opciones:
+- texto:
+    es: 'Moore: la salida no cambia en todo el ciclo'
+    en: 'Moore: the output does not change during the cycle'
+  correcta: true
+  porque:
+    es: Solo depende del estado, que cambia en el flanco.
+    en: It only depends on the state, which changes at the edge.
+- texto:
+    es: 'Ninguno: hace falta otro reloj'
+    en: 'Neither: another clock is needed'
+  porque:
+    es: Con Moore basta.
+    en: Moore is enough.
+- texto:
+    es: Los dos valen igual en este caso
+    en: Both are equally good in this case
+  porque:
+    es: La salida de Mealy sigue a la entrada.
+    en: The Mealy output follows the input.
+- texto:
+    es: 'Mealy: responde antes a cada cambio'
+    en: 'Mealy: it responds sooner to each change'
+  porque:
+    es: Justo eso abriría y cerraría la válvula.
+    en: That is just what would open and close the valve.
+pistas:
+- es: ¿En cuál se nota un cambio a mitad de ciclo?
+  en: In which one does a change in the middle of a cycle show?
+explicacion:
+  es: Ver [[moore-o-mealy]].
+  en: See [[moore-o-mealy]].

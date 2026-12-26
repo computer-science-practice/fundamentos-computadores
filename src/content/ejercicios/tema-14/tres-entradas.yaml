@@ -1,0 +1,99 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- recorrer-un-grafo
+- una-flecha-por-caso
+enunciado:
+  es: La entrada son tres bits, a, b y c, en ese orden; X es "da igual". Completa los estados y la salida.
+  en: The input is three bits, a, b and c, in that order; X is "does not matter". Complete the states
+    and the output.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '1'
+      C:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: 0XX
+    - de: A
+      a: B
+      si: 1XX
+    - de: B
+      a: C
+      si: X1X
+    - de: B
+      a: B
+      si: X0X
+    - de: C
+      a: A
+      si: XX1
+    - de: C
+      a: C
+      si: XX0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - a
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+- - b
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+- - c
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+- - es: Estado
+    en: State
+  - A
+  - ?A
+  - ?B
+  - ?B
+  - ?C
+  - ?C
+  - ?A
+- - es: Salida
+    en: Output
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: El estado nuevo se ve en el ciclo siguiente.
+  en: The new state is seen in the next cycle.
+explicacion:
+  es: A → A → B → B → C → C → A. Ver [[recorrer-un-grafo]].
+  en: A → A → B → B → C → C → A. See [[recorrer-un-grafo]].

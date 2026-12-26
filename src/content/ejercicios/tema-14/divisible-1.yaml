@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: Un número binario llega bit a bit, empezando por el de más peso. La salida vale 1 si lo recibido
+    hasta ahora es múltiplo de 3. El número de cada estado es el resto de dividir entre 3. Completa la
+    tabla.
+  en: A binary number arrives bit by bit, starting with the most significant one. The output is 1 if what
+    has been received so far is a multiple of 3. The number of each state is the remainder of dividing
+    by 3. Complete the table.
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E0
+  - ?E1
+  - ?1
+- - E1
+  - ?E2
+  - ?E0
+  - ?0
+- - E2
+  - ?E1
+  - ?E2
+  - ?0
+casillas: texto
+pistas:
+- es: Añadir un 0 al final multiplica por 2; añadir un 1, además suma 1.
+  en: Adding a 0 at the end multiplies by 2; adding a 1 also adds 1.
+explicacion:
+  es: 'Añadir un bit x convierte n en 2 · n + x: con el resto r basta calcular 2 · r + x. Ver [[disenar-un-grafo]].'
+  en: 'Adding a bit x turns n into 2 · n + x: with the remainder r it is enough to work out 2 · r + x.
+    See [[disenar-un-grafo]].'

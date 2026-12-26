@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- una-flecha-por-caso
+enunciado:
+  es: Con dos entradas, ¿qué casos cubre una flecha con "X0"?
+  en: With two inputs, which cases does an arrow with "X0" cover?
+opciones:
+- texto:
+    es: 10 y 11
+    en: 10 and 11
+  porque:
+    es: Eso es "1X".
+    en: That is "1X".
+- texto:
+    es: Solo 10
+    en: Only 10
+  porque:
+    es: La X vale también 0.
+    en: The X can also be 0.
+- texto:
+    es: 00 y 01
+    en: 00 and 01
+  porque:
+    es: Eso es "0X".
+    en: That is "0X".
+- texto:
+    es: 00 y 10
+    en: 00 and 10
+  correcta: true
+  porque:
+    es: La primera entrada da igual; la segunda es 0.
+    en: The first input does not matter; the second is 0.
+pistas:
+- es: Cambia la X por 0 y por 1.
+  en: Replace the X with 0 and with 1.
+explicacion:
+  es: Ver [[una-flecha-por-caso]].
+  en: See [[una-flecha-por-caso]].

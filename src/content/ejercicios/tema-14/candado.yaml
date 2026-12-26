@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- detector-de-secuencias
+enunciado:
+  es: Un candado se abre con los bits 1, 0, 0, 1 en ese orden y, si uno falla, hay que volver a empezar
+    desde el primero, sin aprovechar nada. Tras llegar 1, 0, 1, ¿qué bits lo abren?
+  en: A lock opens with the bits 1, 0, 0, 1 in that order and, if one is wrong, you have to start again
+    from the first, without keeping anything. After 1, 0, 1 arrive, which bits open it?
+opciones:
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Faltaba el segundo 0.
+    en: The second 0 was missing.
+- texto:
+    es: 0, 1
+    en: 0, 1
+  porque:
+    es: El tercer bit ya ha fallado.
+    en: The third bit has already failed.
+- texto:
+    es: 0, 0, 1
+    en: 0, 0, 1
+  porque:
+    es: Eso vale en un detector que aprovecha el último 1.
+    en: That works in a detector that keeps the last 1.
+- texto:
+    es: 1, 0, 0, 1
+    en: 1, 0, 0, 1
+  correcta: true
+  porque:
+    es: El 1 que falla no cuenta como comienzo.
+    en: The failing 1 does not count as a beginning.
+pistas:
+- es: No es un detector con solapamiento.
+  en: It is not a detector with overlap.
+explicacion:
+  es: Al fallar vuelve al estado inicial, y ese bit se pierde. Ver [[detector-de-secuencias]].
+  en: On failure it returns to the initial state, and that bit is lost. See [[detector-de-secuencias]].

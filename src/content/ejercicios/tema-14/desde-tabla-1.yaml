@@ -1,0 +1,79 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-estados
+- recorrer-un-grafo
+enunciado:
+  es: 'Con esta tabla de estados, empezando en A, completa los estados y la salida.
+
+
+    | Estado | x = 0 | x = 1 | Salida |
+
+    | --- | --- | --- | --- |
+
+    | A | B | A | 0 |
+
+    | B | C | A | 1 |
+
+    | C | C | D | 0 |
+
+    | D | A | B | 1 |'
+  en: 'With this state table, starting in A, complete the states and the output.
+
+
+    | State | x = 0 | x = 1 | Output |
+
+    | --- | --- | --- | --- |
+
+    | A | B | A | 0 |
+
+    | B | C | A | 1 |
+
+    | C | C | D | 0 |
+
+    | D | A | B | 1 |'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - x
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - es: Estado
+    en: State
+  - A
+  - ?B
+  - ?C
+  - ?D
+  - ?B
+  - ?C
+  - ?D
+- - es: Salida
+    en: Output
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+casillas: texto
+titulos: true
+pistas:
+- es: El estado nuevo se ve en el ciclo siguiente.
+  en: The new state is seen in the next cycle.
+explicacion:
+  es: A → B → C → D → B → C → D. Ver [[tabla-de-estados]].
+  en: A → B → C → D → B → C → D. See [[tabla-de-estados]].

@@ -1,0 +1,149 @@
+---
+title: 'Topic 14. State graphs'
+description: 'Drawing what a circuit with memory does before building it: states, arrows and outputs, in the Moore and Mealy models.'
+sidebar:
+  label: '14. State graphs'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The watering of the greenhouse does not depend only on whether the soil is dry **now**: it also depends on whether it has just been watered. Such a circuit has to remember what point it is at. Before building it, it is worth drawing it.
+
+## States and arrows
+
+<Explica concepto="estado">
+
+A **state** is everything the circuit needs to remember at a given moment: "waiting", "watering", "resting". In each cycle it is in just one.
+
+</Explica>
+
+<Explica concepto="maquina-de-estados">
+
+A circuit that moves from one state to another depending on what it receives is a **finite-state machine**, or FSM. It has a fixed number of states, some inputs and some outputs, and it starts in an **initial state**: the one the reset leaves it in.
+
+</Explica>
+
+<Explica concepto="grafo-de-estados">
+
+It is drawn with a **state graph**: a circle per state and an **arrow** for each change, with the value of the input that causes it. An arrow **with nothing written on it** is always followed. The one coming from outside marks the initial state.
+
+<Diagrama nombre="tema-14/riego" />
+
+This is the watering: input s is 1 if the soil is dry, and output r turns on the water. In E0 it waits; with s = 1 it waters for two cycles, E1 and E2, and in E3 it lets the water sink in before checking again.
+
+</Explica>
+
+<Explica concepto="recorrer-un-grafo">
+
+To know what it does, **walk through it** cycle by cycle. In each one, look at the state and the input, and follow the arrow: the new state is seen **in the next cycle**, as with registers.
+
+| Cycle | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| s | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
+| State | E0 | E0 | E1 | E2 | E3 | E0 | E1 |
+| r | 0 | 0 | 1 | 1 | 0 | 0 | 1 |
+
+In cycles 3, 4 and 5 the value of s does not matter: a single arrow leaves E1, E2 and E3, with no condition.
+
+</Explica>
+
+<Explica concepto="una-flecha-por-caso">
+
+With n inputs there are 2ⁿ cases, and from each state there must be **one arrow, and only one, for each case**. If one is missing, there is no telling what to do; if two arrows apply at once, neither. With two inputs, "01" is written, in the stated order, and an **X** if one does not matter: "1X" is "10 and 11".
+
+</Explica>
+
+<Explica concepto="tabla-de-estados">
+
+The same graph is written as a **state table**: one row per state and, in each column, the one it goes to with that input.
+
+| State | s = 0 | s = 1 | r |
+|---|---|---|---|
+| E0 | E0 | E1 | 0 |
+| E1 | E2 | E2 | 1 |
+| E2 | E3 | E3 | 1 |
+| E3 | E0 | E0 | 0 |
+
+If no cell is left empty, no case is missing.
+
+</Explica>
+
+## Moore and Mealy
+
+<Explica concepto="modelo-de-moore">
+
+In the **Moore model** the output depends **only on the state**. That is why it is written inside the circle, under the name. The watering is a Moore machine: in E1 it always waters.
+
+</Explica>
+
+<Explica concepto="modelo-de-mealy">
+
+In the **Mealy model** the output depends **on the state and on the input**, and it is written on the arrow, after a slash: "1/0" is "with input 1, output 0".
+
+<Diagrama nombre="tema-14/flanco-mealy" />
+
+This one signals that a button has just been pressed: it gives 1 only in the first cycle with a 1, even if the button stays pressed. A remembers "it was released" and B, "it was already pressed".
+
+</Explica>
+
+<Explica concepto="moore-o-mealy">
+
+With Moore, the same signal needs one more state, the one with output 1, and arrives **one cycle later**:
+
+<Diagrama nombre="tema-14/flanco-moore" />
+
+| Cycle | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| x | 0 | 1 | 1 | 0 | 1 | 0 |
+| Mealy output | 0 | 1 | 0 | 0 | 1 | 0 |
+| Moore output | 0 | 0 | 1 | 0 | 0 | 1 |
+
+Mealy usually needs fewer states and responds in the same cycle. In exchange, if the input changes in the middle of a cycle, so does the output. The Moore output stays still for the whole cycle.
+
+</Explica>
+
+## Designing a graph
+
+<Explica concepto="disenar-un-grafo">
+
+1. Ask yourself **what has to be remembered**. Each different answer is a state: name it in words.
+2. Choose the initial state.
+3. From each state, decide which one to go to **in each case** of the inputs.
+4. Write the outputs.
+5. **Test it** with a sequence that goes through all the arrows.
+
+</Explica>
+
+<Explica concepto="detector-de-secuencias">
+
+A **sequence detector** gives 1 when the last bits received are the ones sought. The state remembers **how much has been matched so far**.
+
+**Example.** Detecting 101. E0: nothing; E1: "1"; E2: "10"; E3: "101", with output 1.
+
+<Diagrama nombre="tema-14/detecta-101" />
+
+The hard part is failure: you do not always go back to the start. In E1, if another 1 arrives, that new 1 may be the beginning: it stays in E1. And from E3, with a 0, the last two bits are "10": it goes to E2. So 10101 contains the sequence twice. This is detection **with overlap**.
+
+</Explica>
+
+<Explica concepto="estados-equivalentes">
+
+Two states are **equivalent** if they have the same outputs and, with each input, they go to the same state or to states that are equivalent too. They cannot be told apart from outside, so they are **merged into one**. Fewer states usually means less circuit.
+
+**Example.**
+
+| State | x = 0 | x = 1 | Output |
+|---|---|---|---|
+| A | A | B | 0 |
+| B | C | B | 1 |
+| C | C | B | 0 |
+
+A and C give 0, with a 1 they go to B and with a 0 they stay where they are. They are the same: two states are enough.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 14](../../ejercicios/tema-14/), states are written as in the drawing: E0, E1… In Mealy tables, the next state and the output go together: "B/1".

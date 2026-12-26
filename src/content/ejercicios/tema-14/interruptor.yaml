@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: 'Un botón enciende la luz al pulsarlo y la apaga al pulsarlo otra vez, y puede seguir pulsado (1)
+    muchos ciclos. A: apagada y suelto; B: encendida y aún pulsado; C: encendida y suelto; D: apagada
+    y aún pulsado. Completa la tabla.'
+  en: 'A button turns the light on when pressed and off when pressed again, and it can stay pressed (1)
+    for many cycles. A: off and released; B: on and still pressed; C: on and released; D: off and still
+    pressed. Complete the table.'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - A
+  - ?A
+  - ?B
+  - ?0
+- - B
+  - ?C
+  - ?B
+  - ?1
+- - C
+  - ?C
+  - ?D
+  - ?1
+- - D
+  - ?A
+  - ?D
+  - ?0
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Mientras sigue pulsado no pasa nada nuevo. Ver [[disenar-un-grafo]].
+  en: While it stays pressed nothing new happens. See [[disenar-un-grafo]].

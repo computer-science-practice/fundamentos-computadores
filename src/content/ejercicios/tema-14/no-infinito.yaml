@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- maquina-de-estados
+enunciado:
+  es: ¿Qué tarea NO puede hacer una máquina de estados, tenga los que tenga?
+  en: Which task can a state machine NOT do, however many states it has?
+opciones:
+- texto:
+    es: Contar hasta 1000 y volver a empezar
+    en: Count up to 1000 and start again
+  porque:
+    es: Mil estados son muchos, pero son un número fijo.
+    en: A thousand states is a lot, but it is a fixed number.
+- texto:
+    es: Decir si ha llegado un número par de unos
+    en: Say whether an even number of ones has arrived
+  porque:
+    es: Dos estados.
+    en: Two states.
+- texto:
+    es: Decir si han llegado tantos ceros como unos
+    en: Say whether as many zeros as ones have arrived
+  correcta: true
+  porque:
+    es: La diferencia puede crecer siempre, y los estados son fijos.
+    en: The difference can always grow, and the states are fixed.
+- texto:
+    es: Detectar 1011
+    en: Detect 1011
+  porque:
+    es: Cinco estados.
+    en: Five states.
+pistas:
+- es: ¿Cuál necesita recordar un número que crece sin fin?
+  en: Which one needs to remember a number that grows endlessly?
+explicacion:
+  es: Ver [[maquina-de-estados]].
+  en: See [[maquina-de-estados]].

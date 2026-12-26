@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- contador
+- maquina-de-estados
+enunciado:
+  es: Un contador de 3 bits que cuenta siempre es una máquina de estados. ¿Cómo es su grafo?
+  en: A 3-bit counter that always counts is a state machine. What is its graph like?
+opciones:
+- texto:
+    es: Tres estados, uno por bit
+    en: Three states, one per bit
+  porque:
+    es: Con 3 bits hay 8 valores.
+    en: With 3 bits there are 8 values.
+- texto:
+    es: Ocho estados en círculo
+    en: Eight states in a circle
+  correcta: true
+  porque:
+    es: Cada uno con una flecha sin condición al siguiente.
+    en: Each with an unconditional arrow to the next.
+- texto:
+    es: Un estado con ocho lazos
+    en: One state with eight loops
+  porque:
+    es: Tiene que recordar por dónde va.
+    en: It has to remember where it is.
+- texto:
+    es: Ocho estados en fila, sin vuelta
+    en: Eight states in a row, with no return
+  porque:
+    es: Después del 7 viene el 0.
+    en: After 7 comes 0.
+pistas:
+- es: Un estado por valor.
+  en: One state per value.
+explicacion:
+  es: Ver [[contador]].
+  en: See [[contador]].

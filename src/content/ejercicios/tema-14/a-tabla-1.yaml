@@ -1,0 +1,51 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- tabla-de-estados
+enunciado:
+  es: Pasa a tabla el grafo.
+  en: Turn the graph into a table.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      P:
+        salida: '0'
+      I:
+        salida: '1'
+    arcos:
+    - de: P
+      a: P
+      si: '0'
+    - de: P
+      a: I
+      si: '1'
+    - de: I
+      a: I
+      si: '0'
+    - de: I
+      a: P
+      si: '1'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - P
+  - ?P
+  - ?I
+  - ?0
+- - I
+  - ?I
+  - ?P
+  - ?1
+casillas: texto
+pistas:
+- es: Una casilla por flecha.
+  en: One cell per arrow.
+explicacion:
+  es: Cada flecha es una casilla. Ver [[tabla-de-estados]].
+  en: Each arrow is a cell. See [[tabla-de-estados]].

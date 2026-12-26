@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- estados-equivalentes
+enunciado:
+  es: A y B tienen la misma salida. Con 0, A va a C y B va a C; con 1, A va a B y B va a A. ¿Son equivalentes?
+  en: A and B have the same output. With 0, A goes to C and B goes to C; with 1, A goes to B and B goes
+    to A. Are they equivalent?
+opciones:
+- texto:
+    es: 'Sí: al juntarlos, todo encaja'
+    en: 'Yes: when merged, everything fits'
+  correcta: true
+  porque:
+    es: Con 1 se queda en el estado junto; con 0, a C.
+    en: With 1 it stays in the merged state; with 0, to C.
+- texto:
+    es: 'No: con 1 van a estados distintos'
+    en: 'No: with 1 they go to different states'
+  porque:
+    es: Van el uno al otro, que son el mismo si se juntan.
+    en: They go to each other, which are the same if merged.
+- texto:
+    es: 'No: les falta una flecha a cada uno'
+    en: 'No: each one has an arrow missing'
+  porque:
+    es: Tienen la de 0 y la de 1.
+    en: They have the one with 0 and the one with 1.
+- texto:
+    es: Solo si uno es el estado inicial
+    en: Only if one is the initial state
+  porque:
+    es: Da igual cuál sea.
+    en: It does not matter which one is.
+pistas:
+- es: Supón que son el mismo y mira si algo falla.
+  en: Suppose they are the same and see whether anything fails.
+explicacion:
+  es: Ver [[estados-equivalentes]].
+  en: See [[estados-equivalentes]].

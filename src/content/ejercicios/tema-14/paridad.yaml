@@ -1,0 +1,33 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: La salida vale 1 si ha llegado una cantidad impar de unos. En P han llegado pares; en I, impares.
+    Completa la tabla.
+  en: The output is 1 if an odd number of ones has arrived. In P an even number has arrived; in I, an
+    odd one. Complete the table.
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - P
+  - ?P
+  - ?I
+  - ?0
+- - I
+  - ?I
+  - ?P
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Un 0 no cambia nada; un 1 cambia de estado. Ver [[disenar-un-grafo]].
+  en: A 0 changes nothing; a 1 changes the state. See [[disenar-un-grafo]].

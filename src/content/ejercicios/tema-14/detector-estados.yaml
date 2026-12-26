@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- detector-de-secuencias
+enunciado:
+  es: Un detector de Moore busca una secuencia de 6 bits, con solapamiento. ¿Cuántos estados tiene?
+  en: A Moore detector looks for a 6-bit sequence, with overlap. How many states does it have?
+base: 10
+solucion: '7'
+pistas:
+- es: De "nada" a "los 6".
+  en: From "nothing" to "all 6".
+explicacion:
+  es: De 0 a 6 bits acertados. Con Mealy bastarían 6. Ver [[detector-de-secuencias]].
+  en: From 0 to 6 bits matched. With Mealy 6 would be enough. See [[detector-de-secuencias]].

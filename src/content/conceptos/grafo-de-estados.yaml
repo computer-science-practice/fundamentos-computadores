@@ -1,0 +1,7 @@
+nombre: { es: "Grafo de estados", en: "State graph" }
+tipo: definicion
+definicion:
+  es: "Dibujo de una máquina de estados: un círculo por estado y una flecha por cambio, con la entrada que lo provoca."
+  en: "Drawing of a state machine: a circle per state and an arrow per change, with the input that causes it."
+alias: { es: ["diagrama de estados"], en: ["state diagram"] }
+relacionados: [maquina-de-estados, tabla-de-estados]

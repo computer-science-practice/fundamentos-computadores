@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-estados
+- biestable-con-permiso
+enunciado:
+  es: Un biestable D con permiso guarda d solo si e = 1. A es "guarda un 0" y B, "guarda un 1". Completa
+    su tabla, con e y d en ese orden.
+  en: A D flip-flop with enable stores d only if e = 1. A is "it stores a 0" and B, "it stores a 1". Complete
+    its table, with e and d in that order.
+columnas:
+- es: Estado
+  en: State
+- ed = 00
+- ed = 01
+- ed = 10
+- ed = 11
+- es: Salida
+  en: Output
+filas:
+- - A
+  - ?A
+  - ?A
+  - ?A
+  - ?B
+  - ?0
+- - B
+  - ?B
+  - ?B
+  - ?A
+  - ?B
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Con e = 0 no cambia; con e = 1 va a lo que diga d. Ver [[tabla-de-estados]].
+  en: With e = 0 it does not change; with e = 1 it goes to what d says. See [[tabla-de-estados]].

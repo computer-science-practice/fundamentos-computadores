@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- modelo-de-mealy
+- cambiar-de-signo
+enunciado:
+  es: 'Mealy: un número en complemento a 2 llega bit a bit, empezando por el de menos peso, y la salida
+    es su opuesto. Hasta el primer 1, incluido, los bits se copian; después se cambian. A es "aún no ha
+    llegado un 1". Escribe estado y salida, como "A/0".'
+  en: 'Mealy: a number in two''s complement arrives bit by bit, starting with the least significant one,
+    and the output is its opposite. Up to the first 1, included, bits are copied; afterwards they are
+    flipped. A is "a 1 has not arrived yet". Write state and output, as in "A/0".'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+filas:
+- - A
+  - ?A/0
+  - ?B/1
+- - B
+  - ?B/1
+  - ?B/0
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: En A se copia y en B se cambia. Ver [[modelo-de-mealy]].
+  en: In A it copies and in B it flips. See [[modelo-de-mealy]].

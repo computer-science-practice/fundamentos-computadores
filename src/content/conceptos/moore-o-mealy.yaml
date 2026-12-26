@@ -1,0 +1,6 @@
+nombre: { es: "¿Moore o Mealy?", en: "Moore or Mealy?" }
+tipo: regla
+definicion:
+  es: "Mealy responde en el mismo ciclo y suele usar menos estados; Moore, en el siguiente, con una salida fija durante todo el ciclo."
+  en: "Mealy responds in the same cycle and usually uses fewer states; Moore, in the next one, with an output that is steady for the whole cycle."
+relacionados: [modelo-de-moore, modelo-de-mealy]

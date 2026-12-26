@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- detector-de-secuencias
+enunciado:
+  es: En un detector de 1101, el circuito está en el estado que recuerda "110". ¿Qué ha llegado?
+  en: In a detector of 1101, the circuit is in the state that remembers "110". What has arrived?
+opciones:
+- texto:
+    es: Un 1, un 1 y un 0 en algún momento
+    en: A 1, a 1 and a 0 at some point
+  porque:
+    es: Tienen que ser los últimos y seguidos.
+    en: They have to be the last ones, in a row.
+- texto:
+    es: La secuencia completa
+    en: The complete sequence
+  porque:
+    es: Falta un 1.
+    en: A 1 is missing.
+- texto:
+    es: Los tres últimos bits han sido 110
+    en: The last three bits were 110
+  correcta: true
+  porque:
+    es: Antes pudo llegar cualquier cosa.
+    en: Anything may have arrived before.
+- texto:
+    es: Solo tres bits desde el principio
+    en: Only three bits since the start
+  porque:
+    es: Pueden haber llegado miles.
+    en: Thousands may have arrived.
+pistas:
+- es: El estado es cuánto se lleva acertado.
+  en: The state is how much has been matched.
+explicacion:
+  es: Ver [[detector-de-secuencias]].
+  en: See [[detector-de-secuencias]].

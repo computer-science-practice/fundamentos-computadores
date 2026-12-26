@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: 'Un calefactor se enciende tras dos ciclos seguidos de frío (1) y se apaga tras dos seguidos sin
+    frío (0). E0: apagado; E1: apagado, un ciclo de frío; E2: encendido; E3: encendido, un ciclo sin frío.
+    Completa la tabla.'
+  en: 'A heater turns on after two consecutive cold cycles (1) and off after two consecutive cycles without
+    cold (0). E0: off; E1: off, one cold cycle; E2: on; E3: on, one cycle without cold. Complete the table.'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E0
+  - ?E1
+  - ?0
+- - E1
+  - ?E0
+  - ?E2
+  - ?0
+- - E2
+  - ?E3
+  - ?E2
+  - ?1
+- - E3
+  - ?E0
+  - ?E2
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Así no se enciende y apaga todo el rato. Ver [[disenar-un-grafo]].
+  en: That way it does not keep turning on and off. See [[disenar-un-grafo]].

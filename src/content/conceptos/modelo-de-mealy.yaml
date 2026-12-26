@@ -1,0 +1,6 @@
+nombre: { es: "Modelo de Mealy", en: "Mealy model" }
+tipo: definicion
+definicion:
+  es: "La salida depende del estado y de la entrada; en el grafo se escribe en la flecha, \"entrada/salida\"."
+  en: "The output depends on the state and the input; in the graph it is written on the arrow, \"input/output\"."
+relacionados: [modelo-de-moore, moore-o-mealy]

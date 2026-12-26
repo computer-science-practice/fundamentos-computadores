@@ -1,0 +1,62 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: 'Dos sensores, p y q, están seguidos en la entrada de un aparcamiento. Un coche que entra tapa primero
+    p (10), luego los dos (11), después solo q (01) y ninguno (00). F: fuera; A, B, C: ha tapado 10, 11
+    y 01; D: ha entrado (salida 1, un ciclo). Si un coche retrocede, se vuelve al paso anterior; si llega
+    algo imposible, a F. Desde D se va a A con 10 y a F con lo demás. Completa la tabla.'
+  en: 'Two sensors, p and q, are one after the other at the entrance to a car park. A car going in covers
+    first p (10), then both (11), then only q (01) and neither (00). F: outside; A, B, C: it has covered
+    10, 11 and 01; D: it has gone in (output 1, one cycle). If a car reverses, go back to the previous
+    step; if something impossible arrives, to F. From D it goes to A with 10 and to F otherwise. Complete
+    the table.'
+columnas:
+- es: Estado
+  en: State
+- pq = 00
+- pq = 01
+- pq = 10
+- pq = 11
+- es: Salida
+  en: Output
+filas:
+- - F
+  - ?F
+  - ?F
+  - ?A
+  - ?F
+  - ?0
+- - A
+  - ?F
+  - ?F
+  - ?A
+  - ?B
+  - ?0
+- - B
+  - ?F
+  - ?C
+  - ?A
+  - ?B
+  - ?0
+- - C
+  - ?D
+  - ?C
+  - ?F
+  - ?B
+  - ?0
+- - D
+  - ?F
+  - ?F
+  - ?A
+  - ?F
+  - ?1
+casillas: texto
+pistas:
+- es: En cada estado, mira qué sensores están tapados y cuál es el paso anterior y el siguiente.
+  en: In each state, look at which sensors are covered and which are the previous and next steps.
+explicacion:
+  es: Hacia delante, 10 → 11 → 01 → 00; hacia atrás, el camino contrario. Ver [[disenar-un-grafo]].
+  en: Forwards, 10 → 11 → 01 → 00; backwards, the opposite way. See [[disenar-un-grafo]].

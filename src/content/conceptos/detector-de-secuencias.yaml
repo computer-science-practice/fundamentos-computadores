@@ -1,0 +1,9 @@
+nombre: { es: "Detector de secuencias", en: "Sequence detector" }
+tipo: definicion
+definicion:
+  es: "Máquina que da 1 cuando los últimos bits recibidos son los buscados. El estado es cuánto se lleva acertado."
+  en: "Machine that gives 1 when the last bits received are the ones sought. The state is how much has been matched."
+relacionados: [disenar-un-grafo, registro-de-desplazamiento]
+errores:
+  - es: "Volver siempre al principio al fallar: lo último que llegó puede servir de comienzo."
+    en: "Always going back to the start on failure: the latest bits may be a new beginning."

@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: Un semáforo está en verde (V) hasta que alguien pulsa (1). Entonces pasa un ciclo en ámbar (A),
+    otro en rojo (R), con salida 1 para que crucen, y vuelve a verde. Completa la tabla.
+  en: A traffic light is green (V) until someone presses (1). Then it spends one cycle on amber (A), another
+    on red (R), with output 1 so that they can cross, and goes back to green. Complete the table.
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - V
+  - ?V
+  - ?A
+  - ?0
+- - A
+  - ?R
+  - ?R
+  - ?0
+- - R
+  - ?V
+  - ?V
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: De A y de R se sale siempre, se pulse o no. Ver [[disenar-un-grafo]].
+  en: A and R are always left, whether it is pressed or not. See [[disenar-un-grafo]].

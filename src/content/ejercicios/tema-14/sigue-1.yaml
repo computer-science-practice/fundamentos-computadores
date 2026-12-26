@@ -1,0 +1,62 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-de-estados
+enunciado:
+  es: El circuito está en B y la entrada vale 0. ¿En qué estado estará en el ciclo siguiente?
+  en: The circuit is in B and the input is 0. Which state will it be in in the next cycle?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A:
+        salida: '0'
+      B:
+        salida: '0'
+      C:
+        salida: '1'
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+    - de: A
+      a: B
+      si: '1'
+    - de: B
+      a: A
+      si: '0'
+    - de: B
+      a: C
+      si: '1'
+    - de: C
+      a: A
+      si: '0'
+    - de: C
+      a: C
+      si: '1'
+opciones:
+- texto:
+    es: B
+    en: B
+  porque:
+    es: La flecha de B con 0 no va a B.
+    en: The arrow from B with 0 does not go to B.
+- texto:
+    es: C
+    en: C
+  porque:
+    es: La flecha de B con 0 no va a C.
+    en: The arrow from B with 0 does not go to C.
+- texto:
+    es: A
+    en: A
+  correcta: true
+  porque:
+    es: De B sale una flecha con 0 hacia A.
+    en: An arrow with 0 goes from B to A.
+pistas:
+- es: Busca las flechas que salen de B.
+  en: Look for the arrows leaving B.
+explicacion:
+  es: B → A. Ver [[grafo-de-estados]].
+  en: B → A. See [[grafo-de-estados]].

@@ -31,3 +31,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 
 12. [Memoria y reloj: los biestables](tema-12/) · [examen](tema-12/examen/)
 13. [Registros, contadores y memoria RAM](tema-13/) · [examen](tema-13/examen/)
+14. [Grafos de estados](tema-14/) · [examen](tema-14/examen/)

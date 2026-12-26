@@ -1,0 +1,9 @@
+nombre: { es: "Una flecha por caso", en: "One arrow per case" }
+tipo: regla
+definicion:
+  es: "Desde cada estado sale una flecha, y solo una, para cada combinación de las entradas."
+  en: "From each state there is one arrow, and only one, for each combination of the inputs."
+ejemplo:
+  es: "Con dos entradas, cuatro casos: 00, 01, 10 y 11."
+  en: "With two inputs, four cases: 00, 01, 10 and 11."
+relacionados: [grafo-de-estados, combinaciones-de-bits]

@@ -1,0 +1,49 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- tabla-de-estados
+enunciado:
+  es: 'Pasa a tabla el grafo de Mealy: en cada casilla, estado siguiente y salida, como "A/0".'
+  en: 'Turn the Mealy graph into a table: in each cell, next state and output, as in "A/0".'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A: {}
+      B: {}
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+      salida: '0'
+    - de: A
+      a: B
+      si: '1'
+      salida: '1'
+    - de: B
+      a: A
+      si: '0'
+      salida: '0'
+    - de: B
+      a: B
+      si: '1'
+      salida: '0'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+filas:
+- - A
+  - ?A/0
+  - ?B/1
+- - B
+  - ?A/0
+  - ?B/0
+casillas: texto
+pistas:
+- es: Una casilla por flecha.
+  en: One cell per arrow.
+explicacion:
+  es: Cada flecha es una casilla. Ver [[tabla-de-estados]].
+  en: Each arrow is a cell. See [[tabla-de-estados]].

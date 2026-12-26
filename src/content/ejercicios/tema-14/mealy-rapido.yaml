@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- moore-o-mealy
+enunciado:
+  es: ¿En qué modelo responde la salida en el mismo ciclo en que cambia la entrada?
+  en: In which model does the output respond in the same cycle in which the input changes?
+opciones:
+- texto:
+    es: En los dos
+    en: Both
+  porque:
+    es: Solo en uno la salida mira la entrada.
+    en: Only in one does the output look at the input.
+- texto:
+    es: Mealy
+    en: Mealy
+  correcta: true
+  porque:
+    es: La salida depende también de la entrada.
+    en: The output depends on the input too.
+- texto:
+    es: En ninguno
+    en: Neither
+  porque:
+    es: Uno de los dos no espera al flanco.
+    en: One of them does not wait for the edge.
+- texto:
+    es: Moore
+    en: Moore
+  porque:
+    es: Tiene que esperar a cambiar de estado.
+    en: It has to wait for the state to change.
+pistas:
+- es: ¿En cuál la salida mira la entrada?
+  en: In which one does the output look at the input?
+explicacion:
+  es: Ver [[moore-o-mealy]].
+  en: See [[moore-o-mealy]].

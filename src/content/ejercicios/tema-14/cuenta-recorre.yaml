@@ -1,0 +1,93 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- recorrer-un-grafo
+enunciado:
+  es: Recorre el grafo y completa los estados y la salida.
+  en: Walk through the graph and complete the states and the output.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '0'
+      E1:
+        salida: '0'
+      E2:
+        salida: '0'
+      E3:
+        salida: '1'
+    arcos:
+    - de: E0
+      a: E0
+      si: '0'
+    - de: E0
+      a: E1
+      si: '1'
+    - de: E1
+      a: E1
+      si: '0'
+    - de: E1
+      a: E2
+      si: '1'
+    - de: E2
+      a: E2
+      si: '0'
+    - de: E2
+      a: E3
+      si: '1'
+    - de: E3
+      a: E3
+      si: '0'
+    - de: E3
+      a: E0
+      si: '1'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - x
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E2
+  - ?E3
+  - ?E0
+  - ?E1
+  - ?E1
+- - es: Salida
+    en: Output
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: El estado nuevo se ve en el ciclo siguiente.
+  en: The new state is seen in the next cycle.
+explicacion:
+  es: E0 → E1 → E2 → E2 → E3 → E0 → E1 → E1. Ver [[recorrer-un-grafo]].
+  en: E0 → E1 → E2 → E2 → E3 → E0 → E1 → E1. See [[recorrer-un-grafo]].

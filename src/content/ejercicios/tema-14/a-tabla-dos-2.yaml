@@ -1,0 +1,62 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-estados
+- modelo-de-mealy
+enunciado:
+  es: Pasa a tabla el grafo de Mealy, con estado siguiente y salida, como "A/0". En las flechas, primero
+    a y después b.
+  en: Turn the Mealy graph into a table, with next state and output, as in "A/0". On the arrows, first
+    a and then b.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A: {}
+      B: {}
+    arcos:
+    - de: A
+      a: A
+      si: 0X
+      salida: '0'
+    - de: A
+      a: B
+      si: '10'
+      salida: '1'
+    - de: A
+      a: A
+      si: '11'
+      salida: '1'
+    - de: B
+      a: B
+      si: X0
+      salida: '0'
+    - de: B
+      a: A
+      si: X1
+      salida: '1'
+columnas:
+- es: Estado
+  en: State
+- ab = 00
+- ab = 01
+- ab = 10
+- ab = 11
+filas:
+- - A
+  - ?A/0
+  - ?A/0
+  - ?B/1
+  - ?A/1
+- - B
+  - ?B/0
+  - ?A/1
+  - ?B/0
+  - ?A/1
+casillas: texto
+pistas:
+- es: Una X llena dos casillas.
+  en: An X fills two cells.
+explicacion:
+  es: '"X0" va en las columnas 00 y 10. Ver [[tabla-de-estados]].'
+  en: '"X0" goes in columns 00 and 10. See [[tabla-de-estados]].'

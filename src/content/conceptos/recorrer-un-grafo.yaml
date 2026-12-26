@@ -1,0 +1,9 @@
+nombre: { es: "Recorrer un grafo de estados", en: "Walking through a state graph" }
+tipo: metodo
+definicion:
+  es: "En cada ciclo se mira el estado y la entrada y se sigue su flecha; el estado nuevo se ve en el ciclo siguiente."
+  en: "In each cycle, look at the state and the input and follow its arrow; the new state is seen in the next cycle."
+relacionados: [grafo-de-estados, leer-un-cronograma-con-reloj]
+errores:
+  - es: "Poner el estado nuevo en el mismo ciclo que la entrada que lo provoca."
+    en: "Writing the new state in the same cycle as the input that causes it."

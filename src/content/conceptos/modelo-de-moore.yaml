@@ -1,0 +1,6 @@
+nombre: { es: "Modelo de Moore", en: "Moore model" }
+tipo: definicion
+definicion:
+  es: "La salida depende solo del estado; en el grafo se escribe dentro del círculo."
+  en: "The output depends only on the state; in the graph it is written inside the circle."
+relacionados: [modelo-de-mealy, moore-o-mealy]

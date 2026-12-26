@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disenar-un-grafo
+enunciado:
+  es: ¿Qué se decide primero al diseñar un grafo de estados?
+  en: What is decided first when designing a state graph?
+opciones:
+- texto:
+    es: Cuántos biestables hacen falta
+    en: How many flip-flops are needed
+  porque:
+    es: Depende de cuántos estados salgan.
+    en: It depends on how many states there turn out to be.
+- texto:
+    es: Qué puertas se van a usar
+    en: Which gates will be used
+  porque:
+    es: Eso es al final.
+    en: That comes at the end.
+- texto:
+    es: La frecuencia del reloj
+    en: The clock frequency
+  porque:
+    es: No cambia el grafo.
+    en: It does not change the graph.
+- texto:
+    es: Qué hay que recordar
+    en: What has to be remembered
+  correcta: true
+  porque:
+    es: De ahí salen los estados.
+    en: The states come from there.
+pistas:
+- es: Los estados son la memoria.
+  en: The states are the memory.
+explicacion:
+  es: Ver [[disenar-un-grafo]].
+  en: See [[disenar-un-grafo]].

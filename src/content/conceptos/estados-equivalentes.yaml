@@ -1,0 +1,6 @@
+nombre: { es: "Estados equivalentes", en: "Equivalent states" }
+tipo: definicion
+definicion:
+  es: "Dos estados con las mismas salidas que, con cada entrada, van al mismo estado o a estados equivalentes. Se juntan en uno."
+  en: "Two states with the same outputs that, with each input, go to the same state or to equivalent states. They are merged into one."
+relacionados: [estado, tabla-de-estados]

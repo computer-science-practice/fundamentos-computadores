@@ -1,0 +1,149 @@
+---
+title: 'Tema 14. Grafos de estados'
+description: 'Dibujar lo que hace un circuito con memoria antes de construirlo: estados, flechas y salidas, en los modelos de Moore y de Mealy.'
+sidebar:
+  label: '14. Grafos de estados'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El riego del invernadero no depende solo de si la tierra está seca **ahora**: también de si se acaba de regar. Un circuito así tiene que recordar en qué punto está. Antes de construirlo conviene dibujarlo.
+
+## Estados y flechas
+
+<Explica concepto="estado">
+
+Un **estado** es todo lo que el circuito necesita recordar en un momento dado: "esperando", "regando", "descansando". En cada ciclo está en uno solo.
+
+</Explica>
+
+<Explica concepto="maquina-de-estados">
+
+Un circuito que pasa de un estado a otro según lo que le llega es una **máquina de estados** (en inglés, *finite-state machine* o FSM). Tiene un número fijo de estados, unas entradas y unas salidas, y empieza en un **estado inicial**: en el que lo deja la puesta a cero.
+
+</Explica>
+
+<Explica concepto="grafo-de-estados">
+
+Se dibuja con un **grafo de estados**: un círculo por estado y una **flecha** por cada cambio, con el valor de la entrada que lo provoca. Una flecha **sin nada escrito** se sigue siempre. La que viene de fuera marca el estado inicial.
+
+<Diagrama nombre="tema-14/riego" />
+
+Es el riego: la entrada s vale 1 si la tierra está seca y la salida r abre el agua. En E0 se espera; con s = 1 se riega dos ciclos, E1 y E2, y en E3 se deja que el agua baje antes de volver a mirar.
+
+</Explica>
+
+<Explica concepto="recorrer-un-grafo">
+
+Para saber qué hace, se **recorre** ciclo a ciclo. En cada uno se mira el estado y la entrada, y se sigue la flecha: el estado nuevo se ve **en el ciclo siguiente**, como en los registros.
+
+| Ciclo | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| s | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
+| Estado | E0 | E0 | E1 | E2 | E3 | E0 | E1 |
+| r | 0 | 0 | 1 | 1 | 0 | 0 | 1 |
+
+En los ciclos 3, 4 y 5 da igual lo que valga s: de E1, E2 y E3 sale una sola flecha, sin condición.
+
+</Explica>
+
+<Explica concepto="una-flecha-por-caso">
+
+Con n entradas hay 2ⁿ casos, y desde cada estado tiene que salir **una flecha, y solo una, para cada caso**. Si falta alguno, no se sabe qué hacer; si dos flechas valen a la vez, tampoco. Con dos entradas se escribe "01", en el orden que se diga, y una **X** si una da igual: "1X" es "10 y 11".
+
+</Explica>
+
+<Explica concepto="tabla-de-estados">
+
+El mismo grafo se escribe como **tabla de estados**: una fila por estado, y en cada columna, a cuál se va con esa entrada.
+
+| Estado | s = 0 | s = 1 | r |
+|---|---|---|---|
+| E0 | E0 | E1 | 0 |
+| E1 | E2 | E2 | 1 |
+| E2 | E3 | E3 | 1 |
+| E3 | E0 | E0 | 0 |
+
+Si no queda ninguna casilla vacía, no falta ningún caso.
+
+</Explica>
+
+## Moore y Mealy
+
+<Explica concepto="modelo-de-moore">
+
+En el **modelo de Moore** la salida depende **solo del estado**. Por eso se escribe dentro del círculo, debajo del nombre. El riego es de Moore: en E1 siempre se riega.
+
+</Explica>
+
+<Explica concepto="modelo-de-mealy">
+
+En el **modelo de Mealy** la salida depende **del estado y de la entrada**, y se escribe en la flecha, tras una barra: "1/0" es "con entrada 1, salida 0".
+
+<Diagrama nombre="tema-14/flanco-mealy" />
+
+Este avisa cuando un botón se acaba de pulsar: da 1 solo en el primer ciclo con un 1, aunque el botón siga pulsado. A recuerda "estaba suelto" y B, "ya estaba pulsado".
+
+</Explica>
+
+<Explica concepto="moore-o-mealy">
+
+Con Moore, el mismo aviso necesita un estado más, el que tiene la salida 1, y llega **un ciclo más tarde**:
+
+<Diagrama nombre="tema-14/flanco-moore" />
+
+| Ciclo | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| x | 0 | 1 | 1 | 0 | 1 | 0 |
+| Salida de Mealy | 0 | 1 | 0 | 0 | 1 | 0 |
+| Salida de Moore | 0 | 0 | 1 | 0 | 0 | 1 |
+
+Mealy suele necesitar menos estados y responde en el mismo ciclo. A cambio, si la entrada cambia a mitad de ciclo, la salida también. La de Moore se queda quieta el ciclo entero.
+
+</Explica>
+
+## Diseñar un grafo
+
+<Explica concepto="disenar-un-grafo">
+
+1. Pregúntate **qué hay que recordar**. Cada respuesta distinta es un estado: ponle nombre con palabras.
+2. Elige el estado inicial.
+3. Desde cada estado, decide a cuál se va **en cada caso** de las entradas.
+4. Escribe las salidas.
+5. **Pruébalo** con una secuencia que pase por todas las flechas.
+
+</Explica>
+
+<Explica concepto="detector-de-secuencias">
+
+Un **detector de secuencias** da 1 cuando los últimos bits que han llegado son los buscados. El estado recuerda **cuánto se lleva acertado**.
+
+**Ejemplo.** Detectar 101. E0: nada; E1: "1"; E2: "10"; E3: "101", con salida 1.
+
+<Diagrama nombre="tema-14/detecta-101" />
+
+Lo difícil es el fallo: no siempre se vuelve al principio. En E1, si llega otro 1, ese 1 nuevo puede ser el comienzo: se queda en E1. Y desde E3, con un 0, los dos últimos bits son "10": se va a E2. Así 10101 contiene la secuencia dos veces. Es una detección **con solapamiento**.
+
+</Explica>
+
+<Explica concepto="estados-equivalentes">
+
+Dos estados son **equivalentes** si tienen las mismas salidas y, con cada entrada, van al mismo estado o a estados que también son equivalentes. Desde fuera no se distinguen, así que se **juntan en uno**. Menos estados suele ser menos circuito.
+
+**Ejemplo.**
+
+| Estado | x = 0 | x = 1 | Salida |
+|---|---|---|---|
+| A | A | B | 0 |
+| B | C | B | 1 |
+| C | C | B | 0 |
+
+A y C dan 0, con un 1 van a B y con un 0 se quedan donde están. Son el mismo: bastan dos estados.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 14](../../ejercicios/tema-14/), los estados se escriben como en el dibujo: E0, E1… En las tablas de Mealy, el estado siguiente y la salida van juntos: "B/1".

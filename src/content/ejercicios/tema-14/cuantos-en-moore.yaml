@@ -1,0 +1,49 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- moore-o-mealy
+enunciado:
+  es: Este grafo de Mealy empieza en A. Al pasarlo a Moore, cada estado se parte según la salida con la
+    que se llega a él. ¿Cuántos estados salen?
+  en: This Mealy graph starts in A. When turned into Moore, each state is split according to the output
+    with which it is reached. How many states are there?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A: {}
+      B: {}
+      C: {}
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+      salida: '0'
+    - de: A
+      a: B
+      si: '1'
+      salida: '0'
+    - de: B
+      a: C
+      si: '0'
+      salida: '0'
+    - de: B
+      a: B
+      si: '1'
+      salida: '0'
+    - de: C
+      a: A
+      si: '0'
+      salida: '0'
+    - de: C
+      a: B
+      si: '1'
+      salida: '1'
+base: 10
+solucion: '4'
+pistas:
+- es: Mira qué salidas llevan las flechas que entran en cada estado.
+  en: Look at the outputs on the arrows going into each state.
+explicacion:
+  es: 'A y C, solo con 0; a B se llega con 0 y con 1: son dos. Ver [[moore-o-mealy]].'
+  en: 'A and C, only with 0; B is reached with 0 and with 1: that makes two. See [[moore-o-mealy]].'

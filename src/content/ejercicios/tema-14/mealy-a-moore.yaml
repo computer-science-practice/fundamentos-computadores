@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- moore-o-mealy
+enunciado:
+  es: En un grafo de Mealy, a un estado B llegan unas flechas con salida 0 y otras con salida 1. ¿Qué
+    se hace con él para pasar a Moore?
+  en: In a Mealy graph, some arrows arrive at a state B with output 0 and others with output 1. What is
+    done with it to turn the graph into Moore?
+opciones:
+- texto:
+    es: Ponerle como salida la que más se repita
+    en: Give it the output that is repeated most
+  porque:
+    es: Dejaría de hacer lo mismo.
+    en: It would no longer do the same.
+- texto:
+    es: Quitar las flechas que llegan con salida 0
+    en: Remove the arrows that arrive with output 0
+  porque:
+    es: Faltarían casos.
+    en: Cases would be missing.
+- texto:
+    es: 'Nada: cada estado de Mealy da uno de Moore'
+    en: 'Nothing: each Mealy state gives one Moore state'
+  porque:
+    es: En Moore un estado solo tiene una salida.
+    en: In Moore a state only has one output.
+- texto:
+    es: 'Partirlo en dos: uno con salida 0 y otro con salida 1'
+    en: 'Split it in two: one with output 0 and another with output 1'
+  correcta: true
+  porque:
+    es: Cada uno recibe las flechas de su salida.
+    en: Each one receives the arrows with its output.
+pistas:
+- es: En Moore la salida es del estado.
+  en: In Moore the output belongs to the state.
+explicacion:
+  es: Por eso Moore suele necesitar más estados. Ver [[moore-o-mealy]].
+  en: That is why Moore usually needs more states. See [[moore-o-mealy]].

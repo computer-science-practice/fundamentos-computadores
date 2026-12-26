@@ -1,0 +1,6 @@
+nombre: { es: "Tabla de estados", en: "State table" }
+tipo: definicion
+definicion:
+  es: "Una fila por estado, con el estado siguiente para cada valor de la entrada y la salida."
+  en: "One row per state, with the next state for each input value and the output."
+relacionados: [grafo-de-estados, una-flecha-por-caso]

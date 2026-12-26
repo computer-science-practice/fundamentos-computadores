@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- detector-de-secuencias
+- tabla-de-estados
+enunciado:
+  es: 'La salida vale 1 cuando los dos últimos bits han sido 1. E0: el último no fue 1; E1: un 1; E2:
+    dos o más. Completa la tabla.'
+  en: 'The output is 1 when the last two bits were 1. E0: the last one was not 1; E1: one 1; E2: two or
+    more. Complete the table.'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E0
+  - ?E1
+  - ?0
+- - E1
+  - ?E0
+  - ?E2
+  - ?0
+- - E2
+  - ?E0
+  - ?E2
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Un 0 siempre vuelve a E0. Ver [[detector-de-secuencias]].
+  en: A 0 always goes back to E0. See [[detector-de-secuencias]].

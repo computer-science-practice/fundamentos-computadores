@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- disenar-un-grafo
+enunciado:
+  es: Un circuito da 1 si el número de unos recibidos es múltiplo de 5. ¿Cuántos estados necesita, como
+    mínimo, con Moore?
+  en: A circuit gives 1 if the number of ones received is a multiple of 5. How many states does it need,
+    at least, with Moore?
+base: 10
+solucion: '5'
+pistas:
+- es: ¿Cuántos restos hay al dividir entre 5?
+  en: How many remainders are there when dividing by 5?
+explicacion:
+  es: 'Uno por resto: 0, 1, 2, 3 y 4. Ver [[disenar-un-grafo]].'
+  en: 'One per remainder: 0, 1, 2, 3 and 4. See [[disenar-un-grafo]].'

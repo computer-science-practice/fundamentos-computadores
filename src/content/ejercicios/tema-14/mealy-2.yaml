@@ -1,0 +1,74 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- recorrer-un-grafo
+- modelo-de-mealy
+enunciado:
+  es: Recorre el grafo y completa los estados y la salida.
+  en: Walk through the graph and complete the states and the output.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      A: {}
+      B: {}
+    arcos:
+    - de: A
+      a: A
+      si: '0'
+      salida: '0'
+    - de: A
+      a: B
+      si: '1'
+      salida: '1'
+    - de: B
+      a: A
+      si: '0'
+      salida: '1'
+    - de: B
+      a: B
+      si: '1'
+      salida: '0'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - x
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+- - es: Estado
+    en: State
+  - A
+  - ?A
+  - ?B
+  - ?B
+  - ?A
+  - ?A
+- - es: Salida
+    en: Output
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, estado y entrada dicen qué flecha se sigue; la salida está en ella.
+  en: In each cycle, the state and the input say which arrow to follow; the output is on it.
+- es: El estado nuevo se ve en el ciclo siguiente.
+  en: The new state is seen in the next cycle.
+explicacion:
+  es: A → A → B → B → A → A. Ver [[recorrer-un-grafo]].
+  en: A → A → B → B → A → A. See [[recorrer-un-grafo]].

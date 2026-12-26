@@ -1,0 +1,52 @@
+tipo: numero
+dificultad: media
+conceptos:
+- recorrer-un-grafo
+enunciado:
+  es: ¿Cuántos ciclos hacen falta, como mínimo, para ir de E0 a E3?
+  en: How many cycles are needed, at least, to go from E0 to E3?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '0'
+      E1:
+        salida: '0'
+      E2:
+        salida: '0'
+      E3:
+        salida: '1'
+    arcos:
+    - de: E0
+      a: E0
+      si: '0'
+    - de: E0
+      a: E1
+      si: '1'
+    - de: E1
+      a: E1
+      si: '0'
+    - de: E1
+      a: E2
+      si: '1'
+    - de: E2
+      a: E2
+      si: '0'
+    - de: E2
+      a: E3
+      si: '1'
+    - de: E3
+      a: E3
+      si: '0'
+    - de: E3
+      a: E0
+      si: '1'
+base: 10
+solucion: '3'
+pistas:
+- es: Cuenta las flechas del camino más corto.
+  en: Count the arrows on the shortest path.
+explicacion:
+  es: Con tres unos seguidos. Ver [[recorrer-un-grafo]].
+  en: With three ones in a row. See [[recorrer-un-grafo]].

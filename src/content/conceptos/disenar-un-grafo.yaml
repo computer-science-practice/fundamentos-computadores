@@ -1,0 +1,9 @@
+nombre: { es: "Diseñar un grafo de estados", en: "Designing a state graph" }
+tipo: metodo
+definicion:
+  es: "Decidir qué hay que recordar (los estados), el inicial, a dónde se va en cada caso y las salidas; y probarlo."
+  en: "Decide what has to be remembered (the states), the initial one, where to go in each case and the outputs; and test it."
+relacionados: [estado, una-flecha-por-caso, detector-de-secuencias]
+errores:
+  - es: "Hacer un estado por cada bit que llega, en vez de uno por cada cosa que recordar."
+    en: "Making a state for each bit that arrives, instead of one for each thing to remember."

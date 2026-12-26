@@ -1,0 +1,104 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- recorrer-un-grafo
+- una-flecha-por-caso
+enunciado:
+  es: 'Es el riego, con una entrada más: v = 1 si hace viento, que lo corta. En las flechas, primero s
+    (tierra seca) y después v. Completa los estados y la salida.'
+  en: 'This is the watering, with one more input: v = 1 if it is windy, which stops it. On the arrows,
+    first s (dry soil) and then v. Complete the states and the output.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: '0'
+      E1:
+        salida: '1'
+      E2:
+        salida: '1'
+      E3:
+        salida: '0'
+    arcos:
+    - de: E0
+      a: E0
+      si: 0X
+    - de: E0
+      a: E1
+      si: '10'
+    - de: E0
+      a: E0
+      si: '11'
+    - de: E1
+      a: E2
+      si: X0
+    - de: E1
+      a: E0
+      si: X1
+    - de: E2
+      a: E3
+      si: X0
+    - de: E2
+      a: E0
+      si: X1
+    - de: E3
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - s
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - v
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E0
+  - ?E0
+  - ?E1
+  - ?E0
+- - es: Salida
+    en: Output
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: El estado nuevo se ve en el ciclo siguiente.
+  en: The new state is seen in the next cycle.
+explicacion:
+  es: E0 → E1 → E2 → E3 → E0 → E0 → E1 → E0. Ver [[recorrer-un-grafo]].
+  en: E0 → E1 → E2 → E3 → E0 → E0 → E1 → E0. See [[recorrer-un-grafo]].

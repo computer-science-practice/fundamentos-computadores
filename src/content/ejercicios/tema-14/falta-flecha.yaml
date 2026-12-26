@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- una-flecha-por-caso
+enunciado:
+  es: De un estado sale una sola flecha, con un 1, y la entrada puede ser 0 o 1. ¿Qué le pasa al grafo?
+  en: Only one arrow leaves a state, with a 1, and the input can be 0 or 1. What is wrong with the graph?
+opciones:
+- texto:
+    es: Sobra la flecha del 1
+    en: The arrow with 1 is not needed
+  porque:
+    es: Hacen falta las dos.
+    en: Both are needed.
+- texto:
+    es: 'Nada: con 0 se para'
+    en: 'Nothing: with 0 it stops'
+  porque:
+    es: 'Un circuito no se para: hay que decir a dónde va.'
+    en: 'A circuit does not stop: you have to say where it goes.'
+- texto:
+    es: Falta decir qué pasa con 0
+    en: It does not say what happens with 0
+  correcta: true
+  porque:
+    es: Si se queda en el mismo, se dibuja un lazo.
+    en: If it stays in the same one, a loop is drawn.
+- texto:
+    es: Que es de Mealy
+    en: It is a Mealy graph
+  porque:
+    es: Eso lo dice dónde está la salida.
+    en: That depends on where the output is.
+pistas:
+- es: Cuenta los casos.
+  en: Count the cases.
+explicacion:
+  es: Ver [[una-flecha-por-caso]].
+  en: See [[una-flecha-por-caso]].

@@ -1,0 +1,55 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: 'Una máquina vende algo por 3 euros y no da cambio. En cada ciclo, u = 1 si entra una moneda de
+    1 euro y d = 1 si entra una de 2; 11 no puede pasar, y se queda donde esté. El número del estado son
+    los euros que lleva; E3 es "3 o más": da el producto (1) y vuelve a E0 en el ciclo siguiente, sin
+    mirar las monedas. Completa la tabla.'
+  en: 'A machine sells something for 3 euros and gives no change. In each cycle, u = 1 if a 1-euro coin
+    goes in and d = 1 if a 2-euro one does; 11 cannot happen, and it stays where it is. The number of
+    the state is the euros so far; E3 is "3 or more": it delivers the product (1) and returns to E0 in
+    the next cycle, without looking at the coins. Complete the table.'
+columnas:
+- es: Estado
+  en: State
+- du = 00
+- du = 01
+- du = 10
+- du = 11
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E0
+  - ?E1
+  - ?E2
+  - ?E0
+  - ?0
+- - E1
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E1
+  - ?0
+- - E2
+  - ?E2
+  - ?E3
+  - ?E3
+  - ?E2
+  - ?0
+- - E3
+  - ?E0
+  - ?E0
+  - ?E0
+  - ?E0
+  - ?1
+casillas: texto
+pistas:
+- es: 'Las columnas son d y u, en ese orden: 10 es una moneda de 2 euros.'
+  en: 'The columns are d and u, in that order: 10 is a 2-euro coin.'
+explicacion:
+  es: Suma lo que entra, sin pasar de 3. Ver [[disenar-un-grafo]].
+  en: Add what goes in, without going over 3. See [[disenar-un-grafo]].

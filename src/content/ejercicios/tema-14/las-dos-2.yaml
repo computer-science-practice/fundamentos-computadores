@@ -1,0 +1,57 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- moore-o-mealy
+enunciado:
+  es: Dos circuitos avisan del comienzo de cada serie de unos, uno de Mealy y otro de Moore, como los
+    del temario. Los dos empiezan recordando un 0. Completa sus salidas.
+  en: Two circuits signal the start of each run of ones, one Mealy and one Moore, like those in the notes.
+    Both start remembering a 0. Complete their outputs.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - x
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+- - Mealy
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+- - Moore
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+casillas: bit
+titulos: true
+onda: true
+pistas:
+- es: La de Moore va un ciclo por detrás.
+  en: The Moore one is one cycle behind.
+explicacion:
+  es: Mealy avisa en el mismo ciclo del primer 1; Moore, en el siguiente. Ver [[moore-o-mealy]].
+  en: Mealy signals in the same cycle as the first 1; Moore, in the next one. See [[moore-o-mealy]].

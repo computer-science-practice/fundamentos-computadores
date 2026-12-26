@@ -1,0 +1,6 @@
+nombre: { es: "Estado", en: "State" }
+tipo: definicion
+definicion:
+  es: "Todo lo que un circuito secuencial necesita recordar en un momento dado. En cada ciclo está en uno solo."
+  en: "Everything a sequential circuit needs to remember at a given moment. In each cycle it is in just one."
+relacionados: [circuito-secuencial, maquina-de-estados]

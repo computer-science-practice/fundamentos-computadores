@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maquina-de-estados
+- puesta-a-cero
+enunciado:
+  es: ¿Cómo se consigue que el circuito empiece en su estado inicial?
+  en: How do you get the circuit to start in its initial state?
+opciones:
+- texto:
+    es: Con la puesta a cero de sus biestables
+    en: With the reset of its flip-flops
+  correcta: true
+  porque:
+    es: Al encender, un biestable puede valer cualquier cosa.
+    en: When switched on, a flip-flop can hold anything.
+- texto:
+    es: Empieza en él siempre, sin hacer nada
+    en: It always starts there, doing nothing
+  porque:
+    es: Sin puesta a cero no se sabe en cuál empieza.
+    en: Without a reset there is no telling which one it starts in.
+- texto:
+    es: Con una entrada igual a 0
+    en: With an input equal to 0
+  porque:
+    es: La entrada solo dice qué flecha seguir.
+    en: The input only says which arrow to follow.
+- texto:
+    es: Parando el reloj
+    en: By stopping the clock
+  porque:
+    es: Así se quedaría en el que estuviera.
+    en: It would stay in whichever one it was in.
+pistas:
+- es: Tema 12.
+  en: Topic 12.
+explicacion:
+  es: Ver [[maquina-de-estados]].
+  en: See [[maquina-de-estados]].

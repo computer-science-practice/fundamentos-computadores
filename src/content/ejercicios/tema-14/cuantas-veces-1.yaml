@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- detector-de-secuencias
+enunciado:
+  es: Llegan los bits 101011001010. ¿Cuántas veces avisa un detector de 101 con solapamiento, y cuántas
+    uno sin él?
+  en: The bits 101011001010 arrive. How many times does a detector of 101 with overlap signal, and how
+    many one without it?
+columnas:
+- es: Con solapamiento
+  en: With overlap
+- es: Sin solapamiento
+  en: Without overlap
+filas:
+- - ?3
+  - ?2
+casillas: dec
+pistas:
+- es: Sin solapamiento, un bit solo puede servir para una vez.
+  en: Without overlap, a bit can only be used once.
+explicacion:
+  es: 3 y 2. Ver [[detector-de-secuencias]].
+  en: 3 and 2. See [[detector-de-secuencias]].

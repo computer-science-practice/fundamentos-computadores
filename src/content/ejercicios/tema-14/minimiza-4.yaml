@@ -1,0 +1,44 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- estados-equivalentes
+enunciado:
+  es: '¿Cuántos estados quedan al juntar todos los equivalentes?
+
+
+    | Estado | x = 0 | x = 1 | Salida |
+
+    | --- | --- | --- | --- |
+
+    | A | B | C | 0 |
+
+    | B | D | A | 1 |
+
+    | C | A | B | 1 |
+
+    | D | B | C | 0 |'
+  en: 'How many states are left after merging all the equivalent ones?
+
+
+    | State | x = 0 | x = 1 | Output |
+
+    | --- | --- | --- | --- |
+
+    | A | B | C | 0 |
+
+    | B | D | A | 1 |
+
+    | C | A | B | 1 |
+
+    | D | B | C | 0 |'
+base: 10
+solucion: '3'
+pistas:
+- es: Empieza por separar los que tienen distinta salida.
+  en: Start by separating those with different outputs.
+- es: De los que quedan juntos, separa los que con la misma entrada van a grupos distintos, y repite.
+  en: Among those still together, separate the ones that go to different groups with the same input, and
+    repeat.
+explicacion:
+  es: A = D. Ver [[estados-equivalentes]].
+  en: A = D. See [[estados-equivalentes]].

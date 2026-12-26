@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- disenar-un-grafo
+enunciado:
+  es: Un circuito da 1 si han llegado un número par de ceros y un número par de unos. ¿Cuántos estados
+    necesita con Moore?
+  en: A circuit gives 1 if an even number of zeros and an even number of ones have arrived. How many states
+    does it need with Moore?
+base: 10
+solucion: '4'
+pistas:
+- es: Hay que recordar dos cosas a la vez.
+  en: Two things have to be remembered at once.
+explicacion:
+  es: 'Par o impar de ceros por par o impar de unos: 2 × 2. Ver [[disenar-un-grafo]].'
+  en: 'Even or odd zeros times even or odd ones: 2 × 2. See [[disenar-un-grafo]].'

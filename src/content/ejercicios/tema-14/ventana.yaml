@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: 'La ventana se abre si hace calor (1) dos ciclos seguidos, y se cierra en cuanto deja de hacerlo.
+    C: cerrada; E: cerrada, con un ciclo de calor; A: abierta (salida 1). Completa la tabla.'
+  en: 'The window opens if it is hot (1) for two cycles in a row, and closes as soon as it stops. C: closed;
+    E: closed, with one hot cycle; A: open (output 1). Complete the table.'
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - C
+  - ?C
+  - ?E
+  - ?0
+- - E
+  - ?C
+  - ?A
+  - ?0
+- - A
+  - ?C
+  - ?A
+  - ?1
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Con 0 siempre se cierra. Ver [[disenar-un-grafo]].
+  en: With 0 it always closes. See [[disenar-un-grafo]].

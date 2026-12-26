@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- disenar-un-grafo
+- tabla-de-estados
+enunciado:
+  es: La salida vale 1 si la cantidad de unos que han llegado es múltiplo de 3 (cero también lo es). El
+    número del estado es el resto. Completa la tabla.
+  en: The output is 1 if the number of ones that have arrived is a multiple of 3 (zero is one too). The
+    number of the state is the remainder. Complete the table.
+columnas:
+- es: Estado
+  en: State
+- x = 0
+- x = 1
+- es: Salida
+  en: Output
+filas:
+- - E0
+  - ?E0
+  - ?E1
+  - ?1
+- - E1
+  - ?E1
+  - ?E2
+  - ?0
+- - E2
+  - ?E2
+  - ?E0
+  - ?0
+casillas: texto
+pistas:
+- es: Pregúntate, en cada casilla, qué hay que recordar después.
+  en: For each cell, ask yourself what has to be remembered afterwards.
+explicacion:
+  es: Tras el tercer 1, el resto vuelve a ser 0. Ver [[disenar-un-grafo]].
+  en: After the third 1, the remainder is 0 again. See [[disenar-un-grafo]].

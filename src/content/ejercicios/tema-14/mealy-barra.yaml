@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-mealy
+enunciado:
+  es: En la flecha de un grafo pone "0/1". ¿Qué quiere decir?
+  en: An arrow of a graph says "0/1". What does it mean?
+opciones:
+- texto:
+    es: Con entrada 0 o 1, da igual
+    en: With input 0 or 1, no matter
+  porque:
+    es: Eso sería una X.
+    en: That would be an X.
+- texto:
+    es: Con entrada 1, salida 0
+    en: With input 1, output 0
+  porque:
+    es: Al revés.
+    en: The other way round.
+- texto:
+    es: Con entrada 0, salida 1
+    en: With input 0, output 1
+  correcta: true
+  porque:
+    es: Primero la entrada y, tras la barra, la salida.
+    en: First the input and, after the slash, the output.
+- texto:
+    es: Va del estado 0 al estado 1
+    en: It goes from state 0 to state 1
+  porque:
+    es: Eso ya lo dice la flecha.
+    en: The arrow already says that.
+pistas:
+- es: Es un grafo de Mealy.
+  en: It is a Mealy graph.
+explicacion:
+  es: Ver [[modelo-de-mealy]].
+  en: See [[modelo-de-mealy]].

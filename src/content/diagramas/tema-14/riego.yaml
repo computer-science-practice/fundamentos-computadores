@@ -1,0 +1,3 @@
+tipo: grafo
+estados: { E0: { salida: '0' }, E1: { salida: '1' }, E2: { salida: '1' }, E3: { salida: '0' } }
+arcos: [{ de: E0, a: E0, si: '0' }, { de: E0, a: E1, si: '1' }, { de: E1, a: E2 }, { de: E2, a: E3 }, { de: E3, a: E0 }]

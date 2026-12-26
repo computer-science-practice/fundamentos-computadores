@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-de-estados
+enunciado:
+  es: En un grafo de estados, ¿qué es una flecha?
+  en: In a state graph, what is an arrow?
+opciones:
+- texto:
+    es: Un ciclo de reloj concreto
+    en: A specific clock cycle
+  porque:
+    es: La misma flecha se puede seguir muchas veces.
+    en: The same arrow can be followed many times.
+- texto:
+    es: Un cambio de estado
+    en: A change of state
+  correcta: true
+  porque:
+    es: Con la entrada que lo provoca.
+    en: With the input that causes it.
+- texto:
+    es: Una puerta lógica
+    en: A logic gate
+  porque:
+    es: Las puertas llegan después, al construirlo.
+    en: Gates come later, when building it.
+- texto:
+    es: Un cable
+    en: A wire
+  porque:
+    es: El grafo no dibuja el circuito, sino lo que hace.
+    en: The graph does not draw the circuit, but what it does.
+pistas:
+- es: Une dos círculos.
+  en: It joins two circles.
+explicacion:
+  es: Ver [[grafo-de-estados]].
+  en: See [[grafo-de-estados]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-de-estados
+enunciado:
+  es: ¿Qué significa una flecha sin nada escrito, en un grafo de Moore?
+  en: What does an arrow with nothing written on it mean, in a Moore graph?
+opciones:
+- texto:
+    es: Que se sigue sin esperar al flanco
+    en: It is followed without waiting for the edge
+  porque:
+    es: Los estados solo cambian en el flanco.
+    en: States only change at the edge.
+- texto:
+    es: Que se sigue con cualquier entrada
+    en: It is followed with any input
+  correcta: true
+  porque:
+    es: En el flanco siguiente se cambia de estado, pase lo que pase.
+    en: At the next edge the state changes, whatever happens.
+- texto:
+    es: Que no se sigue nunca
+    en: It is never followed
+  porque:
+    es: Entonces no se dibujaría.
+    en: Then it would not be drawn.
+- texto:
+    es: Que se sigue con entrada 0
+    en: It is followed with input 0
+  porque:
+    es: Llevaría escrito un 0.
+    en: It would have a 0 written on it.
+pistas:
+- es: No pone ninguna condición.
+  en: It sets no condition.
+explicacion:
+  es: Ver [[grafo-de-estados]].
+  en: See [[grafo-de-estados]].

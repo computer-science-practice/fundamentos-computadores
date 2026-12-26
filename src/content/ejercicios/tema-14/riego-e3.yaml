@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-de-estados
+enunciado:
+  es: En el grafo del riego, ¿para qué está el estado E3, que no riega?
+  en: In the watering graph, what is state E3 for, since it does not water?
+opciones:
+- texto:
+    es: 'Para nada: es equivalente a E0'
+    en: 'For nothing: it is equivalent to E0'
+  porque:
+    es: Con s = 1, de E0 se va a E1 y de E3, a E0.
+    en: With s = 1, E0 goes to E1 and E3, to E0.
+- texto:
+    es: Para dejar que el agua baje
+    en: To let the water sink in
+  correcta: true
+  porque:
+    es: 'El agua tarda en bajar: el sensor aún diría "seca".'
+    en: 'Water takes time to sink in: the sensor would still say "dry".'
+- texto:
+    es: Para regar un ciclo más
+    en: To water for one more cycle
+  porque:
+    es: Su salida es 0.
+    en: Its output is 0.
+- texto:
+    es: Para apagar el circuito
+    en: To switch the circuit off
+  porque:
+    es: 'Sigue funcionando: después va a E0.'
+    en: 'It keeps working: next it goes to E0.'
+pistas:
+- es: Mira a dónde va con la tierra seca.
+  en: Look at where it goes when the soil is dry.
+explicacion:
+  es: Ver [[grafo-de-estados]].
+  en: See [[grafo-de-estados]].
