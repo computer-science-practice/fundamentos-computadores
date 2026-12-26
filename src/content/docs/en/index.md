@@ -24,6 +24,17 @@ Digitales" in Spanish, or is split into several subjects. The content may also v
 - **Concepts**: one card per definition, rule or method. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: between 60 and 100 per topic, easy, intermediate and hard, with hints and instant checking. You write numbers
+  and functions, fill in tables, maps and timing diagrams, and program the processor. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Simulator](simulador/)**: the processor from topics 18 and 19, to write programs and watch them run, step by step.
+- **[Tables](tablas/)**: powers of 2, hexadecimal, ASCII, Boolean laws, gates and instructions.
+- **[Resources](recursos/)**: videos, open books and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
 
 Each topic builds on the previous ones, so it is best to follow the order.
 
