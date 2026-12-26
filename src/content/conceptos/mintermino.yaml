@@ -1,0 +1,9 @@
+nombre: { es: "Mintérmino", en: "Minterm" }
+tipo: definicion
+definicion:
+  es: "Producto de todas las variables, negadas o no, que vale 1 en una sola fila de la tabla."
+  en: "Product of all the variables, negated or not, which is 1 in a single row of the table."
+ejemplo:
+  es: "Con a, b y c, m₅ = ab'c (fila 101)."
+  en: "With a, b and c, m₅ = ab'c (row 101)."
+relacionados: [forma-canonica]

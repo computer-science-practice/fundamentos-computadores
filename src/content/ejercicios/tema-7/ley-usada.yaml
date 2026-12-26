@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: ¿Qué ley se usa al pasar de a + bc a (a + b)(a + c)?
+  en: Which law is used to go from a + bc to (a + b)(a + c)?
+opciones:
+- texto:
+    es: La de De Morgan
+    en: De Morgan's law
+  porque:
+    es: No hay ninguna negación.
+    en: There is no negation.
+- texto:
+    es: La absorción
+    en: Absorption
+  porque:
+    es: No desaparece nada.
+    en: Nothing disappears.
+- texto:
+    es: La asociativa
+    en: The associative law
+  porque:
+    es: Esa solo mueve paréntesis entre iguales operaciones.
+    en: That one only moves parentheses between equal operations.
+- texto:
+    es: La distributiva
+    en: The distributive law
+  correcta: true
+  porque:
+    es: La de la suma respecto del producto.
+    en: The one of the sum over the product.
+pistas:
+- es: Compárala con a(b + c) = ab + ac.
+  en: Compare it with a(b + c) = ab + ac.
+explicacion:
+  es: Ver [[leyes-del-algebra-de-boole]].
+  en: See [[leyes-del-algebra-de-boole]].

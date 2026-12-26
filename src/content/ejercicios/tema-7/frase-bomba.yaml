@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Una bomba funciona si hay agua (a = 1) y no hay avería (e = 1 si la hay). Escribe la función.
+  en: A pump works if there is water (a = 1) and there is no fault (e = 1 if there is one). Write the
+    function.
+variables:
+- a
+- e
+solucion: ae'
+pistas:
+- es: '"No hay avería" es e negada.'
+  en: '"No fault" is e negated.'
+explicacion:
+  es: ae'. Ver [[de-enunciado-a-funcion]].
+  en: ae'. See [[de-enunciado-a-funcion]].

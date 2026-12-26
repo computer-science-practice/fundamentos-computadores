@@ -1,0 +1,6 @@
+nombre: { es: "NAND y NOR", en: "NAND and NOR" }
+tipo: definicion
+definicion:
+  es: "NAND es (ab)' y vale 0 solo si las dos son 1. NOR es (a + b)' y vale 1 solo si las dos son 0."
+  en: "NAND is (ab)' and is 0 only if both are 1. NOR is (a + b)' and is 1 only if both are 0."
+relacionados: [operaciones-logicas, leyes-de-de-morgan]

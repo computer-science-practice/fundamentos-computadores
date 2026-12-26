@@ -1,0 +1,12 @@
+nombre: { es: "Leyes de De Morgan", en: "De Morgan's laws" }
+tipo: regla
+definicion:
+  es: "Para negar un producto o una suma se niega cada parte y se cambia la operación: (ab)' = a' + b' y (a + b)' = a'b'."
+  en: "To negate a product or a sum, negate each part and swap the operation: (ab)' = a' + b' and (a + b)' = a'b'."
+ejemplo:
+  es: "(a + b'c)' = a'(b + c')"
+  en: "(a + b'c)' = a'(b + c')"
+relacionados: [leyes-del-algebra-de-boole, nand-y-nor]
+errores:
+  - es: "Negar las partes sin cambiar la operación."
+    en: "Negating the parts without swapping the operation."

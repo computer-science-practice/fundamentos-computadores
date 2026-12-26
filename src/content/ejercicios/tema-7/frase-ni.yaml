@@ -1,0 +1,17 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Un aviso sale cuando no están encendidas ni la bomba (b) ni la luz (l). Escribe la función.
+  en: A message appears when neither the pump (b) nor the light (l) is on. Write the function.
+variables:
+- b
+- l
+solucion: b'l'
+pistas:
+- es: '"Ni una ni otra": las dos, apagadas.'
+  en: '"Neither one nor the other": both off.'
+explicacion:
+  es: b'l' = (b + l)'. Ver [[de-enunciado-a-funcion]].
+  en: b'l' = (b + l)'. See [[de-enunciado-a-funcion]].

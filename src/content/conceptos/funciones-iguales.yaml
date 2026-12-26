@@ -1,0 +1,9 @@
+nombre: { es: "Funciones iguales", en: "Equal functions" }
+tipo: regla
+definicion:
+  es: "Dos expresiones son la misma función si tienen la misma tabla de verdad. Basta una fila distinta para que no lo sean."
+  en: "Two expressions are the same function if they have the same truth table. A single different row is enough for them not to be."
+ejemplo:
+  es: "a + a'b y a + b"
+  en: "a + a'b and a + b"
+relacionados: [tabla-de-verdad, leyes-del-algebra-de-boole]

@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: Simplifica f = (a + b)(a + b') hasta una suma mínima.
+  en: Simplify f = (a + b)(a + b') to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: a
+forma: minima
+pistas:
+- es: 'Distributiva de la suma: (a + b)(a + c) = a + bc.'
+  en: 'Distributive law of the sum: (a + b)(a + c) = a + bc.'
+explicacion:
+  es: (a + b)(a + b') = a + bb' = a. Ver [[leyes-del-algebra-de-boole]].
+  en: (a + b)(a + b') = a + bb' = a. See [[leyes-del-algebra-de-boole]].

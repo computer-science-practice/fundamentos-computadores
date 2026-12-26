@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- simplificar-con-leyes
+enunciado:
+  es: Simplifica f = a'b + ab + ab' hasta una suma mínima.
+  en: Simplify f = a'b + ab + ab' to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: b + a
+forma: minima
+pistas:
+- es: ab se puede usar dos veces.
+  en: ab can be used twice.
+explicacion:
+  es: a'b + ab + ab' = b(a' + a) + a(b + b') = b + a. Ver [[simplificar-con-leyes]].
+  en: a'b + ab + ab' = b(a' + a) + a(b + b') = b + a. See [[simplificar-con-leyes]].

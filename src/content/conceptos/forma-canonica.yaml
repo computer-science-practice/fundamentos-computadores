@@ -1,0 +1,10 @@
+nombre: { es: "Forma canónica", en: "Canonical form" }
+tipo: definicion
+definicion:
+  es: "Suma de los mintérminos de las filas en que la función vale 1. Es única."
+  en: "Sum of the minterms of the rows where the function is 1. It is unique."
+ejemplo:
+  es: "a ⊕ b = a'b + ab'"
+  en: "a ⊕ b = a'b + ab'"
+alias: { es: ["suma de mintérminos"], en: ["sum of minterms"] }
+relacionados: [mintermino, tabla-de-verdad]

@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- forma-canonica
+enunciado:
+  es: Escribe la forma canónica de f = ab + c, con las variables a, b y c.
+  en: Write the canonical form of f = ab + c, with the variables a, b and c.
+variables:
+- a
+- b
+- c
+solucion: a'b'c + a'bc + ab'c + abc' + abc
+forma: canonica
+pistas:
+- es: Haz la tabla y mira en qué filas vale 1.
+  en: Make the table and see in which rows it is 1.
+explicacion:
+  es: Vale 1 en las filas 001, 011, 101, 110, 111. Ver [[forma-canonica]].
+  en: It is 1 in rows 001, 011, 101, 110, 111. See [[forma-canonica]].

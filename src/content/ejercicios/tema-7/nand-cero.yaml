@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nand-y-nor
+enunciado:
+  es: ¿Con qué valores vale 0 un NAND de a y b?
+  en: With which values is a NAND of a and b equal to 0?
+opciones:
+- texto:
+    es: Con a y b iguales
+    en: With a and b equal
+  porque:
+    es: Con 00 vale 1.
+    en: With 00 it is 1.
+- texto:
+    es: Con a y b distintas
+    en: With a and b different
+  porque:
+    es: El AND es 0 y el NAND, 1.
+    en: AND is 0 and NAND is 1.
+- texto:
+    es: Solo con a = 1 y b = 1
+    en: Only with a = 1 and b = 1
+  correcta: true
+  porque:
+    es: Es el AND negado.
+    en: It is the negated AND.
+- texto:
+    es: Solo con a = 0 y b = 0
+    en: Only with a = 0 and b = 0
+  porque:
+    es: Ahí el AND es 0 y el NAND, 1.
+    en: There AND is 0 and NAND is 1.
+pistas:
+- es: ¿Cuándo vale 1 el AND?
+  en: When is AND equal to 1?
+explicacion:
+  es: Ver [[nand-y-nor]].
+  en: See [[nand-y-nor]].

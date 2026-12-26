@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- suma-de-productos
+enunciado:
+  es: ¿Cuál es una suma de productos?
+  en: Which one is a sum of products?
+opciones:
+- texto:
+    es: (ab)' + c
+    en: (ab)' + c
+  porque:
+    es: Se niega un producto entero.
+    en: A whole product is negated.
+- texto:
+    es: (a + b)(c + d)
+    en: (a + b)(c + d)
+  porque:
+    es: Es un producto de sumas.
+    en: It is a product of sums.
+- texto:
+    es: a(b' + cd)
+    en: a(b' + cd)
+  porque:
+    es: Es un producto con una suma dentro.
+    en: It is a product with a sum inside.
+- texto:
+    es: ab' + cd
+    en: ab' + cd
+  correcta: true
+  porque:
+    es: Productos de variables, sumados.
+    en: Products of variables, added together.
+pistas:
+- es: Sin paréntesis.
+  en: No parentheses.
+explicacion:
+  es: Ver [[suma-de-productos]].
+  en: See [[suma-de-productos]].

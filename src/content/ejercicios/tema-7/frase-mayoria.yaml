@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Tres sensores a, b y c miden si hace calor. Se da por bueno lo que digan al menos dos. Escribe la
+    suma mínima de la función que vale 1 cuando la mayoría dice que sí.
+  en: Three sensors a, b and c measure whether it is hot. What at least two of them say is accepted. Write
+    the minimal sum of the function that is 1 when the majority says yes.
+variables:
+- a
+- b
+- c
+solucion: ab + ac + bc
+forma: minima
+pistas:
+- es: Basta con que coincida una pareja cualquiera.
+  en: It is enough for any pair to agree.
+explicacion:
+  es: ab + ac + bc. Ver [[de-enunciado-a-funcion]].
+  en: ab + ac + bc. See [[de-enunciado-a-funcion]].

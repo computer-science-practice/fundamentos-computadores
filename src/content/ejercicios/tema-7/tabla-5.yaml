@@ -1,0 +1,69 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla de f = ab' + bc.
+  en: Complete the table of f = ab' + bc.
+columnas:
+- a
+- b
+- c
+- ab'
+- bc
+- f = ab' + bc
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - '0'
+  - '0'
+  - ?1
+  - ?0
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - ?1
+  - ?0
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '1'
+  - '1'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+pistas:
+- es: Una columna para cada parte.
+  en: One column for each part.
+explicacion:
+  es: f vale 1 en 4 de las 8 filas. Ver [[tabla-de-verdad]].
+  en: f is 1 in 4 of the 8 rows. See [[tabla-de-verdad]].

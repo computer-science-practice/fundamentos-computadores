@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- de-enunciado-a-funcion
+- simplificar-con-leyes
+enunciado:
+  es: Los bits a, b y c forman un número natural de 0 a 7, con a el de más peso. Escribe la suma mínima
+    de la función que vale 1 si el número es mayor que 4.
+  en: Bits a, b and c form a natural number from 0 to 7, with a the most significant. Write the minimal
+    sum of the function that is 1 if the number is greater than 4.
+variables:
+- a
+- b
+- c
+solucion: ab + ac
+forma: minima
+pistas:
+- es: Son el 5, el 6 y el 7.
+  en: They are 5, 6 and 7.
+explicacion:
+  es: '101, 110, 111: ab + ac. Ver [[de-enunciado-a-funcion]].'
+  en: '101, 110, 111: ab + ac. See [[de-enunciado-a-funcion]].'

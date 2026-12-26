@@ -1,0 +1,9 @@
+nombre: { es: "Tabla de verdad", en: "Truth table" }
+tipo: definicion
+definicion:
+  es: "Tabla con una fila por cada combinación de las variables y el valor de la función en cada una. Con n variables, 2ⁿ filas."
+  en: "Table with one row for each combination of the variables and the value of the function in each. With n variables, 2ⁿ rows."
+ejemplo:
+  es: "Con 3 variables, 8 filas: de 000 a 111."
+  en: "With 3 variables, 8 rows: from 000 to 111."
+relacionados: [funcion-logica, combinaciones-de-bits]

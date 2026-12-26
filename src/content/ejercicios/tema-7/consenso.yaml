@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funciones-iguales
+enunciado:
+  es: ¿Qué producto se puede quitar de ab + a'c + bc sin que cambie la función?
+  en: Which product can be removed from ab + a'c + bc without changing the function?
+opciones:
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: Uno de los tres no aporta ninguna fila.
+    en: One of the three adds no row.
+- texto:
+    es: ab
+    en: ab
+  porque:
+    es: Con 110 solo vale 1 ab.
+    en: With 110 only ab is 1.
+- texto:
+    es: a'c
+    en: a'c
+  porque:
+    es: Con 001 solo vale 1 a'c.
+    en: With 001 only a'c is 1.
+- texto:
+    es: bc
+    en: bc
+  correcta: true
+  porque:
+    es: Con b = c = 1, si a = 1 ya vale ab y si a = 0, a'c.
+    en: With b = c = 1, if a = 1 then ab is already 1, and if a = 0, a'c is.
+pistas:
+- es: Busca en qué filas vale 1 cada uno.
+  en: Find in which rows each one is 1.
+explicacion:
+  es: Ver [[funciones-iguales]].
+  en: See [[funciones-iguales]].

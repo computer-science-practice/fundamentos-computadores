@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- mintermino
+enunciado:
+  es: Una función de 4 variables tiene 6 mintérminos en su forma canónica. ¿En cuántas filas vale 0?
+  en: A function of 4 variables has 6 minterms in its canonical form. In how many rows is it 0?
+base: 10
+solucion: '10'
+pistas:
+- es: La tabla tiene 2⁴ filas.
+  en: The table has 2⁴ rows.
+explicacion:
+  es: 16 − 6 = 10. Ver [[mintermino]].
+  en: 16 − 6 = 10. See [[mintermino]].

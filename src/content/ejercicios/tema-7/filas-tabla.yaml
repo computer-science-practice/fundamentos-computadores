@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tabla-de-verdad
+enunciado:
+  es: ¿Cuántas filas tiene la tabla de verdad de una función de 5 variables?
+  en: How many rows does the truth table of a function of 5 variables have?
+base: 10
+solucion: '32'
+pistas:
+- es: Una por cada combinación.
+  en: One for each combination.
+explicacion:
+  es: 2⁵ = 32. Ver [[tabla-de-verdad]].
+  en: 2⁵ = 32. See [[tabla-de-verdad]].

@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- leyes-de-de-morgan
+enunciado:
+  es: Escribe ((a + b)' + a')' como suma de productos.
+  en: Write ((a + b)' + a')' as a sum of products.
+variables:
+- a
+- b
+solucion: a
+forma: suma
+pistas:
+- es: Empieza por la negación de fuera.
+  en: Start with the outermost negation.
+explicacion:
+  es: ((a + b)' + a')' = (a + b)a = a. Ver [[leyes-de-de-morgan]].
+  en: ((a + b)' + a')' = (a + b)a = a. See [[leyes-de-de-morgan]].

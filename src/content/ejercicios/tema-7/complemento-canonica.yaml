@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- forma-canonica
+enunciado:
+  es: La forma canónica de f(a, b, c) tiene los mintérminos 0, 2, 5 y 6. ¿Cuáles tiene la de f'?
+  en: The canonical form of f(a, b, c) has minterms 0, 2, 5 and 6. Which ones does that of f' have?
+opciones:
+- texto:
+    es: 7, 5, 2 y 1
+    en: 7, 5, 2 and 1
+  porque:
+    es: Eso es negar cada variable, no la función.
+    en: That is negating each variable, not the function.
+- texto:
+    es: 0, 2, 5 y 6
+    en: 0, 2, 5 and 6
+  porque:
+    es: Esos son los de f.
+    en: Those are the ones of f.
+- texto:
+    es: 1, 3 y 4
+    en: 1, 3 and 4
+  porque:
+    es: 'Falta el 7: son 8 filas.'
+    en: '7 is missing: there are 8 rows.'
+- texto:
+    es: 1, 3, 4 y 7
+    en: 1, 3, 4 and 7
+  correcta: true
+  porque:
+    es: f' vale 1 donde f vale 0.
+    en: f' is 1 where f is 0.
+pistas:
+- es: La tabla de f' es la de f con los valores al revés.
+  en: The table of f' is that of f with the values flipped.
+explicacion:
+  es: Ver [[forma-canonica]].
+  en: See [[forma-canonica]].

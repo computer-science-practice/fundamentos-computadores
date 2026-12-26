@@ -1,0 +1,62 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- forma-canonica
+- mintermino
+enunciado:
+  es: 'Escribe la forma canónica de f.
+
+
+    | x | y | z | f |
+
+    | --- | --- | --- | --- |
+
+    | 0 | 0 | 0 | 1 |
+
+    | 0 | 0 | 1 | 0 |
+
+    | 0 | 1 | 0 | 0 |
+
+    | 0 | 1 | 1 | 0 |
+
+    | 1 | 0 | 0 | 0 |
+
+    | 1 | 0 | 1 | 0 |
+
+    | 1 | 1 | 0 | 1 |
+
+    | 1 | 1 | 1 | 1 |'
+  en: 'Write the canonical form of f.
+
+
+    | x | y | z | f |
+
+    | --- | --- | --- | --- |
+
+    | 0 | 0 | 0 | 1 |
+
+    | 0 | 0 | 1 | 0 |
+
+    | 0 | 1 | 0 | 0 |
+
+    | 0 | 1 | 1 | 0 |
+
+    | 1 | 0 | 0 | 0 |
+
+    | 1 | 0 | 1 | 0 |
+
+    | 1 | 1 | 0 | 1 |
+
+    | 1 | 1 | 1 | 1 |'
+variables:
+- x
+- y
+- z
+solucion: x'y'z' + xyz' + xyz
+forma: canonica
+pistas:
+- es: Mira solo las filas en que f vale 1.
+  en: Look only at the rows where f is 1.
+explicacion:
+  es: 000 → x'y'z', 110 → xyz', 111 → xyz. Ver [[forma-canonica]].
+  en: 000 → x'y'z', 110 → xyz', 111 → xyz. See [[forma-canonica]].

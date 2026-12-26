@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: ¿A qué es igual a + 1?
+  en: What does a + 1 equal?
+opciones:
+- texto:
+    es: a'
+    en: a'
+  porque:
+    es: Con a = 1 daría 0.
+    en: With a = 1 it would give 0.
+- texto:
+    es: '1'
+    en: '1'
+  correcta: true
+  porque:
+    es: Con a = 0 y con a = 1 sale 1.
+    en: With a = 0 and with a = 1 it gives 1.
+- texto:
+    es: a
+    en: a
+  porque:
+    es: Eso es a + 0.
+    en: That is a + 0.
+- texto:
+    es: '0'
+    en: '0'
+  porque:
+    es: Eso es a · 0.
+    en: That is a · 0.
+pistas:
+- es: Prueba con a = 0 y con a = 1.
+  en: Try a = 0 and a = 1.
+explicacion:
+  es: Es la ley dominante. Ver [[leyes-del-algebra-de-boole]].
+  en: It is the domination law. See [[leyes-del-algebra-de-boole]].

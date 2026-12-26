@@ -19,7 +19,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Circuitos combinacionales
 
-7. Álgebra de Boole y funciones lógicas
+7. [Álgebra de Boole y funciones lógicas](tema-7/)
 8. Puertas lógicas
 9. Simplificar con mapas de Karnaugh
 10. Bloques que eligen y codifican

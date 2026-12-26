@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- mintermino
+enunciado:
+  es: Con las variables a, b y c, escribe el mintérmino m₆.
+  en: With the variables a, b and c, write the minterm m₆.
+variables:
+- a
+- b
+- c
+solucion: abc'
+forma: canonica
+pistas:
+- es: Escribe 6 en binario con 3 cifras.
+  en: Write 6 in binary with 3 digits.
+explicacion:
+  es: '6 = 110: un 1, sin negar; un 0, negada. Ver [[mintermino]].'
+  en: '6 = 110: a 1, not negated; a 0, negated. See [[mintermino]].'

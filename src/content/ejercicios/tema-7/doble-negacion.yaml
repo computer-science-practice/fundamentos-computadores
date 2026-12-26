@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: ¿A qué es igual (a')' + 0?
+  en: What does (a')' + 0 equal?
+opciones:
+- texto:
+    es: a
+    en: a
+  correcta: true
+  porque:
+    es: Dos negaciones se anulan y sumar 0 no cambia nada.
+    en: Two negations cancel out and adding 0 changes nothing.
+- texto:
+    es: a'
+    en: a'
+  porque:
+    es: Hay dos negaciones, no una.
+    en: There are two negations, not one.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Con a = 0 vale 0.
+    en: With a = 0 it is 0.
+- texto:
+    es: '0'
+    en: '0'
+  porque:
+    es: Sumar 0 deja lo que había.
+    en: Adding 0 leaves what was there.
+pistas:
+- es: Negar dos veces deja las cosas como estaban.
+  en: Negating twice leaves things as they were.
+explicacion:
+  es: Ver [[leyes-del-algebra-de-boole]].
+  en: See [[leyes-del-algebra-de-boole]].

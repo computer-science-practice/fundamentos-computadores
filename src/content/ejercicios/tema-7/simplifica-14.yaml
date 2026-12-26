@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- absorcion
+- leyes-de-de-morgan
+enunciado:
+  es: Simplifica f = (a'b + c)' + b hasta una suma mínima.
+  en: Simplify f = (a'b + c)' + b to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: c' + b
+forma: minima
+pistas:
+- es: Primero De Morgan y al final la absorción.
+  en: First De Morgan and at the end absorption.
+explicacion:
+  es: (a'b + c)' + b = (a + b')c' + b = ac' + b'c' + b = ac' + c' + b = c' + b. Ver [[absorcion]].
+  en: (a'b + c)' + b = (a + b')c' + b = ac' + b'c' + b = ac' + c' + b = c' + b. See [[absorcion]].

@@ -1,0 +1,9 @@
+nombre: { es: "Leyes del álgebra de Boole", en: "Laws of Boolean algebra" }
+tipo: regla
+definicion:
+  es: "Igualdades que se cumplen siempre: neutro, dominante, repetición, complemento, conmutativa, asociativa, distributiva y doble negación."
+  en: "Equalities that always hold: identity, domination, repetition, complement, commutative, associative, distributive and double negation."
+ejemplo:
+  es: "a + 1 = 1; a + a = a; aa' = 0"
+  en: "a + 1 = 1; a + a = a; aa' = 0"
+relacionados: [absorcion, leyes-de-de-morgan]

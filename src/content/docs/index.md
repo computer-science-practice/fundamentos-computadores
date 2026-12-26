@@ -40,7 +40,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Circuitos combinacionales
 
-7. Álgebra de Boole y funciones lógicas
+7. [Álgebra de Boole y funciones lógicas](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 8. Puertas lógicas
 9. Simplificar con mapas de Karnaugh
 10. Bloques que eligen y codifican

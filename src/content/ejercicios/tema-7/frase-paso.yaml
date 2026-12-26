@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Una barrera se abre si hay billete (b = 1) o abono (a = 1), y además no hay alarma (l = 1 si la
+    hay). Escribe la función.
+  en: A barrier opens if there is a ticket (b = 1) or a pass (a = 1), and also there is no alarm (l =
+    1 if there is one). Write the function.
+variables:
+- b
+- a
+- l
+solucion: (b + a)l'
+pistas:
+- es: La alarma afecta a los dos casos.
+  en: The alarm affects both cases.
+explicacion:
+  es: (b + a)l' = bl' + al'. Ver [[de-enunciado-a-funcion]].
+  en: (b + a)l' = bl' + al'. See [[de-enunciado-a-funcion]].

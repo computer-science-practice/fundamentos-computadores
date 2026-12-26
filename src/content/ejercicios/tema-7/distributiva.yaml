@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: Quita el paréntesis de a(b + c'), dejando una suma de productos.
+  en: Remove the parentheses from a(b + c'), leaving a sum of products.
+variables:
+- a
+- b
+- c
+solucion: ab + ac'
+forma: suma
+pistas:
+- es: Como con los números.
+  en: As with numbers.
+explicacion:
+  es: 'Ley distributiva: a(b + c'') = ab + ac''. Ver [[leyes-del-algebra-de-boole]].'
+  en: 'Distributive law: a(b + c'') = ab + ac''. See [[leyes-del-algebra-de-boole]].'

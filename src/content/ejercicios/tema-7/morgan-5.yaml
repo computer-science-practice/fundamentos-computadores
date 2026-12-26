@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- leyes-de-de-morgan
+- suma-de-productos
+enunciado:
+  es: Escribe ((a + b')c + d)' como suma de productos.
+  en: Write ((a + b')c + d)' as a sum of products.
+variables:
+- a
+- b
+- c
+- d
+solucion: a'bd' + c'd'
+forma: suma
+pistas:
+- es: De fuera hacia dentro, y después multiplica.
+  en: From the outside in, and then multiply.
+explicacion:
+  es: ((a + b')c + d)' = ((a + b')c)'d' = (a'b + c')d' = a'bd' + c'd'. Ver [[leyes-de-de-morgan]].
+  en: ((a + b')c + d)' = ((a + b')c)'d' = (a'b + c')d' = a'bd' + c'd'. See [[leyes-de-de-morgan]].

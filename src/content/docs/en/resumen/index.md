@@ -19,7 +19,7 @@ A condensed version of each topic, for revision.
 
 ## Combinational circuits
 
-7. Boolean algebra and logic functions
+7. [Boolean algebra and logic functions](tema-7/)
 8. Logic gates
 9. Simplifying with Karnaugh maps
 10. Blocks that select and encode

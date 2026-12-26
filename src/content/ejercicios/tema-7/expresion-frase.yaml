@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: r = n(s + b), con n = 1 de noche, s = 1 suelo seco y b = 1 botón pulsado. ¿Cuándo no se riega?
+  en: r = n(s + b), with n = 1 at night, s = 1 dry soil and b = 1 button pressed. When does it not water?
+opciones:
+- texto:
+    es: De noche, con el suelo seco y sin pulsar el botón
+    en: At night, with dry soil and without pressing the button
+  porque:
+    es: 'n = 1 y s = 1: r = 1.'
+    en: 'n = 1 and s = 1: r = 1.'
+- texto:
+    es: De día, con el suelo seco y el botón pulsado
+    en: By day, with dry soil and the button pressed
+  correcta: true
+  porque:
+    es: Con n = 0, r = 0.
+    en: With n = 0, r = 0.
+- texto:
+    es: De noche, con el suelo húmedo y el botón pulsado
+    en: At night, with wet soil and the button pressed
+  porque:
+    es: 'n = 1 y b = 1: r = 1.'
+    en: 'n = 1 and b = 1: r = 1.'
+- texto:
+    es: De noche, con el suelo seco y el botón pulsado
+    en: At night, with dry soil and the button pressed
+  porque:
+    es: r = 1(1 + 1) = 1.
+    en: r = 1(1 + 1) = 1.
+pistas:
+- es: n multiplica a todo.
+  en: n multiplies everything.
+explicacion:
+  es: Ver [[de-enunciado-a-funcion]].
+  en: See [[de-enunciado-a-funcion]].

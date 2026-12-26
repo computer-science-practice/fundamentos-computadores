@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Se riega si el suelo está seco (s = 1) y es de noche (n = 1), pero solo si el depósito no está vacío
+    (v = 1 si está vacío). Escribe la función.
+  en: It waters if the soil is dry (s = 1) and it is night (n = 1), but only if the tank is not empty
+    (v = 1 if it is empty). Write the function.
+variables:
+- s
+- n
+- v
+solucion: snv'
+pistas:
+- es: Tienen que cumplirse las tres cosas.
+  en: All three things must hold.
+explicacion:
+  es: snv'. Ver [[de-enunciado-a-funcion]].
+  en: snv'. See [[de-enunciado-a-funcion]].

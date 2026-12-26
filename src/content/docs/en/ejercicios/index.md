@@ -18,3 +18,7 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 4. [Integers](tema-4/) · [exam](tema-4/examen/)
 5. [Numbers with a fractional part: fixed and floating point](tema-5/) · [exam](tema-5/examen/)
 6. [Text, images, sound and other codes](tema-6/) · [exam](tema-6/examen/)
+
+## Combinational circuits
+
+7. [Boolean algebra and logic functions](tema-7/) · [exam](tema-7/examen/)

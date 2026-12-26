@@ -1,0 +1,12 @@
+nombre: { es: "Orden de las operaciones", en: "Order of operations" }
+tipo: regla
+definicion:
+  es: "Primero las negaciones, después los productos y al final las sumas. Los paréntesis van antes que todo."
+  en: "First the negations, then the products and finally the sums. Parentheses come before everything."
+ejemplo:
+  es: "a + bc' es a + (b(c'))."
+  en: "a + bc' is a + (b(c'))."
+relacionados: [operaciones-logicas]
+errores:
+  - es: "Confundir (ab)' con a'b'."
+    en: "Confusing (ab)' with a'b'."

@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- mintermino
+enunciado:
+  es: Con las variables a, b, c y d, escribe el mintérmino m₉.
+  en: With the variables a, b, c and d, write the minterm m₉.
+variables:
+- a
+- b
+- c
+- d
+solucion: ab'c'd
+forma: canonica
+pistas:
+- es: Escribe 9 en binario con 4 cifras.
+  en: Write 9 in binary with 4 digits.
+explicacion:
+  es: '9 = 1001: un 1, sin negar; un 0, negada. Ver [[mintermino]].'
+  en: '9 = 1001: a 1, not negated; a 0, negated. See [[mintermino]].'

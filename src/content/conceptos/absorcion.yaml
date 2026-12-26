@@ -1,0 +1,9 @@
+nombre: { es: "Absorción", en: "Absorption" }
+tipo: regla
+definicion:
+  es: "a + ab = a, y a + a'b = a + b."
+  en: "a + ab = a, and a + a'b = a + b."
+ejemplo:
+  es: "c' + c'd = c'"
+  en: "c' + c'd = c'"
+relacionados: [leyes-del-algebra-de-boole, simplificar-con-leyes]

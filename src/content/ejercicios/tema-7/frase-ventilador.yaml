@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: El ventilador funciona si está en automático (a = 1) y hace calor (c = 1), o si no está en automático
+    y se pulsa el botón (b = 1). Escribe la función.
+  en: The fan works if it is in automatic mode (a = 1) and it is hot (c = 1), or if it is not in automatic
+    mode and the button is pressed (b = 1). Write the function.
+variables:
+- a
+- c
+- b
+solucion: ac + a'b
+pistas:
+- es: Son dos casos, sumados.
+  en: There are two cases, added together.
+explicacion:
+  es: ac + a'b. Ver [[de-enunciado-a-funcion]].
+  en: ac + a'b. See [[de-enunciado-a-funcion]].

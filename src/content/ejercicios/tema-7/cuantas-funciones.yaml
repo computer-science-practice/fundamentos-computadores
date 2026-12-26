@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- funcion-logica
+enunciado:
+  es: ¿Cuántas funciones distintas de 2 variables hay?
+  en: How many different functions of 2 variables are there?
+base: 10
+solucion: '16'
+pistas:
+- es: La tabla tiene 4 filas, y cada una puede valer 0 o 1.
+  en: The table has 4 rows, and each can be 0 or 1.
+explicacion:
+  es: 2⁴ = 16 columnas distintas. Ver [[funcion-logica]].
+  en: 2⁴ = 16 different columns. See [[funcion-logica]].

@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- leyes-de-de-morgan
+- suma-de-productos
+enunciado:
+  es: Escribe (a'b + ab')' como suma de productos.
+  en: Write (a'b + ab')' as a sum of products.
+variables:
+- a
+- b
+solucion: ab + a'b'
+forma: suma
+pistas:
+- es: De fuera hacia dentro, y después multiplica.
+  en: From the outside in, and then multiply.
+explicacion:
+  es: (a'b + ab')' = (a'b)'(ab')' = (a + b')(a' + b) = ab + a'b'. Ver [[leyes-de-de-morgan]].
+  en: (a'b + ab')' = (a'b)'(ab')' = (a + b')(a' + b) = ab + a'b'. See [[leyes-de-de-morgan]].

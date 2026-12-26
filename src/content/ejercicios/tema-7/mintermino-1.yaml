@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- mintermino
+enunciado:
+  es: Con las variables a, b y c, escribe el mintérmino m₃.
+  en: With the variables a, b and c, write the minterm m₃.
+variables:
+- a
+- b
+- c
+solucion: a'bc
+forma: canonica
+pistas:
+- es: Escribe 3 en binario con 3 cifras.
+  en: Write 3 in binary with 3 digits.
+explicacion:
+  es: '3 = 011: un 1, sin negar; un 0, negada. Ver [[mintermino]].'
+  en: '3 = 011: a 1, not negated; a 0, negated. See [[mintermino]].'

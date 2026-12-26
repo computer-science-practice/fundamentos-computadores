@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: '"Suena la alarma si la puerta está abierta y no hay nadie dentro." Con p = 1 puerta abierta y d
+    = 1 alguien dentro, ¿qué función es?'
+  en: '"The alarm sounds if the door is open and there is nobody inside." With p = 1 door open and d =
+    1 somebody inside, which function is it?'
+opciones:
+- texto:
+    es: pd'
+    en: pd'
+  correcta: true
+  porque:
+    es: Puerta abierta y no hay nadie.
+    en: Door open and nobody there.
+- texto:
+    es: pd
+    en: pd
+  porque:
+    es: Sonaría cuando hay alguien.
+    en: It would sound when somebody is there.
+- texto:
+    es: (pd)'
+    en: (pd)'
+  porque:
+    es: Sonaría con la puerta cerrada.
+    en: It would sound with the door closed.
+- texto:
+    es: p + d'
+    en: p + d'
+  porque:
+    es: Sonaría siempre que no hubiera nadie, aun con la puerta cerrada.
+    en: It would sound whenever nobody was there, even with the door closed.
+pistas:
+- es: '"Y" es un producto.'
+  en: '"And" is a product.'
+explicacion:
+  es: Ver [[de-enunciado-a-funcion]].
+  en: See [[de-enunciado-a-funcion]].

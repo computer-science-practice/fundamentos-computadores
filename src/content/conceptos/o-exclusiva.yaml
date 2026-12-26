@@ -1,0 +1,10 @@
+nombre: { es: "XOR y XNOR", en: "XOR and XNOR" }
+tipo: definicion
+definicion:
+  es: "a ⊕ b vale 1 si las dos son distintas; XNOR, si son iguales. Con varias variables, XOR vale 1 si el número de unos es impar."
+  en: "a ⊕ b is 1 if the two are different; XNOR, if they are equal. With several variables, XOR is 1 if the number of ones is odd."
+ejemplo:
+  es: "a ⊕ b = a'b + ab'"
+  en: "a ⊕ b = a'b + ab'"
+alias: { es: ["o exclusiva", "XOR", "XNOR"], en: ["exclusive or", "XOR", "XNOR"] }
+relacionados: [operaciones-logicas, bit-de-paridad]

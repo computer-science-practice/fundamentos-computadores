@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- absorcion
+- simplificar-con-leyes
+enunciado:
+  es: Simplifica f = a'c + acd + abc'd' hasta una suma mínima.
+  en: Simplify f = a'c + acd + abc'd' to a minimal sum.
+variables:
+- a
+- b
+- c
+- d
+solucion: a'c + cd + abc'd'
+forma: minima
+pistas:
+- es: a' + ad = a' + d.
+  en: a' + ad = a' + d.
+explicacion:
+  es: a'c + acd + abc'd' = c(a' + ad) + abc'd' = a'c + cd + abc'd'. Ver [[absorcion]].
+  en: a'c + acd + abc'd' = c(a' + ad) + abc'd' = a'c + cd + abc'd'. See [[absorcion]].

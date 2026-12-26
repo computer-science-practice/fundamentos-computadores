@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prioridad-de-operaciones
+enunciado:
+  es: ¿Qué se hace primero en a + bc'?
+  en: What is done first in a + bc'?
+opciones:
+- texto:
+    es: c'
+    en: c'
+  correcta: true
+  porque:
+    es: Las negaciones van antes que nada.
+    en: Negations come before anything else.
+- texto:
+    es: (bc)'
+    en: (bc)'
+  porque:
+    es: Sin paréntesis, la negación solo afecta a c.
+    en: Without parentheses, the negation only affects c.
+- texto:
+    es: bc
+    en: bc
+  porque:
+    es: La negación es solo de c.
+    en: The negation is only on c.
+- texto:
+    es: a + b
+    en: a + b
+  porque:
+    es: La suma es lo último.
+    en: The sum comes last.
+pistas:
+- es: Negaciones, productos, sumas.
+  en: Negations, products, sums.
+explicacion:
+  es: Ver [[prioridad-de-operaciones]].
+  en: See [[prioridad-de-operaciones]].

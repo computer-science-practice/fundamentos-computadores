@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leyes-de-de-morgan
+enunciado:
+  es: ¿A qué es igual (ab)'?
+  en: What does (ab)' equal?
+opciones:
+- texto:
+    es: a + b
+    en: a + b
+  porque:
+    es: Falta negar cada parte.
+    en: Each part has not been negated.
+- texto:
+    es: a' + b'
+    en: a' + b'
+  correcta: true
+  porque:
+    es: Se niega cada parte y el producto pasa a suma.
+    en: Each part is negated and the product becomes a sum.
+- texto:
+    es: a'b'
+    en: a'b'
+  porque:
+    es: Falta cambiar la operación.
+    en: The operation has not been swapped.
+- texto:
+    es: (a + b)'
+    en: (a + b)'
+  porque:
+    es: Con a = 1 y b = 0 da 0, y (ab)' da 1.
+    en: With a = 1 and b = 0 it gives 0, and (ab)' gives 1.
+pistas:
+- es: Prueba con a = 1 y b = 0.
+  en: Try a = 1 and b = 0.
+explicacion:
+  es: Ver [[leyes-de-de-morgan]].
+  en: See [[leyes-de-de-morgan]].

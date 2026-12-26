@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-iguales
+enunciado:
+  es: ¿Qué valores demuestran que ab + c y a(b + c) no son la misma función?
+  en: Which values prove that ab + c and a(b + c) are not the same function?
+opciones:
+- texto:
+    es: a = 0, b = 0, c = 1
+    en: a = 0, b = 0, c = 1
+  correcta: true
+  porque:
+    es: La primera vale 1 y la segunda, 0.
+    en: The first is 1 and the second, 0.
+- texto:
+    es: a = 1, b = 1, c = 0
+    en: a = 1, b = 1, c = 0
+  porque:
+    es: Las dos valen 1.
+    en: Both are 1.
+- texto:
+    es: a = 1, b = 0, c = 1
+    en: a = 1, b = 0, c = 1
+  porque:
+    es: Las dos valen 1.
+    en: Both are 1.
+- texto:
+    es: a = 0, b = 1, c = 0
+    en: a = 0, b = 1, c = 0
+  porque:
+    es: Las dos valen 0.
+    en: Both are 0.
+pistas:
+- es: Calcula las dos con cada opción.
+  en: Work out both with each option.
+explicacion:
+  es: Basta una fila distinta. Ver [[funciones-iguales]].
+  en: A single different row is enough. See [[funciones-iguales]].

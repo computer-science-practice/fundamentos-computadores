@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- simplificar-con-leyes
+- o-exclusiva
+enunciado:
+  es: Simplifica f = a(b ⊕ c) + abc hasta una suma mínima.
+  en: Simplify f = a(b ⊕ c) + abc to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: ac + ab
+forma: minima
+pistas:
+- es: Escribe el XOR como suma de productos; abc se puede usar dos veces.
+  en: Write the XOR as a sum of products; abc can be used twice.
+explicacion:
+  es: a(b ⊕ c) + abc = a(b'c + bc') + abc = ab'c + abc' + abc = ac + ab. Ver [[simplificar-con-leyes]].
+  en: a(b ⊕ c) + abc = a(b'c + bc') + abc = ab'c + abc' + abc = ac + ab. See [[simplificar-con-leyes]].

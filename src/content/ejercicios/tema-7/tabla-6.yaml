@@ -1,0 +1,69 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla de f = (a + b)c'.
+  en: Complete the table of f = (a + b)c'.
+columnas:
+- a
+- b
+- c
+- a + b
+- c'
+- f = (a + b)c'
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - ?1
+  - ?1
+  - ?1
+- - '0'
+  - '1'
+  - '1'
+  - ?1
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - '0'
+  - ?1
+  - ?1
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - ?1
+  - ?0
+  - ?0
+- - '1'
+  - '1'
+  - '0'
+  - ?1
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?0
+  - ?0
+pistas:
+- es: Una columna para cada parte.
+  en: One column for each part.
+explicacion:
+  es: f vale 1 en 3 de las 8 filas. Ver [[tabla-de-verdad]].
+  en: f is 1 in 3 of the 8 rows. See [[tabla-de-verdad]].

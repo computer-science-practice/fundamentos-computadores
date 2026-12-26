@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Una caja se abre si están puestas al menos una llave de director (a o b) y la llave de caja (c),
+    y nunca con la alarma activada (d = 1). Escribe la suma mínima.
+  en: A safe opens if at least one manager key (a or b) and the safe key (c) are in place, and never with
+    the alarm on (d = 1). Write the minimal sum.
+variables:
+- a
+- b
+- c
+- d
+solucion: acd' + bcd'
+forma: minima
+pistas:
+- es: Escribe primero (a + b) y multiplica.
+  en: Write (a + b) first and multiply.
+explicacion:
+  es: (a + b)cd' = acd' + bcd'. Ver [[de-enunciado-a-funcion]].
+  en: (a + b)cd' = acd' + bcd'. See [[de-enunciado-a-funcion]].

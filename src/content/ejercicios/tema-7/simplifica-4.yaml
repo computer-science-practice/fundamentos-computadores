@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- absorcion
+enunciado:
+  es: Simplifica f = a + a'bc hasta una suma mínima.
+  en: Simplify f = a + a'bc to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: a + bc
+forma: minima
+pistas:
+- es: Usa a + a'b = a + b.
+  en: Use a + a'b = a + b.
+explicacion:
+  es: a + a'bc = a + bc. Ver [[absorcion]].
+  en: a + a'bc = a + bc. See [[absorcion]].

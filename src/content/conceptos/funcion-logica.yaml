@@ -1,0 +1,10 @@
+nombre: { es: "Función lógica", en: "Logic function" }
+tipo: definicion
+definicion:
+  es: "Regla que da un 0 o un 1 para cada combinación de valores de sus variables."
+  en: "Rule that gives a 0 or a 1 for each combination of values of its variables."
+ejemplo:
+  es: "v = cl' + b"
+  en: "v = cl' + b"
+alias: { es: ["función booleana"], en: ["Boolean function"] }
+relacionados: [tabla-de-verdad, forma-canonica]

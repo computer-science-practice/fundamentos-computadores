@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- forma-canonica
+enunciado:
+  es: Una función de a y b vale 1 solo en las filas 00 y 01. Escribe su forma canónica.
+  en: A function of a and b is 1 only in rows 00 and 01. Write its canonical form.
+variables:
+- a
+- b
+solucion: a'b' + a'b
+forma: canonica
+pistas:
+- es: Un mintérmino por cada fila que vale 1.
+  en: One minterm for each row that is 1.
+explicacion:
+  es: 00 → a'b' y 01 → a'b. Ver [[forma-canonica]].
+  en: 00 → a'b' and 01 → a'b. See [[forma-canonica]].

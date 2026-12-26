@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- forma-canonica
+enunciado:
+  es: ¿Verdadero o falso? ¿Verdadero o falso? "Dos expresiones que son la misma función tienen la misma
+    forma canónica."
+  en: True or false? True or false? "Two expressions that are the same function have the same canonical
+    form."
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: La forma canónica se lee de la tabla.
+  en: The canonical form is read from the table.
+explicacion:
+  es: La misma tabla da los mismos mintérminos. Ver [[forma-canonica]].
+  en: The same table gives the same minterms. See [[forma-canonica]].

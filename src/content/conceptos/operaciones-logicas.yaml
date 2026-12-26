@@ -1,0 +1,13 @@
+nombre: { es: "NOT, AND y OR", en: "NOT, AND and OR" }
+tipo: definicion
+definicion:
+  es: "a' da la vuelta al valor; ab vale 1 si las dos valen 1; a + b vale 1 si alguna vale 1."
+  en: "a' flips the value; ab is 1 if both are 1; a + b is 1 if either is 1."
+ejemplo:
+  es: "1 · 0 = 0; 1 + 1 = 1; 0' = 1"
+  en: "1 · 0 = 0; 1 + 1 = 1; 0' = 1"
+alias: { es: ["AND", "OR", "NOT", "producto lógico", "suma lógica", "negación"], en: ["AND", "OR", "NOT", "logic product", "logic sum", "negation"] }
+relacionados: [prioridad-de-operaciones, nand-y-nor, o-exclusiva]
+errores:
+  - es: "Escribir 1 + 1 = 10, que es la suma binaria."
+    en: "Writing 1 + 1 = 10, which is binary addition."

@@ -1,0 +1,35 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla de f = a + b'.
+  en: Complete the table of f = a + b'.
+columnas:
+- a
+- b
+- b'
+- f = a + b'
+filas:
+- - '0'
+  - '0'
+  - ?1
+  - ?1
+- - '0'
+  - '1'
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - ?0
+  - ?1
+pistas:
+- es: Una columna para cada parte.
+  en: One column for each part.
+explicacion:
+  es: f vale 1 en 3 de las 4 filas. Ver [[tabla-de-verdad]].
+  en: f is 1 in 3 of the 4 rows. See [[tabla-de-verdad]].

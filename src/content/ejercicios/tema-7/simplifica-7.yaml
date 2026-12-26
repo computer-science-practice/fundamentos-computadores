@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- simplificar-con-leyes
+enunciado:
+  es: Simplifica f = abc' + abc + a'bc hasta una suma mínima.
+  en: Simplify f = abc' + abc + a'bc to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: ab + bc
+forma: minima
+pistas:
+- es: Un producto se puede usar dos veces.
+  en: A product can be used twice.
+explicacion:
+  es: abc' + abc + a'bc = ab(c' + c) + bc(a + a') = ab + bc. Ver [[simplificar-con-leyes]].
+  en: abc' + abc + a'bc = ab(c' + c) + bc(a + a') = ab + bc. See [[simplificar-con-leyes]].

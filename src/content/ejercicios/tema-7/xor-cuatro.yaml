@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- o-exclusiva
+enunciado:
+  es: ¿Cuánto vale 1 ⊕ 0 ⊕ 1 ⊕ 1 ⊕ 0 ⊕ 1 ⊕ 1?
+  en: What is 1 ⊕ 0 ⊕ 1 ⊕ 1 ⊕ 0 ⊕ 1 ⊕ 1?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Cuenta los unos.
+  en: Count the ones.
+explicacion:
+  es: Hay cinco unos, un número impar. Ver [[o-exclusiva]].
+  en: There are five ones, an odd number. See [[o-exclusiva]].

@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: Una luz se enciende si se pulsa el interruptor i o si el sensor s detecta movimiento, o las dos
+    cosas. Escribe la función.
+  en: A light turns on if switch i is pressed or if sensor s detects movement, or both. Write the function.
+variables:
+- i
+- s
+solucion: i + s
+pistas:
+- es: '"O" es una suma.'
+  en: '"Or" is a sum.'
+explicacion:
+  es: i + s. Ver [[de-enunciado-a-funcion]].
+  en: i + s. See [[de-enunciado-a-funcion]].

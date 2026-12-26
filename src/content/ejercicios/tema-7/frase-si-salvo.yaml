@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- de-enunciado-a-funcion
+enunciado:
+  es: La calefacción se enciende si hace frío (f = 1), salvo que la ventana esté abierta (v = 1); y siempre
+    que haya riesgo de helada (h = 1), esté como esté la ventana. Escribe la función.
+  en: The heating turns on if it is cold (f = 1), unless the window is open (v = 1); and whenever there
+    is a risk of frost (h = 1), whatever the window is like. Write the function.
+variables:
+- f
+- v
+- h
+solucion: fv' + h
+pistas:
+- es: '"Salvo que" es "y no".'
+  en: '"Unless" is "and not".'
+explicacion:
+  es: fv' + h. Ver [[de-enunciado-a-funcion]].
+  en: fv' + h. See [[de-enunciado-a-funcion]].

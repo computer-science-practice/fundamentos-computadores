@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- o-exclusiva
+enunciado:
+  es: ¿A qué es igual (a ⊕ b) ⊕ b?
+  en: What does (a ⊕ b) ⊕ b equal?
+opciones:
+- texto:
+    es: '0'
+    en: '0'
+  porque:
+    es: Con a = 1 y b = 0 da 1.
+    en: With a = 1 and b = 0 it gives 1.
+- texto:
+    es: a
+    en: a
+  correcta: true
+  porque:
+    es: b ⊕ b = 0 y a ⊕ 0 = a.
+    en: b ⊕ b = 0 and a ⊕ 0 = a.
+- texto:
+    es: a ⊕ b
+    en: a ⊕ b
+  porque:
+    es: El segundo XOR deshace el primero.
+    en: The second XOR undoes the first.
+- texto:
+    es: b
+    en: b
+  porque:
+    es: Con a = 1 y b = 0 da 1.
+    en: With a = 1 and b = 0 it gives 1.
+pistas:
+- es: Agrupa las dos b.
+  en: Group the two b's.
+explicacion:
+  es: 'Hacer dos veces XOR con lo mismo deja el dato como estaba: así funcionan cifrados sencillos. Ver
+    [[o-exclusiva]].'
+  en: 'Doing XOR twice with the same thing leaves the data as it was: simple ciphers work like this. See
+    [[o-exclusiva]].'

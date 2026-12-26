@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- simplificar-con-leyes
+enunciado:
+  es: Simplifica f = ab + a'c + bc hasta una suma mínima.
+  en: Simplify f = ab + a'c + bc to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: ab + a'c
+forma: minima
+pistas:
+- es: bc(a + a') se reparte entre los otros dos productos.
+  en: bc(a + a') can be split between the other two products.
+explicacion:
+  es: ab + a'c + bc = ab + a'c + bc(a + a') = ab(1 + c) + a'c(1 + b) = ab + a'c. Ver [[simplificar-con-leyes]].
+  en: ab + a'c + bc = ab + a'c + bc(a + a') = ab(1 + c) + a'c(1 + b) = ab + a'c. See [[simplificar-con-leyes]].

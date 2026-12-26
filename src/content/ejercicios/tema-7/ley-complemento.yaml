@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: ¿A qué es igual aa'?
+  en: What does aa' equal?
+opciones:
+- texto:
+    es: '0'
+    en: '0'
+  correcta: true
+  porque:
+    es: a y a' nunca valen 1 a la vez.
+    en: a and a' are never 1 at the same time.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Eso es a + a'.
+    en: That is a + a'.
+- texto:
+    es: a
+    en: a
+  porque:
+    es: Eso es aa.
+    en: That is aa.
+- texto:
+    es: a'
+    en: a'
+  porque:
+    es: Con a = 0 daría 1, y 0 · 1 = 0.
+    en: With a = 0 it would give 1, and 0 · 1 = 0.
+pistas:
+- es: ¿Pueden ser 1 las dos?
+  en: Can both be 1?
+explicacion:
+  es: Es la ley del complemento. Ver [[leyes-del-algebra-de-boole]].
+  en: It is the complement law. See [[leyes-del-algebra-de-boole]].

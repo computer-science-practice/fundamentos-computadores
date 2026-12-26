@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- leyes-de-de-morgan
+enunciado:
+  es: Escribe (a + b)' como un producto.
+  en: Write (a + b)' as a product.
+variables:
+- a
+- b
+solucion: a'b'
+forma: suma
+pistas:
+- es: Se niega cada parte y se cambia la operación.
+  en: Negate each part and swap the operation.
+explicacion:
+  es: (a + b)' = a'b'. Ver [[leyes-de-de-morgan]].
+  en: (a + b)' = a'b'. See [[leyes-de-de-morgan]].

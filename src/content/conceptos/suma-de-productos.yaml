@@ -1,0 +1,12 @@
+nombre: { es: "Suma de productos", en: "Sum of products" }
+tipo: definicion
+definicion:
+  es: "Expresión formada por productos de variables, negadas o no, sumados."
+  en: "Expression made of products of variables, negated or not, added together."
+ejemplo:
+  es: "ab' + c"
+  en: "ab' + c"
+relacionados: [forma-canonica, simplificar-con-leyes]
+errores:
+  - es: "Creer que (ab)' + c lo es: la negación afecta a un producto."
+    en: "Believing that (ab)' + c is one: the negation affects a product."

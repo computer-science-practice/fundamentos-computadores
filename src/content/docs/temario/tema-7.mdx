@@ -1,0 +1,202 @@
+---
+title: 'Tema 7. Álgebra de Boole y funciones lógicas'
+description: 'Las operaciones AND, OR y NOT, las tablas de verdad, las leyes para simplificar y las dos formas de escribir una función lógica.'
+sidebar:
+  label: '7. Álgebra de Boole y funciones lógicas'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+La ventana del invernadero se abre sola **si hace calor y no llueve**, o si alguien pulsa el botón. Un ordenador no entiende la frase, pero sí esto: c = 1 si hace calor, l = 1 si llueve, b = 1 si se pulsa el botón, y
+
+**v = c l' + b**
+
+Eso es álgebra de Boole: cuentas con solo dos valores, 0 y 1. Con ellas se diseñan todos los circuitos de un computador. Quien conozca la [lógica de enunciados](https://computer-science-practice.github.io/logica/) reconocerá las mismas ideas con otros signos; aquí se explican desde cero.
+
+## Las tres operaciones
+
+<Explica concepto="variable-logica">
+
+Una **variable lógica** solo puede valer **0** o **1**: no o sí, apagado o encendido, falso o verdadero. Se escribe con una letra: a, b, c…
+
+</Explica>
+
+<Explica concepto="operaciones-logicas">
+
+Con las variables se hacen tres operaciones:
+
+- **NOT** (negación), a': le da la vuelta. 0' = 1 y 1' = 0. También se escribe con una raya encima.
+- **AND** (producto), ab: vale 1 solo si **las dos** valen 1.
+- **OR** (suma), a + b: vale 1 si **alguna** vale 1, o las dos.
+
+| a | b | ab | a + b |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 1 |
+
+El producto es como el de siempre. La suma, casi: **1 + 1 = 1**, porque "sí o sí" es sí. No es la suma binaria del tema 3.
+
+</Explica>
+
+<Explica concepto="prioridad-de-operaciones">
+
+Primero se hacen las negaciones, después los productos y al final las sumas. Los paréntesis mandan sobre todo.
+
+**Ejemplo.** En a + bc', con a = 0, b = 1 y c = 0: c' = 1, bc' = 1 y 0 + 1 = **1**.
+
+Cuidado con el sitio de la negación: (ab)' niega el resultado del producto, y a'b' niega cada variable antes. No son lo mismo.
+
+</Explica>
+
+## Funciones y tablas
+
+<Explica concepto="funcion-logica">
+
+Una **función lógica** da un 0 o un 1 para cada combinación de valores de sus variables. v = cl' + b es una función de tres variables: c, l y b.
+
+</Explica>
+
+<Explica concepto="tabla-de-verdad">
+
+La **tabla de verdad** lo dice todo de una función: una fila por cada combinación de las variables, y al lado lo que vale. Con n variables hay **2ⁿ filas**, y se escriben en el orden de contar en binario, para no olvidar ninguna.
+
+| c | l | b | cl' | v = cl' + b |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 1 |
+| 0 | 1 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 1 |
+| 1 | 0 | 1 | 1 | 1 |
+| 1 | 1 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 0 | 1 |
+
+Una columna para cada parte, como cl', evita equivocarse.
+
+</Explica>
+
+<Explica concepto="de-enunciado-a-funcion">
+
+Para pasar una frase a función se da una variable a cada condición, diciendo **qué significa el 1**, y se cambian las palabras: "y" y "pero" son un producto; "o", una suma; "no" y "sin", una negación.
+
+**Ejemplo.** "Se riega de noche, si el suelo está seco o se pulsa el botón", con n = 1 de noche, s = 1 suelo seco, b = 1 botón: **r = n(s + b)**. El paréntesis hace falta: "de noche" vale para las dos cosas.
+
+</Explica>
+
+## Las leyes
+
+<Explica concepto="leyes-del-algebra-de-boole">
+
+Estas igualdades se cumplen siempre, y se comprueban con una tabla. Vienen por parejas: cambiando sumas por productos y ceros por unos, de una sale la otra.
+
+| Ley | Con sumas | Con productos |
+|---|---|---|
+| Neutro | a + 0 = a | a · 1 = a |
+| Dominante | a + 1 = 1 | a · 0 = 0 |
+| Repetición | a + a = a | a · a = a |
+| Complemento | a + a' = 1 | a · a' = 0 |
+| Conmutativa | a + b = b + a | ab = ba |
+| Asociativa | a + (b + c) = (a + b) + c | a(bc) = (ab)c |
+| Distributiva | a + bc = (a + b)(a + c) | a(b + c) = ab + ac |
+
+Y la doble negación: a'' = a. La distributiva de la suma, a + bc = (a + b)(a + c), es la única que sorprende: con los números de siempre es falsa.
+
+</Explica>
+
+<Explica concepto="absorcion">
+
+La **absorción** quita lo que sobra:
+
+- a + ab = a. Si a es 1, ya da igual lo demás; si es 0, ab también es 0.
+- a + a'b = a + b. Cuando importa a'b, a es 0, así que a' sobra.
+
+</Explica>
+
+<Explica concepto="leyes-de-de-morgan">
+
+Las **leyes de De Morgan** dicen cómo se niega un producto y una suma: se niega cada parte y **se cambia la operación**.
+
+- (ab)' = a' + b'
+- (a + b)' = a'b'
+
+"No es verdad que llueva y haga frío" es lo mismo que "no llueve o no hace frío".
+
+**Ejemplo.** (a + b'c)' = a'(b'c)' = **a'(b + c')**. Se va de fuera hacia dentro.
+
+</Explica>
+
+<Explica concepto="funciones-iguales">
+
+Dos expresiones distintas pueden ser **la misma función**. Para demostrarlo hay dos caminos: que tengan la misma tabla o pasar de una a otra con las leyes. Para ver que **no** lo son basta con **una** combinación en que den distinto.
+
+</Explica>
+
+## Más operaciones
+
+<Explica concepto="nand-y-nor">
+
+**NAND** es el AND negado, (ab)', y **NOR** el OR negado, (a + b)'. NAND vale 0 solo si las dos son 1; NOR vale 1 solo si las dos son 0. En el tema 8 se verá por qué importan: con una cualquiera de ellas se construyen todas las demás.
+
+</Explica>
+
+<Explica concepto="o-exclusiva">
+
+**XOR**, la o exclusiva, a ⊕ b, vale 1 si las dos son **distintas**. **XNOR**, su negación, vale 1 si son **iguales**.
+
+| a | b | (ab)' | (a + b)' | a ⊕ b | (a ⊕ b)' |
+|---|---|---|---|---|---|
+| 0 | 0 | 1 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 0 | 0 | 1 |
+
+a ⊕ b = a'b + ab'. Tres cosas útiles: a ⊕ 0 = a, a ⊕ 1 = a' y a ⊕ a = 0. Con varias variables, vale 1 si el número de unos es **impar**: es el bit de paridad del tema 6. Cuando aparece junto a otras operaciones, aquí se hace después de los productos y antes de las sumas.
+
+</Explica>
+
+## De la tabla a la expresión
+
+<Explica concepto="mintermino">
+
+Un **mintérmino** es el producto de **todas** las variables, cada una negada o sin negar. Vale 1 en **una sola fila**: la de sus valores. Se nombra con el número de esa fila en decimal: con a, b y c, m₅ es la fila 101, o sea ab'c.
+
+</Explica>
+
+<Explica concepto="suma-de-productos">
+
+Una **suma de productos** es justo eso: productos de variables, negadas o no, sumados. ab' + c lo es; a(b + c) y (ab)' + c, no.
+
+</Explica>
+
+<Explica concepto="forma-canonica">
+
+La **forma canónica** de una función es la suma de sus mintérminos: uno por cada fila en que vale 1. Se lee directamente de la tabla.
+
+**Ejemplo.** La ventana vale 1 en las filas 001, 011, 100, 101 y 111:
+
+v = c'l'b + c'lb + cl'b' + cl'b + clb
+
+Es correcta, y mucho más larga que cl' + b. A cada función le corresponde **una sola** forma canónica: sirve para comparar.
+
+</Explica>
+
+<Explica concepto="simplificar-con-leyes">
+
+Menos letras son menos piezas en el circuito. El objetivo es una **suma mínima**: una suma de productos con los menos productos posibles y, a igualdad, con las menos letras.
+
+El paso que más se usa junta dos productos que solo se diferencian en una variable: **ab + ab' = a(b + b') = a**.
+
+**Ejemplo.** a'bc + abc + ab' = bc(a' + a) + ab' = **bc + ab'**
+
+Un producto se puede usar dos veces, porque x + x = x: a'b'c + a'bc + abc = (a'b'c + a'bc) + (a'bc + abc) = **a'c + bc**.
+
+Con las leyes hay que tener vista, y no se sabe si se ha terminado. En el tema 9 hay un método que no falla.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 7](../../ejercicios/tema-7/) la negación se puede escribir a', !a o NOT a, y vale cualquier expresión que sea la misma función, salvo que se pida una forma concreta.

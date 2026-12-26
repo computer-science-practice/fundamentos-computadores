@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- absorcion
+enunciado:
+  es: ¿A qué es igual a + ab?
+  en: What does a + ab equal?
+opciones:
+- texto:
+    es: ab
+    en: ab
+  porque:
+    es: Con a = 1 y b = 0, a + ab vale 1.
+    en: With a = 1 and b = 0, a + ab is 1.
+- texto:
+    es: a + b
+    en: a + b
+  porque:
+    es: Eso es a + a'b.
+    en: That is a + a'b.
+- texto:
+    es: a
+    en: a
+  correcta: true
+  porque:
+    es: a + ab = a(1 + b) = a.
+    en: a + ab = a(1 + b) = a.
+- texto:
+    es: b
+    en: b
+  porque:
+    es: Con a = 1 y b = 0 daría 0.
+    en: With a = 1 and b = 0 it would give 0.
+pistas:
+- es: Prueba con a = 1.
+  en: Try a = 1.
+explicacion:
+  es: Ver [[absorcion]].
+  en: See [[absorcion]].

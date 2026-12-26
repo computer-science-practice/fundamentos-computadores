@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- variable-logica
+enunciado:
+  es: ¿Cuál de estos datos cabe tal cual en una variable lógica?
+  en: Which of these pieces of data fits as it is in a logic variable?
+opciones:
+- texto:
+    es: El día de la semana
+    en: The day of the week
+  porque:
+    es: 'Son siete: hacen falta tres bits.'
+    en: 'There are seven: three bits are needed.'
+- texto:
+    es: La temperatura del invernadero
+    en: The temperature of the greenhouse
+  porque:
+    es: 'Tiene muchos valores: harían falta varios bits.'
+    en: 'It has many values: several bits would be needed.'
+- texto:
+    es: Si la ventana está abierta
+    en: Whether the window is open
+  correcta: true
+  porque:
+    es: Solo hay dos posibilidades.
+    en: There are only two possibilities.
+- texto:
+    es: Los litros que quedan en el depósito
+    en: The litres left in the tank
+  porque:
+    es: Es una cantidad.
+    en: It is an amount.
+pistas:
+- es: Solo puede valer 0 o 1.
+  en: It can only be 0 or 1.
+explicacion:
+  es: Ver [[variable-logica]].
+  en: See [[variable-logica]].

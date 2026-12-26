@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- leyes-de-de-morgan
+- de-enunciado-a-funcion
+enunciado:
+  es: El riego se bloquea si llueve o el depósito está vacío. ¿Cuándo no está bloqueado?
+  en: Watering is blocked if it is raining or the tank is empty. When is it not blocked?
+opciones:
+- texto:
+    es: Cuando llueve y el depósito está vacío
+    en: When it is raining and the tank is empty
+  porque:
+    es: Ahí se cumplen los dos motivos para bloquearlo.
+    en: There both reasons for blocking it hold.
+- texto:
+    es: Cuando no llueve o el depósito no está vacío
+    en: When it is not raining or the tank is not empty
+  porque:
+    es: Lloviendo con el depósito lleno sigue bloqueado.
+    en: Raining with a full tank, it is still blocked.
+- texto:
+    es: Cuando no llueve, aunque el depósito esté vacío
+    en: When it is not raining, even if the tank is empty
+  porque:
+    es: Con el depósito vacío se bloquea.
+    en: With an empty tank it is blocked.
+- texto:
+    es: Cuando no llueve y el depósito no está vacío
+    en: When it is not raining and the tank is not empty
+  correcta: true
+  porque:
+    es: (l + v)' = l'v'.
+    en: (l + v)' = l'v'.
+pistas:
+- es: Niega la suma.
+  en: Negate the sum.
+explicacion:
+  es: Ver [[leyes-de-de-morgan]].
+  en: See [[leyes-de-de-morgan]].

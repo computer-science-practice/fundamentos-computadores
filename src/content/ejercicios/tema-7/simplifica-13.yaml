@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- simplificar-con-leyes
+- leyes-de-de-morgan
+enunciado:
+  es: Simplifica f = (ab)'(a + c) hasta una suma mínima.
+  en: Simplify f = (ab)'(a + c) to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: a'c + ab'
+forma: minima
+pistas:
+- es: Primero De Morgan; después, multiplica.
+  en: First De Morgan; then multiply.
+explicacion:
+  es: (ab)'(a + c) = (a' + b')(a + c) = aa' + a'c + ab' + b'c = a'c + ab' + b'c = a'c + ab'. Ver [[simplificar-con-leyes]].
+  en: (ab)'(a + c) = (a' + b')(a + c) = aa' + a'c + ab' + b'c = a'c + ab' + b'c = a'c + ab'. See [[simplificar-con-leyes]].

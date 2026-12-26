@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- o-exclusiva
+- suma-de-productos
+enunciado:
+  es: Escribe (a ⊕ b)' como suma de productos.
+  en: Write (a ⊕ b)' as a sum of products.
+variables:
+- a
+- b
+solucion: ab + a'b'
+forma: suma
+pistas:
+- es: 'Vale 1 cuando son iguales: 00 y 11.'
+  en: 'It is 1 when they are equal: 00 and 11.'
+explicacion:
+  es: (a ⊕ b)' = ab + a'b'. Ver [[o-exclusiva]].
+  en: (a ⊕ b)' = ab + a'b'. See [[o-exclusiva]].

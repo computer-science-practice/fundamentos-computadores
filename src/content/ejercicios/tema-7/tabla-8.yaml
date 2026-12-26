@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- o-exclusiva
+enunciado:
+  es: Completa la tabla de f = a ⊕ bc.
+  en: Complete the table of f = a ⊕ bc.
+columnas:
+- a
+- b
+- c
+- bc
+- f = a ⊕ bc
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - ?1
+  - ?1
+- - '1'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - ?0
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?0
+pistas:
+- es: Una columna para cada parte.
+  en: One column for each part.
+explicacion:
+  es: f vale 1 en 4 de las 8 filas. Ver [[o-exclusiva]].
+  en: f is 1 in 4 of the 8 rows. See [[o-exclusiva]].

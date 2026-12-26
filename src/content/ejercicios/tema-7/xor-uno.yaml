@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- o-exclusiva
+enunciado:
+  es: ¿A qué es igual a ⊕ 1?
+  en: What does a ⊕ 1 equal?
+opciones:
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Eso es a + 1.
+    en: That is a + 1.
+- texto:
+    es: a
+    en: a
+  porque:
+    es: Eso es a ⊕ 0.
+    en: That is a ⊕ 0.
+- texto:
+    es: '0'
+    en: '0'
+  porque:
+    es: Eso es a ⊕ a.
+    en: That is a ⊕ a.
+- texto:
+    es: a'
+    en: a'
+  correcta: true
+  porque:
+    es: 0 ⊕ 1 = 1 y 1 ⊕ 1 = 0.
+    en: 0 ⊕ 1 = 1 and 1 ⊕ 1 = 0.
+pistas:
+- es: Prueba con los dos valores de a.
+  en: Try both values of a.
+explicacion:
+  es: Un XOR con 1 da la vuelta al bit. Ver [[o-exclusiva]].
+  en: An XOR with 1 flips the bit. See [[o-exclusiva]].

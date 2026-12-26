@@ -1,0 +1,10 @@
+nombre: { es: "Simplificar con las leyes", en: "Simplifying with the laws" }
+tipo: metodo
+definicion:
+  es: "Se juntan los productos que solo se diferencian en una variable, ab + ab' = a, y se aplica la absorción, hasta la suma mínima: menos productos y, a igualdad, menos letras."
+  en: "Join the products that differ in only one variable, ab + ab' = a, and apply absorption, until the minimal sum: fewest products and, if tied, fewest letters."
+ejemplo:
+  es: "a'bc + abc + ab' = bc + ab'"
+  en: "a'bc + abc + ab' = bc + ab'"
+alias: { es: ["suma mínima"], en: ["minimal sum"] }
+relacionados: [absorcion, leyes-del-algebra-de-boole]

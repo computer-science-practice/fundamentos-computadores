@@ -1,0 +1,18 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- mintermino
+enunciado:
+  es: Con las variables a y b, escribe el mintérmino m₂.
+  en: With the variables a and b, write the minterm m₂.
+variables:
+- a
+- b
+solucion: ab'
+forma: canonica
+pistas:
+- es: Escribe 2 en binario con 2 cifras.
+  en: Write 2 in binary with 2 digits.
+explicacion:
+  es: '2 = 10: un 1, sin negar; un 0, negada. Ver [[mintermino]].'
+  en: '2 = 10: a 1, not negated; a 0, negated. See [[mintermino]].'

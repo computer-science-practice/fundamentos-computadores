@@ -1,0 +1,9 @@
+nombre: { es: "De la frase a la función", en: "From sentence to function" }
+tipo: metodo
+definicion:
+  es: "Se da una variable a cada condición, se dice qué significa el 1 y se cambia \"y\" por producto, \"o\" por suma y \"no\" por negación."
+  en: "Give a variable to each condition, say what the 1 means and replace \"and\" with product, \"or\" with sum and \"not\" with negation."
+ejemplo:
+  es: "\"Calor y sin lluvia\" → cl'"
+  en: "\"Hot and no rain\" → cl'"
+relacionados: [operaciones-logicas]

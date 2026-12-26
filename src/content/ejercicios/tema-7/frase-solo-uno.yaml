@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- de-enunciado-a-funcion
+- forma-canonica
+enunciado:
+  es: Una luz avisa cuando exactamente una de las tres puertas a, b y c está abierta (1 = abierta). Escribe
+    la forma canónica.
+  en: A light warns when exactly one of the three doors a, b and c is open (1 = open). Write the canonical
+    form.
+variables:
+- a
+- b
+- c
+solucion: a'b'c + a'bc' + ab'c'
+forma: canonica
+pistas:
+- es: Hay tres filas con un solo 1.
+  en: There are three rows with a single 1.
+explicacion:
+  es: 001, 010, 100. Ver [[de-enunciado-a-funcion]].
+  en: 001, 010, 100. See [[de-enunciado-a-funcion]].

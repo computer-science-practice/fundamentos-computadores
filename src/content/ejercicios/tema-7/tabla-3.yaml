@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla de f = ab + c.
+  en: Complete the table of f = ab + c.
+columnas:
+- a
+- b
+- c
+- ab
+- f = ab + c
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+- - '0'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - ?0
+  - ?1
+- - '1'
+  - '0'
+  - '0'
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?1
+pistas:
+- es: Una columna para cada parte.
+  en: One column for each part.
+explicacion:
+  es: f vale 1 en 5 de las 8 filas. Ver [[tabla-de-verdad]].
+  en: f is 1 in 5 of the 8 rows. See [[tabla-de-verdad]].

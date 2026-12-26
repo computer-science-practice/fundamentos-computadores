@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- absorcion
+enunciado:
+  es: ¿En qué paso hay un error? (1) a + a'b + ab (2) = a + b(a' + a) (3) = a + b (4) = ab
+  en: In which step is there a mistake? (1) a + a'b + ab (2) = a + b(a' + a) (3) = a + b (4) = ab
+opciones:
+- texto:
+    es: En ninguno
+    en: In none
+  porque:
+    es: Prueba el final con a = 1 y b = 0.
+    en: Try the end with a = 1 and b = 0.
+- texto:
+    es: De (2) a (3)
+    en: From (2) to (3)
+  porque:
+    es: a' + a = 1.
+    en: a' + a = 1.
+- texto:
+    es: De (1) a (2)
+    en: From (1) to (2)
+  porque:
+    es: 'Se saca b: es la distributiva.'
+    en: 'b is taken out: it is the distributive law.'
+- texto:
+    es: De (3) a (4)
+    en: From (3) to (4)
+  correcta: true
+  porque:
+    es: 'a + b no es ab: una suma no pasa a producto.'
+    en: 'a + b is not ab: a sum does not become a product.'
+pistas:
+- es: Comprueba cada paso con a = 1 y b = 0.
+  en: Check each step with a = 1 and b = 0.
+explicacion:
+  es: Ver [[simplificar-con-leyes]].
+  en: See [[simplificar-con-leyes]].

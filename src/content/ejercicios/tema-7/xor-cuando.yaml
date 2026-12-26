@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- o-exclusiva
+enunciado:
+  es: ¿Cuándo vale 1 a ⊕ b?
+  en: When is a ⊕ b equal to 1?
+opciones:
+- texto:
+    es: Cuando alguna vale 1, o las dos
+    en: When either is 1, or both
+  porque:
+    es: Eso es OR.
+    en: That is OR.
+- texto:
+    es: Cuando ninguna vale 1
+    en: When neither is 1
+  porque:
+    es: Eso es NOR.
+    en: That is NOR.
+- texto:
+    es: Cuando a y b son distintas
+    en: When a and b are different
+  correcta: true
+  porque:
+    es: 01 y 10.
+    en: 01 and 10.
+- texto:
+    es: Cuando a y b son iguales
+    en: When a and b are equal
+  porque:
+    es: Eso es XNOR.
+    en: That is XNOR.
+pistas:
+- es: 'Es la o exclusiva: una u otra.'
+  en: 'It is the exclusive or: one or the other.'
+explicacion:
+  es: Ver [[o-exclusiva]].
+  en: See [[o-exclusiva]].

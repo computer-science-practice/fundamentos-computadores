@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- simplificar-con-leyes
+enunciado:
+  es: Simplifica f = a'b'c' + a'b'c + a'bc + abc hasta una suma mínima.
+  en: Simplify f = a'b'c' + a'b'c + a'bc + abc to a minimal sum.
+variables:
+- a
+- b
+- c
+solucion: a'b' + bc
+forma: minima
+pistas:
+- es: Busca dos productos que solo se diferencien en una variable.
+  en: Look for two products that differ in only one variable.
+explicacion:
+  es: a'b'c' + a'b'c + a'bc + abc = a'b'(c' + c) + bc(a' + a) = a'b' + bc. Ver [[simplificar-con-leyes]].
+  en: a'b'c' + a'b'c + a'bc + abc = a'b'(c' + c) + bc(a' + a) = a'b' + bc. See [[simplificar-con-leyes]].

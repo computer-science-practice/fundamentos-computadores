@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nand-y-nor
+- o-exclusiva
+enunciado:
+  es: ¿Qué función es (ab)'(a + b)?
+  en: Which function is (ab)'(a + b)?
+opciones:
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Con 00 vale 0.
+    en: With 00 it is 0.
+- texto:
+    es: (a ⊕ b)'
+    en: (a ⊕ b)'
+  porque:
+    es: Con 00 daría 1, y a + b es 0.
+    en: With 00 it would give 1, and a + b is 0.
+- texto:
+    es: (a + b)'
+    en: (a + b)'
+  porque:
+    es: Con 01 daría 0.
+    en: With 01 it would give 0.
+- texto:
+    es: a ⊕ b
+    en: a ⊕ b
+  correcta: true
+  porque:
+    es: Alguna vale 1, pero no las dos.
+    en: Either is 1, but not both.
+pistas:
+- es: 'Léelo: "no las dos" y "alguna".'
+  en: 'Read it: "not both" and "either".'
+explicacion:
+  es: Ver [[o-exclusiva]].
+  en: See [[o-exclusiva]].

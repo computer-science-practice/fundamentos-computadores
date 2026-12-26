@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- prioridad-de-operaciones
+- operaciones-logicas
+enunciado:
+  es: ¿Cuánto vale ab' + bc con a = 1, b = 1 y c = 0?
+  en: What is ab' + bc with a = 1, b = 1 and c = 0?
+base: 2
+solucion: '0'
+cifras: 1
+pistas:
+- es: Primero las negaciones, después los productos y al final las sumas.
+  en: First the negations, then the products and finally the sums.
+explicacion:
+  es: 1·1' + 1·0 = 0. Ver [[prioridad-de-operaciones]].
+  en: 1·1' + 1·0 = 0. See [[prioridad-de-operaciones]].

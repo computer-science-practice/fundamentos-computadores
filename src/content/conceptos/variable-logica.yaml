@@ -1,0 +1,10 @@
+nombre: { es: "Variable lógica", en: "Logic variable" }
+tipo: definicion
+definicion:
+  es: "Letra que solo puede valer 0 o 1."
+  en: "Letter that can only be 0 or 1."
+ejemplo:
+  es: "l = 1 si llueve y l = 0 si no."
+  en: "l = 1 if it is raining and l = 0 if not."
+alias: { es: ["variable booleana", "variable binaria"], en: ["Boolean variable", "binary variable"] }
+relacionados: [operaciones-logicas, funcion-logica]

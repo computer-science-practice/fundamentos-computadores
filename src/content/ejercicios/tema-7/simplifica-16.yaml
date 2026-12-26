@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: Simplifica f = (a + b)(a + c)(a + d) hasta una suma mínima.
+  en: Simplify f = (a + b)(a + c)(a + d) to a minimal sum.
+variables:
+- a
+- b
+- c
+- d
+solucion: a + bcd
+forma: minima
+pistas:
+- es: Distributiva de la suma, dos veces.
+  en: Distributive law of the sum, twice.
+explicacion:
+  es: (a + b)(a + c)(a + d) = (a + bc)(a + d) = a + bcd. Ver [[leyes-del-algebra-de-boole]].
+  en: (a + b)(a + c)(a + d) = (a + bc)(a + d) = a + bcd. See [[leyes-del-algebra-de-boole]].

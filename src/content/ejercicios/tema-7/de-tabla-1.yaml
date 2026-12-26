@@ -1,0 +1,62 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- forma-canonica
+- mintermino
+enunciado:
+  es: 'Escribe la forma canónica de f.
+
+
+    | a | b | c | f |
+
+    | --- | --- | --- | --- |
+
+    | 0 | 0 | 0 | 1 |
+
+    | 0 | 0 | 1 | 0 |
+
+    | 0 | 1 | 0 | 0 |
+
+    | 0 | 1 | 1 | 1 |
+
+    | 1 | 0 | 0 | 0 |
+
+    | 1 | 0 | 1 | 1 |
+
+    | 1 | 1 | 0 | 0 |
+
+    | 1 | 1 | 1 | 0 |'
+  en: 'Write the canonical form of f.
+
+
+    | a | b | c | f |
+
+    | --- | --- | --- | --- |
+
+    | 0 | 0 | 0 | 1 |
+
+    | 0 | 0 | 1 | 0 |
+
+    | 0 | 1 | 0 | 0 |
+
+    | 0 | 1 | 1 | 1 |
+
+    | 1 | 0 | 0 | 0 |
+
+    | 1 | 0 | 1 | 1 |
+
+    | 1 | 1 | 0 | 0 |
+
+    | 1 | 1 | 1 | 0 |'
+variables:
+- a
+- b
+- c
+solucion: a'b'c' + a'bc + ab'c
+forma: canonica
+pistas:
+- es: Mira solo las filas en que f vale 1.
+  en: Look only at the rows where f is 1.
+explicacion:
+  es: 000 → a'b'c', 011 → a'bc, 101 → ab'c. Ver [[forma-canonica]].
+  en: 000 → a'b'c', 011 → a'bc, 101 → ab'c. See [[forma-canonica]].

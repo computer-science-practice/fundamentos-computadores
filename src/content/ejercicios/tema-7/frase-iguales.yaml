@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- de-enunciado-a-funcion
+- o-exclusiva
+enunciado:
+  es: Dos números de 2 bits, ab y cd, se comparan. Escribe la función que vale 1 si son iguales. Vale
+    cualquier expresión.
+  en: Two 2-bit numbers, ab and cd, are compared. Write the function that is 1 if they are equal. Any
+    expression is accepted.
+variables:
+- a
+- b
+- c
+- d
+solucion: (a⊕c)'(b⊕d)'
+pistas:
+- es: Tienen que coincidir a con c, y b con d.
+  en: a must match c, and b must match d.
+explicacion:
+  es: (a ⊕ c)'(b ⊕ d)'. Ver [[de-enunciado-a-funcion]].
+  en: (a ⊕ c)'(b ⊕ d)'. See [[de-enunciado-a-funcion]].

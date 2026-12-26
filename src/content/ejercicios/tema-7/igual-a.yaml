@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- funciones-iguales
+- absorcion
+enunciado:
+  es: ¿Cuál es la misma función que a + b?
+  en: Which one is the same function as a + b?
+opciones:
+- texto:
+    es: a'b + ab'
+    en: a'b + ab'
+  porque:
+    es: 'Es el XOR: con 11 vale 0.'
+    en: 'It is XOR: with 11 it is 0.'
+- texto:
+    es: (a'b')' + ab' + a'
+    en: (a'b')' + ab' + a'
+  porque:
+    es: Con 00 vale 1.
+    en: With 00 it is 1.
+- texto:
+    es: a + ab
+    en: a + ab
+  porque:
+    es: Eso es a.
+    en: That is a.
+- texto:
+    es: a + a'b
+    en: a + a'b
+  correcta: true
+  porque:
+    es: Si a es 0, a'b es b.
+    en: If a is 0, a'b is b.
+pistas:
+- es: Haz la tabla o usa la absorción.
+  en: Make the table or use absorption.
+explicacion:
+  es: Ver [[absorcion]].
+  en: See [[absorcion]].

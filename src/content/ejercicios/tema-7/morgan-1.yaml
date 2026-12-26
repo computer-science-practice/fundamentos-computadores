@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- leyes-de-de-morgan
+enunciado:
+  es: Escribe (ab'c)' como suma de productos.
+  en: Write (ab'c)' as a sum of products.
+variables:
+- a
+- b
+- c
+solucion: a' + b + c'
+forma: suma
+pistas:
+- es: Empieza por la negación de fuera.
+  en: Start with the outermost negation.
+explicacion:
+  es: (ab'c)' = a' + b + c'. Ver [[leyes-de-de-morgan]].
+  en: (ab'c)' = a' + b + c'. See [[leyes-de-de-morgan]].

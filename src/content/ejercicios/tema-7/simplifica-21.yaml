@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- leyes-del-algebra-de-boole
+enunciado:
+  es: Simplifica f = (a + b + c)(a + b + c')d hasta una suma mínima.
+  en: Simplify f = (a + b + c)(a + b + c')d to a minimal sum.
+variables:
+- a
+- b
+- c
+- d
+solucion: ad + bd
+forma: minima
+pistas:
+- es: Los dos paréntesis solo se diferencian en c.
+  en: The two parentheses differ only in c.
+explicacion:
+  es: (a + b + c)(a + b + c')d = (a + b + cc')d = (a + b)d = ad + bd. Ver [[leyes-del-algebra-de-boole]].
+  en: (a + b + c)(a + b + c')d = (a + b + cc')d = (a + b)d = ad + bd. See [[leyes-del-algebra-de-boole]].

@@ -1,0 +1,202 @@
+---
+title: 'Topic 7. Boolean algebra and logic functions'
+description: 'The AND, OR and NOT operations, truth tables, the laws for simplifying and the two ways of writing a logic function.'
+sidebar:
+  label: '7. Boolean algebra and logic functions'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The greenhouse window opens by itself **if it is hot and it is not raining**, or if someone presses the button. A computer does not understand the sentence, but it does understand this: c = 1 if it is hot, l = 1 if it is raining, b = 1 if the button is pressed, and
+
+**v = c l' + b**
+
+That is Boolean algebra: calculations with only two values, 0 and 1. All the circuits of a computer are designed with them. Anyone who knows [propositional logic](https://computer-science-practice.github.io/logica/en/) will recognise the same ideas with other symbols; here they are explained from scratch.
+
+## The three operations
+
+<Explica concepto="variable-logica">
+
+A **logic variable** can only be **0** or **1**: no or yes, off or on, false or true. It is written with a letter: a, b, c…
+
+</Explica>
+
+<Explica concepto="operaciones-logicas">
+
+Three operations are done with variables:
+
+- **NOT** (negation), a': it flips it. 0' = 1 and 1' = 0. It is also written with a line above.
+- **AND** (product), ab: it is 1 only if **both** are 1.
+- **OR** (sum), a + b: it is 1 if **either** is 1, or both.
+
+| a | b | ab | a + b |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 1 |
+
+The product is the usual one. The sum, almost: **1 + 1 = 1**, because "yes or yes" is yes. It is not the binary addition from topic 3.
+
+</Explica>
+
+<Explica concepto="prioridad-de-operaciones">
+
+First come the negations, then the products and finally the sums. Parentheses overrule everything.
+
+**Example.** In a + bc', with a = 0, b = 1 and c = 0: c' = 1, bc' = 1 and 0 + 1 = **1**.
+
+Be careful where the negation goes: (ab)' negates the result of the product, and a'b' negates each variable first. They are not the same.
+
+</Explica>
+
+## Functions and tables
+
+<Explica concepto="funcion-logica">
+
+A **logic function** gives a 0 or a 1 for each combination of values of its variables. v = cl' + b is a function of three variables: c, l and b.
+
+</Explica>
+
+<Explica concepto="tabla-de-verdad">
+
+The **truth table** says everything about a function: one row for each combination of the variables and, next to it, its value. With n variables there are **2ⁿ rows**, and they are written in the order of counting in binary, so as not to forget any.
+
+| c | l | b | cl' | v = cl' + b |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 1 |
+| 0 | 1 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 1 |
+| 1 | 0 | 1 | 1 | 1 |
+| 1 | 1 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 0 | 1 |
+
+A column for each part, such as cl', helps avoid mistakes.
+
+</Explica>
+
+<Explica concepto="de-enunciado-a-funcion">
+
+To turn a sentence into a function, give a variable to each condition, saying **what the 1 means**, and replace the words: "and" and "but" are a product; "or", a sum; "not" and "without", a negation.
+
+**Example.** "It waters at night, if the soil is dry or the button is pressed", with n = 1 at night, s = 1 dry soil, b = 1 button: **r = n(s + b)**. The parentheses are needed: "at night" applies to both things.
+
+</Explica>
+
+## The laws
+
+<Explica concepto="leyes-del-algebra-de-boole">
+
+These equalities always hold, and they are checked with a table. They come in pairs: swapping sums for products and zeros for ones, one gives the other.
+
+| Law | With sums | With products |
+|---|---|---|
+| Identity | a + 0 = a | a · 1 = a |
+| Domination | a + 1 = 1 | a · 0 = 0 |
+| Repetition | a + a = a | a · a = a |
+| Complement | a + a' = 1 | a · a' = 0 |
+| Commutative | a + b = b + a | ab = ba |
+| Associative | a + (b + c) = (a + b) + c | a(bc) = (ab)c |
+| Distributive | a + bc = (a + b)(a + c) | a(b + c) = ab + ac |
+
+And double negation: a'' = a. The distributive law of the sum, a + bc = (a + b)(a + c), is the only surprising one: with ordinary numbers it is false.
+
+</Explica>
+
+<Explica concepto="absorcion">
+
+**Absorption** removes what is not needed:
+
+- a + ab = a. If a is 1, the rest does not matter; if it is 0, ab is 0 too.
+- a + a'b = a + b. When a'b matters, a is 0, so a' is not needed.
+
+</Explica>
+
+<Explica concepto="leyes-de-de-morgan">
+
+**De Morgan's laws** say how a product and a sum are negated: each part is negated and **the operation is swapped**.
+
+- (ab)' = a' + b'
+- (a + b)' = a'b'
+
+"It is not true that it is raining and cold" is the same as "it is not raining or it is not cold".
+
+**Example.** (a + b'c)' = a'(b'c)' = **a'(b + c')**. Work from the outside in.
+
+</Explica>
+
+<Explica concepto="funciones-iguales">
+
+Two different expressions may be **the same function**. There are two ways to prove it: they have the same table, or you go from one to the other with the laws. To see that they are **not**, **one** combination where they give different values is enough.
+
+</Explica>
+
+## More operations
+
+<Explica concepto="nand-y-nor">
+
+**NAND** is the negated AND, (ab)', and **NOR** the negated OR, (a + b)'. NAND is 0 only if both are 1; NOR is 1 only if both are 0. Topic 8 shows why they matter: with either one of them all the others can be built.
+
+</Explica>
+
+<Explica concepto="o-exclusiva">
+
+**XOR**, the exclusive or, a ⊕ b, is 1 if the two are **different**. **XNOR**, its negation, is 1 if they are **equal**.
+
+| a | b | (ab)' | (a + b)' | a ⊕ b | (a ⊕ b)' |
+|---|---|---|---|---|---|
+| 0 | 0 | 1 | 1 | 0 | 1 |
+| 0 | 1 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 0 | 0 | 1 |
+
+a ⊕ b = a'b + ab'. Three useful facts: a ⊕ 0 = a, a ⊕ 1 = a' and a ⊕ a = 0. With several variables, it is 1 if the number of ones is **odd**: it is the parity bit from topic 6. When it appears with other operations, here it is done after the products and before the sums.
+
+</Explica>
+
+## From the table to the expression
+
+<Explica concepto="mintermino">
+
+A **minterm** is the product of **all** the variables, each one negated or not. It is 1 in **a single row**: the one with its values. It is named with the number of that row in decimal: with a, b and c, m₅ is row 101, that is, ab'c.
+
+</Explica>
+
+<Explica concepto="suma-de-productos">
+
+A **sum of products** is just that: products of variables, negated or not, added together. ab' + c is one; a(b + c) and (ab)' + c are not.
+
+</Explica>
+
+<Explica concepto="forma-canonica">
+
+The **canonical form** of a function is the sum of its minterms: one for each row where it is 1. It is read straight from the table.
+
+**Example.** The window is 1 in rows 001, 011, 100, 101 and 111:
+
+v = c'l'b + c'lb + cl'b' + cl'b + clb
+
+It is correct, and much longer than cl' + b. Each function has **only one** canonical form: it is useful for comparing.
+
+</Explica>
+
+<Explica concepto="simplificar-con-leyes">
+
+Fewer letters mean fewer parts in the circuit. The goal is a **minimal sum**: a sum of products with as few products as possible and, if tied, with the fewest letters.
+
+The most used step joins two products that differ in only one variable: **ab + ab' = a(b + b') = a**.
+
+**Example.** a'bc + abc + ab' = bc(a' + a) + ab' = **bc + ab'**
+
+A product can be used twice, because x + x = x: a'b'c + a'bc + abc = (a'b'c + a'bc) + (a'bc + abc) = **a'c + bc**.
+
+With the laws you need a good eye, and you do not know whether you have finished. Topic 9 has a method that never fails.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 7](../../ejercicios/tema-7/) negation can be written a', !a or NOT a, and any expression that is the same function is accepted, unless a specific form is asked for.

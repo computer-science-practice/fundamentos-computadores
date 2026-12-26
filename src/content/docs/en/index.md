@@ -40,7 +40,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Combinational circuits
 
-7. Boolean algebra and logic functions
+7. [Boolean algebra and logic functions](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
 8. Logic gates
 9. Simplifying with Karnaugh maps
 10. Blocks that select and encode
