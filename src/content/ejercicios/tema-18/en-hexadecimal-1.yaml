@@ -1,0 +1,92 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-programa
+- descodificar-una-instruccion
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 00 | 1005 |
+
+    | 01 | 1406 |
+
+    | 02 | 5400 |
+
+    | 03 | 2405 |
+
+    | 04 | 0000 |
+
+    | 05 | 000E |
+
+    | 06 | 0009 |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción, en decimal.'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 00 | 1005 |
+
+    | 01 | 1406 |
+
+    | 02 | 5400 |
+
+    | 03 | 2405 |
+
+    | 04 | 0000 |
+
+    | 05 | 000E |
+
+    | 06 | 0009 |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction, in decimal.'
+columnas:
+- es: Tras
+  en: After
+- R0
+- R1
+- M[5]
+filas:
+- - es: 1.ª
+    en: '1'
+  - ?14
+  - ?0
+  - ?14
+- - es: 2.ª
+    en: '2'
+  - ?14
+  - ?9
+  - ?14
+- - es: 3.ª
+    en: '3'
+  - ?14
+  - ?23
+  - ?14
+- - es: 4.ª
+    en: '4'
+  - ?14
+  - ?23
+  - ?23
+- - es: 5.ª
+    en: '5'
+  - ?14
+  - ?23
+  - ?23
+casillas: dec
+titulos: true
+pistas:
+- es: Descodifica primero todo el programa.
+  en: Decode the whole program first.
+explicacion:
+  es: 1005 es LOAD R0, 5; 5400, ADD R1, R0; 2405, STORE R1, 5. Ver [[seguir-un-programa]].
+  en: 1005 is LOAD R0, 5; 5400, ADD R1, R0; 2405, STORE R1, 5. See [[seguir-un-programa]].

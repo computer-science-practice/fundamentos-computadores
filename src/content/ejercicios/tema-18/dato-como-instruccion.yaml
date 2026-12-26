@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descodificar-una-instruccion
+- programa-almacenado
+enunciado:
+  es: Por error, el PC llega a una posición que guarda el número 4096. ¿Qué instrucción ejecuta Brote?
+  en: By mistake, the PC reaches a position that stores number 4096. Which instruction does Brote execute?
+opciones:
+- texto:
+    es: LOAD R0, 0
+    en: LOAD R0, 0
+  correcta: true
+  porque:
+    es: 4096 = 1000 en hexadecimal.
+    en: 4096 = 1000 in hexadecimal.
+- texto:
+    es: HALT
+    en: HALT
+  porque:
+    es: Sería un número menor que 4096.
+    en: That would be a number below 4096.
+- texto:
+    es: Ninguna
+    en: None
+  porque:
+    es: Toda palabra es una instrucción si el PC llega a ella.
+    en: Every word is an instruction if the PC reaches it.
+- texto:
+    es: MOV R0, R0
+    en: MOV R0, R0
+  porque:
+    es: Es 4000 en hexadecimal, no en decimal.
+    en: That is 4000 in hexadecimal, not in decimal.
+pistas:
+- es: 'Pasa 4096 a hexadecimal: es 2^{12}.'
+  en: 'Convert 4096 to hexadecimal: it is 2^{12}.'
+explicacion:
+  es: Ver [[descodificar-una-instruccion]].
+  en: See [[descodificar-una-instruccion]].

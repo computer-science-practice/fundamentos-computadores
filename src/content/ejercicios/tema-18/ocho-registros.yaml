@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- formato-de-instruccion
+enunciado:
+  es: Se quiere un Brote con 8 registros, con las mismas instrucciones y palabras de 16 bits. ¿Cuántos
+    bits quedarían para la dirección?
+  en: Someone wants a Brote with 8 registers, with the same instructions and 16-bit words. How many bits
+    would be left for the address?
+base: 10
+solucion: '6'
+pistas:
+- es: Para decir uno de 8 registros hacen falta 3 bits, y hay dos registros.
+  en: Naming one of 8 registers takes 3 bits, and there are two registers.
+explicacion:
+  es: '16 − 4 − 3 − 3 = 6: solo se llegaría a 64 posiciones. Ver [[formato-de-instruccion]].'
+  en: '16 − 4 − 3 − 3 = 6: only 64 positions could be reached. See [[formato-de-instruccion]].'

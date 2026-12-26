@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclo-de-instruccion
+enunciado:
+  es: Brote va con un reloj de 50 MHz. ¿Cuántos nanosegundos tarda un programa que ejecuta 40 instrucciones?
+  en: Brote runs with a 50 MHz clock. How many nanoseconds does a program that executes 40 instructions
+    take?
+base: 10
+solucion: '2400'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: 50 MHz son 20 ns por ciclo.
+  en: 50 MHz is 20 ns per cycle.
+explicacion:
+  es: 40 · 3 = 120 ciclos, y 120 · 20 = 2400 ns. Ver [[ciclo-de-instruccion]].
+  en: 40 · 3 = 120 cycles, and 120 · 20 = 2400 ns. See [[ciclo-de-instruccion]].

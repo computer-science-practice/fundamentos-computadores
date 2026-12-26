@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contador-de-programa
+enunciado:
+  es: ¿Qué guarda el PC?
+  en: What does the PC store?
+opciones:
+- texto:
+    es: La dirección de la próxima instrucción
+    en: The address of the next instruction
+  correcta: true
+  porque:
+    es: Con ella se lee la memoria en la búsqueda.
+    en: It is used to read the memory in the fetch.
+- texto:
+    es: La instrucción que se está ejecutando
+    en: The instruction being executed
+  porque:
+    es: Esa está en el IR.
+    en: That one is in the IR.
+- texto:
+    es: El número de instrucciones del programa
+    en: The number of instructions in the program
+  porque:
+    es: Eso no se guarda en ningún sitio.
+    en: That is not stored anywhere.
+- texto:
+    es: El último resultado de la ALU
+    en: The last result of the ALU
+  porque:
+    es: Va a un registro de R0 a R3.
+    en: It goes to a register from R0 to R3.
+pistas:
+- es: PC viene de *program counter*.
+  en: PC stands for program counter.
+explicacion:
+  es: Ver [[contador-de-programa]].
+  en: See [[contador-de-programa]].

@@ -1,0 +1,7 @@
+nombre: { es: "Instrucción", en: "Instruction" }
+tipo: definicion
+definicion:
+  es: "Orden sencilla que un procesador sabe cumplir, guardada en la memoria como un número."
+  en: "Simple order that a processor can carry out, stored in memory as a number."
+alias: { es: ["juego de instrucciones"], en: ["instruction set"] }
+relacionados: [brote, formato-de-instruccion]

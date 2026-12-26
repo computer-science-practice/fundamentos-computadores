@@ -1,0 +1,12 @@
+nombre: { es: "Codificar una instrucción", en: "Encoding an instruction" }
+tipo: metodo
+definicion:
+  es: "Rellenar los campos en binario y pasar los 16 bits a hexadecimal."
+  en: "Fill in the fields in binary and convert the 16 bits to hexadecimal."
+ejemplo:
+  es: "ADD R2, R1 → 5900"
+  en: "ADD R2, R1 → 5900"
+relacionados: [formato-de-instruccion, binario-y-hexadecimal]
+errores:
+  - es: "Poner Rd y Rs como dos cifras hexadecimales: juntos son una sola."
+    en: "Writing Rd and Rs as two hexadecimal digits: together they are just one."

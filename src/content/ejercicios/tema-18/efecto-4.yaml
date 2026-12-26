@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- instruccion
+enunciado:
+  es: R1 = 8 y R2 = 5. ¿Cuánto vale R1 después de MOV R2, R1?
+  en: R1 = 8 and R2 = 5. What is R1 after MOV R2, R1?
+base: 10
+solucion: '8'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: 'R1 es el origen: no cambia. Ver [[instruccion]].'
+  en: 'R1 is the source: it does not change. See [[instruccion]].'

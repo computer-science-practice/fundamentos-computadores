@@ -1,0 +1,41 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- controlador-de-brote
+- ordenes
+enunciado:
+  es: ¿Qué órdenes están a 1 en la ejecución de cada una?
+  en: Which orders are 1 in the execution of each one?
+columnas:
+- es: Instrucción
+  en: Instruction
+- es: Cargar PC
+  en: Load PC
+- es: Escribir registro
+  en: Write register
+- es: Escribir memoria
+  en: Write memory
+filas:
+- - STORE R0, 8
+  - ?0
+  - ?0
+  - ?1
+- - LOAD R0, 8
+  - ?0
+  - ?1
+  - ?0
+- - JMP 8
+  - ?1
+  - ?0
+  - ?0
+- - SET R0, 8
+  - ?0
+  - ?1
+  - ?0
+titulos: true
+pistas:
+- es: ¿Qué cambia cada instrucción?
+  en: What does each instruction change?
+explicacion:
+  es: Ver [[controlador-de-brote]].
+  en: See [[controlador-de-brote]].

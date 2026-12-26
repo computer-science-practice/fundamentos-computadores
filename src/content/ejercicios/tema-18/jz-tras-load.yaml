@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- indicadores-de-brote
+- salto
+enunciado:
+  es: Un programa hace LOAD R0, 9 y JZ 7, para saltar si la posición 9 guarda un 0. No funciona. ¿Qué
+    instrucción falta entre las dos?
+  en: A program does LOAD R0, 9 and JZ 7, to jump if position 9 stores a 0. It does not work. Which instruction
+    is missing between the two?
+opciones:
+- texto:
+    es: OR R0, R0
+    en: OR R0, R0
+  correcta: true
+  porque:
+    es: No cambia R0, pero actualiza Z.
+    en: It does not change R0, but it updates Z.
+- texto:
+    es: SUB R0, R0
+    en: SUB R0, R0
+  porque:
+    es: 'Siempre da 0: saltaría siempre.'
+    en: 'It always gives 0: it would always jump.'
+- texto:
+    es: MOV R0, R0
+    en: MOV R0, R0
+  porque:
+    es: MOV no toca los indicadores.
+    en: MOV does not touch the flags.
+- texto:
+    es: LOAD R0, [R0]
+    en: LOAD R0, [R0]
+  porque:
+    es: Ni toca los indicadores ni conserva R0.
+    en: It neither touches the flags nor keeps R0.
+pistas:
+- es: Tiene que calcular y dejar R0 igual.
+  en: It has to compute and leave R0 the same.
+explicacion:
+  es: LOAD no cambia Z. Ver [[indicadores-de-brote]].
+  en: LOAD does not change Z. See [[indicadores-de-brote]].

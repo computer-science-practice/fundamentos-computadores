@@ -60,7 +60,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### The computer
 
-18. A simple processor
+18. [A simple processor](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/) · [exam](ejercicios/tema-18/examen/)
 19. Programming in machine code and assembly
 20. How computers are made faster
 

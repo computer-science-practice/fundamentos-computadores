@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- programa-almacenado
+enunciado:
+  es: A un programa le falta el HALT, y detrás de su última instrucción está el dato 21, que es 0015 en
+    hexadecimal. ¿Qué hace Brote?
+  en: A program is missing its HALT, and right after its last instruction there is the data 21, which
+    is 0015 in hexadecimal. What does Brote do?
+opciones:
+- texto:
+    es: Carga 21 en R0
+    en: It loads 21 into R0
+  porque:
+    es: Para eso haría falta un LOAD o un SET.
+    en: That would take a LOAD or a SET.
+- texto:
+    es: Se salta el dato, porque no es una instrucción
+    en: It skips the data, because it is not an instruction
+  porque:
+    es: 'No puede saberlo: en la memoria todo son números.'
+    en: 'It cannot know: in memory everything is a number.'
+- texto:
+    es: Da un error
+    en: It gives an error
+  porque:
+    es: Las 16 cifras son códigos válidos.
+    en: All 16 digits are valid codes.
+- texto:
+    es: Lo toma por un HALT y para
+    en: It takes it for a HALT and stops
+  correcta: true
+  porque:
+    es: La primera cifra es 0, el código de HALT. Ha parado por casualidad.
+    en: The first digit is 0, the code of HALT. It stopped by chance.
+pistas:
+- es: ¿Qué instrucción empieza por 0?
+  en: Which instruction starts with 0?
+explicacion:
+  es: Ver [[seguir-un-programa]].
+  en: See [[seguir-un-programa]].

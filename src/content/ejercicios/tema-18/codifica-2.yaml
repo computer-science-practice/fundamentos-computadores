@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica SUB R0, R2 en hexadecimal.
+  en: Encode SUB R0, R2 in hexadecimal.
+base: 16
+solucion: '6200'
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 011 0 00 10 0 000  0000 = 6200. Ver [[codificar-una-instruccion]].
+  en: 011 0 00 10 0 000  0000 = 6200. See [[codificar-una-instruccion]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- contador-de-programa
+enunciado:
+  es: El PC vale 255 y Brote ejecuta un ADD. ¿Cuánto vale el PC después?
+  en: The PC is 255 and Brote executes an ADD. What is the PC afterwards?
+base: 10
+solucion: '0'
+pistas:
+- es: El PC tiene 8 bits.
+  en: The PC has 8 bits.
+explicacion:
+  es: '255 + 1 no cabe en 8 bits: da la vuelta. Ver [[contador-de-programa]].'
+  en: '255 + 1 does not fit in 8 bits: it wraps around. See [[contador-de-programa]].'

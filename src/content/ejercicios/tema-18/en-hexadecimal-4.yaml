@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- descodificar-una-instruccion
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 00 | 1006 |
+
+    | 01 | 1407 |
+
+    | 02 | 6100 |
+
+    | 03 | F005 |
+
+    | 04 | 2406 |
+
+    | 05 | 0000 |
+
+    | 06 | 0019 |
+
+    | 07 | 0012 |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuánto vale M[6] al parar?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 00 | 1006 |
+
+    | 01 | 1407 |
+
+    | 02 | 6100 |
+
+    | 03 | F005 |
+
+    | 04 | 2406 |
+
+    | 05 | 0000 |
+
+    | 06 | 0019 |
+
+    | 07 | 0012 |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    What is M[6] when it stops?'
+base: 10
+solucion: '18'
+pistas:
+- es: Descodifica primero todo el programa.
+  en: Decode the whole program first.
+explicacion:
+  es: 'Compara M[6] y M[7]: 25 − 18 no es negativo, así que guarda R1 en M[6]. Ver [[seguir-un-programa]].'
+  en: 'It compares M[6] and M[7]: 25 − 18 is not negative, so it stores R1 in M[6]. See [[seguir-un-programa]].'

@@ -1,0 +1,19 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- indicadores-de-brote
+enunciado:
+  es: R0 = 9 y R1 = 9. Se ejecuta SUB R0, R1. ¿Cómo quedan los indicadores?
+  en: R0 = 9 and R1 = 9. SUB R0, R1 is executed. What are the flags?
+columnas:
+- Z
+- N
+filas:
+- - ?1
+  - ?0
+pistas:
+- es: Mira el resultado de la resta.
+  en: Look at the result of the subtraction.
+explicacion:
+  es: 9 − 9 = 0. Ver [[indicadores-de-brote]].
+  en: 9 − 9 = 0. See [[indicadores-de-brote]].

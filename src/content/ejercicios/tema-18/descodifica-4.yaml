@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: ¿Qué instrucción es E007?
+  en: Which instruction is E007?
+opciones:
+- texto:
+    es: JZ 112
+    en: JZ 112
+  porque:
+    es: Sería E070.
+    en: That would be E070.
+- texto:
+    es: JMP 7
+    en: JMP 7
+  porque:
+    es: Sería D007.
+    en: That would be D007.
+- texto:
+    es: JZ 7
+    en: JZ 7
+  correcta: true
+  porque:
+    es: 111 0 00 00 0 000  0111.
+    en: 111 0 00 00 0 000  0111.
+- texto:
+    es: JN 7
+    en: JN 7
+  porque:
+    es: Sería F007.
+    en: That would be F007.
+pistas:
+- es: 'Pasa la segunda cifra a binario: son Rd y Rs.'
+  en: 'Convert the second digit to binary: it is Rd and Rs.'
+explicacion:
+  es: E007 = JZ 7. Ver [[descodificar-una-instruccion]].
+  en: E007 = JZ 7. See [[descodificar-una-instruccion]].

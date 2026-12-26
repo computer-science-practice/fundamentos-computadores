@@ -1,0 +1,7 @@
+nombre: { es: "Formato de instrucción", en: "Instruction format" }
+tipo: definicion
+definicion:
+  es: "Qué significa cada bit de una instrucción. En Brote: código de operación, 4 bits; Rd, 2; Rs, 2; dirección o número, 8."
+  en: "What each bit of an instruction means. In Brote: operation code, 4 bits; Rd, 2; Rs, 2; address or number, 8."
+alias: { es: ["código de operación"], en: ["operation code", "opcode"] }
+relacionados: [instruccion, codificar-una-instruccion, descodificar-una-instruccion]

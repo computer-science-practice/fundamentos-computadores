@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- salto
+enunciado:
+  es: ¿Cuántos ciclos tarda un JZ cuando no salta?
+  en: How many cycles does a JZ take when it does not jump?
+base: 10
+solucion: '3'
+pistas:
+- es: Hay que buscarla y descodificarla igual.
+  en: It has to be fetched and decoded all the same.
+explicacion:
+  es: Los tres de siempre. Ver [[ciclo-de-instruccion]].
+  en: The usual three. See [[ciclo-de-instruccion]].

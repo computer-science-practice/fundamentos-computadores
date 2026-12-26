@@ -1,0 +1,56 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: 'Al empezar, R0 = −4, R1 = 3, y los demás, 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | MOV R2, R0 |
+
+    | 1 | SUB R2, R1 |
+
+    | 2 | JN 4 |
+
+    | 3 | HALT |
+
+    | 4 | MOV R0, R1 |
+
+    | 5 | HALT |
+
+
+    ¿Cuánto vale R0 al parar?'
+  en: 'At the start, R0 = −4, R1 = 3, and the others, 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | MOV R2, R0 |
+
+    | 1 | SUB R2, R1 |
+
+    | 2 | JN 4 |
+
+    | 3 | HALT |
+
+    | 4 | MOV R0, R1 |
+
+    | 5 | HALT |
+
+
+    What is R0 when it stops?'
+base: 10
+solucion: '3'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: Deja en R0 el mayor de los dos. Ver [[seguir-un-programa]].
+  en: It leaves the greater of the two in R0. See [[seguir-un-programa]].

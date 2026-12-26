@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- controlador-de-brote
+enunciado:
+  es: ¿Qué condiciones necesita mirar el controlador?
+  en: Which conditions does the controller need to look at?
+opciones:
+- texto:
+    es: El código de operación, Z y N
+    en: The operation code, Z and N
+  correcta: true
+  porque:
+    es: Z y N le hacen falta para JZ y JN.
+    en: It needs Z and N for JZ and JN.
+- texto:
+    es: El contenido de R0 a R3
+    en: The contents of R0 to R3
+  porque:
+    es: Los datos no pasan por el controlador.
+    en: Data do not go through the controller.
+- texto:
+    es: Los 16 bits del dato leído
+    en: The 16 bits of the data read
+  porque:
+    es: Van a un registro.
+    en: They go to a register.
+- texto:
+    es: El valor del PC
+    en: The value of the PC
+  porque:
+    es: Va a la memoria, no al controlador.
+    en: It goes to the memory, not to the controller.
+pistas:
+- es: ¿Qué decide lo que se hace en la ejecución?
+  en: What decides what is done in the execution?
+explicacion:
+  es: Ver [[controlador-de-brote]].
+  en: See [[controlador-de-brote]].

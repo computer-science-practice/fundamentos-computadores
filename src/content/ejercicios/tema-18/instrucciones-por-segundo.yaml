@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclo-de-instruccion
+enunciado:
+  es: Con un reloj de 60 MHz, ¿cuántos millones de instrucciones ejecuta Brote por segundo?
+  en: With a 60 MHz clock, how many million instructions does Brote execute per second?
+base: 10
+solucion: '20'
+pistas:
+- es: Cada instrucción gasta tres ciclos.
+  en: Each instruction takes three cycles.
+explicacion:
+  es: 60 ÷ 3 = 20. Ver [[ciclo-de-instruccion]].
+  en: 60 ÷ 3 = 20. See [[ciclo-de-instruccion]].

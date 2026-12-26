@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "El PC da la dirección a la memoria, y el dato que sale entra en el IR. El PC vuelve a sí mismo a través de un sumador de 1.|The PC gives the address to the memory, and the data coming out go into the IR. The PC goes back to itself through an adder of 1."
+piezas:
+  m1: { tipo: bloque, nombre: "+1", izquierda: ['a:'], derecha: ['q:'], ancho: 50, en: [0, 0.2] }
+  pc: { tipo: bloque, nombre: PC, izquierda: ['e:'], derecha: ['s:'], reloj: true, ancho: 70, alto: 56, en: [1, 0] }
+  m: { tipo: bloque, nombre: "Memoria|Memory", izquierda: ['d:'], derecha: ['q:'], ancho: 110, alto: 80, en: [2, -0.45] }
+  ir: { tipo: bloque, nombre: IR, izquierda: ['e:'], derecha: ['s:'], reloj: true, ancho: 70, alto: 56, en: [3, 0] }
+cables: [{ de: m1.q, a: pc.e, bits: 8 }, { de: pc.s, a: m.d, bits: 8 }, { de: m.q, a: ir.e, bits: 16 }, { de: pc.s, a: m1.a }]

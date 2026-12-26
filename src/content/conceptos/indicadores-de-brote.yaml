@@ -1,0 +1,9 @@
+nombre: { es: "Indicadores de Brote", en: "Flags in Brote" }
+tipo: regla
+definicion:
+  es: "Z (fue cero) y N (fue negativo) solo cambian con ADD, SUB, AND, OR, NOT y SHR."
+  en: "Z (it was zero) and N (it was negative) only change with ADD, SUB, AND, OR, NOT and SHR."
+relacionados: [indicadores, salto]
+errores:
+  - es: "Esperar que LOAD o SET cambien Z."
+    en: "Expecting LOAD or SET to change Z."

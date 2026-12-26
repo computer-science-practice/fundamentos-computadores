@@ -1,0 +1,7 @@
+tipo: circuito
+descripcion: "El banco de registros recibe los números d y s, y da Rd y Rs a la ALU. El resultado vuelve al banco, y la ALU da además Z y N.|The register file receives numbers d and s, and gives Rd and Rs to the ALU. The result goes back to the file, and the ALU also gives Z and N."
+piezas:
+  b: { tipo: bloque, nombre: "Registros|Registers", izquierda: ['e:'], derecha: ['a:Rd', 'b:Rs'], abajo: ['d:=d', 's:=s'], reloj: true, ancho: 150, alto: 84, en: [0, 0] }
+  u: { tipo: bloque, nombre: ALU, forma: alu, izquierda: ['a:', 'b:'], derecha: ['q:', 'z:'], abajo: ['o:=op'], en: [1, 0] }
+  z: { tipo: salida, nombre: "Z, N", en: [2, 1.8] }
+cables: [{ de: b.a, a: u.a, bits: 16 }, { de: b.b, a: u.b, bits: 16 }, { de: u.z, a: z, bits: 2 }, { de: u.q, a: b.e, bits: 16 }]

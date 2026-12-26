@@ -1,0 +1,45 @@
+---
+title: Simulador
+description: Escribe programas para Brote, el procesador de los temas 18 y 19, y mira cómo se ejecutan paso a paso.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+import Simulator from '@computer-science-practice/toolkit/digital/components/Simulator.astro';
+
+**Brote** es el procesador del [tema 18](../temario/tema-18/). Elige un ejemplo o escribe tu programa, y ejecútalo entero, instrucción a instrucción o ciclo a ciclo. Lo que escribas no se guarda ni sale de tu navegador.
+
+<Simulator ejemplos={[
+  {
+    "nombre": "Sumar dos temperaturas",
+    "codigo": "        LOAD R0, a        ; R0 = primera temperatura\n        LOAD R1, b        ; R1 = segunda\n        ADD R0, R1\n        STORE R0, suma\n        HALT\na:      DATA 18\nb:      DATA 21\nsuma:   DATA 0\n"
+  },
+  {
+    "nombre": "La media de cuatro temperaturas",
+    "codigo": "        SET R1, temp      ; R1 = dirección de la primera\n        SET R2, 4         ; R2 = cuántas faltan\n        SET R0, 0         ; R0 = suma\notra:   LOAD R3, [R1]\n        ADD R0, R3\n        SET R3, 1\n        ADD R1, R3        ; la dirección siguiente\n        SUB R2, R3\n        JZ fin            ; ya no quedan\n        JMP otra\nfin:    SHR R0            ; entre 4: dos desplazamientos\n        SHR R0\n        STORE R0, media\n        HALT\ntemp:   DATA 18, 21, 24, 19\nmedia:  DATA 0\n"
+  },
+  {
+    "nombre": "El mayor de dos números",
+    "codigo": "        LOAD R0, a\n        LOAD R1, b\n        MOV R2, R0\n        SUB R2, R1        ; ¿a - b es negativo?\n        JN segundo\n        STORE R0, mayor\n        HALT\nsegundo: STORE R1, mayor\n        HALT\na:      DATA 25\nb:      DATA 31\nmayor:  DATA 0\n"
+  },
+  {
+    "nombre": "Multiplicar sumando",
+    "codigo": "        LOAD R1, a\n        LOAD R2, b        ; cuántas veces se suma\n        SET R0, 0\n        SET R3, 1\n        OR R2, R2         ; para mirar si es 0\notra:   JZ fin\n        ADD R0, R1\n        SUB R2, R3        ; deja Z listo para el JZ\n        JMP otra\nfin:    STORE R0, res\n        HALT\na:      DATA 12\nb:      DATA 5\nres:    DATA 0\n"
+  },
+  {
+    "nombre": "El ventilador del invernadero",
+    "codigo": "        LOAD R0, limite\n        LOAD R1, temp\n        SET R2, 0         ; apagado\n        SUB R0, R1        ; negativo si temp > limite\n        JN calor\n        JMP fin\ncalor:  SET R2, 1         ; encendido\nfin:    STORE R2, ventila\n        HALT\nlimite: DATA 26\ntemp:   DATA 28\nventila: DATA 0\n"
+  }
+]} />
+
+## Cómo se escribe
+
+- Una instrucción por línea. Las mayúsculas dan igual.
+- `;` empieza un comentario, que Brote no lee.
+- `nombre:` pone nombre a una dirección, para saltar a ella o para usar un dato.
+- `DATA 18, 21` guarda números en la memoria, uno por posición.
+- Los números, en decimal, en binario (`0b1010`) o en hexadecimal (`0x1F` o `1Fh`).
+- Al empezar, los registros y las posiciones sin usar valen 0.
+
+Todo esto se explica en el [tema 19](../temario/tema-19/), y las instrucciones están en [Tablas](../tablas/#instrucciones-de-brote).

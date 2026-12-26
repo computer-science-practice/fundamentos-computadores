@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-de-datos-de-brote
+enunciado:
+  es: En la ejecución de LOAD R1, 6, ¿de dónde sale la dirección que llega a la memoria?
+  en: In the execution of LOAD R1, 6, where does the address reaching the memory come from?
+opciones:
+- texto:
+    es: De un registro
+    en: From a register
+  porque:
+    es: Eso es LOAD Rd, [Rs].
+    en: That is LOAD Rd, [Rs].
+- texto:
+    es: De la ALU
+    en: From the ALU
+  porque:
+    es: En un LOAD no se calcula nada.
+    en: Nothing is computed in a LOAD.
+- texto:
+    es: Del PC
+    en: From the PC
+  porque:
+    es: El PC se usa en la búsqueda.
+    en: The PC is used in the fetch.
+- texto:
+    es: Del IR
+    en: From the IR
+  correcta: true
+  porque:
+    es: Son los 8 últimos bits de la instrucción.
+    en: They are the last 8 bits of the instruction.
+pistas:
+- es: El 6 está escrito en la instrucción.
+  en: The 6 is written in the instruction.
+explicacion:
+  es: Ver [[camino-de-datos-de-brote]].
+  en: See [[camino-de-datos-de-brote]].

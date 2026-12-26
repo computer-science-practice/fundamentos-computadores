@@ -1,0 +1,7 @@
+nombre: { es: "Controlador de Brote", en: "Controller of Brote" }
+tipo: definicion
+definicion:
+  es: "Máquina de estados que da las órdenes de cada ciclo según el código de operación, Z y N."
+  en: "State machine that gives the orders of each cycle depending on the operation code, Z and N."
+alias: { es: ["unidad de control"], en: ["control unit"] }
+relacionados: [controlador, ciclo-de-instruccion]

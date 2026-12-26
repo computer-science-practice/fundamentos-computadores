@@ -39,6 +39,6 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## El computador
 
-18. Un procesador sencillo
+18. [Un procesador sencillo](tema-18/)
 19. Programar en lenguaje máquina y ensamblador
 20. Cómo se mejora un computador

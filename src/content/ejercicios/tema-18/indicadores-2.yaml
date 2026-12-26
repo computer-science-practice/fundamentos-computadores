@@ -1,0 +1,19 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- indicadores-de-brote
+enunciado:
+  es: R2 = 4 y R3 = 11. Se ejecuta SUB R2, R3. ¿Cómo quedan los indicadores?
+  en: R2 = 4 and R3 = 11. SUB R2, R3 is executed. What are the flags?
+columnas:
+- Z
+- N
+filas:
+- - ?0
+  - ?1
+pistas:
+- es: Mira el resultado de la resta.
+  en: Look at the result of the subtraction.
+explicacion:
+  es: 4 − 11 = −7. Ver [[indicadores-de-brote]].
+  en: 4 − 11 = −7. See [[indicadores-de-brote]].

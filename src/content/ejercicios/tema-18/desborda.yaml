@@ -1,0 +1,20 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- indicadores-de-brote
+enunciado:
+  es: R0 = 32 767, el mayor número que cabe. Se ejecuta ADD R0, R1 con R1 = 1. ¿Cómo quedan los indicadores?
+  en: R0 = 32 767, the largest number that fits. ADD R0, R1 is executed with R1 = 1. What are the flags?
+columnas:
+- Z
+- N
+filas:
+- - ?0
+  - ?1
+pistas:
+- es: 7FFF + 1 = 8000.
+  en: 7FFF + 1 = 8000.
+explicacion:
+  es: '8000 empieza por 1: en complemento a 2 es −32 768. Brote no avisa del desbordamiento. Ver [[indicadores-de-brote]].'
+  en: '8000 starts with 1: in two''s complement it is −32 768. Brote does not warn about overflow. See
+    [[indicadores-de-brote]].'

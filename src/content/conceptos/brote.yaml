@@ -1,0 +1,6 @@
+nombre: { es: "Brote", en: "Brote" }
+tipo: definicion
+definicion:
+  es: "Procesador inventado para esta asignatura: palabras de 16 bits, 256 posiciones de memoria, cuatro registros y 16 instrucciones."
+  en: "Processor invented for this subject: 16-bit words, 256 memory positions, four registers and 16 instructions."
+relacionados: [procesador, instruccion, programa-almacenado]

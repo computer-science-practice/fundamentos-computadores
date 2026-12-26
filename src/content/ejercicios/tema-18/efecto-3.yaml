@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- instruccion
+enunciado:
+  es: R0 = 45. ¿Cuánto vale R0 después de SHR R0?
+  en: R0 = 45. What is R0 after SHR R0?
+base: 10
+solucion: '22'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: 45 ÷ 2 = 22, sin decimales. Ver [[instruccion]].
+  en: 45 ÷ 2 = 22, without decimals. See [[instruccion]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- instruccion
+enunciado:
+  es: R0 = 12 y R1 = 10. ¿Cuánto vale R0 después de AND R0, R1?
+  en: R0 = 12 and R1 = 10. What is R0 after AND R0, R1?
+base: 10
+solucion: '8'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: 1100 AND 1010 = 1000 = 8. Ver [[instruccion]].
+  en: 1100 AND 1010 = 1000 = 8. See [[instruccion]].

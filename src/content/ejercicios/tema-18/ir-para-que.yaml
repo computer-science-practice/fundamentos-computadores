@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- registro-de-instruccion
+enunciado:
+  es: ¿Para qué hace falta el IR?
+  en: Why is the IR needed?
+opciones:
+- texto:
+    es: Para conservar la instrucción que se ejecuta
+    en: To keep the instruction being executed
+  correcta: true
+  porque:
+    es: En un LOAD, la memoria da el dato, y la instrucción ya no está a su salida.
+    en: In a LOAD, the memory gives the data, and the instruction is no longer at its output.
+- texto:
+    es: Para saber cuál es la instrucción siguiente
+    en: To know which instruction comes next
+  porque:
+    es: De eso se ocupa el PC.
+    en: The PC takes care of that.
+- texto:
+    es: Para guardar los resultados
+    en: To store the results
+  porque:
+    es: Van a los registros o a la memoria.
+    en: They go to the registers or to memory.
+- texto:
+    es: Para guardar el programa entero
+    en: To store the whole program
+  porque:
+    es: El programa está en la memoria; en el IR cabe una palabra.
+    en: The program is in memory; the IR holds one word.
+pistas:
+- es: La memoria solo da una palabra a la vez.
+  en: The memory gives only one word at a time.
+explicacion:
+  es: Ver [[registro-de-instruccion]].
+  en: See [[registro-de-instruccion]].

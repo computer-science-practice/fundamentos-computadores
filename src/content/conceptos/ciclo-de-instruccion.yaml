@@ -1,0 +1,7 @@
+nombre: { es: "Ciclo de instrucción", en: "Instruction cycle" }
+tipo: definicion
+definicion:
+  es: "Los pasos que se repiten con cada instrucción: búsqueda, descodificación y ejecución. En Brote, un ciclo de reloj cada uno."
+  en: "The steps repeated with each instruction: fetch, decode and execute. In Brote, one clock cycle each."
+alias: { es: ["búsqueda", "descodificación", "ejecución"], en: ["fetch", "decode", "execute"] }
+relacionados: [contador-de-programa, registro-de-instruccion]

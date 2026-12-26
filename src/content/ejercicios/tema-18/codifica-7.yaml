@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica SET R2, −5 en hexadecimal.
+  en: Encode SET R2, −5 in hexadecimal.
+base: 16
+solucion: 38FB
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 001 1 10 00 1 111  1011 = 38FB. Ver [[codificar-una-instruccion]].
+  en: 001 1 10 00 1 111  1011 = 38FB. See [[codificar-una-instruccion]].

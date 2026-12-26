@@ -1,0 +1,45 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: Descodifica estas palabras. Escribe la dirección en hexadecimal.
+  en: Decode these words. Write the address in hexadecimal.
+columnas:
+- es: Palabra
+  en: Word
+- es: Instrucción
+  en: Instruction
+- d
+- s
+- es: Dirección
+  en: Address
+filas:
+- - '1812'
+  - ?LOAD
+  - ?2
+  - —
+  - ?12
+- - 6C00
+  - ?SUB
+  - ?3
+  - ?0
+  - —
+- - 2C13
+  - ?STORE
+  - ?3
+  - —
+  - ?13
+casillas:
+- texto
+- texto
+- dec
+- dec
+- hex
+titulos: true
+pistas:
+- es: 'La segunda cifra, en binario: dos bits para d y dos para s.'
+  en: 'The second digit, in binary: two bits for d and two for s.'
+explicacion:
+  es: 1812 = LOAD R2, 18; 6C00 = SUB R3, R0; 2C13 = STORE R3, 19. Ver [[descodificar-una-instruccion]].
+  en: 1812 = LOAD R2, 18; 6C00 = SUB R3, R0; 2C13 = STORE R3, 19. See [[descodificar-una-instruccion]].

@@ -1,0 +1,7 @@
+nombre: { es: "Salto", en: "Jump" }
+tipo: definicion
+definicion:
+  es: "Instrucción que cambia el PC. JMP siempre; JZ si Z = 1; JN si N = 1."
+  en: "Instruction that changes the PC. JMP always; JZ if Z = 1; JN if N = 1."
+alias: { es: ["salto condicional"], en: ["conditional jump", "branch"] }
+relacionados: [contador-de-programa, indicadores-de-brote]

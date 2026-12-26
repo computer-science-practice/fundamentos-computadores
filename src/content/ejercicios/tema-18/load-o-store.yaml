@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- instruccion
+enunciado:
+  es: ¿Qué instrucción copia R2 en la posición 40 de la memoria?
+  en: Which instruction copies R2 into memory position 40?
+opciones:
+- texto:
+    es: MOV R2, 40
+    en: MOV R2, 40
+  porque:
+    es: MOV copia entre registros.
+    en: MOV copies between registers.
+- texto:
+    es: SET R2, 40
+    en: SET R2, 40
+  porque:
+    es: Pone el número 40 en R2.
+    en: It puts number 40 in R2.
+- texto:
+    es: LOAD R2, 40
+    en: LOAD R2, 40
+  porque:
+    es: 'Es al revés: R2 ← M[40].'
+    en: 'It is the other way round: R2 ← M[40].'
+- texto:
+    es: STORE R2, 40
+    en: STORE R2, 40
+  correcta: true
+  porque:
+    es: M[40] ← R2.
+    en: M[40] ← R2.
+pistas:
+- es: '*Store* es guardar.'
+  en: To store is to save.
+explicacion:
+  es: Ver [[instruccion]].
+  en: See [[instruccion]].

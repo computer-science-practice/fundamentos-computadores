@@ -1,0 +1,90 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- salto
+- seguir-un-programa
+enunciado:
+  es: 'Al empezar, R0 = 5, R1 = 5 y R2 = 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SUB R0, R1 |
+
+    | 1 | JZ 4 |
+
+    | 2 | SET R2, 1 |
+
+    | 3 | HALT |
+
+    | 4 | SET R2, 2 |
+
+    | 5 | HALT |
+
+
+    Completa el estado después de cada instrucción.'
+  en: 'At the start, R0 = 5, R1 = 5 and R2 = 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SUB R0, R1 |
+
+    | 1 | JZ 4 |
+
+    | 2 | SET R2, 1 |
+
+    | 3 | HALT |
+
+    | 4 | SET R2, 2 |
+
+    | 5 | HALT |
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- PC
+- R0
+- R2
+- Z
+filas:
+- - es: Al empezar
+    en: At the start
+  - '0'
+  - '5'
+  - '0'
+  - '0'
+- - SUB R0, R1
+  - ?1
+  - ?0
+  - ?0
+  - ?1
+- - JZ 4
+  - ?4
+  - ?0
+  - ?0
+  - ?1
+- - SET R2, 2
+  - ?5
+  - ?0
+  - ?2
+  - ?1
+- - HALT
+  - ?6
+  - ?0
+  - ?2
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: 5 − 5 = 0, así que salta a 4. Ver [[salto]].
+  en: 5 − 5 = 0, so it jumps to 4. See [[salto]].

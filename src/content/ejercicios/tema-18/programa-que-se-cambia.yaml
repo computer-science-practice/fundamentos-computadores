@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- programa-almacenado
+- codificar-una-instruccion
+enunciado:
+  es: R0 guarda la instrucción SET R2, 7. Un programa le suma 1 y la guarda en la posición 6, a la que
+    después llega el PC. ¿Cuánto vale R2 tras ejecutarla?
+  en: R0 stores the instruction SET R2, 7. A program adds 1 to it and stores it in position 6, which the
+    PC reaches later. What is R2 after executing it?
+base: 10
+solucion: '8'
+pistas:
+- es: SET R2, 7 es 3807.
+  en: SET R2, 7 is 3807.
+explicacion:
+  es: '3807 + 1 = 3808, que es SET R2, 8: las instrucciones son números. Ver [[codificar-una-instruccion]].'
+  en: '3807 + 1 = 3808, which is SET R2, 8: instructions are numbers. See [[codificar-una-instruccion]].'

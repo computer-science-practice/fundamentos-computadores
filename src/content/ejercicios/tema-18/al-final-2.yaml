@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, 0 |
+
+    | 1 | SET R1, 4 |
+
+    | 2 | SET R2, 1 |
+
+    | 3 | ADD R0, R1 |
+
+    | 4 | SUB R1, R2 |
+
+    | 5 | JZ 7 |
+
+    | 6 | JMP 3 |
+
+    | 7 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuánto vale R0 al parar?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, 0 |
+
+    | 1 | SET R1, 4 |
+
+    | 2 | SET R2, 1 |
+
+    | 3 | ADD R0, R1 |
+
+    | 4 | SUB R1, R2 |
+
+    | 5 | JZ 7 |
+
+    | 6 | JMP 3 |
+
+    | 7 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    What is R0 when it stops?'
+base: 10
+solucion: '10'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: 4 + 3 + 2 + 1 = 10. Ver [[seguir-un-programa]].
+  en: 4 + 3 + 2 + 1 = 10. See [[seguir-un-programa]].

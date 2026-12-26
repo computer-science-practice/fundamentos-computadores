@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica JMP 12 en hexadecimal.
+  en: Encode JMP 12 in hexadecimal.
+base: 16
+solucion: D00C
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 110 1 00 00 0 000  1100 = D00C. Ver [[codificar-una-instruccion]].
+  en: 110 1 00 00 0 000  1100 = D00C. See [[codificar-una-instruccion]].

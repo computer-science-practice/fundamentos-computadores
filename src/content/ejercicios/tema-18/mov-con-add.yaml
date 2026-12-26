@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- instruccion
+enunciado:
+  es: R3 vale 0. ¿Qué dos instrucciones dejan en R1 lo mismo que MOV R1, R0?
+  en: R3 is 0. Which two instructions leave in R1 the same as MOV R1, R0?
+opciones:
+- texto:
+    es: STORE R0, 1 y ADD R1, R3
+    en: STORE R0, 1 and ADD R1, R3
+  porque:
+    es: Guarda R0 en la posición 1, que no es R1.
+    en: It stores R0 in position 1, which is not R1.
+- texto:
+    es: SUB R1, R1 y ADD R1, R0
+    en: SUB R1, R1 and ADD R1, R0
+  correcta: true
+  porque:
+    es: Pone R1 a 0 y le suma R0.
+    en: It sets R1 to 0 and adds R0 to it.
+- texto:
+    es: SUB R0, R0 y ADD R0, R1
+    en: SUB R0, R0 and ADD R0, R1
+  porque:
+    es: 'Copia al revés: R0 ← R1.'
+    en: 'It copies the other way round: R0 ← R1.'
+- texto:
+    es: ADD R1, R0 y ADD R1, R3
+    en: ADD R1, R0 and ADD R1, R3
+  porque:
+    es: Deja R1 + R0, no R0.
+    en: It leaves R1 + R0, not R0.
+pistas:
+- es: Antes de sumar, R1 tiene que valer 0.
+  en: Before adding, R1 has to be 0.
+explicacion:
+  es: Eso sí, cambian Z y N, y MOV no. Ver [[instruccion]].
+  en: They do change Z and N, though, and MOV does not. See [[instruccion]].

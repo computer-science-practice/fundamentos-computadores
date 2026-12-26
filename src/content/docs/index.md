@@ -60,7 +60,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### El computador
 
-18. Un procesador sencillo
+18. [Un procesador sencillo](temario/tema-18/) · [resumen](resumen/tema-18/) · [ejercicios](ejercicios/tema-18/) · [examen](ejercicios/tema-18/examen/)
 19. Programar en lenguaje máquina y ensamblador
 20. Cómo se mejora un computador
 

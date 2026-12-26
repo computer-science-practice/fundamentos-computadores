@@ -1,0 +1,177 @@
+---
+title: 'Topic 18. A simple processor'
+description: 'A small but complete processor: what its instructions are like, what it does in each cycle and how it runs a program stored in memory.'
+sidebar:
+  label: '18. A simple processor'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The averaging circuit can only compute averages. For a single circuit to do anything, the algorithm is stored in memory, as a list of numbers that the circuit reads and obeys. That is a processor.
+
+## Brote
+
+<Explica concepto="brote">
+
+**Brote** ("sprout" in Spanish) is a processor invented for this subject: small, but complete. Real ones are much larger and work the same way.
+
+- It works with **16-bit words**, in two's complement.
+- It has a **memory** of 256 words, with addresses from 00 to FF, for instructions and data.
+- It has four **registers** for data: R0, R1, R2 and R3.
+- You can try it in the [simulator](../../simulador/).
+
+</Explica>
+
+<Explica concepto="contador-de-programa">
+
+The **program counter** (**PC**) is an 8-bit register with the **address of the next instruction**. It starts at 0 and, each time an instruction is read, it adds 1.
+
+</Explica>
+
+<Explica concepto="registro-de-instruccion">
+
+The **instruction register** (**IR**) stores the instruction being executed, to keep it at hand while the memory is used for something else.
+
+</Explica>
+
+## The instructions
+
+<Explica concepto="instruccion">
+
+An **instruction** is a simple order: "add these two registers", "fetch this piece of data from memory". In memory it is a 16-bit word, a number like any other. Each processor understands its own: its **instruction set**.
+
+| Code | Instruction | What it does |
+|---|---|---|
+| 0 | HALT | Stops |
+| 1 | LOAD Rd, addr | Rd ← M[addr] |
+| 2 | STORE Rd, addr | M[addr] ← Rd |
+| 3 | SET Rd, n | Rd ← n |
+| 4 | MOV Rd, Rs | Rd ← Rs |
+| 5 | ADD Rd, Rs | Rd ← Rd + Rs |
+| 6 | SUB Rd, Rs | Rd ← Rd − Rs |
+| 7 | AND Rd, Rs | Rd ← Rd AND Rs, bit by bit |
+| 8 | OR Rd, Rs | Rd ← Rd OR Rs, bit by bit |
+| 9 | NOT Rd | Rd ← NOT Rd, bit by bit |
+| A | SHR Rd | Rd ← Rd ÷ 2 |
+| B | LOAD Rd, [Rs] | Rd ← M[Rs] |
+| C | STORE Rd, [Rs] | M[Rs] ← Rd |
+| D | JMP addr | PC ← addr |
+| E | JZ addr | PC ← addr if Z = 1 |
+| F | JN addr | PC ← addr if N = 1 |
+
+Rd is the **destination** register and Rs, the **source** one. SHR is the arithmetic shift from topic 4: it keeps the sign.
+
+</Explica>
+
+<Explica concepto="formato-de-instruccion">
+
+The **format** says what each bit means:
+
+| Bits 15 to 12 | 11 and 10 | 9 and 8 | 7 to 0 |
+|---|---|---|---|
+| Operation code | Rd | Rs | Address or number |
+
+The **operation code** (*opcode*) is the first hexadecimal digit. Whatever an instruction does not use is left at 0. The number in SET is in two's complement, from −128 to 127, and its sign is extended when stored.
+
+</Explica>
+
+<Explica concepto="codificar-una-instruccion">
+
+To **encode it**, fill in the fields and convert to hexadecimal.
+
+**Examples.**
+
+- ADD R2, R1: 0101 10 01 0000 0000 = 5900.
+- LOAD R1, 6: 0001 01 00 0000 0110 = 1406.
+- SET R3, −2: 0011 11 00 1111 1110 = 3CFE.
+
+The second digit joins both registers: it is 4 · d + s.
+
+</Explica>
+
+<Explica concepto="descodificar-una-instruccion">
+
+The other way round: the first digit gives the instruction; the second, in binary, the two registers; the other two, the address or the number.
+
+**Example.** 6E00: 6 is SUB; E = 1110 gives Rd = 3 and Rs = 2. It is SUB R3, R2. And 2809 is STORE R2, 9.
+
+</Explica>
+
+<Explica concepto="indicadores-de-brote">
+
+Brote stores two flags of the last result: **Z**, which is 1 if it was 0, and **N**, which is 1 if it was negative. Only the instructions that compute change them: **ADD, SUB, AND, OR, NOT and SHR**. LOAD, SET, MOV, STORE and the jumps leave them as they were.
+
+</Explica>
+
+<Explica concepto="salto">
+
+A **jump** changes the PC, so the next instruction is a different one. **JMP** always jumps; **JZ**, only if Z = 1; **JN**, only if N = 1. If the condition does not hold, it carries on with the following one. Jumps are used to make "if" and "while".
+
+</Explica>
+
+## Running
+
+<Explica concepto="ciclo-de-instruccion">
+
+Each instruction takes **three cycles**, always the same ones:
+
+1. **Fetch**: IR ← M[PC] and PC ← PC + 1.
+2. **Decode**: the controller looks at the code and the registers are read.
+3. **Execute**: it computes and stores, uses the memory or changes the PC.
+
+Then it fetches again, until a HALT. A program that executes 5 instructions takes 15 cycles.
+
+</Explica>
+
+<Explica concepto="camino-de-datos-de-brote">
+
+The pieces are those from earlier topics. In the fetch, the PC, the memory and the IR are at work:
+
+<Diagrama nombre="tema-18/busqueda" />
+
+In the execution of an addition, the register file and the ALU. The fields of the IR say which registers are read and which one is written:
+
+<Diagrama nombre="tema-18/calculo" />
+
+The memory is used **once per cycle**: in the fetch, for the instruction; in the execution of LOAD and STORE, for the data. A multiplexer chooses whether the address comes from the PC, the IR or a register.
+
+</Explica>
+
+<Explica concepto="controlador-de-brote">
+
+The **controller** is a state machine like those in topic 16. Its conditions are the operation code, Z and N; its orders, the loads of PC, IR and the registers, the operation of the ALU, the memory write and the selections of the multiplexers. It is a fixed circuit: what changes from one program to another is what is in memory.
+
+</Explica>
+
+<Explica concepto="seguir-un-programa">
+
+To follow a program, write down the state **after each instruction**. This one adds two temperatures:
+
+| Address | Contents | Meaning |
+|---|---|---|
+| 0 | 1005 | LOAD R0, 5 |
+| 1 | 1406 | LOAD R1, 6 |
+| 2 | 5100 | ADD R0, R1 |
+| 3 | 2007 | STORE R0, 7 |
+| 4 | 0000 | HALT |
+| 5 | 0012 | 18 |
+| 6 | 0015 | 21 |
+| 7 | 0000 | the sum ends up here |
+
+| After | PC | R0 | R1 | M[7] |
+|---|---|---|---|---|
+| LOAD R0, 5 | 1 | 18 | 0 | 0 |
+| LOAD R1, 6 | 2 | 18 | 21 | 0 |
+| ADD R0, R1 | 3 | 39 | 21 | 0 |
+| STORE R0, 7 | 4 | 39 | 21 | 39 |
+| HALT | 5 | 39 | 21 | 39 |
+
+Words 0012 and 0000 do not say whether they are data or instructions. 0000 is HALT at address 4 and a number at 7: it depends on whether the PC reaches it. Without the HALT, Brote would go on and take the 18 for an instruction.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 18](../../ejercicios/tema-18/), memory words are in hexadecimal and register values in decimal, unless stated otherwise. The instruction table is also in [Tables](../../tablas/).

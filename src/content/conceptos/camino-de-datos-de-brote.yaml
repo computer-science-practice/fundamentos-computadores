@@ -1,0 +1,6 @@
+nombre: { es: "Camino de datos de Brote", en: "Datapath of Brote" }
+tipo: definicion
+definicion:
+  es: "PC, IR, memoria, banco de cuatro registros, ALU e indicadores, con multiplexores entre ellos."
+  en: "PC, IR, memory, file of four registers, ALU and flags, with multiplexers between them."
+relacionados: [camino-de-datos, banco-de-registros, alu]

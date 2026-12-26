@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- salto
+enunciado:
+  es: El PC vale 6 y Brote ejecuta JMP 2. ¿Cuánto vale el PC después?
+  en: The PC is 6 and Brote executes JMP 2. What is the PC afterwards?
+base: 10
+solucion: '2'
+pistas:
+- es: JMP salta siempre.
+  en: JMP always jumps.
+explicacion:
+  es: En la búsqueda pasa a 7 y en la ejecución, a 2. Ver [[salto]].
+  en: In the fetch it becomes 7 and in the execution, 2. See [[salto]].

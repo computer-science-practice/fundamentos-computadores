@@ -1,0 +1,88 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-programa
+- descodificar-una-instruccion
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 00 | 3005 |
+
+    | 01 | B400 |
+
+    | 02 | 6400 |
+
+    | 03 | C400 |
+
+    | 04 | 0000 |
+
+    | 05 | 001E |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción, en decimal.'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 00 | 3005 |
+
+    | 01 | B400 |
+
+    | 02 | 6400 |
+
+    | 03 | C400 |
+
+    | 04 | 0000 |
+
+    | 05 | 001E |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction, in decimal.'
+columnas:
+- es: Tras
+  en: After
+- R0
+- R1
+- M[5]
+filas:
+- - es: 1.ª
+    en: '1'
+  - ?5
+  - ?0
+  - ?30
+- - es: 2.ª
+    en: '2'
+  - ?5
+  - ?30
+  - ?30
+- - es: 3.ª
+    en: '3'
+  - ?5
+  - ?25
+  - ?30
+- - es: 4.ª
+    en: '4'
+  - ?5
+  - ?25
+  - ?25
+- - es: 5.ª
+    en: '5'
+  - ?5
+  - ?25
+  - ?25
+casillas: dec
+titulos: true
+pistas:
+- es: Descodifica primero todo el programa.
+  en: Decode the whole program first.
+explicacion:
+  es: B400 es LOAD R1, [R0]; C400, STORE R1, [R0]. Ver [[seguir-un-programa]].
+  en: B400 is LOAD R1, [R0]; C400, STORE R1, [R0]. See [[seguir-un-programa]].

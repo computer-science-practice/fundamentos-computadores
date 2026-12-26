@@ -1,0 +1,72 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-programa
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, 6 |
+
+    | 1 | MOV R1, R0 |
+
+    | 2 | ADD R0, R0 |
+
+    | 3 | ADD R0, R1 |
+
+    | 4 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción.'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, 6 |
+
+    | 1 | MOV R1, R0 |
+
+    | 2 | ADD R0, R0 |
+
+    | 3 | ADD R0, R1 |
+
+    | 4 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- R0
+- R1
+filas:
+- - SET R0, 6
+  - ?6
+  - ?0
+- - MOV R1, R0
+  - ?6
+  - ?6
+- - ADD R0, R0
+  - ?12
+  - ?6
+- - ADD R0, R1
+  - ?18
+  - ?6
+- - HALT
+  - ?18
+  - ?6
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: '6 · 2 + 6 = 18: multiplica por 3. Ver [[seguir-un-programa]].'
+  en: '6 · 2 + 6 = 18: it multiplies by 3. See [[seguir-un-programa]].'

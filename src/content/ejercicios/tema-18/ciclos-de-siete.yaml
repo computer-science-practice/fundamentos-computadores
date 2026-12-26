@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ciclo-de-instruccion
+enunciado:
+  es: Un programa ejecuta 7 instrucciones, contando el HALT. ¿Cuántos ciclos tarda?
+  en: A program executes 7 instructions, counting the HALT. How many cycles does it take?
+base: 10
+solucion: '21'
+pistas:
+- es: Todas tardan lo mismo.
+  en: They all take the same.
+explicacion:
+  es: 7 × 3 = 21. Ver [[ciclo-de-instruccion]].
+  en: 7 × 3 = 21. See [[ciclo-de-instruccion]].

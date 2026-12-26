@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- formato-de-instruccion
+enunciado:
+  es: ¿Por qué bastan 2 bits para decir un registro?
+  en: Why are 2 bits enough to name a register?
+opciones:
+- texto:
+    es: Porque cada instrucción usa dos registros
+    en: Because each instruction uses two registers
+  porque:
+    es: Son 2 bits para cada uno.
+    en: There are 2 bits for each one.
+- texto:
+    es: Porque un registro tiene 2 bits
+    en: Because a register has 2 bits
+  porque:
+    es: Tiene 16; aquí solo se dice cuál es.
+    en: It has 16; here we only say which one it is.
+- texto:
+    es: Porque el código de operación ocupa los demás
+    en: Because the operation code takes the rest
+  porque:
+    es: El código ocupa 4 de los 16.
+    en: The code takes 4 of the 16.
+- texto:
+    es: Porque hay cuatro registros
+    en: Because there are four registers
+  correcta: true
+  porque:
+    es: 'Con 2 bits hay cuatro números: 00, 01, 10 y 11.'
+    en: 'With 2 bits there are four numbers: 00, 01, 10 and 11.'
+pistas:
+- es: ¿Cuántos registros hay?
+  en: How many registers are there?
+explicacion:
+  es: Ver [[formato-de-instruccion]].
+  en: See [[formato-de-instruccion]].

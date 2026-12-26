@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- controlador-de-brote
+enunciado:
+  es: Brote pasa de calcular medias a contar plantas. ¿Qué ha cambiado?
+  en: Brote goes from computing averages to counting plants. What has changed?
+opciones:
+- texto:
+    es: El grafo del controlador
+    en: The controller graph
+  porque:
+    es: 'Es fijo: buscar, descodificar y ejecutar.'
+    en: 'It is fixed: fetch, decode and execute.'
+- texto:
+    es: El juego de instrucciones
+    en: The instruction set
+  porque:
+    es: Es de Brote, no del programa.
+    en: It belongs to Brote, not to the program.
+- texto:
+    es: Las operaciones de la ALU
+    en: The operations of the ALU
+  porque:
+    es: Son siempre las mismas; el programa elige cuáles usa.
+    en: They are always the same; the program chooses which ones to use.
+- texto:
+    es: Lo que hay en la memoria
+    en: What is in memory
+  correcta: true
+  porque:
+    es: 'El circuito es el mismo: lee otras instrucciones.'
+    en: 'The circuit is the same: it reads other instructions.'
+pistas:
+- es: Es la ventaja sobre el circuito de la media.
+  en: It is the advantage over the averaging circuit.
+explicacion:
+  es: Ver [[controlador-de-brote]].
+  en: See [[controlador-de-brote]].

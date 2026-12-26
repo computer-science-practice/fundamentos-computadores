@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- indicadores-de-brote
+enunciado:
+  es: 'Al empezar, R0 = 3, R1 = 8 y R2 = 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SUB R0, R1 |
+
+    | 1 | SET R0, 0 |
+
+    | 2 | ADD R1, R1 |
+
+    | 3 | MOV R2, R0 |
+
+    | 4 | HALT |
+
+
+    Completa Z y N después de cada una de las cuatro primeras.'
+  en: 'At the start, R0 = 3, R1 = 8 and R2 = 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SUB R0, R1 |
+
+    | 1 | SET R0, 0 |
+
+    | 2 | ADD R1, R1 |
+
+    | 3 | MOV R2, R0 |
+
+    | 4 | HALT |
+
+
+    Complete Z and N after each of the first four.'
+columnas:
+- es: Tras
+  en: After
+- Z
+- N
+filas:
+- - es: Al empezar
+    en: At the start
+  - '0'
+  - '0'
+- - SUB R0, R1
+  - ?0
+  - ?1
+- - SET R0, 0
+  - ?0
+  - ?1
+- - ADD R1, R1
+  - ?0
+  - ?0
+- - MOV R2, R0
+  - ?0
+  - ?0
+casillas: dec
+titulos: true
+pistas:
+- es: ¿Cuáles de estas instrucciones calculan?
+  en: Which of these instructions compute?
+explicacion:
+  es: Las que no calculan los dejan como estaban. Ver [[indicadores-de-brote]].
+  en: Those that do not compute leave them as they were. See [[indicadores-de-brote]].

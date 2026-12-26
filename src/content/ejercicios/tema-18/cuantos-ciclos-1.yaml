@@ -1,0 +1,56 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, 3 |
+
+    | 1 | SET R1, 1 |
+
+    | 2 | SUB R0, R1 |
+
+    | 3 | JZ 5 |
+
+    | 4 | JMP 2 |
+
+    | 5 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuántas instrucciones ejecuta, contando el HALT?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, 3 |
+
+    | 1 | SET R1, 1 |
+
+    | 2 | SUB R0, R1 |
+
+    | 3 | JZ 5 |
+
+    | 4 | JMP 2 |
+
+    | 5 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    How many instructions does it execute, counting the HALT?'
+base: 10
+solucion: '11'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: 'Dos SET; SUB y JZ tres veces; JMP dos; y el HALT: 2 + 6 + 2 + 1. Ver [[seguir-un-programa]].'
+  en: 'Two SETs; SUB and JZ three times; JMP twice; and the HALT: 2 + 6 + 2 + 1. See [[seguir-un-programa]].'

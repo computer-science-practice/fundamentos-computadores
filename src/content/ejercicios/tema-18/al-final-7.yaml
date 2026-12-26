@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, 7 |
+
+    | 1 | SET R1, 1 |
+
+    | 2 | AND R0, R1 |
+
+    | 3 | JZ 6 |
+
+    | 4 | SET R2, 11 |
+
+    | 5 | HALT |
+
+    | 6 | SET R2, 22 |
+
+    | 7 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuánto vale R2 al parar?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, 7 |
+
+    | 1 | SET R1, 1 |
+
+    | 2 | AND R0, R1 |
+
+    | 3 | JZ 6 |
+
+    | 4 | SET R2, 11 |
+
+    | 5 | HALT |
+
+    | 6 | SET R2, 22 |
+
+    | 7 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    What is R2 when it stops?'
+base: 10
+solucion: '11'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: '7 AND 1 = 1: es impar, y no salta. Ver [[seguir-un-programa]].'
+  en: '7 AND 1 = 1: it is odd, and it does not jump. See [[seguir-un-programa]].'

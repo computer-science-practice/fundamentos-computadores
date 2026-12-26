@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica JN 200 en hexadecimal.
+  en: Encode JN 200 in hexadecimal.
+base: 16
+solucion: F0C8
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 111 1 00 00 1 100  1000 = F0C8. Ver [[codificar-una-instruccion]].
+  en: 111 1 00 00 1 100  1000 = F0C8. See [[codificar-una-instruccion]].

@@ -1,0 +1,45 @@
+---
+title: Simulator
+description: Write programs for Brote, the processor from topics 18 and 19, and watch them run step by step.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+import Simulator from '@computer-science-practice/toolkit/digital/components/Simulator.astro';
+
+**Brote** is the processor from [topic 18](../temario/tema-18/). Choose an example or write your own program, and run it in full, instruction by instruction or cycle by cycle. What you write is not stored and does not leave your browser.
+
+<Simulator ejemplos={[
+  {
+    "nombre": "Adding two temperatures",
+    "codigo": "        LOAD R0, a        ; R0 = first temperature\n        LOAD R1, b        ; R1 = second one\n        ADD R0, R1\n        STORE R0, sum\n        HALT\na:      DATA 18\nb:      DATA 21\nsum:    DATA 0\n"
+  },
+  {
+    "nombre": "The average of four temperatures",
+    "codigo": "        SET R1, temp      ; R1 = address of the first one\n        SET R2, 4         ; R2 = how many are left\n        SET R0, 0         ; R0 = sum\nnext:   LOAD R3, [R1]\n        ADD R0, R3\n        SET R3, 1\n        ADD R1, R3        ; the next address\n        SUB R2, R3\n        JZ end            ; none left\n        JMP next\nend:    SHR R0            ; by 4: two shifts\n        SHR R0\n        STORE R0, avg\n        HALT\ntemp:   DATA 18, 21, 24, 19\navg:    DATA 0\n"
+  },
+  {
+    "nombre": "The greater of two numbers",
+    "codigo": "        LOAD R0, a\n        LOAD R1, b\n        MOV R2, R0\n        SUB R2, R1        ; is a - b negative?\n        JN second\n        STORE R0, max\n        HALT\nsecond: STORE R1, max\n        HALT\na:      DATA 25\nb:      DATA 31\nmax:    DATA 0\n"
+  },
+  {
+    "nombre": "Multiplying by adding",
+    "codigo": "        LOAD R1, a\n        LOAD R2, b        ; how many times it is added\n        SET R0, 0\n        SET R3, 1\n        OR R2, R2         ; to check whether it is 0\nagain:  JZ end\n        ADD R0, R1\n        SUB R2, R3        ; it leaves Z ready for the JZ\n        JMP again\nend:    STORE R0, res\n        HALT\na:      DATA 12\nb:      DATA 5\nres:    DATA 0\n"
+  },
+  {
+    "nombre": "The greenhouse fan",
+    "codigo": "        LOAD R0, limit\n        LOAD R1, temp\n        SET R2, 0         ; off\n        SUB R0, R1        ; negative if temp > limit\n        JN hot\n        JMP end\nhot:    SET R2, 1         ; on\nend:    STORE R2, fan\n        HALT\nlimit:  DATA 26\ntemp:   DATA 28\nfan:    DATA 0\n"
+  }
+]} />
+
+## How to write it
+
+- One instruction per line. Upper and lower case are the same.
+- `;` starts a comment, which Brote does not read.
+- `name:` gives a name to an address, to jump to it or to use some data.
+- `DATA 18, 21` stores numbers in memory, one per position.
+- Numbers in decimal, binary (`0b1010`) or hexadecimal (`0x1F` or `1Fh`).
+- At the start, the registers and the unused positions are 0.
+
+All this is explained in [topic 19](../temario/tema-19/), and the instructions are in [Tables](../tablas/#instructions-of-brote).

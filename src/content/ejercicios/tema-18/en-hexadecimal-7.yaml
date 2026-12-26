@@ -1,0 +1,72 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- descodificar-una-instruccion
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 00 | 3C07 |
+
+    | 01 | B300 |
+
+    | 02 | 5C00 |
+
+    | 03 | B700 |
+
+    | 04 | 2407 |
+
+    | 05 | 0000 |
+
+    | 06 | 0000 |
+
+    | 07 | 0002 |
+
+    | 08 | 0032 |
+
+    | 09 | 003C |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuánto vale M[7] al parar?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 00 | 3C07 |
+
+    | 01 | B300 |
+
+    | 02 | 5C00 |
+
+    | 03 | B700 |
+
+    | 04 | 2407 |
+
+    | 05 | 0000 |
+
+    | 06 | 0000 |
+
+    | 07 | 0002 |
+
+    | 08 | 0032 |
+
+    | 09 | 003C |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    What is M[7] when it stops?'
+base: 10
+solucion: '60'
+pistas:
+- es: Descodifica primero todo el programa.
+  en: Decode the whole program first.
+explicacion:
+  es: 'M[7] = 2, y 7 + 2 = 9: copia M[9]. Ver [[seguir-un-programa]].'
+  en: 'M[7] = 2, and 7 + 2 = 9: it copies M[9]. See [[seguir-un-programa]].'

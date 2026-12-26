@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: ¿Qué instrucción es 5600?
+  en: Which instruction is 5600?
+opciones:
+- texto:
+    es: ADD R2, R1
+    en: ADD R2, R1
+  porque:
+    es: Sería 5900.
+    en: That would be 5900.
+- texto:
+    es: MOV R1, R2
+    en: MOV R1, R2
+  porque:
+    es: Sería 4600.
+    en: That would be 4600.
+- texto:
+    es: ADD R1, R2
+    en: ADD R1, R2
+  correcta: true
+  porque:
+    es: 010 1 01 10 0 000  0000.
+    en: 010 1 01 10 0 000  0000.
+- texto:
+    es: SUB R1, R2
+    en: SUB R1, R2
+  porque:
+    es: Sería 6600.
+    en: That would be 6600.
+pistas:
+- es: 'Pasa la segunda cifra a binario: son Rd y Rs.'
+  en: 'Convert the second digit to binary: it is Rd and Rs.'
+explicacion:
+  es: 5600 = ADD R1, R2. Ver [[descodificar-una-instruccion]].
+  en: 5600 = ADD R1, R2. See [[descodificar-una-instruccion]].

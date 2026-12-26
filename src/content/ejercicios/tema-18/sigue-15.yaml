@@ -1,0 +1,164 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: 'Busca el máximo común divisor de R0 y R1.
+
+
+    Al empezar, R0 = 6 y R1 = 4.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SUB R0, R1 |
+
+    | 1 | JZ 7 |
+
+    | 2 | JN 4 |
+
+    | 3 | JMP 0 |
+
+    | 4 | ADD R0, R1 |
+
+    | 5 | SUB R1, R0 |
+
+    | 6 | JMP 0 |
+
+    | 7 | HALT |
+
+
+    Completa el estado después de cada instrucción.'
+  en: 'It finds the greatest common divisor of R0 and R1.
+
+
+    At the start, R0 = 6 and R1 = 4.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SUB R0, R1 |
+
+    | 1 | JZ 7 |
+
+    | 2 | JN 4 |
+
+    | 3 | JMP 0 |
+
+    | 4 | ADD R0, R1 |
+
+    | 5 | SUB R1, R0 |
+
+    | 6 | JMP 0 |
+
+    | 7 | HALT |
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- PC
+- R0
+- R1
+- Z
+- N
+filas:
+- - es: Al empezar
+    en: At the start
+  - '0'
+  - '6'
+  - '4'
+  - '0'
+  - '0'
+- - SUB R0, R1
+  - ?1
+  - ?2
+  - ?4
+  - ?0
+  - ?0
+- - JZ 7
+  - ?2
+  - ?2
+  - ?4
+  - ?0
+  - ?0
+- - JN 4
+  - ?3
+  - ?2
+  - ?4
+  - ?0
+  - ?0
+- - JMP 0
+  - ?0
+  - ?2
+  - ?4
+  - ?0
+  - ?0
+- - SUB R0, R1
+  - ?1
+  - ?−2
+  - ?4
+  - ?0
+  - ?1
+- - JZ 7
+  - ?2
+  - ?−2
+  - ?4
+  - ?0
+  - ?1
+- - JN 4
+  - ?4
+  - ?−2
+  - ?4
+  - ?0
+  - ?1
+- - ADD R0, R1
+  - ?5
+  - ?2
+  - ?4
+  - ?0
+  - ?0
+- - SUB R1, R0
+  - ?6
+  - ?2
+  - ?2
+  - ?0
+  - ?0
+- - JMP 0
+  - ?0
+  - ?2
+  - ?2
+  - ?0
+  - ?0
+- - SUB R0, R1
+  - ?1
+  - ?0
+  - ?2
+  - ?1
+  - ?0
+- - JZ 7
+  - ?7
+  - ?0
+  - ?2
+  - ?1
+  - ?0
+- - HALT
+  - ?8
+  - ?0
+  - ?2
+  - ?1
+  - ?0
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: 'Queda en R1: 2. Ver [[seguir-un-programa]].'
+  en: 'It is left in R1: 2. See [[seguir-un-programa]].'

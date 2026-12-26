@@ -1,0 +1,56 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- descodificar-una-instruccion
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 00 | 300C |
+
+    | 01 | 4400 |
+
+    | 02 | A400 |
+
+    | 03 | A400 |
+
+    | 04 | 6100 |
+
+    | 05 | 0000 |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuánto vale R0 al parar?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 00 | 300C |
+
+    | 01 | 4400 |
+
+    | 02 | A400 |
+
+    | 03 | A400 |
+
+    | 04 | 6100 |
+
+    | 05 | 0000 |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    What is R0 when it stops?'
+base: 10
+solucion: '9'
+pistas:
+- es: Descodifica primero todo el programa.
+  en: Decode the whole program first.
+explicacion:
+  es: 12 − 12 ÷ 4 = 9. Ver [[seguir-un-programa]].
+  en: 12 − 12 ÷ 4 = 9. See [[seguir-un-programa]].

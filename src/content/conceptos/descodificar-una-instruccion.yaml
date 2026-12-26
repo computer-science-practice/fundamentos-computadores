@@ -1,0 +1,9 @@
+nombre: { es: "Descodificar una instrucción", en: "Decoding an instruction" }
+tipo: metodo
+definicion:
+  es: "La primera cifra es el código; la segunda, en binario, Rd y Rs; las dos últimas, la dirección o el número."
+  en: "The first digit is the code; the second, in binary, Rd and Rs; the last two, the address or the number."
+ejemplo:
+  es: "6E00 → SUB R3, R2"
+  en: "6E00 → SUB R3, R2"
+relacionados: [formato-de-instruccion, codificar-una-instruccion]

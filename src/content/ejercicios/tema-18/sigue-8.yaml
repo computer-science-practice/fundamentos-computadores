@@ -1,0 +1,72 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-programa
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, 9 |
+
+    | 1 | NOT R0 |
+
+    | 2 | SET R1, 1 |
+
+    | 3 | ADD R0, R1 |
+
+    | 4 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción.'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, 9 |
+
+    | 1 | NOT R0 |
+
+    | 2 | SET R1, 1 |
+
+    | 3 | ADD R0, R1 |
+
+    | 4 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- R0
+- R1
+filas:
+- - SET R0, 9
+  - ?9
+  - ?0
+- - NOT R0
+  - ?−10
+  - ?0
+- - SET R1, 1
+  - ?−10
+  - ?1
+- - ADD R0, R1
+  - ?−9
+  - ?1
+- - HALT
+  - ?−9
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: NOT 9 = −10. Invertir y sumar 1 cambia el signo. Ver [[seguir-un-programa]].
+  en: NOT 9 = −10. Inverting and adding 1 changes the sign. See [[seguir-un-programa]].

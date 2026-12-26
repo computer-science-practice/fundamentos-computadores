@@ -1,0 +1,85 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- ciclo-de-instruccion
+- registro-de-instruccion
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 00 | 1003 |
+
+    | 01 | 9000 |
+
+    | 02 | 0000 |
+
+    | 03 | 0004 |
+
+
+    Todos los registros empiezan en 0. Completa lo que hay en cada uno al empezar cada ciclo.'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 00 | 1003 |
+
+    | 01 | 9000 |
+
+    | 02 | 0000 |
+
+    | 03 | 0004 |
+
+
+    All registers start at 0. Complete what is in each one at the start of each cycle.'
+columnas:
+- es: Ciclo
+  en: Cycle
+- PC
+- IR
+- R0
+filas:
+- - '1'
+  - '0'
+  - '0000'
+  - '0'
+- - '2'
+  - ?1
+  - ?1003
+  - ?0
+- - '3'
+  - ?1
+  - ?1003
+  - ?0
+- - '4'
+  - ?1
+  - ?1003
+  - ?4
+- - '5'
+  - ?2
+  - ?9000
+  - ?4
+- - '6'
+  - ?2
+  - ?9000
+  - ?4
+- - '7'
+  - ?2
+  - ?9000
+  - ?-5
+casillas:
+- dec
+- dec
+- hex
+- dec
+titulos: true
+pistas:
+- es: En la búsqueda cambian el IR y el PC.
+  en: In the fetch, the IR and the PC change.
+- es: Lo que se carga en un ciclo se ve en el siguiente.
+  en: What is loaded in one cycle is seen in the next.
+explicacion:
+  es: Búsqueda en los ciclos 1, 4 y 7; el resultado de cada instrucción se ve al empezar la siguiente.
+    Ver [[ciclo-de-instruccion]].
+  en: Fetch in cycles 1, 4 and 7; the result of each instruction is seen at the start of the next one.
+    See [[ciclo-de-instruccion]].

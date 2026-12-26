@@ -1,0 +1,56 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, −6 |
+
+    | 1 | SHR R0 |
+
+    | 2 | JN 4 |
+
+    | 3 | HALT |
+
+    | 4 | NOT R0 |
+
+    | 5 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuánto vale R0 al parar?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, −6 |
+
+    | 1 | SHR R0 |
+
+    | 2 | JN 4 |
+
+    | 3 | HALT |
+
+    | 4 | NOT R0 |
+
+    | 5 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    What is R0 when it stops?'
+base: 10
+solucion: '2'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: −6 ÷ 2 = −3, que es negativo, y NOT −3 = 2. Ver [[seguir-un-programa]].
+  en: −6 ÷ 2 = −3, which is negative, and NOT −3 = 2. See [[seguir-un-programa]].

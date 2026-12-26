@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- camino-de-datos-de-brote
+- ciclo-de-instruccion
+enunciado:
+  es: ¿Cuántas veces se usa la memoria al ejecutar cada una, contando la búsqueda?
+  en: How many times is the memory used for each one, counting the fetch?
+columnas:
+- es: Instrucción
+  en: Instruction
+- es: Veces
+  en: Times
+filas:
+- - ADD R0, R1
+  - ?1
+- - LOAD R0, 5
+  - ?2
+- - JMP 3
+  - ?1
+- - STORE R0, [R1]
+  - ?2
+casillas: dec
+titulos: true
+pistas:
+- es: Todas hay que leerlas.
+  en: They all have to be read.
+explicacion:
+  es: Una para la instrucción y, en LOAD y STORE, otra para el dato. Ver [[camino-de-datos-de-brote]].
+  en: One for the instruction and, in LOAD and STORE, another one for the data. See [[camino-de-datos-de-brote]].

@@ -38,3 +38,7 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 
 16. [Controller and datapath](tema-16/) · [exam](tema-16/examen/)
 17. [Algorithms turned into circuits](tema-17/) · [exam](tema-17/examen/)
+
+## The computer
+
+18. [A simple processor](tema-18/) · [exam](tema-18/examen/)

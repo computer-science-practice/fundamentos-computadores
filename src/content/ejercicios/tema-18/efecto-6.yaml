@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- instruccion
+enunciado:
+  es: R2 = −7. ¿Cuánto vale R2 después de SHR R2?
+  en: R2 = −7. What is R2 after SHR R2?
+base: 10
+solucion: '-4'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: 'El desplazamiento aritmético redondea hacia abajo: −3,5 pasa a −4. Ver [[instruccion]].'
+  en: 'The arithmetic shift rounds down: −3.5 becomes −4. See [[instruccion]].'

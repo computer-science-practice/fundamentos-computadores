@@ -1,0 +1,7 @@
+nombre: { es: "Registro de instrucción", en: "Instruction register" }
+tipo: definicion
+definicion:
+  es: "Registro que guarda la instrucción que se está ejecutando."
+  en: "Register that stores the instruction being executed."
+alias: { es: ["IR"], en: ["IR"] }
+relacionados: [registro-con-carga, ciclo-de-instruccion]

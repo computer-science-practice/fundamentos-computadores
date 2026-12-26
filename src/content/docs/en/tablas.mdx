@@ -1,0 +1,150 @@
+---
+title: Tables
+description: Powers of 2, hexadecimal digits, ASCII, Boolean laws, gates, flip-flops and instructions of Brote.
+sidebar:
+  order: 0
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+What you look up again and again when doing exercises.
+
+## Powers of 2
+
+| n | 2<sup>n</sup> | n | 2<sup>n</sup> |
+|---|---|---|---|
+| 0 | 1 | 11 | 2048 |
+| 1 | 2 | 12 | 4096 |
+| 2 | 4 | 13 | 8192 |
+| 3 | 8 | 14 | 16 384 |
+| 4 | 16 | 15 | 32 768 |
+| 5 | 32 | 16 | 65 536 |
+| 6 | 64 | 17 | 131 072 |
+| 7 | 128 | 18 | 262 144 |
+| 8 | 256 | 19 | 524 288 |
+| 9 | 512 | 20 | 1 048 576 |
+| 10 | 1024 | 21 | 2 097 152 |
+
+A kibibyte (KiB) is 2<sup>10</sup> bytes; a mebibyte (MiB), 2<sup>20</sup>; a gibibyte (GiB), 2<sup>30</sup>. [Topic 1](../temario/tema-1/).
+
+| Power | Value |
+|---|---|
+| 2<sup>−1</sup> | 0.5 |
+| 2<sup>−2</sup> | 0.25 |
+| 2<sup>−3</sup> | 0.125 |
+| 2<sup>−4</sup> | 0.0625 |
+| 2<sup>−5</sup> | 0.03125 |
+| 2<sup>−6</sup> | 0.015625 |
+| 2<sup>−7</sup> | 0.0078125 |
+| 2<sup>−8</sup> | 0.00390625 |
+
+## Hexadecimal digits
+
+The last column is the value of those 4 bits in two's complement. Topics [2](../temario/tema-2/) and [4](../temario/tema-4/).
+
+| Decimal | Binary | Hexadecimal | Two's complement |
+|---|---|---|---|
+| 0 | 0000 | 0 | 0 |
+| 1 | 0001 | 1 | 1 |
+| 2 | 0010 | 2 | 2 |
+| 3 | 0011 | 3 | 3 |
+| 4 | 0100 | 4 | 4 |
+| 5 | 0101 | 5 | 5 |
+| 6 | 0110 | 6 | 6 |
+| 7 | 0111 | 7 | 7 |
+| 8 | 1000 | 8 | −8 |
+| 9 | 1001 | 9 | −7 |
+| 10 | 1010 | A | −6 |
+| 11 | 1011 | B | −5 |
+| 12 | 1100 | C | −4 |
+| 13 | 1101 | D | −3 |
+| 14 | 1110 | E | −2 |
+| 15 | 1111 | F | −1 |
+
+## ASCII
+
+The column is the first hexadecimal digit of the code and the row, the second one: A is 41. Codes 00 to 1F and 7F (DEL) are control codes. [Topic 6](../temario/tema-6/).
+
+|  | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|
+| **0** | space | &#48; | &#64; | &#80; | &#96; | &#112; |
+| **1** | &#33; | &#49; | &#65; | &#81; | &#97; | &#113; |
+| **2** | &#34; | &#50; | &#66; | &#82; | &#98; | &#114; |
+| **3** | &#35; | &#51; | &#67; | &#83; | &#99; | &#115; |
+| **4** | &#36; | &#52; | &#68; | &#84; | &#100; | &#116; |
+| **5** | &#37; | &#53; | &#69; | &#85; | &#101; | &#117; |
+| **6** | &#38; | &#54; | &#70; | &#86; | &#102; | &#118; |
+| **7** | &#39; | &#55; | &#71; | &#87; | &#103; | &#119; |
+| **8** | &#40; | &#56; | &#72; | &#88; | &#104; | &#120; |
+| **9** | &#41; | &#57; | &#73; | &#89; | &#105; | &#121; |
+| **A** | &#42; | &#58; | &#74; | &#90; | &#106; | &#122; |
+| **B** | &#43; | &#59; | &#75; | &#91; | &#107; | &#123; |
+| **C** | &#44; | &#60; | &#76; | &#92; | &#108; | &#124; |
+| **D** | &#45; | &#61; | &#77; | &#93; | &#109; | &#125; |
+| **E** | &#46; | &#62; | &#78; | &#94; | &#110; | &#126; |
+| **F** | &#47; | &#63; | &#79; | &#95; | &#111; | DEL |
+
+## Boolean laws
+
+[Topic 7](../temario/tema-7/).
+
+| Law | With sums | With products |
+|---|---|---|
+| Identity | a + 0 = a | a · 1 = a |
+| Domination | a + 1 = 1 | a · 0 = 0 |
+| Idempotence | a + a = a | a · a = a |
+| Complement | a + a' = 1 | a · a' = 0 |
+| Commutative | a + b = b + a | ab = ba |
+| Associative | a + (b + c) = (a + b) + c | a(bc) = (ab)c |
+| Distributive | a + bc = (a + b)(a + c) | a(b + c) = ab + ac |
+| Absorption | a + ab = a | a(a + b) = a |
+| Absorption | a + a'b = a + b | a(a' + b) = ab |
+| De Morgan | (a + b)' = a'b' | (ab)' = a' + b' |
+| Double negation | (a')' = a | — |
+
+## Gates
+
+[Topic 8](../temario/tema-8/).
+
+<Diagrama nombre="tema-8/puertas" />
+
+| a | b | AND | OR | XOR | NAND | NOR | XNOR |
+|---|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+| 0 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
+| 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+
+## Flip-flops
+
+What to put at the inputs to go from Q to Q<sup>+</sup>, the value after the edge. X means that it does not matter. [Topic 12](../temario/tema-12/).
+
+| Q | Q<sup>+</sup> | D | J | K | T |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | X | 0 |
+| 0 | 1 | 1 | 1 | X | 1 |
+| 1 | 0 | 0 | X | 1 | 1 |
+| 1 | 1 | 1 | X | 0 | 0 |
+
+## Instructions of Brote
+
+Each one is a 16-bit word: code (4 bits), Rd (2), Rs (2) and address or number (8). They all take 3 cycles. Topics [18](../temario/tema-18/) and [19](../temario/tema-19/).
+
+| Code | Instruction | What it does | Changes Z and N |
+|---|---|---|---|
+| 0 | HALT | Stops | No |
+| 1 | LOAD Rd, addr | Rd ← M[addr] | No |
+| 2 | STORE Rd, addr | M[addr] ← Rd | No |
+| 3 | SET Rd, n | Rd ← n, from −128 to 127 | No |
+| 4 | MOV Rd, Rs | Rd ← Rs | No |
+| 5 | ADD Rd, Rs | Rd ← Rd + Rs | Yes |
+| 6 | SUB Rd, Rs | Rd ← Rd − Rs | Yes |
+| 7 | AND Rd, Rs | Rd ← Rd AND Rs | Yes |
+| 8 | OR Rd, Rs | Rd ← Rd OR Rs | Yes |
+| 9 | NOT Rd | Rd ← NOT Rd | Yes |
+| A | SHR Rd | Rd ← Rd ÷ 2 | Yes |
+| B | LOAD Rd, [Rs] | Rd ← M[Rs] | No |
+| C | STORE Rd, [Rs] | M[Rs] ← Rd | No |
+| D | JMP addr | PC ← addr | No |
+| E | JZ addr | PC ← addr if Z = 1 | No |
+| F | JN addr | PC ← addr if N = 1 | No |

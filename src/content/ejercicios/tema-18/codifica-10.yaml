@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica STORE R2, [R0] en hexadecimal.
+  en: Encode STORE R2, [R0] in hexadecimal.
+base: 16
+solucion: C800
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 110 0 10 00 0 000  0000 = C800. Ver [[codificar-una-instruccion]].
+  en: 110 0 10 00 0 000  0000 = C800. See [[codificar-una-instruccion]].

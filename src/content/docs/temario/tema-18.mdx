@@ -1,0 +1,177 @@
+---
+title: 'Tema 18. Un procesador sencillo'
+description: 'Un procesador pequeño y completo: cómo son sus instrucciones, qué hace en cada ciclo y cómo ejecuta un programa guardado en la memoria.'
+sidebar:
+  label: '18. Un procesador sencillo'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El circuito de la media solo sabe hacer medias. Para que un mismo circuito haga cualquier cosa, el algoritmo se guarda en la memoria, como una lista de números que el circuito va leyendo y obedeciendo. Eso es un procesador.
+
+## Brote
+
+<Explica concepto="brote">
+
+**Brote** es un procesador inventado para esta asignatura: pequeño, pero completo. Los de verdad son mucho más grandes y funcionan igual.
+
+- Trabaja con **palabras de 16 bits**, en complemento a 2.
+- Tiene una **memoria** de 256 palabras, con direcciones de 00 a FF, para instrucciones y datos.
+- Tiene cuatro **registros** para los datos: R0, R1, R2 y R3.
+- Se puede probar en el [simulador](../../simulador/).
+
+</Explica>
+
+<Explica concepto="contador-de-programa">
+
+El **contador de programa** (**PC**, *program counter*) es un registro de 8 bits con la **dirección de la próxima instrucción**. Empieza en 0 y, cada vez que se lee una instrucción, suma 1.
+
+</Explica>
+
+<Explica concepto="registro-de-instruccion">
+
+El **registro de instrucción** (**IR**, *instruction register*) guarda la instrucción que se está ejecutando, para tenerla a mano mientras la memoria se usa para otra cosa.
+
+</Explica>
+
+## Las instrucciones
+
+<Explica concepto="instruccion">
+
+Una **instrucción** es una orden sencilla: "suma estos dos registros", "trae este dato de la memoria". En la memoria es una palabra de 16 bits, un número como otro cualquiera. Cada procesador entiende las suyas: su **juego de instrucciones**.
+
+| Código | Instrucción | Qué hace |
+|---|---|---|
+| 0 | HALT | Para |
+| 1 | LOAD Rd, dir | Rd ← M[dir] |
+| 2 | STORE Rd, dir | M[dir] ← Rd |
+| 3 | SET Rd, n | Rd ← n |
+| 4 | MOV Rd, Rs | Rd ← Rs |
+| 5 | ADD Rd, Rs | Rd ← Rd + Rs |
+| 6 | SUB Rd, Rs | Rd ← Rd − Rs |
+| 7 | AND Rd, Rs | Rd ← Rd AND Rs, bit a bit |
+| 8 | OR Rd, Rs | Rd ← Rd OR Rs, bit a bit |
+| 9 | NOT Rd | Rd ← NOT Rd, bit a bit |
+| A | SHR Rd | Rd ← Rd ÷ 2 |
+| B | LOAD Rd, [Rs] | Rd ← M[Rs] |
+| C | STORE Rd, [Rs] | M[Rs] ← Rd |
+| D | JMP dir | PC ← dir |
+| E | JZ dir | PC ← dir si Z = 1 |
+| F | JN dir | PC ← dir si N = 1 |
+
+Rd es el registro de **destino** y Rs, el de **origen**. SHR es el desplazamiento aritmético del tema 4: conserva el signo.
+
+</Explica>
+
+<Explica concepto="formato-de-instruccion">
+
+El **formato** dice qué significa cada bit:
+
+| Bits 15 a 12 | 11 y 10 | 9 y 8 | 7 a 0 |
+|---|---|---|---|
+| Código de operación | Rd | Rs | Dirección o número |
+
+El **código de operación** es la primera cifra hexadecimal. Lo que una instrucción no usa se deja a 0. El número de SET va en complemento a 2, de −128 a 127, y al guardarlo se extiende el signo.
+
+</Explica>
+
+<Explica concepto="codificar-una-instruccion">
+
+Para **codificarla**, se rellenan los campos y se pasa a hexadecimal.
+
+**Ejemplos.**
+
+- ADD R2, R1: 0101 10 01 0000 0000 = 5900.
+- LOAD R1, 6: 0001 01 00 0000 0110 = 1406.
+- SET R3, −2: 0011 11 00 1111 1110 = 3CFE.
+
+La segunda cifra junta los dos registros: vale 4 · d + s.
+
+</Explica>
+
+<Explica concepto="descodificar-una-instruccion">
+
+Al revés: la primera cifra dice la instrucción; la segunda, en binario, los dos registros; las otras dos, la dirección o el número.
+
+**Ejemplo.** 6E00: 6 es SUB; E = 1110 da Rd = 3 y Rs = 2. Es SUB R3, R2. Y 2809 es STORE R2, 9.
+
+</Explica>
+
+<Explica concepto="indicadores-de-brote">
+
+Brote guarda dos indicadores del último resultado: **Z**, que vale 1 si fue 0, y **N**, que vale 1 si fue negativo. Solo los cambian las que calculan: **ADD, SUB, AND, OR, NOT y SHR**. LOAD, SET, MOV, STORE y los saltos los dejan como estaban.
+
+</Explica>
+
+<Explica concepto="salto">
+
+Un **salto** cambia el PC, y así la siguiente instrucción es otra. **JMP** salta siempre; **JZ**, solo si Z = 1; **JN**, solo si N = 1. Si no se cumple, se sigue con la de después. Con saltos se hacen los "si" y los "mientras".
+
+</Explica>
+
+## Ejecutar
+
+<Explica concepto="ciclo-de-instruccion">
+
+Cada instrucción tarda **tres ciclos**, siempre los mismos:
+
+1. **Búsqueda** (*fetch*): IR ← M[PC] y PC ← PC + 1.
+2. **Descodificación** (*decode*): el controlador mira el código y se leen los registros.
+3. **Ejecución** (*execute*): se calcula y se guarda, se usa la memoria o se cambia el PC.
+
+Después, otra vez a buscar, hasta un HALT. Un programa que ejecuta 5 instrucciones tarda 15 ciclos.
+
+</Explica>
+
+<Explica concepto="camino-de-datos-de-brote">
+
+Las piezas son las de los temas anteriores. En la búsqueda trabajan el PC, la memoria y el IR:
+
+<Diagrama nombre="tema-18/busqueda" />
+
+En la ejecución de una suma, el banco de registros y la ALU. Los campos del IR dicen qué registros se leen y cuál se escribe:
+
+<Diagrama nombre="tema-18/calculo" />
+
+La memoria se usa **una vez por ciclo**: en la búsqueda, para la instrucción; en la ejecución de LOAD y STORE, para el dato. Un multiplexor elige si la dirección sale del PC, del IR o de un registro.
+
+</Explica>
+
+<Explica concepto="controlador-de-brote">
+
+El **controlador** es una máquina de estados como las del tema 16. Sus condiciones son el código de operación, Z y N; sus órdenes, las cargas de PC, IR y los registros, la operación de la ALU, la escritura en memoria y las selecciones de los multiplexores. Es un circuito fijo: lo que cambia de un programa a otro es lo que hay en la memoria.
+
+</Explica>
+
+<Explica concepto="seguir-un-programa">
+
+Para seguir un programa se apunta el estado **después de cada instrucción**. Este suma dos temperaturas:
+
+| Dirección | Contenido | Significado |
+|---|---|---|
+| 0 | 1005 | LOAD R0, 5 |
+| 1 | 1406 | LOAD R1, 6 |
+| 2 | 5100 | ADD R0, R1 |
+| 3 | 2007 | STORE R0, 7 |
+| 4 | 0000 | HALT |
+| 5 | 0012 | 18 |
+| 6 | 0015 | 21 |
+| 7 | 0000 | aquí queda la suma |
+
+| Tras | PC | R0 | R1 | M[7] |
+|---|---|---|---|---|
+| LOAD R0, 5 | 1 | 18 | 0 | 0 |
+| LOAD R1, 6 | 2 | 18 | 21 | 0 |
+| ADD R0, R1 | 3 | 39 | 21 | 0 |
+| STORE R0, 7 | 4 | 39 | 21 | 39 |
+| HALT | 5 | 39 | 21 | 39 |
+
+Las palabras 0012 y 0000 no llevan escrito si son datos o instrucciones. 0000 es HALT en la dirección 4 y un número en la 7: depende de si el PC llega a ella. Sin el HALT, Brote seguiría y tomaría el 18 por una instrucción.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 18](../../ejercicios/tema-18/), las palabras de la memoria van en hexadecimal y los valores de los registros, en decimal, si no se dice otra cosa. La tabla de instrucciones está también en [Tablas](../../tablas/).

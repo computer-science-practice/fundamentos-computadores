@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- contador-de-programa
+enunciado:
+  es: El PC vale 6 y Brote ejecuta un ADD. ¿Cuánto vale el PC después?
+  en: The PC is 6 and Brote executes an ADD. What is the PC afterwards?
+base: 10
+solucion: '7'
+pistas:
+- es: Suma 1 en la búsqueda.
+  en: It adds 1 in the fetch.
+explicacion:
+  es: Pasa a la siguiente. Ver [[contador-de-programa]].
+  en: It moves on to the next one. See [[contador-de-programa]].

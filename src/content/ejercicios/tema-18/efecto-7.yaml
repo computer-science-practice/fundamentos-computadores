@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- instruccion
+enunciado:
+  es: R1 = 25. ¿Cuánto vale R1 después de NOT R1?
+  en: R1 = 25. What is R1 after NOT R1?
+base: 10
+solucion: '-26'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: Invertir los bits de x da −x − 1. Ver [[instruccion]].
+  en: Inverting the bits of x gives −x − 1. See [[instruccion]].

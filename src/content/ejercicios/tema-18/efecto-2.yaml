@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- instruccion
+enunciado:
+  es: R3 = 27. ¿Cuánto vale R3 después de ADD R3, R3?
+  en: R3 = 27. What is R3 after ADD R3, R3?
+base: 10
+solucion: '54'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: 27 + 27 = 54. Ver [[instruccion]].
+  en: 27 + 27 = 54. See [[instruccion]].

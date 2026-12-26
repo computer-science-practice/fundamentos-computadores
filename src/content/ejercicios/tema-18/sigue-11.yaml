@@ -1,0 +1,98 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- salto
+- seguir-un-programa
+enunciado:
+  es: 'Cuenta hacia atrás.
+
+
+    Al empezar, R0 = 2 y R1 = 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R1, 1 |
+
+    | 1 | SUB R0, R1 |
+
+    | 2 | JZ 4 |
+
+    | 3 | JMP 1 |
+
+    | 4 | HALT |
+
+
+    Completa el estado después de cada instrucción.'
+  en: 'It counts down.
+
+
+    At the start, R0 = 2 and R1 = 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R1, 1 |
+
+    | 1 | SUB R0, R1 |
+
+    | 2 | JZ 4 |
+
+    | 3 | JMP 1 |
+
+    | 4 | HALT |
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- PC
+- R0
+- Z
+filas:
+- - es: Al empezar
+    en: At the start
+  - '0'
+  - '2'
+  - '0'
+- - SET R1, 1
+  - ?1
+  - ?2
+  - ?0
+- - SUB R0, R1
+  - ?2
+  - ?1
+  - ?0
+- - JZ 4
+  - ?3
+  - ?1
+  - ?0
+- - JMP 1
+  - ?1
+  - ?1
+  - ?0
+- - SUB R0, R1
+  - ?2
+  - ?0
+  - ?1
+- - JZ 4
+  - ?4
+  - ?0
+  - ?1
+- - HALT
+  - ?5
+  - ?0
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: Repite hasta que R0 llega a 0. Ver [[salto]].
+  en: It repeats until R0 reaches 0. See [[salto]].

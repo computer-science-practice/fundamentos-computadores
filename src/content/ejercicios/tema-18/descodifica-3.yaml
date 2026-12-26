@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: ¿Qué instrucción es 1C0A?
+  en: Which instruction is 1C0A?
+opciones:
+- texto:
+    es: LOAD R0, 10
+    en: LOAD R0, 10
+  porque:
+    es: Sería 100A.
+    en: That would be 100A.
+- texto:
+    es: STORE R3, 10
+    en: STORE R3, 10
+  porque:
+    es: Sería 2C0A.
+    en: That would be 2C0A.
+- texto:
+    es: LOAD R2, 10
+    en: LOAD R2, 10
+  porque:
+    es: Sería 180A.
+    en: That would be 180A.
+- texto:
+    es: LOAD R3, 10
+    en: LOAD R3, 10
+  correcta: true
+  porque:
+    es: 000 1 11 00 0 000  1010.
+    en: 000 1 11 00 0 000  1010.
+pistas:
+- es: 'Pasa la segunda cifra a binario: son Rd y Rs.'
+  en: 'Convert the second digit to binary: it is Rd and Rs.'
+explicacion:
+  es: 1C0A = LOAD R3, 10. Ver [[descodificar-una-instruccion]].
+  en: 1C0A = LOAD R3, 10. See [[descodificar-una-instruccion]].

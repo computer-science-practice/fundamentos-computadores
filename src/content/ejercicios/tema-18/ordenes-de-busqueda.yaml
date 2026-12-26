@@ -1,0 +1,45 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- controlador-de-brote
+- ordenes
+enunciado:
+  es: ¿Qué órdenes están a 1 en cada ciclo de ADD R0, R1?
+  en: Which orders are 1 in each cycle of ADD R0, R1?
+columnas:
+- es: Ciclo
+  en: Cycle
+- es: Cargar IR
+  en: Load IR
+- es: Cargar PC
+  en: Load PC
+- es: Escribir registro
+  en: Write register
+- es: Escribir memoria
+  en: Write memory
+filas:
+- - es: Búsqueda
+    en: Fetch
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+- - es: Descodificación
+    en: Decode
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+- - es: Ejecución
+    en: Execute
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+titulos: true
+pistas:
+- es: En la búsqueda, IR ← M[PC] y PC ← PC + 1.
+  en: In the fetch, IR ← M[PC] and PC ← PC + 1.
+explicacion:
+  es: Ver [[controlador-de-brote]].
+  en: See [[controlador-de-brote]].

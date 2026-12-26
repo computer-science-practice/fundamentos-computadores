@@ -1,0 +1,104 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-un-programa
+enunciado:
+  es: 'La media de dos temperaturas, sin decimales.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | LOAD R0, 6 |
+
+    | 1 | LOAD R1, 7 |
+
+    | 2 | ADD R0, R1 |
+
+    | 3 | SHR R0 |
+
+    | 4 | STORE R0, 8 |
+
+    | 5 | HALT |
+
+    | 6 | 19 |
+
+    | 7 | 24 |
+
+    | 8 | 0 |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción.'
+  en: 'The average of two temperatures, without decimals.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | LOAD R0, 6 |
+
+    | 1 | LOAD R1, 7 |
+
+    | 2 | ADD R0, R1 |
+
+    | 3 | SHR R0 |
+
+    | 4 | STORE R0, 8 |
+
+    | 5 | HALT |
+
+    | 6 | 19 |
+
+    | 7 | 24 |
+
+    | 8 | 0 |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- R0
+- R1
+- M[8]
+filas:
+- - LOAD R0, 6
+  - ?19
+  - ?0
+  - ?0
+- - LOAD R1, 7
+  - ?19
+  - ?24
+  - ?0
+- - ADD R0, R1
+  - ?43
+  - ?24
+  - ?0
+- - SHR R0
+  - ?21
+  - ?24
+  - ?0
+- - STORE R0, 8
+  - ?21
+  - ?24
+  - ?21
+- - HALT
+  - ?21
+  - ?24
+  - ?21
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: 43 ÷ 2 = 21. Ver [[seguir-un-programa]].
+  en: 43 ÷ 2 = 21. See [[seguir-un-programa]].

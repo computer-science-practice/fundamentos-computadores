@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica LOAD R2, 9 en hexadecimal.
+  en: Encode LOAD R2, 9 in hexadecimal.
+base: 16
+solucion: '1809'
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 000 1 10 00 0 000  1001 = 1809. Ver [[codificar-una-instruccion]].
+  en: 000 1 10 00 0 000  1001 = 1809. See [[codificar-una-instruccion]].

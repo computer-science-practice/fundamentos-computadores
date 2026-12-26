@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- instruccion
+enunciado:
+  es: R1 = 12 y R2 = 30. ¿Cuánto vale R1 después de SUB R1, R2?
+  en: R1 = 12 and R2 = 30. What is R1 after SUB R1, R2?
+base: 10
+solucion: '-18'
+pistas:
+- es: Rd es el destino y Rs, el origen.
+  en: Rd is the destination and Rs, the source.
+explicacion:
+  es: 12 − 30 = −18. Ver [[instruccion]].
+  en: 12 − 30 = −18. See [[instruccion]].

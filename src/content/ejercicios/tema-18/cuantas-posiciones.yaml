@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- brote
+enunciado:
+  es: ¿Por qué Brote tiene 256 posiciones de memoria?
+  en: Why does Brote have 256 memory positions?
+opciones:
+- texto:
+    es: Porque tiene 16 instrucciones
+    en: Because it has 16 instructions
+  porque:
+    es: No tiene que ver con las direcciones.
+    en: It has nothing to do with addresses.
+- texto:
+    es: Porque las direcciones son de 8 bits
+    en: Because addresses have 8 bits
+  correcta: true
+  porque:
+    es: 2^{8} = 256.
+    en: 2^{8} = 256.
+- texto:
+    es: Porque las palabras son de 16 bits
+    en: Because words have 16 bits
+  porque:
+    es: Eso dice cuánto cabe en cada posición, no cuántas hay.
+    en: That says how much fits in each position, not how many there are.
+- texto:
+    es: Porque tiene cuatro registros
+    en: Because it has four registers
+  porque:
+    es: Los registros están aparte.
+    en: Registers are separate.
+pistas:
+- es: ¿Cuántos bits quedan en la instrucción para la dirección?
+  en: How many bits are left in the instruction for the address?
+explicacion:
+  es: Ver [[brote]].
+  en: See [[brote]].

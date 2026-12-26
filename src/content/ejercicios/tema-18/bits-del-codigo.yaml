@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- formato-de-instruccion
+enunciado:
+  es: ¿Cuántos bits ocupa el código de operación, y cuántas instrucciones distintas permite?
+  en: How many bits does the operation code take, and how many different instructions does it allow?
+columnas:
+- Bits
+- es: Instrucciones
+  en: Instructions
+filas:
+- - ?4
+  - ?16
+casillas: dec
+pistas:
+- es: Es la primera cifra hexadecimal.
+  en: It is the first hexadecimal digit.
+explicacion:
+  es: 2^{4} = 16. Ver [[formato-de-instruccion]].
+  en: 2^{4} = 16. See [[formato-de-instruccion]].

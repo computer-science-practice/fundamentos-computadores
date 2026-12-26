@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclo-de-instruccion
+enunciado:
+  es: ¿En qué orden van los tres ciclos de una instrucción?
+  en: In what order do the three cycles of an instruction go?
+opciones:
+- texto:
+    es: Ejecución, búsqueda, descodificación
+    en: Execute, fetch, decode
+  porque:
+    es: Se ejecuta al final.
+    en: Execution comes last.
+- texto:
+    es: Búsqueda, ejecución, descodificación
+    en: Fetch, execute, decode
+  porque:
+    es: Sin descodificarla no se sabe qué ejecutar.
+    en: Without decoding it, there is no knowing what to execute.
+- texto:
+    es: Búsqueda, descodificación, ejecución
+    en: Fetch, decode, execute
+  correcta: true
+  porque:
+    es: Primero hay que tenerla; luego, entenderla; al final, cumplirla.
+    en: First it has to be there; then, understood; finally, carried out.
+- texto:
+    es: Descodificación, búsqueda, ejecución
+    en: Decode, fetch, execute
+  porque:
+    es: No se puede descodificar lo que aún no se ha leído.
+    en: What has not been read yet cannot be decoded.
+pistas:
+- es: ¿Qué hace falta tener antes de cada paso?
+  en: What is needed before each step?
+explicacion:
+  es: Ver [[ciclo-de-instruccion]].
+  en: See [[ciclo-de-instruccion]].

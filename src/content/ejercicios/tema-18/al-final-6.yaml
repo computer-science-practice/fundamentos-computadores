@@ -1,0 +1,60 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: 'Al empezar, R0 = 40, R1 = 0, R2 = 1 y R3 = 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R3, 2 |
+
+    | 1 | SHR R0 |
+
+    | 2 | ADD R1, R0 |
+
+    | 3 | SUB R3, R2 |
+
+    | 4 | JZ 6 |
+
+    | 5 | JMP 1 |
+
+    | 6 | HALT |
+
+
+    ¿Cuánto vale R1 al parar?'
+  en: 'At the start, R0 = 40, R1 = 0, R2 = 1 and R3 = 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R3, 2 |
+
+    | 1 | SHR R0 |
+
+    | 2 | ADD R1, R0 |
+
+    | 3 | SUB R3, R2 |
+
+    | 4 | JZ 6 |
+
+    | 5 | JMP 1 |
+
+    | 6 | HALT |
+
+
+    What is R1 when it stops?'
+base: 10
+solucion: '30'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: 20 + 10 = 30. Ver [[seguir-un-programa]].
+  en: 20 + 10 = 30. See [[seguir-un-programa]].

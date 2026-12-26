@@ -1,0 +1,70 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-un-programa
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R0, 7 |
+
+    | 1 | SET R1, 5 |
+
+    | 2 | ADD R0, R1 |
+
+    | 3 | HALT |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción.'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R0, 7 |
+
+    | 1 | SET R1, 5 |
+
+    | 2 | ADD R0, R1 |
+
+    | 3 | HALT |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- PC
+- R0
+- R1
+filas:
+- - SET R0, 7
+  - ?1
+  - ?7
+  - ?0
+- - SET R1, 5
+  - ?2
+  - ?7
+  - ?5
+- - ADD R0, R1
+  - ?3
+  - ?12
+  - ?5
+- - HALT
+  - ?4
+  - ?12
+  - ?5
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: 7 + 5 = 12. Ver [[seguir-un-programa]].
+  en: 7 + 5 = 12. See [[seguir-un-programa]].

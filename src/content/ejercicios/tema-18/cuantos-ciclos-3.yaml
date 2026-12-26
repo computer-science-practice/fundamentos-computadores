@@ -1,0 +1,52 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ciclo-de-instruccion
+- salto
+enunciado:
+  es: '| Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | JMP 3 |
+
+    | 1 | SET R0, 1 |
+
+    | 2 | HALT |
+
+    | 3 | SET R0, 2 |
+
+    | 4 | JMP 2 |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    ¿Cuántos ciclos de reloj tarda, contando los del HALT?'
+  en: '| Address | Contents |
+
+    | --- | --- |
+
+    | 0 | JMP 3 |
+
+    | 1 | SET R0, 1 |
+
+    | 2 | HALT |
+
+    | 3 | SET R0, 2 |
+
+    | 4 | JMP 2 |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    How many clock cycles does it take, counting those of the HALT?'
+base: 10
+solucion: '12'
+pistas:
+- es: Sigue el programa apuntando los registros en cada paso.
+  en: Follow the program writing down the registers at each step.
+explicacion:
+  es: 'JMP, SET, JMP y HALT: 4 · 3. Ver [[ciclo-de-instruccion]].'
+  en: 'JMP, SET, JMP and HALT: 4 · 3. See [[ciclo-de-instruccion]].'

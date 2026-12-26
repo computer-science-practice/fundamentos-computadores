@@ -1,0 +1,136 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-un-programa
+- salto
+enunciado:
+  es: 'Multiplica R0 por R1 sumando, y deja el resultado en R3.
+
+
+    Al empezar, R0 = 2, R1 = 9, R2 = 0 y R3 = 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | SET R2, 1 |
+
+    | 1 | SUB R0, R2 |
+
+    | 2 | JN 5 |
+
+    | 3 | ADD R3, R1 |
+
+    | 4 | JMP 1 |
+
+    | 5 | HALT |
+
+
+    Completa el estado después de cada instrucción.'
+  en: 'It multiplies R0 by R1 by adding, and leaves the result in R3.
+
+
+    At the start, R0 = 2, R1 = 9, R2 = 0 and R3 = 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | SET R2, 1 |
+
+    | 1 | SUB R0, R2 |
+
+    | 2 | JN 5 |
+
+    | 3 | ADD R3, R1 |
+
+    | 4 | JMP 1 |
+
+    | 5 | HALT |
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- PC
+- R0
+- R3
+- N
+filas:
+- - es: Al empezar
+    en: At the start
+  - '0'
+  - '2'
+  - '0'
+  - '0'
+- - SET R2, 1
+  - ?1
+  - ?2
+  - ?0
+  - ?0
+- - SUB R0, R2
+  - ?2
+  - ?1
+  - ?0
+  - ?0
+- - JN 5
+  - ?3
+  - ?1
+  - ?0
+  - ?0
+- - ADD R3, R1
+  - ?4
+  - ?1
+  - ?9
+  - ?0
+- - JMP 1
+  - ?1
+  - ?1
+  - ?9
+  - ?0
+- - SUB R0, R2
+  - ?2
+  - ?0
+  - ?9
+  - ?0
+- - JN 5
+  - ?3
+  - ?0
+  - ?9
+  - ?0
+- - ADD R3, R1
+  - ?4
+  - ?0
+  - ?18
+  - ?0
+- - JMP 1
+  - ?1
+  - ?0
+  - ?18
+  - ?0
+- - SUB R0, R2
+  - ?2
+  - ?−1
+  - ?18
+  - ?1
+- - JN 5
+  - ?5
+  - ?−1
+  - ?18
+  - ?1
+- - HALT
+  - ?6
+  - ?−1
+  - ?18
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: 9 · 2 = 18. Ver [[seguir-un-programa]].
+  en: 9 · 2 = 18. See [[seguir-un-programa]].

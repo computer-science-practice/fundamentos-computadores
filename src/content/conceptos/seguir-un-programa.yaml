@@ -1,0 +1,6 @@
+nombre: { es: "Seguir un programa", en: "Following a program" }
+tipo: metodo
+definicion:
+  es: "Apuntar PC, registros, indicadores y memoria después de cada instrucción."
+  en: "Write down PC, registers, flags and memory after each instruction."
+relacionados: [ciclo-de-instruccion, seguir-la-ejecucion]

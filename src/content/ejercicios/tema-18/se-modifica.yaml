@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- programa-almacenado
+- seguir-un-programa
+enunciado:
+  es: Las posiciones 0 a 5 guardan 1003, 3401, 5100, 3005, 2003 y 0000. R0 a R3 empiezan en 0. ¿Qué hay
+    en la posición 3 al parar, en hexadecimal?
+  en: Positions 0 to 5 store 1003, 3401, 5100, 3005, 2003 and 0000. R0 to R3 start at 0. What is in position
+    3 when it stops, in hexadecimal?
+base: 16
+solucion: '0005'
+cifras: 4
+pistas:
+- es: La instrucción de la posición 3 también cambia R0.
+  en: The instruction in position 3 changes R0 too.
+explicacion:
+  es: 'Lee 3005 como un dato y le suma 1, pero después la ejecuta: SET R0, 5. Lo que guarda STORE es ese
+    5. Ver [[seguir-un-programa]].'
+  en: 'It reads 3005 as data and adds 1, but then executes it: SET R0, 5. What STORE saves is that 5.
+    See [[seguir-un-programa]].'

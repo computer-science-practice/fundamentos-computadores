@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-de-datos-de-brote
+enunciado:
+  es: En la ejecución de SUB R2, R1, ¿qué registro se escribe?
+  en: In the execution of SUB R2, R1, which register is written?
+opciones:
+- texto:
+    es: R1
+    en: R1
+  porque:
+    es: 'Es Rs: solo se lee.'
+    en: 'It is Rs: it is only read.'
+- texto:
+    es: R1 y R2
+    en: R1 and R2
+  porque:
+    es: Solo se guarda un resultado.
+    en: Only one result is stored.
+- texto:
+    es: El IR
+    en: The IR
+  porque:
+    es: Se carga en la búsqueda.
+    en: It is loaded in the fetch.
+- texto:
+    es: R2
+    en: R2
+  correcta: true
+  porque:
+    es: 'Es Rd: se lee y se escribe.'
+    en: 'It is Rd: it is read and written.'
+pistas:
+- es: ¿Dónde va el resultado?
+  en: Where does the result go?
+explicacion:
+  es: R2 ← R2 − R1. Ver [[camino-de-datos-de-brote]].
+  en: R2 ← R2 − R1. See [[camino-de-datos-de-brote]].

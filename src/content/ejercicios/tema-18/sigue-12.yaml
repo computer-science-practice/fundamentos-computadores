@@ -1,0 +1,93 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- salto
+- seguir-un-programa
+enunciado:
+  es: 'Si el dato es negativo, lo cambia por un 0.
+
+
+    | Dirección | Contenido |
+
+    | --- | --- |
+
+    | 0 | LOAD R0, 6 |
+
+    | 1 | OR R0, R0 |
+
+    | 2 | JN 4 |
+
+    | 3 | JMP 5 |
+
+    | 4 | SET R0, 0 |
+
+    | 5 | HALT |
+
+    | 6 | −8 |
+
+
+    R0, R1, R2 y R3 empiezan en 0.
+
+
+    Completa el estado después de cada instrucción.'
+  en: 'If the data is negative, it changes it to 0.
+
+
+    | Address | Contents |
+
+    | --- | --- |
+
+    | 0 | LOAD R0, 6 |
+
+    | 1 | OR R0, R0 |
+
+    | 2 | JN 4 |
+
+    | 3 | JMP 5 |
+
+    | 4 | SET R0, 0 |
+
+    | 5 | HALT |
+
+    | 6 | −8 |
+
+
+    R0, R1, R2 and R3 start at 0.
+
+
+    Complete the state after each instruction.'
+columnas:
+- es: Tras
+  en: After
+- PC
+- R0
+- N
+filas:
+- - LOAD R0, 6
+  - ?1
+  - ?−8
+  - ?0
+- - OR R0, R0
+  - ?2
+  - ?−8
+  - ?1
+- - JN 4
+  - ?4
+  - ?−8
+  - ?1
+- - SET R0, 0
+  - ?5
+  - ?0
+  - ?1
+- - HALT
+  - ?6
+  - ?0
+  - ?1
+casillas: dec
+titulos: true
+pistas:
+- es: Cada fila parte de lo que dejó la anterior.
+  en: Each row starts from what the previous one left.
+explicacion:
+  es: 'El OR no cambia R0: solo sirve para actualizar N. Ver [[salto]].'
+  en: 'The OR does not change R0: it is only there to update N. See [[salto]].'

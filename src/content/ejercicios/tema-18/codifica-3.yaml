@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica MOV R3, R0 en hexadecimal.
+  en: Encode MOV R3, R0 in hexadecimal.
+base: 16
+solucion: 4C00
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 010 0 11 00 0 000  0000 = 4C00. Ver [[codificar-una-instruccion]].
+  en: 010 0 11 00 0 000  0000 = 4C00. See [[codificar-una-instruccion]].

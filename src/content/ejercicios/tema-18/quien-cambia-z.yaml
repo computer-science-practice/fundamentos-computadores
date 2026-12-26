@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indicadores-de-brote
+enunciado:
+  es: ¿Cuál de estas instrucciones puede cambiar Z?
+  en: Which of these instructions can change Z?
+opciones:
+- texto:
+    es: SET R0, 0
+    en: SET R0, 0
+  porque:
+    es: Pone un 0, pero no lo calcula.
+    en: It puts a 0, but does not compute it.
+- texto:
+    es: SUB R0, R1
+    en: SUB R0, R1
+  correcta: true
+  porque:
+    es: Calcula, así que actualiza Z y N.
+    en: It computes, so it updates Z and N.
+- texto:
+    es: MOV R0, R1
+    en: MOV R0, R1
+  porque:
+    es: Solo copia.
+    en: It only copies.
+- texto:
+    es: LOAD R0, 5
+    en: LOAD R0, 5
+  porque:
+    es: Solo trae un dato.
+    en: It only fetches data.
+pistas:
+- es: ¿Cuál pasa por la ALU para calcular?
+  en: Which one goes through the ALU to compute?
+explicacion:
+  es: Ver [[indicadores-de-brote]].
+  en: See [[indicadores-de-brote]].

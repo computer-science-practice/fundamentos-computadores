@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: ¿Qué instrucción es B900?
+  en: Which instruction is B900?
+opciones:
+- texto:
+    es: LOAD R2, [R1]
+    en: LOAD R2, [R1]
+  correcta: true
+  porque:
+    es: 101 1 10 01 0 000  0000.
+    en: 101 1 10 01 0 000  0000.
+- texto:
+    es: STORE R2, [R1]
+    en: STORE R2, [R1]
+  porque:
+    es: Sería C900.
+    en: That would be C900.
+- texto:
+    es: LOAD R2, 0
+    en: LOAD R2, 0
+  porque:
+    es: Sería 1900.
+    en: That would be 1900.
+- texto:
+    es: LOAD R1, [R2]
+    en: LOAD R1, [R2]
+  porque:
+    es: Sería B600.
+    en: That would be B600.
+pistas:
+- es: 'Pasa la segunda cifra a binario: son Rd y Rs.'
+  en: 'Convert the second digit to binary: it is Rd and Rs.'
+explicacion:
+  es: B900 = LOAD R2, [R1]. Ver [[descodificar-una-instruccion]].
+  en: B900 = LOAD R2, [R1]. See [[descodificar-una-instruccion]].

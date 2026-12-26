@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: En un programa, STORE R3, 255 guarda en la última posición. ¿Cómo se codifica?
+  en: In a program, STORE R3, 255 stores into the last position. How is it encoded?
+base: 16
+solucion: 2CFF
+cifras: 4
+pistas:
+- es: 255 = FF.
+  en: 255 = FF.
+explicacion:
+  es: 0010 11 00 1111 1111. Ver [[codificar-una-instruccion]].
+  en: 0010 11 00 1111 1111. See [[codificar-una-instruccion]].

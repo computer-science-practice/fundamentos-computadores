@@ -1,0 +1,7 @@
+nombre: { es: "Contador de programa", en: "Program counter" }
+tipo: definicion
+definicion:
+  es: "Registro con la dirección de la próxima instrucción. Suma 1 en cada búsqueda y los saltos lo cambian."
+  en: "Register with the address of the next instruction. It adds 1 in each fetch and jumps change it."
+alias: { es: ["PC"], en: ["PC"] }
+relacionados: [contador, ciclo-de-instruccion, salto]

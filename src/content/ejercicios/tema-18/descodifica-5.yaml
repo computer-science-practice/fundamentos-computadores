@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: ¿Qué instrucción es 3CF6?
+  en: Which instruction is 3CF6?
+opciones:
+- texto:
+    es: LOAD R3, 246
+    en: LOAD R3, 246
+  porque:
+    es: Sería 1CF6.
+    en: That would be 1CF6.
+- texto:
+    es: SET R0, −10
+    en: SET R0, −10
+  porque:
+    es: Sería 30F6.
+    en: That would be 30F6.
+- texto:
+    es: SET R3, 10
+    en: SET R3, 10
+  porque:
+    es: Sería 3C0A.
+    en: That would be 3C0A.
+- texto:
+    es: SET R3, −10
+    en: SET R3, −10
+  correcta: true
+  porque:
+    es: 001 1 11 00 1 111  0110.
+    en: 001 1 11 00 1 111  0110.
+pistas:
+- es: 'Pasa la segunda cifra a binario: son Rd y Rs.'
+  en: 'Convert the second digit to binary: it is Rd and Rs.'
+explicacion:
+  es: 3CF6 = SET R3, −10. Ver [[descodificar-una-instruccion]].
+  en: 3CF6 = SET R3, −10. See [[descodificar-una-instruccion]].

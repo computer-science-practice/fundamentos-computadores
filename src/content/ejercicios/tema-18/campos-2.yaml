@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- descodificar-una-instruccion
+enunciado:
+  es: Descodifica estas palabras. Escribe solo el nombre de la instrucción y los números de los registros.
+  en: Decode these words. Write just the name of the instruction and the register numbers.
+columnas:
+- es: Palabra
+  en: Word
+- es: Instrucción
+  en: Instruction
+- d
+- s
+filas:
+- - '7900'
+  - ?AND
+  - ?2
+  - ?1
+- - CB00
+  - ?STORE
+  - ?2
+  - ?3
+- - 5F00
+  - ?ADD
+  - ?3
+  - ?3
+casillas:
+- texto
+- texto
+- dec
+- dec
+titulos: true
+pistas:
+- es: 'La segunda cifra, en binario: dos bits para d y dos para s.'
+  en: 'The second digit, in binary: two bits for d and two for s.'
+explicacion:
+  es: 7900 = AND R2, R1; CB00 = STORE R2, [R3]; 5F00 = ADD R3, R3. Ver [[descodificar-una-instruccion]].
+  en: 7900 = AND R2, R1; CB00 = STORE R2, [R3]; 5F00 = ADD R3, R3. See [[descodificar-una-instruccion]].

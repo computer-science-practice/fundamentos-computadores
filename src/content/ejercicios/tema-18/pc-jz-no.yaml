@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- salto
+enunciado:
+  es: El PC vale 4, Z = 0 y Brote ejecuta JZ 9. ¿Cuánto vale el PC después?
+  en: The PC is 4, Z = 0 and Brote executes JZ 9. What is the PC afterwards?
+base: 10
+solucion: '5'
+pistas:
+- es: JZ salta si Z = 1.
+  en: JZ jumps if Z = 1.
+explicacion:
+  es: 'No se cumple: sigue con la de después. Ver [[salto]].'
+  en: 'It does not hold: it carries on with the following one. See [[salto]].'

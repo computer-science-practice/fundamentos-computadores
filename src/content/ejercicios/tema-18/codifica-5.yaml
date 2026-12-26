@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica STORE R1, 32 en hexadecimal.
+  en: Encode STORE R1, 32 in hexadecimal.
+base: 16
+solucion: '2420'
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 001 0 01 00 0 010  0000 = 2420. Ver [[codificar-una-instruccion]].
+  en: 001 0 01 00 0 010  0000 = 2420. See [[codificar-una-instruccion]].

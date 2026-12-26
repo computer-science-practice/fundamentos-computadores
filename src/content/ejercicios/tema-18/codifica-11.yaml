@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codificar-una-instruccion
+enunciado:
+  es: Codifica NOT R3 en hexadecimal.
+  en: Encode NOT R3 in hexadecimal.
+base: 16
+solucion: 9C00
+cifras: 4
+pistas:
+- es: La primera cifra es el código de operación.
+  en: The first digit is the operation code.
+- es: 'La segunda cifra junta Rd y Rs: 4 · d + s.'
+  en: 'The second digit joins Rd and Rs: 4 · d + s.'
+explicacion:
+  es: 100 1 11 00 0 000  0000 = 9C00. Ver [[codificar-una-instruccion]].
+  en: 100 1 11 00 0 000  0000 = 9C00. See [[codificar-una-instruccion]].

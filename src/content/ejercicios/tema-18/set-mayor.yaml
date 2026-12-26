@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- formato-de-instruccion
+enunciado:
+  es: ¿Por qué no existe SET R0, 300?
+  en: Why does SET R0, 300 not exist?
+opciones:
+- texto:
+    es: Porque el número solo tiene 8 bits
+    en: Because the number only has 8 bits
+  correcta: true
+  porque:
+    es: En complemento a 2 llegan de −128 a 127.
+    en: In two's complement they go from −128 to 127.
+- texto:
+    es: Porque la memoria tiene 256 posiciones
+    en: Because the memory has 256 positions
+  porque:
+    es: SET no usa direcciones.
+    en: SET does not use addresses.
+- texto:
+    es: Porque la ALU no sabe sumar números tan grandes
+    en: Because the ALU cannot add such large numbers
+  porque:
+    es: SET no suma, y la ALU es de 16 bits.
+    en: SET does not add, and the ALU has 16 bits.
+- texto:
+    es: Porque R0 no puede guardar 300
+    en: Because R0 cannot store 300
+  porque:
+    es: 'R0 tiene 16 bits: le cabe de sobra.'
+    en: 'R0 has 16 bits: it fits easily.'
+pistas:
+- es: Mira cuántos bits quedan para el número.
+  en: Look at how many bits are left for the number.
+explicacion:
+  es: Se guarda 300 en la memoria y se trae con LOAD. Ver [[formato-de-instruccion]].
+  en: Store 300 in memory and fetch it with LOAD. See [[formato-de-instruccion]].
