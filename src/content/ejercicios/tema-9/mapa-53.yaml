@@ -1,0 +1,24 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- metodo-de-karnaugh
+enunciado:
+  es: Dos números naturales de 2 bits, ab y cd, se comparan. Escribe la suma mínima de la función que
+    vale 1 cuando ab > cd.
+  en: Two 2-bit natural numbers, ab and cd, are compared. Write the minimal sum of the function that is
+    1 when ab > cd.
+variables:
+- a
+- b
+- c
+- d
+solucion: abd' + ac' + bc'd'
+forma: minima
+pistas:
+- es: 'Haz la tabla: ab es el primer número y cd, el segundo.'
+  en: 'Make the table: ab is the first number and cd, the second.'
+explicacion:
+  es: 'Unos en 0100, 1000, 1001, 1100, 1101, 1110. Grupos: abd'' (1100, 1110), ac'' (1000, 1001, 1100,
+    1101), bc''d'' (0100, 1100). Ver [[metodo-de-karnaugh]].'
+  en: 'Ones at 0100, 1000, 1001, 1100, 1101, 1110. Groups: abd'' (1100, 1110), ac'' (1000, 1001, 1100,
+    1101), bc''d'' (0100, 1100). See [[metodo-de-karnaugh]].'

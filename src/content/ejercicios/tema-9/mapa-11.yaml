@@ -1,0 +1,34 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- varias-sumas-minimas
+enunciado:
+  es: Escribe la suma mínima de f.
+  en: Write the minimal sum of f.
+figura:
+  diagrama:
+    tipo: karnaugh
+    variables:
+    - a
+    - b
+    - c
+    unos:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+variables:
+- a
+- b
+- c
+solucion: a'b + ac' + b'c
+forma: minima
+pistas:
+- es: Busca los grupos más grandes, y mira también los bordes.
+  en: Look for the largest groups, and check the edges too.
+explicacion:
+  es: 'Grupos: a''b (010, 011), ac'' (100, 110), b''c (001, 101). Hay 1 más, igual de corta. Ver [[varias-sumas-minimas]].'
+  en: 'Groups: a''b (010, 011), ac'' (100, 110), b''c (001, 101). There is 1 more, equally short. See
+    [[varias-sumas-minimas]].'

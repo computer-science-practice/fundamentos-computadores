@@ -1,0 +1,38 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- indiferentes
+enunciado:
+  es: Escribe la suma mínima de f.
+  en: Write the minimal sum of f.
+figura:
+  diagrama:
+    tipo: karnaugh
+    variables:
+    - a
+    - b
+    - c
+    unos:
+    - 1
+    - 4
+    - 6
+    indiferentes:
+    - 0
+    - 2
+    - 5
+variables:
+- a
+- b
+- c
+solucion: b' + c'
+forma: minima
+indiferentes:
+- 0
+- 2
+- 5
+pistas:
+- es: Busca los grupos más grandes, y mira también los bordes.
+  en: Look for the largest groups, and check the edges too.
+explicacion:
+  es: 'Grupos: b'' (000, 001, 100, 101), c'' (000, 010, 100, 110). Ver [[indiferentes]].'
+  en: 'Groups: b'' (000, 001, 100, 101), c'' (000, 010, 100, 110). See [[indiferentes]].'

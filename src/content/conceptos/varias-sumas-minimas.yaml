@@ -1,0 +1,9 @@
+nombre: { es: "Varias sumas mínimas", en: "Several minimal sums" }
+tipo: regla
+definicion:
+  es: "Una función puede tener varias sumas mínimas distintas, con los mismos productos y letras."
+  en: "A function can have several different minimal sums, with the same number of products and letters."
+ejemplo:
+  es: "a'b + b'c + ac' = a'c + ab' + bc'"
+  en: "a'b + b'c + ac' = a'c + ab' + bc'"
+relacionados: [metodo-de-karnaugh]

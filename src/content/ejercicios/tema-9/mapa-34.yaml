@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- de-expresion-a-mapa
+enunciado:
+  es: Haz el mapa de f = ab'c + bcd + ab'c' + a'cd y escribe su suma mínima.
+  en: Draw the map of f = ab'c + bcd + ab'c' + a'cd and write its minimal sum.
+variables:
+- a
+- b
+- c
+- d
+solucion: ab' + cd
+forma: minima
+pistas:
+- es: Marca en el mapa las casillas de cada producto.
+  en: Mark the cells of each product on the map.
+explicacion:
+  es: 'Unos en 0011, 0111, 1000, 1001, 1010, 1011, 1111. Grupos: ab'' (1000, 1001, 1010, 1011), cd (0011,
+    0111, 1011, 1111). Ver [[de-expresion-a-mapa]].'
+  en: 'Ones at 0011, 0111, 1000, 1001, 1010, 1011, 1111. Groups: ab'' (1000, 1001, 1010, 1011), cd (0011,
+    0111, 1011, 1111). See [[de-expresion-a-mapa]].'

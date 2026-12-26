@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- grupo-esencial
+enunciado:
+  es: ¿Cuándo es esencial un grupo máximo?
+  en: When is a largest group essential?
+opciones:
+- texto:
+    es: Cuando no comparte ningún uno con los demás
+    en: When it shares no ones with the others
+  porque:
+    es: Compartir unos no importa.
+    en: Sharing ones does not matter.
+- texto:
+    es: Cuando algún uno solo cabe en él
+    en: When some one fits only in it
+  correcta: true
+  porque:
+    es: Sin él, ese uno quedaría fuera o en un grupo peor.
+    en: Without it, that one would be left out or in a worse group.
+- texto:
+    es: Cuando contiene alguna X
+    en: When it contains some X
+  porque:
+    es: Las X no obligan a nada.
+    en: The Xs do not force anything.
+- texto:
+    es: Cuando es el más grande de todo el mapa
+    en: When it is the largest one in the whole map
+  porque:
+    es: Puede ser grande y sobrar.
+    en: It can be large and not needed.
+pistas:
+- es: ¿Qué pasa si lo quitas?
+  en: What happens if you remove it?
+explicacion:
+  es: Ver [[grupo-esencial]].
+  en: See [[grupo-esencial]].

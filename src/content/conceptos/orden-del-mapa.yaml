@@ -1,0 +1,9 @@
+nombre: { es: "Orden del mapa", en: "Order of the map" }
+tipo: regla
+definicion:
+  es: "Las filas y las columnas van en código Gray: 00, 01, 11, 10."
+  en: "The rows and columns are in Gray code: 00, 01, 11, 10."
+relacionados: [codigo-gray, casillas-vecinas]
+errores:
+  - es: "Poner 10 antes que 11."
+    en: "Putting 10 before 11."

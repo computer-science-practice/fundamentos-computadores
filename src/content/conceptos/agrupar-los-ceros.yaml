@@ -1,0 +1,10 @@
+nombre: { es: "Agrupar los ceros", en: "Grouping the zeros" }
+tipo: metodo
+definicion:
+  es: "Agrupando los ceros sale f'. Negándola con De Morgan, f queda como producto de sumas."
+  en: "Grouping the zeros gives f'. Negating it with De Morgan, f becomes a product of sums."
+ejemplo:
+  es: "f' = ab + cd → f = (a' + b')(c' + d')"
+  en: "f' = ab + cd → f = (a' + b')(c' + d')"
+alias: { es: ["producto de sumas"], en: ["product of sums"] }
+relacionados: [leyes-de-de-morgan, metodo-de-karnaugh]

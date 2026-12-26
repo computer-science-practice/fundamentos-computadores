@@ -1,0 +1,32 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- indiferentes
+- metodo-de-karnaugh
+enunciado:
+  es: Una cifra de 0 a 9 llega en BCD por a, b, c y d (a, la de más peso). Escribe la suma mínima de la
+    función que vale 1 cuando la cifra sea 5 o mayor.
+  en: A digit from 0 to 9 arrives in BCD through a, b, c and d (a, the most significant). Write the minimal
+    sum of the function that is 1 when the digit is 5 or greater.
+variables:
+- a
+- b
+- c
+- d
+solucion: a + bc + bd
+forma: minima
+indiferentes:
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+pistas:
+- es: Las combinaciones de 1010 a 1111 no aparecen nunca.
+  en: The combinations from 1010 to 1111 never appear.
+explicacion:
+  es: 'Grupos: a (1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111), bc (0110, 0111, 1110, 1111), bd (0101,
+    0111, 1101, 1111). Ver [[indiferentes]].'
+  en: 'Groups: a (1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111), bc (0110, 0111, 1110, 1111), bd (0101,
+    0111, 1101, 1111). See [[indiferentes]].'

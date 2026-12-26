@@ -1,0 +1,9 @@
+nombre: { es: "Casillas vecinas", en: "Neighbouring cells" }
+tipo: definicion
+definicion:
+  es: "Las que se diferencian en una sola variable. Las de un borde son vecinas de las del borde contrario."
+  en: "Those that differ in a single variable. Those on one edge are neighbours of those on the opposite edge."
+ejemplo:
+  es: "Con cuatro variables, 0000 y 1000."
+  en: "With four variables, 0000 and 1000."
+relacionados: [orden-del-mapa, grupo-de-unos]

@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- de-expresion-a-mapa
+enunciado:
+  es: Haz el mapa de f = a'c + a'bc' + ab'c y escribe su suma mínima.
+  en: Draw the map of f = a'c + a'bc' + ab'c and write its minimal sum.
+variables:
+- a
+- b
+- c
+solucion: a'b + b'c
+forma: minima
+pistas:
+- es: Marca en el mapa las casillas de cada producto.
+  en: Mark the cells of each product on the map.
+explicacion:
+  es: 'Unos en 001, 010, 011, 101. Grupos: a''b (010, 011), b''c (001, 101). Ver [[de-expresion-a-mapa]].'
+  en: 'Ones at 001, 010, 011, 101. Groups: a''b (010, 011), b''c (001, 101). See [[de-expresion-a-mapa]].'

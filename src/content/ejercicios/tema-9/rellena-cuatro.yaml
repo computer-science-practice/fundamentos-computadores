@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- orden-del-mapa
+- mapa-de-karnaugh
+enunciado:
+  es: Completa el mapa de f = ab' + cd'.
+  en: Complete the map of f = ab' + cd'.
+columnas:
+- ab \ cd
+- '00'
+- '01'
+- '11'
+- '10'
+filas:
+- - '00'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+- - '01'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+- - '11'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+- - '10'
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+titulos: true
+pistas:
+- es: ab' es la fila 10 entera y cd', la columna 10 entera.
+  en: ab' is the whole row 10 and cd', the whole column 10.
+explicacion:
+  es: 'ab'': fila 10. cd'': columna 10. Ver [[de-expresion-a-mapa]].'
+  en: 'ab'': row 10. cd'': column 10. See [[de-expresion-a-mapa]].'

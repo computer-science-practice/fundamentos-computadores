@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- metodo-de-karnaugh
+- o-exclusiva
+enunciado:
+  es: Un mapa de cuatro variables tiene los unos como las casillas negras de un ajedrez, sin dos que se
+    toquen. ¿Cuántos productos tiene su suma mínima?
+  en: A four-variable map has its ones like the black squares of a chessboard, with no two touching. How
+    many products does its minimal sum have?
+base: 10
+solucion: '8'
+pistas:
+- es: ¿Se puede juntar alguno?
+  en: Can any be joined?
+explicacion:
+  es: 'Ninguno es vecino de otro: 8 productos de 4 letras. Es un XOR (o un XNOR) de las cuatro, y con
+    una puerta XOR sale mucho más corto. Ver [[metodo-de-karnaugh]].'
+  en: 'None is a neighbour of another: 8 products of 4 letters. It is an XOR (or an XNOR) of all four,
+    and with an XOR gate it is much shorter. See [[metodo-de-karnaugh]].'

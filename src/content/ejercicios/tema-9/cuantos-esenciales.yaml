@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- grupo-esencial
+enunciado:
+  es: Un mapa de tres variables tiene unos en 001, 010, 011, 100, 101 y 110. ¿Cuántos grupos esenciales
+    tiene?
+  en: A three-variable map has ones at 001, 010, 011, 100, 101 and 110. How many essential groups does
+    it have?
+base: 10
+solucion: '0'
+pistas:
+- es: Mira en cuántos grupos de dos cabe cada uno.
+  en: See in how many groups of two each one fits.
+explicacion:
+  es: Cada uno cabe en dos grupos de dos casillas, así que ninguno es imprescindible. Por eso hay dos
+    soluciones. Ver [[grupo-esencial]].
+  en: Each one fits in two groups of two cells, so none is indispensable. That is why there are two solutions.
+    See [[grupo-esencial]].

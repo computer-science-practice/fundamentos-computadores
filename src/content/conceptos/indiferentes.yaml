@@ -1,0 +1,12 @@
+nombre: { es: "Casos indiferentes", en: "Don't cares" }
+tipo: definicion
+definicion:
+  es: "Combinaciones que no se dan o en las que da igual la salida. Se marcan con X y se toman como 1 o como 0, lo que dé grupos más grandes."
+  en: "Combinations that do not occur or for which the output does not matter. They are marked X and taken as 1 or as 0, whichever gives larger groups."
+ejemplo:
+  es: "En BCD, de 1010 a 1111."
+  en: "In BCD, from 1010 to 1111."
+relacionados: [metodo-de-karnaugh, bcd]
+errores:
+  - es: "Cubrir todas las X, como si fueran unos."
+    en: "Covering all the Xs, as if they were ones."

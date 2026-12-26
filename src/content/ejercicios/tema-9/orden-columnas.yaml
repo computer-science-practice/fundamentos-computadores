@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-del-mapa
+enunciado:
+  es: ¿En qué orden van las columnas de un mapa de Karnaugh de cuatro variables?
+  en: In which order do the columns of a four-variable Karnaugh map go?
+opciones:
+- texto:
+    es: 00, 01, 10, 11
+    en: 00, 01, 10, 11
+  porque:
+    es: De 01 a 10 cambian los dos bits.
+    en: From 01 to 10 both bits change.
+- texto:
+    es: 00, 11, 01, 10
+    en: 00, 11, 01, 10
+  porque:
+    es: De 00 a 11 cambian los dos.
+    en: From 00 to 11 both change.
+- texto:
+    es: 00, 01, 11, 10
+    en: 00, 01, 11, 10
+  correcta: true
+  porque:
+    es: De una a otra cambia un solo bit.
+    en: From one to the next a single bit changes.
+- texto:
+    es: 11, 10, 01, 00
+    en: 11, 10, 01, 00
+  porque:
+    es: De 10 a 01 cambian los dos.
+    en: From 10 to 01 both change.
+pistas:
+- es: Es el código Gray.
+  en: It is Gray code.
+explicacion:
+  es: Ver [[orden-del-mapa]].
+  en: See [[orden-del-mapa]].

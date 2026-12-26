@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- agrupar-los-ceros
+enunciado:
+  es: Una función de cuatro variables vale 0 solo en 0110 y 0111. ¿Cuál es su expresión más corta?
+  en: A function of four variables is 0 only at 0110 and 0111. Which is its shortest expression?
+opciones:
+- texto:
+    es: a + b'c'
+    en: a + b'c'
+  porque:
+    es: Con 0010 daría 0.
+    en: With 0010 it would give 0.
+- texto:
+    es: ab'c'
+    en: ab'c'
+  porque:
+    es: Falta cambiar la operación al negar.
+    en: The operation has to be swapped when negating.
+- texto:
+    es: a + b' + c'
+    en: a + b' + c'
+  correcta: true
+  porque:
+    es: f' = a'bc, y negando, a + b' + c'.
+    en: f' = a'bc, and negating, a + b' + c'.
+- texto:
+    es: a'bc
+    en: a'bc
+  porque:
+    es: Esa es f'.
+    en: That is f'.
+pistas:
+- es: Agrupa los dos ceros.
+  en: Group the two zeros.
+explicacion:
+  es: Ver [[agrupar-los-ceros]].
+  en: See [[agrupar-los-ceros]].

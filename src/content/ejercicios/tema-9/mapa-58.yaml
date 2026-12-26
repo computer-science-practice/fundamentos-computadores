@@ -1,0 +1,32 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- metodo-de-karnaugh
+enunciado:
+  es: Escribe la suma mínima de f.
+  en: Write the minimal sum of f.
+figura:
+  diagrama:
+    tipo: karnaugh
+    variables:
+    - a
+    - b
+    - c
+    unos:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 6
+variables:
+- a
+- b
+- c
+solucion: a'b + c'
+forma: minima
+pistas:
+- es: Busca los grupos más grandes, y mira también los bordes.
+  en: Look for the largest groups, and check the edges too.
+explicacion:
+  es: 'Grupos: a''b (010, 011), c'' (000, 010, 100, 110). Ver [[metodo-de-karnaugh]].'
+  en: 'Groups: a''b (010, 011), c'' (000, 010, 100, 110). See [[metodo-de-karnaugh]].'

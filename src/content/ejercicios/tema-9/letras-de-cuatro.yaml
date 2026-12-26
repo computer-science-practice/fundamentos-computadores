@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- leer-un-grupo
+enunciado:
+  es: En un mapa de 4 variables, ¿cuántas letras tiene el producto de un grupo de 4 casillas?
+  en: In a map of 4 variables, how many letters does the product of a group of 4 cells have?
+base: 10
+solucion: '2'
+pistas:
+- es: Cada vez que el grupo se duplica, desaparece una variable.
+  en: Each time the group doubles, one variable disappears.
+explicacion:
+  es: 4 letras con 1 casilla, 3 con 2 y 2 con 4. Ver [[leer-un-grupo]].
+  en: 4 letters with 1 cell, 3 with 2 and 2 with 4. See [[leer-un-grupo]].

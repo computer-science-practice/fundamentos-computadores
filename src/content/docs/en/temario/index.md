@@ -21,7 +21,7 @@ A full explanation of each topic in the subject.
 
 7. [Boolean algebra and logic functions](tema-7/)
 8. [Logic gates](tema-8/)
-9. Simplifying with Karnaugh maps
+9. [Simplifying with Karnaugh maps](tema-9/)
 10. Blocks that select and encode
 11. Blocks that compute
 

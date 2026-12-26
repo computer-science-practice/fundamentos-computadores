@@ -1,0 +1,7 @@
+nombre: { es: "Grupo esencial", en: "Essential group" }
+tipo: definicion
+definicion:
+  es: "Grupo máximo que cubre algún uno que no cabe en ningún otro grupo máximo. Siempre está en la solución."
+  en: "Largest group that covers some one that fits in no other largest group. It is always in the solution."
+alias: { es: ["implicante primo esencial"], en: ["essential prime implicant"] }
+relacionados: [metodo-de-karnaugh]

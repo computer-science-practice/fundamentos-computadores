@@ -1,0 +1,6 @@
+nombre: { es: "Mapa de Karnaugh", en: "Karnaugh map" }
+tipo: definicion
+definicion:
+  es: "Tabla de verdad dibujada en una cuadrícula en la que las casillas vecinas se diferencian en una sola variable."
+  en: "Truth table drawn in a grid in which neighbouring cells differ in a single variable."
+relacionados: [tabla-de-verdad, orden-del-mapa]

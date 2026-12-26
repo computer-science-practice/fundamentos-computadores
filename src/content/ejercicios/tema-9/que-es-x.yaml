@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indiferentes
+enunciado:
+  es: ¿Qué significa una X en una casilla del mapa?
+  en: What does an X in a cell of the map mean?
+opciones:
+- texto:
+    es: Que hay que cubrirla con algún grupo
+    en: That it must be covered with some group
+  porque:
+    es: Solo hay que cubrir los unos.
+    en: Only the ones must be covered.
+- texto:
+    es: Que da igual lo que valga ahí la función
+    en: That it does not matter what the function is there
+  correcta: true
+  porque:
+    es: Se elige lo que convenga.
+    en: You choose whatever is better.
+- texto:
+    es: Que la función vale 1 y 0 a la vez
+    en: That the function is 1 and 0 at the same time
+  porque:
+    es: Siempre valdrá una de las dos cosas.
+    en: It will always be one of the two.
+- texto:
+    es: Que hay un error en la tabla
+    en: That there is a mistake in the table
+  porque:
+    es: Es una combinación que no ocurre o que no importa.
+    en: It is a combination that does not occur or does not matter.
+pistas:
+- es: Piensa en las combinaciones de BCD que no existen.
+  en: Think of the BCD combinations that do not exist.
+explicacion:
+  es: Ver [[indiferentes]].
+  en: See [[indiferentes]].

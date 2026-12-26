@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- indiferentes
+enunciado:
+  es: En un mapa quedan dos X que no ayudan a agrandar ningún grupo. ¿Qué se hace con ellas?
+  en: In a map there are two Xs left that do not help to enlarge any group. What is done with them?
+opciones:
+- texto:
+    es: 'Se dejan fuera: se toman como 0'
+    en: 'They are left out: they are taken as 0'
+  correcta: true
+  porque:
+    es: Solo los unos son obligatorios.
+    en: Only the ones are compulsory.
+- texto:
+    es: Se cubren con un grupo aparte
+    en: They are covered with a separate group
+  porque:
+    es: Alargaría la expresión sin necesidad.
+    en: It would lengthen the expression needlessly.
+- texto:
+    es: Se suman al final como una X
+    en: They are added at the end as an X
+  porque:
+    es: En el circuito solo hay ceros y unos.
+    en: In the circuit there are only zeros and ones.
+- texto:
+    es: Se cambia el mapa hasta que no quede ninguna
+    en: The map is changed until none are left
+  porque:
+    es: Los datos no se cambian.
+    en: The data are not changed.
+pistas:
+- es: Una X puede valer lo que convenga.
+  en: An X can be whatever is better.
+explicacion:
+  es: Ver [[indiferentes]].
+  en: See [[indiferentes]].

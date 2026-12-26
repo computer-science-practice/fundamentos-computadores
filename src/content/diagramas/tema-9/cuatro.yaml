@@ -1,0 +1,4 @@
+tipo: karnaugh
+variables: [a, b, c, d]
+unos: [0, 2, 8, 10, 5, 7, 13, 15]
+grupos: ["b'd'", "bd"]

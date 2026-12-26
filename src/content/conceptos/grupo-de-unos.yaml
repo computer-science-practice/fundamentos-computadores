@@ -1,0 +1,9 @@
+nombre: { es: "Grupo de unos", en: "Group of ones" }
+tipo: definicion
+definicion:
+  es: "Rectángulo de 1, 2, 4, 8 o 16 casillas vecinas, todas con un 1 o una X."
+  en: "Rectangle of 1, 2, 4, 8 or 16 neighbouring cells, all with a 1 or an X."
+relacionados: [leer-un-grupo, casillas-vecinas]
+errores:
+  - es: "Agrupar tres o seis casillas."
+    en: "Grouping three or six cells."

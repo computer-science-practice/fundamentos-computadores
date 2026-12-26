@@ -1,0 +1,33 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- leer-un-grupo
+enunciado:
+  es: Escribe el producto del grupo marcado.
+  en: Write the product of the marked group.
+figura:
+  diagrama:
+    tipo: karnaugh
+    variables:
+    - a
+    - b
+    - c
+    unos:
+    - 0
+    - 2
+    - 4
+    - 6
+    grupos:
+    - c'
+variables:
+- a
+- b
+- c
+solucion: c'
+forma: suma
+pistas:
+- es: ¿Qué variables no cambian en todo el grupo?
+  en: Which variables do not change in the whole group?
+explicacion:
+  es: 'Casillas 000, 010, 100, 110: no cambia lo que hay en c''. Ver [[leer-un-grupo]].'
+  en: 'Cells 000, 010, 100, 110: what does not change is in c''. See [[leer-un-grupo]].'

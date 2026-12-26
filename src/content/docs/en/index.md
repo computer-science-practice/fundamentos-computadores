@@ -42,7 +42,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 7. [Boolean algebra and logic functions](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
 8. [Logic gates](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
-9. Simplifying with Karnaugh maps
+9. [Simplifying with Karnaugh maps](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
 10. Blocks that select and encode
 11. Blocks that compute
 

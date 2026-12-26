@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- grupo-esencial
+- metodo-de-karnaugh
+enunciado:
+  es: En un mapa de cuatro variables se han marcado los grupos bd, a'bc', acd, a'cd y abc'. ¿Cuál sobra?
+    Los unos son 0100, 0101, 0111, 1111, 1101, 1100, 0011 y 1011.
+  en: In a four-variable map the groups bd, a'bc', acd, a'cd and abc' have been marked. Which is not needed?
+    The ones are 0100, 0101, 0111, 1111, 1101, 1100, 0011 and 1011.
+opciones:
+- texto:
+    es: acd
+    en: acd
+  porque:
+    es: Es el único que cubre 1011.
+    en: It is the only one covering 1011.
+- texto:
+    es: a'bc'
+    en: a'bc'
+  porque:
+    es: Es el único que cubre 0100.
+    en: It is the only one covering 0100.
+- texto:
+    es: abc'
+    en: abc'
+  porque:
+    es: Es el único que cubre 1100.
+    en: It is the only one covering 1100.
+- texto:
+    es: bd
+    en: bd
+  correcta: true
+  porque:
+    es: Sus cuatro unos ya están en los otros grupos.
+    en: Its four ones are already in the other groups.
+pistas:
+- es: El más grande no es siempre necesario.
+  en: The largest is not always necessary.
+explicacion:
+  es: 'Quitando bd quedan cubiertos todos. Y aún se puede mejorar: a''bc'' y abc'' se juntan en bc'',
+    y a''cd y acd, en cd. Ver [[grupo-esencial]].'
+  en: 'Without bd all are still covered. And it can be improved further: a''bc'' and abc'' join into bc'',
+    and a''cd and acd, into cd. See [[grupo-esencial]].'

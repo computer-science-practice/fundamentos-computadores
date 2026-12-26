@@ -1,0 +1,22 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- metodo-de-karnaugh
+enunciado:
+  es: Cuatro personas votan con a, b, c y d. Escribe la suma mínima de la función que vale 1 cuando hay
+    al menos tres votos a favor.
+  en: Four people vote with a, b, c and d. Write the minimal sum of the function that is 1 when there
+    are at least three votes in favour.
+variables:
+- a
+- b
+- c
+- d
+solucion: abc + abd + acd + bcd
+forma: minima
+pistas:
+- es: Son las combinaciones con tres o cuatro unos.
+  en: They are the combinations with three or four ones.
+explicacion:
+  es: 'Grupos: abc (1110, 1111), abd (1101, 1111), acd (1011, 1111), bcd (0111, 1111). Ver [[metodo-de-karnaugh]].'
+  en: 'Groups: abc (1110, 1111), abd (1101, 1111), acd (1011, 1111), bcd (0111, 1111). See [[metodo-de-karnaugh]].'

@@ -1,0 +1,9 @@
+nombre: { es: "Leer un grupo", en: "Reading a group" }
+tipo: metodo
+definicion:
+  es: "Se quedan las variables que no cambian: sin negar si valen 1, negadas si valen 0."
+  en: "Keep the variables that do not change: not negated if they are 1, negated if they are 0."
+ejemplo:
+  es: "0101, 0111, 1101 y 1111 → bd"
+  en: "0101, 0111, 1101 and 1111 → bd"
+relacionados: [grupo-de-unos]

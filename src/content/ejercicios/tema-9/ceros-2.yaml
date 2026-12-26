@@ -1,0 +1,40 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- agrupar-los-ceros
+enunciado:
+  es: Agrupa los ceros y escribe la suma mínima de f'.
+  en: Group the zeros and write the minimal sum of f'.
+figura:
+  diagrama:
+    tipo: karnaugh
+    variables:
+    - a
+    - b
+    - c
+    - d
+    unos:
+    - 0
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 12
+    - 13
+    - 14
+    - 15
+variables:
+- a
+- b
+- c
+- d
+solucion: ab' + a'c'd
+forma: minima
+nombre: f'
+pistas:
+- es: Olvida los unos y agrupa los ceros con las mismas reglas.
+  en: Forget the ones and group the zeros with the same rules.
+explicacion:
+  es: f' = ab' + a'c'd, así que f = (a' + b)(a + c + d'). Ver [[agrupar-los-ceros]].
+  en: f' = ab' + a'c'd, so f = (a' + b)(a + c + d'). See [[agrupar-los-ceros]].

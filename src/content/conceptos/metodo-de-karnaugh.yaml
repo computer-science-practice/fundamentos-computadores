@@ -1,0 +1,6 @@
+nombre: { es: "Método de Karnaugh", en: "Karnaugh method" }
+tipo: metodo
+definicion:
+  es: "Poner los unos, buscar los grupos más grandes, elegir los menos que los cubran todos y sumar sus productos."
+  en: "Put in the ones, find the largest groups, choose the fewest that cover them all and add their products."
+relacionados: [grupo-de-unos, simplificar-con-leyes]

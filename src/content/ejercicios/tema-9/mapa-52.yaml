@@ -1,0 +1,32 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- indiferentes
+- metodo-de-karnaugh
+enunciado:
+  es: En una pantalla de cifras, el segmento de arriba a la derecha se enciende con todas menos el 5 y
+    el 6. La cifra llega en BCD por a, b, c y d (a, la de más peso). Escribe la suma mínima de su función.
+  en: On a digit display, the top right segment lights up with all digits except 5 and 6. The digit arrives
+    in BCD through a, b, c and d (a, the most significant). Write the minimal sum of its function.
+variables:
+- a
+- b
+- c
+- d
+solucion: b' + c'd' + cd
+forma: minima
+indiferentes:
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+pistas:
+- es: Marca con X de 1010 a 1111.
+  en: Mark 1010 to 1111 with an X.
+explicacion:
+  es: 'Grupos: b'' (0000, 0001, 0010, 0011, 1000, 1001, 1010, 1011), c''d'' (0000, 0100, 1000, 1100),
+    cd (0011, 0111, 1011, 1111). Ver [[indiferentes]].'
+  en: 'Groups: b'' (0000, 0001, 0010, 0011, 1000, 1001, 1010, 1011), c''d'' (0000, 0100, 1000, 1100),
+    cd (0011, 0111, 1011, 1111). See [[indiferentes]].'

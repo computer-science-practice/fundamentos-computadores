@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- agrupar-los-ceros
+enunciado:
+  es: Los ceros de un mapa se agrupan en a'b y c. ¿Qué función es f?
+  en: The zeros of a map are grouped in a'b and c. Which function is f?
+opciones:
+- texto:
+    es: (a + b')c'
+    en: (a + b')c'
+  correcta: true
+  porque:
+    es: f' = a'b + c, y se niega.
+    en: f' = a'b + c, and it is negated.
+- texto:
+    es: ab' + c'
+    en: ab' + c'
+  porque:
+    es: Falta cambiar la operación.
+    en: The operation has not been swapped.
+- texto:
+    es: a'b + c
+    en: a'b + c
+  porque:
+    es: Esa es f'.
+    en: That is f'.
+- texto:
+    es: (a' + b)c
+    en: (a' + b)c
+  porque:
+    es: Falta negar cada letra.
+    en: Each letter has not been negated.
+pistas:
+- es: Lo que se lee es f'.
+  en: What is read is f'.
+explicacion:
+  es: Ver [[agrupar-los-ceros]].
+  en: See [[agrupar-los-ceros]].

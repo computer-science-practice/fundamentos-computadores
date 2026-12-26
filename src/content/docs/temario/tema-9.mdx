@@ -1,0 +1,129 @@
+---
+title: 'Tema 9. Simplificar con mapas de Karnaugh'
+description: 'Un dibujo que simplifica funciones de hasta cuatro variables sin aplicar leyes: agrupar unos, leer cada grupo y aprovechar los casos que dan igual.'
+sidebar:
+  label: '9. Simplificar con mapas de Karnaugh'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Simplificar con las leyes exige buena vista, y nunca se sabe si se ha terminado. Hay un dibujo que lo resuelve hasta cuatro variables: el **mapa de Karnaugh**. Los unos que se pueden juntar quedan uno al lado del otro, y se ven.
+
+## El mapa
+
+<Explica concepto="mapa-de-karnaugh">
+
+Un **mapa de Karnaugh** es la tabla de verdad doblada en una cuadrícula: una casilla por cada fila de la tabla. Las primeras variables dicen la fila del mapa y las demás, la columna.
+
+<Diagrama nombre="tema-9/tres" />
+
+La casilla de la fila 1 y la columna 10 es la de a = 1, b = 1, c = 0: la fila 110 de la tabla. Ahí la función vale 1.
+
+</Explica>
+
+<Explica concepto="orden-del-mapa">
+
+Las filas y las columnas **no** van en el orden de contar: van **00, 01, 11, 10**, el código Gray del tema 6. Así, de una casilla a la de al lado cambia **una sola** variable. Es lo que hace que funcione, y el error más frecuente es escribir 10 antes que 11.
+
+</Explica>
+
+<Explica concepto="casillas-vecinas">
+
+Dos casillas son **vecinas** si se diferencian en una sola variable. Las que se tocan por un lado lo son; en diagonal, no.
+
+Y el mapa **da la vuelta**: la columna 00 es vecina de la 10, y con cuatro variables la fila de arriba también lo es de la de abajo. Las cuatro esquinas son vecinas entre sí.
+
+</Explica>
+
+## Agrupar
+
+<Explica concepto="grupo-de-unos">
+
+Dos unos vecinos se juntan, porque ab + ab' = a. Cuatro que forman un cuadrado o una fila, también. Un **grupo** válido es un rectángulo de **1, 2, 4, 8 o 16** casillas, todas con un 1. Cuanto mayor es el grupo, más corto es su producto.
+
+<Diagrama nombre="tema-9/cuatro" />
+
+Aquí hay dos grupos de cuatro: el cuadrado del centro y las cuatro esquinas.
+
+</Explica>
+
+<Explica concepto="leer-un-grupo">
+
+Para **leer** un grupo se mira qué variables **no cambian** en todas sus casillas. Si una vale siempre 1, va sin negar; si vale siempre 0, negada; si cambia, desaparece.
+
+**Ejemplo.** En el cuadrado del centro, a cambia, b vale 1, c cambia y d vale 1: **bd**. En las esquinas, b y d valen 0: **b'd'**. La función es f = bd + b'd'.
+
+Con cuatro variables, un grupo de 1 tiene 4 letras; de 2, tres; de 4, dos; de 8, una.
+
+</Explica>
+
+<Explica concepto="metodo-de-karnaugh">
+
+El método completo:
+
+1. Poner los unos en el mapa.
+2. Buscar los grupos **más grandes** posibles.
+3. Elegir **los menos** que cubran todos los unos. Un uno puede estar en varios grupos.
+4. Leer cada grupo y sumarlos.
+
+<Diagrama nombre="tema-9/metodo" />
+
+f = **c' + ab**. El 1 de 110 se usa dos veces: así el grupo de la derecha es de dos y no de uno.
+
+</Explica>
+
+<Explica concepto="grupo-esencial">
+
+Conviene empezar por los unos que solo caben en **un** grupo máximo. Ese grupo es **esencial**: tiene que estar sí o sí. Muchas veces, con los esenciales ya se cubre todo.
+
+Al terminar hay que mirar si sobra alguno: un grupo cuyos unos ya están todos en otros se quita.
+
+</Explica>
+
+<Explica concepto="varias-sumas-minimas">
+
+A veces hay **varias** soluciones igual de cortas, y todas valen:
+
+<Diagrama nombre="tema-9/varias" />
+
+Aquí, a'b + b'c + ac', y también a'c + ab' + bc'.
+
+</Explica>
+
+## Casos que dan igual
+
+<Explica concepto="indiferentes">
+
+Hay entradas que no pueden ocurrir, o en las que da igual lo que salga. Se llaman **indiferentes** y se marcan con una **X**. Cada X se toma como 1 si ayuda a agrandar un grupo, y como 0 si no.
+
+**Ejemplo.** Una cifra de 0 a 9 llega en BCD por abcd, y se quiere un 1 si es 8 o 9. Las combinaciones de 1010 a 1111 no aparecen nunca:
+
+<Diagrama nombre="tema-9/indiferentes" />
+
+Sin las X saldría ab'c'. Con ellas, **a**. No hace falta cubrir todas las X: solo los unos.
+
+</Explica>
+
+## De una expresión al mapa
+
+<Explica concepto="de-expresion-a-mapa">
+
+Si la función viene como suma de productos, no hace falta la tabla: cada producto es ya un grupo. a'c, con a, b y c, son las casillas con a = 0 y c = 1. Se marcan todos y se vuelve a agrupar mejor.
+
+**Ejemplo.** f = a'c + a'bc' + abc tiene unos en 001, 011, 010 y 111. Agrupando: **a'c + a'b + bc**.
+
+</Explica>
+
+<Explica concepto="agrupar-los-ceros">
+
+Si hay pocos ceros, a veces sale mejor **agrupar los ceros**: se obtiene f', y negándola con De Morgan, f queda como **producto de sumas**.
+
+**Ejemplo.** Si los ceros se agrupan en ab y cd, entonces f' = ab + cd y f = **(a' + b')(c' + d')**.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 9](../../ejercicios/tema-9/), si hay varias sumas mínimas se acepta cualquiera. Conviene hacer el mapa en papel.

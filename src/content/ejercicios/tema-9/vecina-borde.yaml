@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- casillas-vecinas
+enunciado:
+  es: En un mapa de cuatro variables, ¿cuál de estas casillas es vecina de la 0000?
+  en: In a four-variable map, which of these cells is a neighbour of 0000?
+opciones:
+- texto:
+    es: '1000'
+    en: '1000'
+  correcta: true
+  porque:
+    es: 'Solo cambia a: el mapa da la vuelta.'
+    en: 'Only a changes: the map wraps around.'
+- texto:
+    es: '1111'
+    en: '1111'
+  porque:
+    es: Cambian las cuatro.
+    en: All four change.
+- texto:
+    es: '0011'
+    en: '0011'
+  porque:
+    es: Cambian c y d.
+    en: c and d change.
+- texto:
+    es: '0101'
+    en: '0101'
+  porque:
+    es: 'Está en diagonal: cambian dos.'
+    en: 'It is diagonal: two change.'
+pistas:
+- es: Solo puede cambiar una variable.
+  en: Only one variable can change.
+explicacion:
+  es: Ver [[casillas-vecinas]].
+  en: See [[casillas-vecinas]].

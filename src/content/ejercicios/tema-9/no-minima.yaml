@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-karnaugh
+enunciado:
+  es: Un mapa de tres variables tiene unos en 000, 001, 010 y 011. Alguien escribe f = a'b' + a'b. ¿Qué
+    le falta?
+  en: A three-variable map has ones at 000, 001, 010 and 011. Someone writes f = a'b' + a'b. What is missing?
+opciones:
+- texto:
+    es: 'Nada: ya es la suma mínima'
+    en: 'Nothing: it is already the minimal sum'
+  porque:
+    es: a'b' + a'b = a'.
+    en: a'b' + a'b = a'.
+- texto:
+    es: Añadir el producto a'c
+    en: Adding the product a'c
+  porque:
+    es: Alargaría la expresión.
+    en: It would lengthen the expression.
+- texto:
+    es: 'Juntar los dos grupos: a'''
+    en: 'Joining the two groups: a'''
+  correcta: true
+  porque:
+    es: Las cuatro casillas forman la fila a = 0.
+    en: The four cells form row a = 0.
+- texto:
+    es: Cubrir la casilla 011
+    en: Covering cell 011
+  porque:
+    es: Ya está en a'b.
+    en: It is already in a'b.
+pistas:
+- es: ¿Se pueden juntar los grupos?
+  en: Can the groups be joined?
+explicacion:
+  es: Ver [[grupo-de-unos]].
+  en: See [[grupo-de-unos]].

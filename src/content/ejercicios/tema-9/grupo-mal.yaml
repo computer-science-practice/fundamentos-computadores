@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- grupo-de-unos
+enunciado:
+  es: ¿Cuál de estos conjuntos de casillas, todas con un 1, es un grupo válido con cuatro variables?
+  en: Which of these sets of cells, all with a 1, is a valid group with four variables?
+opciones:
+- texto:
+    es: 0000, 0001 y 0011
+    en: 0000, 0001 and 0011
+  porque:
+    es: Son tres.
+    en: There are three.
+- texto:
+    es: 0000, 0101, 1111 y 1010
+    en: 0000, 0101, 1111 and 1010
+  porque:
+    es: Están en diagonal.
+    en: They are diagonal.
+- texto:
+    es: 0000, 0010, 1000 y 1010
+    en: 0000, 0010, 1000 and 1010
+  correcta: true
+  porque:
+    es: 'Las cuatro esquinas: b y d no cambian.'
+    en: 'The four corners: b and d do not change.'
+- texto:
+    es: 0001, 0010, 0101 y 0110
+    en: 0001, 0010, 0101 and 0110
+  porque:
+    es: Las columnas 01 y 10 no son vecinas.
+    en: Columns 01 and 10 are not neighbours.
+pistas:
+- es: Dos variables tienen que quedarse fijas.
+  en: Two variables have to stay fixed.
+explicacion:
+  es: Ver [[grupo-de-unos]].
+  en: See [[grupo-de-unos]].

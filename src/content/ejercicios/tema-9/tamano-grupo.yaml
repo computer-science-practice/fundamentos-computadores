@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grupo-de-unos
+enunciado:
+  es: ¿Cuál de estos números de casillas no puede tener un grupo?
+  en: Which of these numbers of cells can a group not have?
+opciones:
+- texto:
+    es: '4'
+    en: '4'
+  porque:
+    es: Un cuadrado o una fila.
+    en: A square or a row.
+- texto:
+    es: '8'
+    en: '8'
+  porque:
+    es: Dos filas enteras, por ejemplo.
+    en: Two whole rows, for example.
+- texto:
+    es: '6'
+    en: '6'
+  correcta: true
+  porque:
+    es: Solo valen las potencias de 2.
+    en: Only powers of 2 are valid.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Un uno que no se junta con nadie.
+    en: A one that joins with nobody.
+pistas:
+- es: Potencias de 2.
+  en: Powers of 2.
+explicacion:
+  es: Ver [[grupo-de-unos]].
+  en: See [[grupo-de-unos]].

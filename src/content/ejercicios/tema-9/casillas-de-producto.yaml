@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- de-expresion-a-mapa
+enunciado:
+  es: En un mapa de cuatro variables a, b, c y d, ¿cuántas casillas ocupa el producto bc'?
+  en: In a map of four variables a, b, c and d, how many cells does the product bc' take up?
+base: 10
+solucion: '4'
+pistas:
+- es: a y d pueden valer cualquier cosa.
+  en: a and d can be anything.
+explicacion:
+  es: 0100, 0101, 1100 y 1101. Ver [[de-expresion-a-mapa]].
+  en: 0100, 0101, 1100 and 1101. See [[de-expresion-a-mapa]].

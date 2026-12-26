@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- indiferentes
+enunciado:
+  es: Un mapa tiene unos en 0101, 0111 y 1101, y una X en 1111. Se diseña con f = bd. ¿Qué saldrá del
+    circuito si alguna vez llega 1111?
+  en: A map has ones at 0101, 0111 and 1101, and an X at 1111. It is designed with f = bd. What will come
+    out of the circuit if 1111 ever arrives?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: El circuito no sabe nada de las X.
+  en: The circuit knows nothing about the Xs.
+explicacion:
+  es: Al agrupar la X se ha decidido que valga 1. Ver [[indiferentes]].
+  en: By grouping the X it was decided to be 1. See [[indiferentes]].

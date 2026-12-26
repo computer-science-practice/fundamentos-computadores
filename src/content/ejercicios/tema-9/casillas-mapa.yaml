@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- mapa-de-karnaugh
+enunciado:
+  es: ¿Cuántas casillas tiene un mapa de Karnaugh de 4 variables?
+  en: How many cells does a Karnaugh map of 4 variables have?
+base: 10
+solucion: '16'
+pistas:
+- es: Una por cada fila de la tabla de verdad.
+  en: One for each row of the truth table.
+explicacion:
+  es: 2⁴ = 16. Ver [[mapa-de-karnaugh]].
+  en: 2⁴ = 16. See [[mapa-de-karnaugh]].

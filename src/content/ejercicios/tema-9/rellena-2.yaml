@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- orden-del-mapa
+- mapa-de-karnaugh
+enunciado:
+  es: Completa el mapa de f = a'b + bc'.
+  en: Complete the map of f = a'b + bc'.
+columnas:
+- a \ bc
+- '00'
+- '01'
+- '11'
+- '10'
+filas:
+- - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+titulos: true
+pistas:
+- es: 'Fíjate en el orden de las columnas: 11 va antes que 10.'
+  en: 'Notice the order of the columns: 11 comes before 10.'
+explicacion:
+  es: Vale 1 en 010, 011, 110. Ver [[orden-del-mapa]].
+  en: It is 1 at 010, 011, 110. See [[orden-del-mapa]].

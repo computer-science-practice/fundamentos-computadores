@@ -1,0 +1,129 @@
+---
+title: 'Topic 9. Simplifying with Karnaugh maps'
+description: 'A drawing that simplifies functions of up to four variables without applying laws: grouping ones, reading each group and making use of the cases that do not matter.'
+sidebar:
+  label: '9. Simplifying with Karnaugh maps'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Simplifying with the laws requires a good eye, and you never know whether you have finished. There is a drawing that solves it for up to four variables: the **Karnaugh map**. The ones that can be joined end up next to each other, and you can see them.
+
+## The map
+
+<Explica concepto="mapa-de-karnaugh">
+
+A **Karnaugh map** is the truth table folded into a grid: one cell for each row of the table. The first variables give the row of the map and the others, the column.
+
+<Diagrama nombre="tema-9/tres" />
+
+The cell in row 1 and column 10 is the one with a = 1, b = 1, c = 0: row 110 of the table. There the function is 1.
+
+</Explica>
+
+<Explica concepto="orden-del-mapa">
+
+The rows and columns do **not** go in counting order: they go **00, 01, 11, 10**, the Gray code from topic 6. That way, from one cell to the next **a single** variable changes. That is what makes it work, and the most common mistake is to write 10 before 11.
+
+</Explica>
+
+<Explica concepto="casillas-vecinas">
+
+Two cells are **neighbours** if they differ in a single variable. Those that touch on a side are; diagonally, they are not.
+
+And the map **wraps around**: column 00 is a neighbour of column 10, and with four variables the top row is also a neighbour of the bottom one. The four corners are neighbours of each other.
+
+</Explica>
+
+## Grouping
+
+<Explica concepto="grupo-de-unos">
+
+Two neighbouring ones are joined, because ab + ab' = a. Four that form a square or a row, too. A valid **group** is a rectangle of **1, 2, 4, 8 or 16** cells, all with a 1. The larger the group, the shorter its product.
+
+<Diagrama nombre="tema-9/cuatro" />
+
+Here there are two groups of four: the square in the centre and the four corners.
+
+</Explica>
+
+<Explica concepto="leer-un-grupo">
+
+To **read** a group, see which variables do **not change** in all its cells. If one is always 1, it is not negated; if it is always 0, it is negated; if it changes, it disappears.
+
+**Example.** In the square in the centre, a changes, b is 1, c changes and d is 1: **bd**. In the corners, b and d are 0: **b'd'**. The function is f = bd + b'd'.
+
+With four variables, a group of 1 has 4 letters; of 2, three; of 4, two; of 8, one.
+
+</Explica>
+
+<Explica concepto="metodo-de-karnaugh">
+
+The whole method:
+
+1. Put the ones on the map.
+2. Look for the **largest** possible groups.
+3. Choose **the fewest** that cover all the ones. A one may be in several groups.
+4. Read each group and add them together.
+
+<Diagrama nombre="tema-9/metodo" />
+
+f = **c' + ab**. The 1 at 110 is used twice: that way the group on the right has two cells and not one.
+
+</Explica>
+
+<Explica concepto="grupo-esencial">
+
+It is best to start with the ones that fit in only **one** largest group. That group is **essential**: it has to be there no matter what. Often the essential ones already cover everything.
+
+At the end you have to check whether any is not needed: a group whose ones are all already in others is removed.
+
+</Explica>
+
+<Explica concepto="varias-sumas-minimas">
+
+Sometimes there are **several** equally short solutions, and all are valid:
+
+<Diagrama nombre="tema-9/varias" />
+
+Here, a'b + b'c + ac', and also a'c + ab' + bc'.
+
+</Explica>
+
+## Cases that do not matter
+
+<Explica concepto="indiferentes">
+
+There are inputs that cannot occur, or for which it does not matter what comes out. They are called **don't cares** and are marked with an **X**. Each X is taken as 1 if it helps to enlarge a group, and as 0 if not.
+
+**Example.** A digit from 0 to 9 arrives in BCD through abcd, and a 1 is wanted if it is 8 or 9. The combinations from 1010 to 1111 never appear:
+
+<Diagrama nombre="tema-9/indiferentes" />
+
+Without the Xs you would get ab'c'. With them, **a**. There is no need to cover all the Xs: only the ones.
+
+</Explica>
+
+## From an expression to the map
+
+<Explica concepto="de-expresion-a-mapa">
+
+If the function comes as a sum of products, the table is not needed: each product is already a group. a'c, with a, b and c, is the cells with a = 0 and c = 1. Mark them all and group again, better.
+
+**Example.** f = a'c + a'bc' + abc has ones at 001, 011, 010 and 111. Grouping: **a'c + a'b + bc**.
+
+</Explica>
+
+<Explica concepto="agrupar-los-ceros">
+
+If there are few zeros, sometimes it is better to **group the zeros**: you get f', and negating it with De Morgan, f becomes a **product of sums**.
+
+**Example.** If the zeros are grouped in ab and cd, then f' = ab + cd and f = **(a' + b')(c' + d')**.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 9](../../ejercicios/tema-9/), if there are several minimal sums any of them is accepted. It is a good idea to draw the map on paper.

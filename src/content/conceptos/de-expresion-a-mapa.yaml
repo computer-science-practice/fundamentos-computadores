@@ -1,0 +1,9 @@
+nombre: { es: "De una expresión al mapa", en: "From an expression to the map" }
+tipo: metodo
+definicion:
+  es: "Se marcan las casillas de cada producto: las que cumplen sus letras."
+  en: "Mark the cells of each product: those that satisfy its letters."
+ejemplo:
+  es: "Con a, b y c, a'c → 001 y 011"
+  en: "With a, b and c, a'c → 001 and 011"
+relacionados: [suma-de-productos, mapa-de-karnaugh]
