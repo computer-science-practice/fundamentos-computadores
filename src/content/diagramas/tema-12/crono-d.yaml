@@ -1,0 +1,6 @@
+tipo: cronograma
+ciclos: 6
+tiempos: true
+senales:
+  - { nombre: D, v: "011010", desfase: 0.3 }
+  - { nombre: Q, v: "001101" }

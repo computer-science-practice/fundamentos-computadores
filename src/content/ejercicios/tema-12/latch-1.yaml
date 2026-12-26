@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- latch-d
+enunciado:
+  es: Un latch D guarda un 0 antes de empezar. Completa Q en cada instante.
+  en: A D latch stores a 0 before starting. Complete Q at each instant.
+columnas:
+- es: Instante
+  en: Instant
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - C
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+- - D
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - Q
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: Con C = 1, Q = D en ese mismo instante; con C = 0, repite el anterior.
+  en: With C = 1, Q = D at that same instant; with C = 0, repeat the previous one.
+explicacion:
+  es: 'Q: 0 1 0 0 0 0 1 1. Ver [[latch-d]].'
+  en: 'Q: 0 1 0 0 0 0 1 1. See [[latch-d]].'

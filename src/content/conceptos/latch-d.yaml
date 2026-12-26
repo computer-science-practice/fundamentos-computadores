@@ -1,0 +1,6 @@
+nombre: { es: "Latch D", en: "D latch" }
+tipo: definicion
+definicion:
+  es: "Memoria de un bit que copia D mientras C = 1 y guarda el último valor cuando C = 0."
+  en: "One-bit memory that copies D while C = 1 and keeps the last value when C = 0."
+relacionados: [latch-sr, latch-o-biestable]

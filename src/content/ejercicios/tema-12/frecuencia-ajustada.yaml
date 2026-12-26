@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- periodo-minimo
+- periodo-y-frecuencia
+enunciado:
+  es: El periodo mínimo de un circuito es de 8 ns. ¿A cuál de estas frecuencias funciona bien?
+  en: The minimum period of a circuit is 8 ns. At which of these frequencies does it work properly?
+opciones:
+- texto:
+    es: 150 MHz
+    en: 150 MHz
+  porque:
+    es: 'El periodo es de 6,7 ns: no llega.'
+    en: 'The period is 6.7 ns: not enough.'
+- texto:
+    es: 200 MHz
+    en: 200 MHz
+  porque:
+    es: El periodo es de 5 ns.
+    en: The period is 5 ns.
+- texto:
+    es: 500 MHz
+    en: 500 MHz
+  porque:
+    es: El periodo es de 2 ns.
+    en: The period is 2 ns.
+- texto:
+    es: 100 MHz
+    en: 100 MHz
+  correcta: true
+  porque:
+    es: 'El periodo es de 10 ns: sobra tiempo.'
+    en: 'The period is 10 ns: there is time to spare.'
+pistas:
+- es: La máxima es 1000 / 8.
+  en: The maximum is 1000 / 8.
+explicacion:
+  es: Vale cualquiera hasta 125 MHz. Ver [[periodo-minimo]].
+  en: Any up to 125 MHz works. See [[periodo-minimo]].

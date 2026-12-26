@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- biestable-con-permiso
+- convertir-biestables
+enunciado:
+  es: Un biestable guarda D si E = 1 y se queda como está si E = 0. Escribe Q⁺ con D, E y Q.
+  en: A flip-flop stores D if E = 1 and stays as it is if E = 0. Write Q⁺ with D, E and Q.
+variables:
+- D
+- E
+- Q
+solucion: E'Q + ED
+nombre: q
+pistas:
+- es: Es un multiplexor con selección E.
+  en: It is a multiplexer with selection E.
+explicacion:
+  es: Q⁺ = E'Q + ED. Ver [[biestable-con-permiso]].
+  en: Q⁺ = E'Q + ED. See [[biestable-con-permiso]].

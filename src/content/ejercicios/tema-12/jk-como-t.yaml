@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- biestable-t
+- biestable-jk
+enunciado:
+  es: ¿Cómo se hace un biestable T con un JK?
+  en: How do you make a T flip-flop from a JK one?
+opciones:
+- texto:
+    es: Con J = T y K = T'
+    en: With J = T and K = T'
+  porque:
+    es: Eso es un biestable D.
+    en: That is a D flip-flop.
+- texto:
+    es: Con J = T y K = 0
+    en: With J = T and K = 0
+  porque:
+    es: Pondría un 1 y no volvería a 0.
+    en: It would set a 1 and never go back to 0.
+- texto:
+    es: Con J = 1 y K = T
+    en: With J = 1 and K = T
+  porque:
+    es: Con T = 0 pondría un 1.
+    en: With T = 0 it would set a 1.
+- texto:
+    es: Con J = T y K = T
+    en: With J = T and K = T
+  correcta: true
+  porque:
+    es: Con 00 se queda y con 11 cambia.
+    en: With 00 it stays and with 11 it toggles.
+pistas:
+- es: T solo usa "se queda" y "cambia".
+  en: T only uses "stays" and "toggles".
+explicacion:
+  es: Ver [[biestable-t]].
+  en: See [[biestable-t]].

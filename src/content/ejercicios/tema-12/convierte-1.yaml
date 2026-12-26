@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- convertir-biestables
+enunciado:
+  es: Se quiere hacer un biestable T con un biestable D y puertas. Escribe la función que va en la entrada
+    D.
+  en: You want to make a T flip-flop from a D flip-flop and gates. Write the function that goes on input
+    D.
+variables:
+- T
+- Q
+solucion: T ⊕ Q
+nombre: D
+pistas:
+- es: En D se pone la expresión de Q⁺.
+  en: The expression of Q⁺ goes on D.
+explicacion:
+  es: D = T ⊕ Q. Ver [[convertir-biestables]].
+  en: D = T ⊕ Q. See [[convertir-biestables]].

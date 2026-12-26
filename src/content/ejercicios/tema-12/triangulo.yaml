@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flanco
+- biestable-d
+enunciado:
+  es: En el dibujo de un bloque hay un triángulo junto a una entrada. ¿Qué indica?
+  en: In the drawing of a block there is a triangle next to an input. What does it mean?
+opciones:
+- texto:
+    es: Que esa entrada va negada
+    en: That the input is negated
+  porque:
+    es: Eso sería una bolita.
+    en: That would be a bubble.
+- texto:
+    es: Que el bloque es una ALU
+    en: That the block is an ALU
+  porque:
+    es: La ALU tiene otra forma.
+    en: An ALU has another shape.
+- texto:
+    es: Que es la entrada de reloj
+    en: That it is the clock input
+  correcta: true
+  porque:
+    es: El bloque cambia en el flanco.
+    en: The block changes at the edge.
+- texto:
+    es: Que es la salida del bloque
+    en: That it is the output of the block
+  porque:
+    es: Las salidas van al otro lado.
+    en: Outputs are on the other side.
+pistas:
+- es: No es una bolita.
+  en: It is not a bubble.
+explicacion:
+  es: Ver [[flanco]].
+  en: See [[flanco]].

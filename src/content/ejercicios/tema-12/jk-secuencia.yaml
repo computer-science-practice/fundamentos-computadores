@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- biestable-jk
+enunciado:
+  es: Un biestable JK empieza en 0 y tiene que dar 1, 1, 0, 1 en los cuatro flancos siguientes. ¿Qué serie
+    de JK lo consigue?
+  en: A JK flip-flop starts at 0 and has to give 1, 1, 0, 1 at the next four edges. Which series of JK
+    achieves it?
+opciones:
+- texto:
+    es: 10, 11, 01, 10
+    en: 10, 11, 01, 10
+  porque:
+    es: El segundo lo cambia a 0.
+    en: The second toggles it to 0.
+- texto:
+    es: 11, 10, 00, 11
+    en: 11, 10, 00, 11
+  porque:
+    es: El tercero lo deja en 1.
+    en: The third leaves it at 1.
+- texto:
+    es: 01, 00, 01, 10
+    en: 01, 00, 01, 10
+  porque:
+    es: 'El primero lo borra: sigue en 0.'
+    en: 'The first resets it: it stays at 0.'
+- texto:
+    es: 10, 00, 11, 11
+    en: 10, 00, 11, 11
+  correcta: true
+  porque:
+    es: Pone, se queda, cambia a 0 y cambia a 1.
+    en: It sets, stays, toggles to 0 and toggles to 1.
+pistas:
+- es: Sigue cada serie paso a paso.
+  en: Follow each series step by step.
+explicacion:
+  es: Ver [[biestable-jk]].
+  en: See [[biestable-jk]].

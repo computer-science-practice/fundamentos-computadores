@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- periodo-y-frecuencia
+enunciado:
+  es: ¿Cuántos ciclos de un reloj de 50 MHz hay en 1 microsegundo (1000 ns)?
+  en: How many cycles of a 50 MHz clock are there in 1 microsecond (1000 ns)?
+base: 10
+solucion: '50'
+pistas:
+- es: Calcula el periodo.
+  en: Work out the period.
+explicacion:
+  es: T = 1000 / 50 = 20 ns, y 1000 / 20 = 50. Ver [[periodo-y-frecuencia]].
+  en: T = 1000 / 50 = 20 ns, and 1000 / 20 = 50. See [[periodo-y-frecuencia]].

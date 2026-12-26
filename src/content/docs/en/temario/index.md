@@ -27,7 +27,7 @@ A full explanation of each topic in the subject.
 
 ## Sequential circuits
 
-12. Memory and clock: flip-flops
+12. [Memory and clock: flip-flops](tema-12/)
 13. Registers, counters and RAM
 14. State graphs
 15. From graph to circuit

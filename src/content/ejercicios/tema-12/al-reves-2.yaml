@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-d
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Se conoce la salida Q de un biestable D. Completa lo que había en la entrada D en los seis primeros
+    ciclos.
+  en: The output Q of a D flip-flop is known. Complete what was on input D in the first six cycles.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - Q
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+- - D
+  - ?1
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+titulos: true
+pistas:
+- es: En el ciclo 7, Q vale 0. D es lo que valdrá Q en el ciclo siguiente.
+  en: In cycle 7, Q is 0. D is what Q will be in the next cycle.
+explicacion:
+  es: 'D: 1 0 0 1 1 0. Ver [[biestable-d]].'
+  en: 'D: 1 0 0 1 1 0. See [[biestable-d]].'

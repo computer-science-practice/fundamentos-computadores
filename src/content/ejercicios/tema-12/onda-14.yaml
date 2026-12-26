@@ -1,0 +1,98 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-d
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Completa Q1 y Q2.
+  en: Complete Q1 and Q2.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: La entrada x va a un biestable D, cuya salida Q1 va a otro biestable D, cuya salida es
+      Q2. Los dos comparten reloj.|Input x goes to a D flip-flop, whose output Q1 goes to another D flip-flop,
+      whose output is Q2. Both share the clock.
+    piezas:
+      x:
+        tipo: entrada
+        en:
+        - 0
+        - 1
+        nombre: x
+      f:
+        tipo: bloque
+        en:
+        - 1
+        - 0.6
+        nombre: ''
+        izquierda:
+        - d:D
+        derecha:
+        - q:Q
+        reloj: true
+      g:
+        tipo: bloque
+        en:
+        - 2
+        - 0.6
+        nombre: ''
+        izquierda:
+        - d:D
+        derecha:
+        - q:Q
+        reloj: true
+      q:
+        tipo: salida
+        en:
+        - 3
+        - 1
+        nombre: Q2
+    cables:
+    - x > f.d
+    - de: f.q
+      a: g.d
+      texto: Q1
+    - g.q > q
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - x
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+- - Q1
+  - '0'
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+- - Q2
+  - '0'
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+onda: true
+titulos: true
+pistas:
+- es: Los dos cambian a la vez, cada uno con lo que tenía delante.
+  en: Both change at the same time, each with what it had in front.
+explicacion:
+  es: Q1 va un ciclo por detrás de x y Q2, dos. Ver [[biestable-d]].
+  en: Q1 is one cycle behind x and Q2, two. See [[biestable-d]].

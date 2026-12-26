@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- latch-sr
+enunciado:
+  es: Un latch SR guarda un 0 antes de empezar. Completa Q en cada instante.
+  en: An SR latch stores a 0 before starting. Complete Q at each instant.
+columnas:
+- es: Instante
+  en: Instant
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - S
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+- - R
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+- - Q
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: S pone, R borra y 00 recuerda.
+  en: S sets, R resets and 00 remembers.
+explicacion:
+  es: 'Q: 0 1 1 0 0 0 1 1. Ver [[latch-sr]].'
+  en: 'Q: 0 1 1 0 0 0 1 1. See [[latch-sr]].'

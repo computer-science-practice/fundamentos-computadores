@@ -1,0 +1,6 @@
+nombre: { es: "Flanco de subida", en: "Rising edge" }
+tipo: definicion
+definicion:
+  es: "Instante en que el reloj pasa de 0 a 1. Es cuando los biestables miran sus entradas."
+  en: "Instant when the clock goes from 0 to 1. It is when flip-flops look at their inputs."
+relacionados: [senal-de-reloj, biestable-d]

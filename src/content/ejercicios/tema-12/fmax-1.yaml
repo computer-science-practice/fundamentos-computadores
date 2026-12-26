@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: media
+conceptos:
+- periodo-minimo
+- periodo-y-frecuencia
+enunciado:
+  es: Los biestables tardan 1 ns en sacar su valor, el camino más largo de puertas, 17 ns, y la preparación
+    es de 2 ns. ¿Cuál es la frecuencia máxima, en MHz?
+  en: The flip-flops take 1 ns to output their value, the longest path of gates, 17 ns, and the setup
+    time is 2 ns. What is the maximum frequency, in MHz?
+base: 10
+solucion: '50'
+unidad:
+  es: MHz
+  en: MHz
+pistas:
+- es: Primero el periodo mínimo.
+  en: First the minimum period.
+explicacion:
+  es: T = 1 + 17 + 2 = 20 ns; 1000 / 20 = 50. Ver [[periodo-minimo]].
+  en: T = 1 + 17 + 2 = 20 ns; 1000 / 20 = 50. See [[periodo-minimo]].

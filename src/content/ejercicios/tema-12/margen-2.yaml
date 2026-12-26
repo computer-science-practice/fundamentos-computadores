@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- periodo-minimo
+- periodo-y-frecuencia
+enunciado:
+  es: Un circuito va a 100 MHz. Los biestables tardan 2 ns en sacar su valor y la preparación es de 1
+    ns. ¿Cuántos nanosegundos puede tardar, como mucho, el camino más largo de puertas?
+  en: A circuit runs at 100 MHz. The flip-flops take 2 ns to output their value and the setup time is
+    1 ns. How many nanoseconds can the longest path of gates take, at most?
+base: 10
+solucion: '7'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Calcula el periodo y quita lo demás.
+  en: Work out the period and take away the rest.
+explicacion:
+  es: 10 − 2 − 1 = 7. Ver [[periodo-minimo]].
+  en: 10 − 2 − 1 = 7. See [[periodo-minimo]].

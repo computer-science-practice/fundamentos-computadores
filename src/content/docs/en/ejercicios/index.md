@@ -26,3 +26,7 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 9. [Simplifying with Karnaugh maps](tema-9/) · [exam](tema-9/examen/)
 10. [Blocks that select and encode](tema-10/) · [exam](tema-10/examen/)
 11. [Blocks that compute](tema-11/) · [exam](tema-11/examen/)
+
+## Sequential circuits
+
+12. [Memory and clock: flip-flops](tema-12/) · [exam](tema-12/examen/)

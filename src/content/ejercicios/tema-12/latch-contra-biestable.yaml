@@ -1,0 +1,79 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- latch-o-biestable
+- latch-d
+enunciado:
+  es: La misma señal C abre un latch D (cuando vale 1) y hace de reloj de un biestable D de flanco de
+    subida, que toma lo que D valía justo antes de subir. Los dos guardan un 0 al empezar, y C ya estaba
+    a 1. Completa las dos salidas.
+  en: The same signal C opens a D latch (when it is 1) and acts as the clock of a rising-edge D flip-flop,
+    which takes the value D had just before the rise. Both store a 0 at the start, and C was already at
+    1. Complete both outputs.
+columnas:
+- es: Instante
+  en: Instant
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+- '10'
+filas:
+- - C
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+- - D
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+- - Latch
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+- - es: Biestable
+    en: Flip-flop
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: C sube en los instantes 5 y 9.
+  en: C rises at instants 5 and 9.
+explicacion:
+  es: 'Latch: 0 1 1 1 1 0 0 0 1 0. Biestable: 0 0 0 0 0 0 0 0 1 1. Ver [[latch-o-biestable]].'
+  en: 'Latch: 0 1 1 1 1 0 0 0 1 0. Flip-flop: 0 0 0 0 0 0 0 0 1 1. See [[latch-o-biestable]].'

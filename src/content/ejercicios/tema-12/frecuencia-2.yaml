@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- periodo-y-frecuencia
+enunciado:
+  es: Un reloj tiene un periodo de 10 ns. ¿Cuál es su frecuencia, en MHz?
+  en: A clock has a period of 10 ns. What is its frequency, in MHz?
+base: 10
+solucion: '100'
+unidad:
+  es: MHz
+  en: MHz
+pistas:
+- es: MHz = 1000 / ns.
+  en: MHz = 1000 / ns.
+explicacion:
+  es: 1000 / 10 = 100. Ver [[periodo-y-frecuencia]].
+  en: 1000 / 10 = 100. See [[periodo-y-frecuencia]].

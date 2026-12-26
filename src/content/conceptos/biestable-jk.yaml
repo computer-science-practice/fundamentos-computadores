@@ -1,0 +1,6 @@
+nombre: { es: "Biestable JK", en: "JK flip-flop" }
+tipo: definicion
+definicion:
+  es: "Con JK = 00 se queda, 01 borra, 10 pone y 11 cambia: Q⁺ = JQ' + K'Q."
+  en: "With JK = 00 it stays, 01 resets, 10 sets and 11 toggles: Q⁺ = JQ' + K'Q."
+relacionados: [latch-sr, biestable-t]

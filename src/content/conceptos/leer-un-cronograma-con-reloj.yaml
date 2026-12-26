@@ -1,0 +1,12 @@
+nombre: { es: "Leer un cronograma con reloj", en: "Reading a timing diagram with a clock" }
+tipo: metodo
+definicion:
+  es: "En cada flanco se miran las entradas justo antes, y con ellas se escribe la salida del ciclo que empieza."
+  en: "At each edge, look at the inputs just before it, and with them write the output of the cycle that starts."
+ejemplo:
+  es: "D: 0 1 1 0 → Q: 0 0 1 1"
+  en: "D: 0 1 1 0 → Q: 0 0 1 1"
+relacionados: [cronograma, biestable-d]
+errores:
+  - es: "Cambiar Q en el mismo ciclo que D."
+    en: "Changing Q in the same cycle as D."

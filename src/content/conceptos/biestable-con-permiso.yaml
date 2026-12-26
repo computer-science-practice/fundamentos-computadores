@@ -1,0 +1,6 @@
+nombre: { es: "Biestable con permiso", en: "Flip-flop with enable" }
+tipo: definicion
+definicion:
+  es: "Biestable D que solo guarda si E = 1; si no, se queda como está. Q⁺ = E'Q + ED."
+  en: "D flip-flop that only stores if E = 1; if not, it stays as it is. Q⁺ = E'Q + ED."
+relacionados: [biestable-d, entrada-de-habilitacion]

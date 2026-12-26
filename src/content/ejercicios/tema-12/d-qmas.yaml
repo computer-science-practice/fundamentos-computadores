@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- biestable-d
+enunciado:
+  es: ¿Qué significa Q⁺ en Q⁺ = D?
+  en: What does Q⁺ mean in Q⁺ = D?
+opciones:
+- texto:
+    es: El valor de Q con el signo cambiado
+    en: The value of Q with its sign changed
+  porque:
+    es: El + no es un signo.
+    en: The + is not a sign.
+- texto:
+    es: El valor de Q después del flanco
+    en: The value of Q after the edge
+  correcta: true
+  porque:
+    es: Antes del flanco sigue el viejo.
+    en: Before the edge the old one remains.
+- texto:
+    es: Q más uno
+    en: Q plus one
+  porque:
+    es: No es una suma.
+    en: It is not an addition.
+- texto:
+    es: El valor de Q antes del flanco
+    en: The value of Q before the edge
+  porque:
+    es: Ese es Q, a secas.
+    en: That is just Q.
+pistas:
+- es: Mira hacia delante en el tiempo.
+  en: Look forward in time.
+explicacion:
+  es: Ver [[biestable-d]].
+  en: See [[biestable-d]].

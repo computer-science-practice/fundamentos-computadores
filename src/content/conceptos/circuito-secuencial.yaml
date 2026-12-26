@@ -1,0 +1,7 @@
+nombre: { es: "Circuito secuencial", en: "Sequential circuit" }
+tipo: definicion
+definicion:
+  es: "Circuito cuya salida depende de las entradas y de lo que ha pasado antes, que guarda en su estado."
+  en: "Circuit whose output depends on the inputs and on what has happened before, which it keeps in its state."
+alias: { es: ["estado"], en: ["state"] }
+relacionados: [circuito-combinacional, biestable-d]

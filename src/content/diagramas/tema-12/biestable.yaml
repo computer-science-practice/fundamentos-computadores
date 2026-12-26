@@ -1,0 +1,5 @@
+tipo: circuito
+descripcion: "Un biestable D, con entrada D, entrada de reloj marcada con un triángulo y salidas Q y Q negado.|A D flip-flop, with input D, a clock input marked with a triangle and outputs Q and Q negated."
+piezas:
+  d: { tipo: bloque, nombre: "", izquierda: ['d:D=D'], derecha: ['q:Q=Q', "n:Q'=Q'"], reloj: true, en: [0, 0] }
+cables: []

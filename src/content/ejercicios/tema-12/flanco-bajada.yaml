@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- flanco
+enunciado:
+  es: ¿Qué cambia si un biestable D es de flanco de bajada en lugar de subida?
+  en: What changes if a D flip-flop is triggered on the falling edge instead of the rising edge?
+opciones:
+- texto:
+    es: Mira D cuando el reloj pasa de 1 a 0
+    en: It looks at D when the clock goes from 1 to 0
+  correcta: true
+  porque:
+    es: Lo demás es igual.
+    en: Everything else is the same.
+- texto:
+    es: Guarda D negado en cada ciclo
+    en: It stores D negated in each cycle
+  porque:
+    es: Guarda D, solo que en otro instante.
+    en: It stores D, only at another instant.
+- texto:
+    es: Copia D mientras el reloj está a 0
+    en: It copies D while the clock is at 0
+  porque:
+    es: Eso haría un latch.
+    en: That is what a latch would do.
+- texto:
+    es: Cambia dos veces en cada ciclo
+    en: It changes twice in each cycle
+  porque:
+    es: Hay una sola bajada por ciclo.
+    en: There is only one fall per cycle.
+pistas:
+- es: Es otro instante del ciclo.
+  en: It is another instant of the cycle.
+explicacion:
+  es: Ver [[flanco]].
+  en: See [[flanco]].

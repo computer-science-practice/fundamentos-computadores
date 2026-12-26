@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- latch-sr
+enunciado:
+  es: ¿Qué combinación no se debe usar en un latch SR?
+  en: Which combination must not be used in an SR latch?
+opciones:
+- texto:
+    es: S = 1 y R = 0
+    en: S = 1 and R = 0
+  porque:
+    es: Pone un 1.
+    en: It sets a 1.
+- texto:
+    es: S = 1 y R = 1
+    en: S = 1 and R = 1
+  correcta: true
+  porque:
+    es: Pide poner y borrar a la vez.
+    en: It asks to set and reset at the same time.
+- texto:
+    es: S = 0 y R = 1
+    en: S = 0 and R = 1
+  porque:
+    es: Pone un 0.
+    en: It sets a 0.
+- texto:
+    es: S = 0 y R = 0
+    en: S = 0 and R = 0
+  porque:
+    es: Es la que recuerda.
+    en: It is the one that remembers.
+pistas:
+- es: Es la que se contradice.
+  en: It is the one that contradicts itself.
+explicacion:
+  es: Ver [[latch-sr]].
+  en: See [[latch-sr]].

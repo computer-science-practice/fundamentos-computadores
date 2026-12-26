@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puesta-a-cero
+enunciado:
+  es: ¿Para qué se pone a cero un biestable al encender el circuito?
+  en: Why is a flip-flop reset when the circuit is switched on?
+opciones:
+- texto:
+    es: Porque siempre se enciende a 1
+    en: Because it always starts at 1
+  porque:
+    es: Puede salir cualquiera de los dos.
+    en: Either may come up.
+- texto:
+    es: Porque no se sabe qué valor tiene
+    en: Because its value is not known
+  correcta: true
+  porque:
+    es: Puede ser 0 o 1.
+    en: It may be 0 or 1.
+- texto:
+    es: Porque si no gasta el doble
+    en: Because otherwise it uses twice the power
+  porque:
+    es: El gasto no depende de eso.
+    en: Power use does not depend on that.
+- texto:
+    es: Porque el reloj no funciona hasta entonces
+    en: Because the clock does not work until then
+  porque:
+    es: El reloj va por su cuenta.
+    en: The clock runs on its own.
+pistas:
+- es: ¿Con qué valor empieza?
+  en: With which value does it start?
+explicacion:
+  es: Ver [[puesta-a-cero]].
+  en: See [[puesta-a-cero]].

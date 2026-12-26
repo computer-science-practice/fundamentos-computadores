@@ -1,0 +1,7 @@
+nombre: { es: "Puesta a cero", en: "Reset" }
+tipo: definicion
+definicion:
+  es: "Entrada que pone un biestable a 0, normalmente sin esperar al reloj, para empezar en un estado conocido."
+  en: "Input that sets a flip-flop to 0, usually without waiting for the clock, so as to start in a known state."
+alias: { es: ["reset"], en: ["clear"] }
+relacionados: [biestable-d]

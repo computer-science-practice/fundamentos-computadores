@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- biestable-con-permiso
+enunciado:
+  es: ¿Por qué un biestable con permiso lleva su salida Q de vuelta al multiplexor?
+  en: Why does a flip-flop with enable take its output Q back to the multiplexer?
+opciones:
+- texto:
+    es: Para que cambie de valor cuando E = 0
+    en: So that it toggles when E = 0
+  porque:
+    es: Para cambiar haría falta Q negada.
+    en: Q negated would be needed to toggle.
+- texto:
+    es: Para que el reloj no llegue cuando E = 0
+    en: So that the clock does not arrive when E = 0
+  porque:
+    es: El reloj llega siempre.
+    en: The clock always arrives.
+- texto:
+    es: Para volver a guardar lo mismo cuando E = 0
+    en: To store the same value again when E = 0
+  correcta: true
+  porque:
+    es: Un biestable D siempre guarda algo en cada flanco.
+    en: A D flip-flop always stores something at each edge.
+- texto:
+    es: Para que Q valga 0 cuando E = 0
+    en: So that Q is 0 when E = 0
+  porque:
+    es: Se quedaría como está, no a 0.
+    en: It would stay as it is, not at 0.
+pistas:
+- es: ¿Qué guarda en un flanco con E = 0?
+  en: What does it store at an edge with E = 0?
+explicacion:
+  es: Ver [[biestable-con-permiso]].
+  en: See [[biestable-con-permiso]].

@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- latch-sr
+enunciado:
+  es: Un latch SR guarda ahora un 1. ¿Cuánto vale Q con cada combinación?
+  en: An SR latch now stores a 1. What is Q with each combination?
+columnas:
+- S
+- R
+- Q
+filas:
+- - '0'
+  - '0'
+  - ?1
+- - '0'
+  - '1'
+  - ?0
+- - '1'
+  - '0'
+  - ?1
+pistas:
+- es: Con 00 recuerda.
+  en: With 00 it remembers.
+explicacion:
+  es: Ver [[latch-sr]].
+  en: See [[latch-sr]].

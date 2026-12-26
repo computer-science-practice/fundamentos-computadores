@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- biestable-jk
+enunciado:
+  es: Escribe Q⁺ de un biestable JK como suma mínima de J, K y Q.
+  en: Write Q⁺ of a JK flip-flop as a minimal sum of J, K and Q.
+variables:
+- J
+- K
+- Q
+solucion: JQ' + K'Q
+forma: minima
+nombre: q
+pistas:
+- es: Vale 1 si estaba a 0 y se pone, o si estaba a 1 y no se borra.
+  en: It is 1 if it was 0 and is set, or if it was 1 and is not reset.
+explicacion:
+  es: Q⁺ = JQ' + K'Q. Ver [[biestable-jk]].
+  en: Q⁺ = JQ' + K'Q. See [[biestable-jk]].

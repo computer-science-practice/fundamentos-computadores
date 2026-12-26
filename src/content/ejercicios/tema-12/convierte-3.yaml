@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- convertir-biestables
+enunciado:
+  es: Se quiere hacer un biestable con S (pone) y R (borra), en el que, si llegan las dos a la vez, manda
+    R con un biestable D y puertas. Escribe la función que va en la entrada D.
+  en: You want to make a flip-flop with S (sets) and R (resets) in which, if both arrive at once, R wins
+    from a D flip-flop and gates. Write the function that goes on input D.
+variables:
+- S
+- R
+- Q
+solucion: R'S + R'Q
+nombre: D
+pistas:
+- es: En D se pone la expresión de Q⁺.
+  en: The expression of Q⁺ goes on D.
+explicacion:
+  es: D = R'(S + Q). Ver [[convertir-biestables]].
+  en: D = R'(S + Q). See [[convertir-biestables]].

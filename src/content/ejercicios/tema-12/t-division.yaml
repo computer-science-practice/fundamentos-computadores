@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- biestable-t
+enunciado:
+  es: Se quiere una luz que parpadee 1 vez por segundo a partir de un reloj de 1024 Hz, con biestables
+    T en cadena. ¿Cuántos hacen falta?
+  en: You want a light that blinks once per second from a 1024 Hz clock, with chained T flip-flops. How
+    many are needed?
+base: 10
+solucion: '10'
+pistas:
+- es: Cada uno divide entre 2.
+  en: Each one divides by 2.
+explicacion:
+  es: 1024 = 2¹⁰. Ver [[biestable-t]].
+  en: 1024 = 2¹⁰. See [[biestable-t]].

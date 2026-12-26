@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- latch-d
+enunciado:
+  es: Un latch D tiene C = 1, y D pasa de 0 a 1. ¿Qué hace Q?
+  en: A D latch has C = 1, and D goes from 0 to 1. What does Q do?
+opciones:
+- texto:
+    es: Pasa a 1 cuando C baje a 0
+    en: It goes to 1 when C falls to 0
+  porque:
+    es: Cuando C baja, se cierra.
+    en: When C falls, it closes.
+- texto:
+    es: Se queda en 0
+    en: It stays at 0
+  porque:
+    es: Eso haría con C = 0.
+    en: That is what it would do with C = 0.
+- texto:
+    es: Espera al siguiente flanco
+    en: It waits for the next edge
+  porque:
+    es: Eso haría un biestable.
+    en: That is what a flip-flop would do.
+- texto:
+    es: Pasa a 1 enseguida
+    en: It goes to 1 straight away
+  correcta: true
+  porque:
+    es: Abierto, copia a D todo el rato.
+    en: Open, it copies D all the time.
+pistas:
+- es: Con C = 1 es transparente.
+  en: With C = 1 it is transparent.
+explicacion:
+  es: Ver [[latch-d]].
+  en: See [[latch-d]].

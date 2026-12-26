@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- puesta-a-cero
+enunciado:
+  es: La puesta a cero de un biestable no espera al reloj. A mitad de un ciclo se activa, con Q = 1. ¿Cuándo
+    pasa Q a 0?
+  en: The reset of a flip-flop does not wait for the clock. It is activated in the middle of a cycle,
+    with Q = 1. When does Q go to 0?
+opciones:
+- texto:
+    es: Cuando D valga 0
+    en: When D is 0
+  porque:
+    es: No tiene en cuenta D.
+    en: It does not take D into account.
+- texto:
+    es: Cuando se desactive
+    en: When it is deactivated
+  porque:
+    es: Actúa mientras está activa.
+    en: It acts while it is active.
+- texto:
+    es: En el siguiente flanco
+    en: At the next edge
+  porque:
+    es: Eso sería si esperara al reloj.
+    en: That would be if it waited for the clock.
+- texto:
+    es: En ese momento
+    en: At that moment
+  correcta: true
+  porque:
+    es: Por eso se dice que es asíncrona.
+    en: That is why it is called asynchronous.
+pistas:
+- es: 'El enunciado lo dice: no espera.'
+  en: 'The statement says so: it does not wait.'
+explicacion:
+  es: Ver [[puesta-a-cero]].
+  en: See [[puesta-a-cero]].

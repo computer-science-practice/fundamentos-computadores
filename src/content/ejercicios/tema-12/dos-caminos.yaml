@@ -1,0 +1,22 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- periodo-minimo
+enunciado:
+  es: Entre los biestables de un circuito hay un sumador de 5 ns seguido de un multiplexor de 1 ns y,
+    en paralelo, un comparador de 4 ns que da la selección de ese multiplexor. Los biestables tardan 1
+    ns y la preparación es de 1 ns. ¿Cuál es el periodo mínimo?
+  en: Between the flip-flops of a circuit there is a 5 ns adder followed by a 1 ns multiplexer and, in
+    parallel, a 4 ns comparator that gives the selection of that multiplexer. The flip-flops take 1 ns
+    and the setup time is 1 ns. What is the minimum period?
+base: 10
+solucion: '8'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: El camino más largo pasa por el multiplexor.
+  en: The longest path goes through the multiplexer.
+explicacion:
+  es: 1 + (5 + 1) + 1 = 8. Ver [[periodo-minimo]].
+  en: 1 + (5 + 1) + 1 = 8. See [[periodo-minimo]].

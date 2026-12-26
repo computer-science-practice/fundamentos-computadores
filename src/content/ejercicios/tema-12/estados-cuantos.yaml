@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- circuito-secuencial
+enunciado:
+  es: Un circuito tiene 5 biestables. ¿Cuántos estados distintos puede tener, como mucho?
+  en: A circuit has 5 flip-flops. How many different states can it have, at most?
+base: 10
+solucion: '32'
+pistas:
+- es: Cada uno guarda un bit.
+  en: Each one stores a bit.
+explicacion:
+  es: 2⁵ = 32. Ver [[circuito-secuencial]].
+  en: 2⁵ = 32. See [[circuito-secuencial]].

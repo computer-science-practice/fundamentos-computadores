@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- periodo-minimo
+enunciado:
+  es: Un camino de 12 ns se parte en dos de 6 poniendo biestables en medio. Los biestables tardan 1 ns
+    y la preparación es de 1 ns. ¿De qué frecuencia a cuál se pasa como máximo?
+  en: A 12 ns path is split into two of 6 by putting flip-flops in the middle. The flip-flops take 1 ns
+    and the setup time is 1 ns. From which maximum frequency to which do you go?
+opciones:
+- texto:
+    es: De unos 71 MHz a unos 143 MHz
+    en: From about 71 MHz to about 143 MHz
+  porque:
+    es: 'No llega al doble: lo del biestable se paga en cada mitad.'
+    en: 'It does not double: the flip-flop time is paid in each half.'
+- texto:
+    es: De unos 71 MHz a 125 MHz
+    en: From about 71 MHz to 125 MHz
+  correcta: true
+  porque:
+    es: 1000 / 14 y 1000 / 8.
+    en: 1000 / 14 and 1000 / 8.
+- texto:
+    es: De unos 83 MHz a unos 167 MHz
+    en: From about 83 MHz to about 167 MHz
+  porque:
+    es: Falta contar los biestables y la preparación.
+    en: The flip-flops and the setup are missing.
+- texto:
+    es: De 125 MHz a unos 71 MHz
+    en: From 125 MHz to about 71 MHz
+  porque:
+    es: Con caminos más cortos, el reloj va más deprisa.
+    en: With shorter paths, the clock runs faster.
+pistas:
+- es: T = 1 + camino + 1.
+  en: T = 1 + path + 1.
+explicacion:
+  es: 14 ns y 8 ns. Es la idea de la segmentación, que llega en el tema 20. Ver [[periodo-minimo]].
+  en: 14 ns and 8 ns. It is the idea of pipelining, which comes in topic 20. See [[periodo-minimo]].

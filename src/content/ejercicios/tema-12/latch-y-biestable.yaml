@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- latch-o-biestable
+enunciado:
+  es: Mientras el reloj está a 1, el dato D sube a 1 y vuelve a 0. ¿Qué hacen un latch abierto con el
+    reloj a 1 y un biestable de flanco de subida?
+  en: While the clock is at 1, data D rises to 1 and returns to 0. What do a latch open with the clock
+    at 1 and a rising-edge flip-flop do?
+opciones:
+- texto:
+    es: Ninguno lo copia
+    en: Neither copies it
+  porque:
+    es: El latch, abierto, copia todo.
+    en: The latch, open, copies everything.
+- texto:
+    es: El latch lo copia; el biestable no se entera
+    en: The latch copies it; the flip-flop does not notice
+  correcta: true
+  porque:
+    es: El flanco ya había pasado.
+    en: The edge had already passed.
+- texto:
+    es: El biestable lo copia; el latch no se entera
+    en: The flip-flop copies it; the latch does not notice
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Los dos lo copian
+    en: Both copy it
+  porque:
+    es: El biestable solo mira en el flanco.
+    en: The flip-flop only looks at the edge.
+pistas:
+- es: ¿Quién hace caso todo el rato?
+  en: Which one pays attention all the time?
+explicacion:
+  es: Ver [[latch-o-biestable]].
+  en: See [[latch-o-biestable]].

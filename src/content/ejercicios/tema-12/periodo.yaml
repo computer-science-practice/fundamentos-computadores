@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- periodo-y-frecuencia
+enunciado:
+  es: Un procesador va a 2 GHz. ¿Cuánto dura un ciclo, en nanosegundos?
+  en: A processor runs at 2 GHz. How long does a cycle last, in nanoseconds?
+base: 10
+solucion: '0.5'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: 1 GHz son 1000 MHz.
+  en: 1 GHz is 1000 MHz.
+explicacion:
+  es: 1000 / 2000 = 0,5. Ver [[periodo-y-frecuencia]].
+  en: 1000 / 2000 = 0.5. See [[periodo-y-frecuencia]].

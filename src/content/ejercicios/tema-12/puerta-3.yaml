@@ -1,0 +1,83 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- leer-un-cronograma-con-reloj
+- biestable-d
+enunciado:
+  es: Completa Q.
+  en: Complete Q.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: a y la salida Q entran en una puerta NOR, que va a la entrada D de un biestable. Su salida
+      es Q.|a and the output Q go into a NOR gate, which goes to input D of a flip-flop. Its output is
+      Q.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: a
+      x:
+        tipo: nor
+        en:
+        - 1
+        - 0
+      f:
+        tipo: bloque
+        en:
+        - 2
+        - 0.2
+        nombre: ''
+        izquierda:
+        - d:D
+        derecha:
+        - q:Q
+        reloj: true
+      q:
+        tipo: salida
+        en:
+        - 3
+        - 0.6
+        nombre: Q
+    cables:
+    - a > x.1
+    - x.q > f.d
+    - f.q > q
+    - f.q > x.2
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - a
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+- - Q
+  - '0'
+  - ?1
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: Escribe la expresión de D y úsala en cada flanco.
+  en: Write the expression of D and use it at each edge.
+explicacion:
+  es: 'D = (a + Q)''. Q: 0 1 0 0 1 0 1. Ver [[leer-un-cronograma-con-reloj]].'
+  en: 'D = (a + Q)''. Q: 0 1 0 0 1 0 1. See [[leer-un-cronograma-con-reloj]].'

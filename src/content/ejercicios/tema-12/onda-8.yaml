@@ -1,0 +1,51 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-jk
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Completa la salida Q de un biestable JK.
+  en: Complete the output Q of a JK flip-flop.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - J
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - K
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+- - Q
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+onda: true
+titulos: true
+pistas:
+- es: 'Mira las entradas del ciclo anterior: con ellas se escribe el valor de este.'
+  en: 'Look at the inputs of the previous cycle: with them you write the value of this one.'
+explicacion:
+  es: 'Q: 1 0 0 0 1 0 0. Ver [[biestable-jk]].'
+  en: 'Q: 1 0 0 0 1 0 0. See [[biestable-jk]].'

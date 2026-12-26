@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- latch-sr
+enunciado:
+  es: En un latch de puertas NOR se pone S = 1 y R = 1. ¿Cuánto valen sus dos salidas mientras tanto?
+  en: In a latch made of NOR gates, S = 1 and R = 1 are set. What are its two outputs meanwhile?
+opciones:
+- texto:
+    es: Las dos, 1
+    en: Both 1
+  porque:
+    es: Eso pasa en un latch de puertas NAND.
+    en: That happens in a latch made of NAND gates.
+- texto:
+    es: Las dos, 0
+    en: Both 0
+  correcta: true
+  porque:
+    es: Un NOR con un 1 en la entrada da 0.
+    en: A NOR with a 1 at an input gives 0.
+- texto:
+    es: Q = 1 y Q' = 0
+    en: Q = 1 and Q' = 0
+  porque:
+    es: Eso es solo con S = 1.
+    en: That is with S = 1 only.
+- texto:
+    es: Q = 0 y Q' = 1
+    en: Q = 0 and Q' = 1
+  porque:
+    es: Eso es solo con R = 1.
+    en: That is with R = 1 only.
+pistas:
+- es: ¿Qué da un NOR con algún 1?
+  en: What does a NOR with any 1 give?
+explicacion:
+  es: Y dejan de ser una la negación de la otra. Ver [[latch-sr]].
+  en: And they stop being the negation of each other. See [[latch-sr]].

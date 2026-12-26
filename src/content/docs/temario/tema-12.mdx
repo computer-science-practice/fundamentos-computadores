@@ -1,0 +1,150 @@
+---
+title: 'Tema 12. Memoria y reloj: los biestables'
+description: 'Circuitos que recuerdan: el latch, el reloj, los biestables D, JK y T, y a qué velocidad puede ir un circuito.'
+sidebar:
+  label: '12. Memoria y reloj: los biestables'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Pulsas el botón del invernadero y sueltas. La bomba se queda encendida. ¿Cómo sabe el circuito que se pulsó, si el botón ya no lo está? Con lo visto hasta ahora no puede: un circuito combinacional olvida al instante. Hace falta **memoria**.
+
+## Recordar un bit
+
+<Explica concepto="circuito-secuencial">
+
+En un **circuito secuencial** la salida depende de las entradas **y de lo que pasó antes**. Lo que recuerda se llama su **estado**. Se consigue haciendo lo que estaba prohibido en el tema 8: llevar una salida de vuelta a la entrada.
+
+</Explica>
+
+<Explica concepto="latch-sr">
+
+El más sencillo es el **latch SR**, dos puertas NOR cruzadas. Guarda un bit, Q.
+
+<Diagrama nombre="tema-12/latch" />
+
+| S | R | Q |
+|---|---|---|
+| 0 | 0 | se queda como estaba |
+| 1 | 0 | 1 (*set*, poner) |
+| 0 | 1 | 0 (*reset*, borrar) |
+| 1 | 1 | prohibido |
+
+S y R son los dos botones: uno enciende, otro apaga y, sin pulsar ninguno, **se acuerda**. Los dos a la vez no tiene sentido: las dos salidas valdrían 0 y, al soltar, no se sabe qué quedaría.
+
+</Explica>
+
+<Explica concepto="latch-d">
+
+El **latch D** quita el caso prohibido: tiene un dato, D, y un permiso, C. Con **C = 1** es transparente: Q copia a D todo el rato. Con **C = 0** se cierra y guarda lo último.
+
+</Explica>
+
+## El reloj
+
+<Explica concepto="senal-de-reloj">
+
+En un circuito grande, cada señal llega cuando puede. Para que no sea un caos, todos los elementos de memoria cambian **a la vez**, al ritmo de una señal que sube y baja sin parar: el **reloj** (*clk*). Un **ciclo** va de una subida a la siguiente.
+
+</Explica>
+
+<Explica concepto="periodo-y-frecuencia">
+
+El **periodo** T es lo que dura un ciclo, y la **frecuencia** f, cuántos hay por segundo: **f = 1 / T**.
+
+Con 1 ns de periodo son 1000 millones de ciclos por segundo: 1 GHz. Para no liarse con los ceros: MHz = 1000 / ns. Con T = 5 ns, f = 200 MHz.
+
+</Explica>
+
+<Explica concepto="flanco">
+
+El **flanco de subida** es el instante en que el reloj pasa de 0 a 1. Un **biestable** solo mira sus entradas **en ese instante**; el resto del ciclo, las ignora. En los dibujos se marca con un triángulo, >.
+
+</Explica>
+
+## El biestable D
+
+<Explica concepto="biestable-d">
+
+El **biestable D** copia D en Q **en cada flanco** y lo guarda hasta el siguiente. Se escribe **Q⁺ = D**, donde Q⁺ es el valor que tendrá Q después del flanco.
+
+<Diagrama nombre="tema-12/biestable" />
+
+</Explica>
+
+<Explica concepto="leer-un-cronograma-con-reloj">
+
+En estos cronogramas el flanco está **al empezar** cada ciclo. Q toma lo que D valía **justo antes**, es decir, en el ciclo anterior:
+
+<Diagrama nombre="tema-12/crono-d" />
+
+D sube en el ciclo 2 y Q, en el 3. Un biestable D **retrasa un ciclo** lo que le llega.
+
+</Explica>
+
+<Explica concepto="latch-o-biestable">
+
+La diferencia con el latch es cuándo hace caso. El latch, **todo el tiempo** que C = 1; el biestable, **un instante** por ciclo. Por eso con biestables se puede llevar la salida de vuelta a la entrada sin que dé vueltas sin control: avanza un paso por ciclo.
+
+</Explica>
+
+<Explica concepto="biestable-con-permiso">
+
+Muchas veces no hay que guardar en todos los ciclos. Con un **permiso** E: si E = 1, guarda D; si E = 0, se queda como está. Por dentro es un multiplexor que elige entre lo nuevo y lo que ya había: **Q⁺ = E'Q + ED**.
+
+<Diagrama nombre="tema-12/permiso" />
+
+</Explica>
+
+<Explica concepto="puesta-a-cero">
+
+Al encender, un biestable puede valer 0 o 1. La entrada de **puesta a cero** (*reset*) lo pone a 0, normalmente **sin esperar al reloj**. Así todos los circuitos empiezan en un estado conocido.
+
+</Explica>
+
+## Otros biestables
+
+<Explica concepto="biestable-jk">
+
+El **biestable JK** es como el SR, pero sin caso prohibido: con las dos a 1, **cambia**.
+
+| J | K | Q⁺ | |
+|---|---|---|---|
+| 0 | 0 | Q | se queda |
+| 0 | 1 | 0 | borra |
+| 1 | 0 | 1 | pone |
+| 1 | 1 | Q' | cambia |
+
+En una expresión, **Q⁺ = JQ' + K'Q**.
+
+</Explica>
+
+<Explica concepto="biestable-t">
+
+El **biestable T** solo tiene una entrada: con T = 0 se queda y con T = 1 **cambia**. **Q⁺ = T ⊕ Q**. Con T = 1 siempre, Q da una vuelta completa cada **dos** ciclos: una señal con la mitad de frecuencia que el reloj.
+
+</Explica>
+
+<Explica concepto="convertir-biestables">
+
+Con un biestable D y unas puertas se hace cualquier otro: basta con poner en D la expresión de Q⁺. Para hacer un T, D = T ⊕ Q; para un JK, D = JQ' + K'Q.
+
+</Explica>
+
+## La velocidad
+
+<Explica concepto="periodo-minimo">
+
+Entre dos flancos tiene que dar tiempo a todo: que el biestable saque su nuevo valor, que la señal cruce las puertas y que el dato llegue **un poco antes** del flanco siguiente (el tiempo de **preparación**, *setup*).
+
+**T ≥ salida del biestable + camino más largo + preparación**
+
+**Ejemplo.** Con 1 ns de salida, 6 ns de puertas y 1 ns de preparación, T = **8 ns**, o sea **125 MHz**. El camino más lento de todo el circuito decide la velocidad de todos.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 12](../../ejercicios/tema-12/), si no se dice otra cosa, los biestables se activan en el flanco de subida, que está al empezar cada ciclo.

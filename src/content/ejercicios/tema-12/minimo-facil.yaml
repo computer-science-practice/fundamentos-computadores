@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- periodo-minimo
+enunciado:
+  es: Un biestable tarda 1 ns en sacar su valor, las puertas tardan 7 ns como mucho y la preparación es
+    de 2 ns. ¿Cuál es el periodo mínimo del reloj?
+  en: A flip-flop takes 1 ns to output its value, the gates take 7 ns at most and the setup time is 2
+    ns. What is the minimum clock period?
+base: 10
+solucion: '10'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Se suman los tres.
+  en: Add all three.
+explicacion:
+  es: 1 + 7 + 2 = 10. Ver [[periodo-minimo]].
+  en: 1 + 7 + 2 = 10. See [[periodo-minimo]].

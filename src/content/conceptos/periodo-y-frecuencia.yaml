@@ -1,0 +1,9 @@
+nombre: { es: "Periodo y frecuencia", en: "Period and frequency" }
+tipo: regla
+definicion:
+  es: "El periodo es lo que dura un ciclo; la frecuencia, los ciclos por segundo: f = 1 / T."
+  en: "The period is how long a cycle lasts; the frequency, the cycles per second: f = 1 / T."
+ejemplo:
+  es: "5 ns → 200 MHz"
+  en: "5 ns → 200 MHz"
+relacionados: [senal-de-reloj, periodo-minimo]

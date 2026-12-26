@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-t
+- puesta-a-cero
+enunciado:
+  es: Un biestable D recibe D = r'Q'. Completa Q.
+  en: A D flip-flop receives D = r'Q'. Complete Q.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - r
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - Q
+  - '1'
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: 'Mira las entradas del ciclo anterior: con ellas se escribe el valor de este.'
+  en: 'Look at the inputs of the previous cycle: with them you write the value of this one.'
+explicacion:
+  es: 'Con r = 1 se borra en el flanco; con r = 0, cambia. Q: 1 0 1 0 0 0 1. Ver [[biestable-t]].'
+  en: 'With r = 1 it is cleared at the edge; with r = 0, it toggles. Q: 1 0 1 0 0 0 1. See [[biestable-t]].'

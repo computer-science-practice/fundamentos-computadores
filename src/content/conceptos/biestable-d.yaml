@@ -1,0 +1,7 @@
+nombre: { es: "Biestable D", en: "D flip-flop" }
+tipo: definicion
+definicion:
+  es: "Memoria de un bit que copia D en cada flanco y lo guarda hasta el siguiente: Q⁺ = D."
+  en: "One-bit memory that copies D at each edge and keeps it until the next: Q⁺ = D."
+alias: { es: ["flip-flop D"], en: ["D-type flip-flop"] }
+relacionados: [flanco, latch-o-biestable, leer-un-cronograma-con-reloj]

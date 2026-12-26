@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- convertir-biestables
+- biestable-jk
+enunciado:
+  es: ¿Cómo se hace un biestable D con un JK?
+  en: How do you make a D flip-flop from a JK one?
+opciones:
+- texto:
+    es: Con J = D y K = D
+    en: With J = D and K = D
+  porque:
+    es: Eso es un biestable T.
+    en: That is a T flip-flop.
+- texto:
+    es: Con J = D y K = 1
+    en: With J = D and K = 1
+  porque:
+    es: Con D = 1 cambiaría en lugar de poner.
+    en: With D = 1 it would toggle instead of setting.
+- texto:
+    es: Con J = D y K = D'
+    en: With J = D and K = D'
+  correcta: true
+  porque:
+    es: Con D = 1 pone y con D = 0 borra.
+    en: With D = 1 it sets and with D = 0 it resets.
+- texto:
+    es: Con J = D' y K = D
+    en: With J = D' and K = D
+  porque:
+    es: Guardaría D negado.
+    en: It would store D negated.
+pistas:
+- es: D = 1 tiene que poner, y D = 0, borrar.
+  en: D = 1 has to set, and D = 0, reset.
+explicacion:
+  es: Ver [[convertir-biestables]].
+  en: See [[convertir-biestables]].

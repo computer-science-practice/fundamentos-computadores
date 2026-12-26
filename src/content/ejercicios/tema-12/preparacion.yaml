@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- periodo-minimo
+enunciado:
+  es: ¿Qué es el tiempo de preparación de un biestable?
+  en: What is the setup time of a flip-flop?
+opciones:
+- texto:
+    es: Lo que tarda en arrancar el circuito
+    en: How long the circuit takes to start
+  porque:
+    es: No tiene que ver con encenderlo.
+    en: It has nothing to do with switching it on.
+- texto:
+    es: Lo que el dato debe estar quieto antes
+    en: How long the data must be stable before
+  correcta: true
+  porque:
+    es: Si cambia muy tarde, no se guarda bien.
+    en: If it changes too late, it is not stored properly.
+- texto:
+    es: Lo que tarda en salir el nuevo valor
+    en: How long the new value takes to come out
+  porque:
+    es: Ese es el retardo de salida.
+    en: That is the output delay.
+- texto:
+    es: Lo que dura el reloj a 1
+    en: How long the clock stays at 1
+  porque:
+    es: Suele ser medio ciclo.
+    en: It is usually half a cycle.
+pistas:
+- es: Es antes del flanco.
+  en: It is before the edge.
+explicacion:
+  es: Ver [[periodo-minimo]].
+  en: See [[periodo-minimo]].

@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- biestable-d
+enunciado:
+  es: Diez biestables D van en cadena, con el mismo reloj. Llega un 1 a la entrada del primero. ¿Tras
+    cuántos flancos sale por el último?
+  en: Ten D flip-flops are chained, with the same clock. A 1 reaches the input of the first. After how
+    many edges does it come out of the last?
+base: 10
+solucion: '10'
+pistas:
+- es: Cada uno lo retrasa un ciclo.
+  en: Each one delays it by one cycle.
+explicacion:
+  es: Uno por biestable. Ver [[biestable-d]].
+  en: One per flip-flop. See [[biestable-d]].

@@ -1,0 +1,21 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- biestable-d
+enunciado:
+  es: Un biestable D guarda Q = 1 y en su entrada hay D = 0. ¿Cuánto vale Q antes y después del flanco?
+  en: A D flip-flop stores Q = 1 and has D = 0 at its input. What is Q before and after the edge?
+columnas:
+- es: Antes
+  en: Before
+- es: Después
+  en: After
+filas:
+- - ?1
+  - ?0
+pistas:
+- es: Hasta el flanco no hace caso.
+  en: Until the edge it pays no attention.
+explicacion:
+  es: Q⁺ = D. Ver [[biestable-d]].
+  en: Q⁺ = D. See [[biestable-d]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-secuencial
+enunciado:
+  es: ¿Qué tiene un circuito secuencial que no tiene uno combinacional?
+  en: What does a sequential circuit have that a combinational one does not?
+opciones:
+- texto:
+    es: Retardo
+    en: Delay
+  porque:
+    es: Lo tienen todos.
+    en: They all have it.
+- texto:
+    es: Memoria
+    en: Memory
+  correcta: true
+  porque:
+    es: Su salida depende también de lo que pasó antes.
+    en: Its output also depends on what happened before.
+- texto:
+    es: Más de una salida
+    en: More than one output
+  porque:
+    es: Los combinacionales pueden tener varias.
+    en: Combinational ones can have several.
+- texto:
+    es: Puertas NOR
+    en: NOR gates
+  porque:
+    es: También las usan los combinacionales.
+    en: Combinational ones use them too.
+pistas:
+- es: Lo que recuerda es su estado.
+  en: What it remembers is its state.
+explicacion:
+  es: Ver [[circuito-secuencial]].
+  en: See [[circuito-secuencial]].

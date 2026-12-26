@@ -1,0 +1,9 @@
+nombre: { es: "Latch SR", en: "SR latch" }
+tipo: definicion
+definicion:
+  es: "Dos puertas NOR cruzadas que guardan un bit. S = 1 lo pone a 1, R = 1 a 0 y, con las dos a 0, recuerda."
+  en: "Two crossed NOR gates that store one bit. S = 1 sets it to 1, R = 1 to 0 and, with both at 0, it remembers."
+relacionados: [latch-d, circuito-secuencial]
+errores:
+  - es: "Poner S y R a 1 a la vez."
+    en: "Setting S and R to 1 at the same time."

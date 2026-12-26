@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- flanco
+enunciado:
+  es: En un cronograma, el reloj vale 0 1 0 0 1 1 0 1 en ocho instantes seguidos. ¿Cuántos flancos de
+    subida hay?
+  en: In a timing diagram, the clock is 0 1 0 0 1 1 0 1 at eight consecutive instants. How many rising
+    edges are there?
+base: 10
+solucion: '3'
+pistas:
+- es: Cuenta los pasos de 0 a 1.
+  en: Count the changes from 0 to 1.
+explicacion:
+  es: Ver [[flanco]].
+  en: See [[flanco]].

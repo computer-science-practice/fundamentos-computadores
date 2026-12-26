@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- latch-o-biestable
+- latch-d
+enunciado:
+  es: Dos latches D van seguidos. El primero se abre con el reloj a 0 y el segundo, con el reloj a 1.
+    ¿Cómo se comportan juntos?
+  en: Two D latches are chained. The first opens with the clock at 0 and the second, with the clock at
+    1. How do they behave together?
+opciones:
+- texto:
+    es: Como un biestable D de flanco de subida
+    en: Like a rising-edge D flip-flop
+  correcta: true
+  porque:
+    es: Al subir, el primero se cierra y el segundo enseña lo que quedó.
+    en: On the rise, the first closes and the second shows what remained.
+- texto:
+    es: Como un biestable T
+    en: Like a T flip-flop
+  porque:
+    es: No niegan nada.
+    en: They do not negate anything.
+- texto:
+    es: Como un latch siempre abierto
+    en: Like a latch that is always open
+  porque:
+    es: Nunca están abiertos los dos a la vez.
+    en: Both are never open at the same time.
+- texto:
+    es: Como un latch siempre cerrado
+    en: Like a latch that is always closed
+  porque:
+    es: En cada subida pasa un dato.
+    en: At each rise a piece of data goes through.
+pistas:
+- es: ¿Cuándo llega a la salida un dato?
+  en: When does a piece of data reach the output?
+explicacion:
+  es: Así se construyen muchos biestables. Ver [[latch-o-biestable]].
+  en: That is how many flip-flops are built. See [[latch-o-biestable]].

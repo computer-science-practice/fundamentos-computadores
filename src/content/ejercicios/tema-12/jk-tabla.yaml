@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- biestable-jk
+enunciado:
+  es: Completa lo que hace un biestable JK que ahora guarda Q = 0.
+  en: Complete what a JK flip-flop that now stores Q = 0 does.
+columnas:
+- J
+- K
+- Q⁺
+filas:
+- - '0'
+  - '0'
+  - ?0
+- - '0'
+  - '1'
+  - ?0
+- - '1'
+  - '0'
+  - ?1
+- - '1'
+  - '1'
+  - ?1
+pistas:
+- es: Se queda, borra, pone y cambia.
+  en: It stays, resets, sets and toggles.
+explicacion:
+  es: Con Q = 0, pone y cambia dan 1. Ver [[biestable-jk]].
+  en: With Q = 0, setting and toggling give 1. See [[biestable-jk]].

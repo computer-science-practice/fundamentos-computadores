@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- periodo-minimo
+enunciado:
+  es: Un circuito tiene muchos caminos entre biestables; el más largo es de 9 ns y los demás, de menos
+    de 3. ¿Qué conviene mejorar para subir la frecuencia?
+  en: A circuit has many paths between flip-flops; the longest is 9 ns and the others, under 3. What should
+    be improved to raise the frequency?
+opciones:
+- texto:
+    es: Los caminos de menos de 3 ns
+    en: The paths under 3 ns
+  porque:
+    es: El reloj sigue esperando al de 9.
+    en: The clock still waits for the 9 ns one.
+- texto:
+    es: Solo el camino de 9 ns
+    en: Only the 9 ns path
+  correcta: true
+  porque:
+    es: Es el que fija el periodo.
+    en: It is the one that sets the period.
+- texto:
+    es: Todos por igual
+    en: All of them equally
+  porque:
+    es: Lo ganado en los cortos no se nota.
+    en: What is gained on the short ones is not noticed.
+- texto:
+    es: El número de biestables
+    en: The number of flip-flops
+  porque:
+    es: No cambia el camino.
+    en: It does not change the path.
+pistas:
+- es: Manda el más lento.
+  en: The slowest one rules.
+explicacion:
+  es: Ver [[periodo-minimo]].
+  en: See [[periodo-minimo]].

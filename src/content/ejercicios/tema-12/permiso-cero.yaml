@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- biestable-con-permiso
+enunciado:
+  es: Un biestable con permiso tiene Q = 1, D = 0 y E = 0. ¿Cuánto vale Q después del flanco?
+  en: A flip-flop with enable has Q = 1, D = 0 and E = 0. What is Q after the edge?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Sin permiso, no guarda.
+  en: Without permission, it does not store.
+explicacion:
+  es: Q⁺ = E'Q + ED = Q. Ver [[biestable-con-permiso]].
+  en: Q⁺ = E'Q + ED = Q. See [[biestable-con-permiso]].

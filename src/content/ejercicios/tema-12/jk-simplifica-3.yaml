@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- biestable-jk
+- simplificar-con-leyes
+enunciado:
+  es: En un biestable JK, J = 1, K = x. Escribe la suma mínima de Q⁺.
+  en: In a JK flip-flop, J = 1, K = x. Write the minimal sum of Q⁺.
+variables:
+- x
+- Q
+solucion: x' + Q'
+forma: minima
+nombre: q
+pistas:
+- es: Sustituye en Q⁺ = JQ' + K'Q.
+  en: Substitute in Q⁺ = JQ' + K'Q.
+explicacion:
+  es: Q⁺ = (1)Q' + (x)'Q = x' + Q'. Ver [[biestable-jk]].
+  en: Q⁺ = (1)Q' + (x)'Q = x' + Q'. See [[biestable-jk]].

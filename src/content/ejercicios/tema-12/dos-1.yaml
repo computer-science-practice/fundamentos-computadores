@@ -1,0 +1,51 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- leer-un-cronograma-con-reloj
+- biestable-d
+enunciado:
+  es: Dos biestables D guardan a y b. En sus entradas hay D de a = a ⊕ b y D de b = x. Completa los dos.
+  en: Two D flip-flops store a and b. Their inputs are D of a = a ⊕ b and D of b = x. Complete both.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - x
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - a
+  - '0'
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+  - ?1
+- - b
+  - '0'
+  - ?1
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: En cada flanco calcula los dos valores nuevos con los viejos, y solo después cámbialos.
+  en: At each edge work out both new values from the old ones, and only then change them.
+explicacion:
+  es: 'a: 0 0 1 1 0 1 1; b: 0 1 0 1 1 0 1. Ver [[leer-un-cronograma-con-reloj]].'
+  en: 'a: 0 0 1 1 0 1 1; b: 0 1 0 1 1 0 1. See [[leer-un-cronograma-con-reloj]].'

@@ -1,0 +1,150 @@
+---
+title: 'Topic 12. Memory and clock: flip-flops'
+description: 'Circuits that remember: the latch, the clock, D, JK and T flip-flops, and how fast a circuit can go.'
+sidebar:
+  label: '12. Memory and clock: flip-flops'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+You press the greenhouse button and let go. The pump stays on. How does the circuit know the button was pressed, if it no longer is? With what we have seen so far it cannot: a combinational circuit forgets instantly. It needs **memory**.
+
+## Remembering one bit
+
+<Explica concepto="circuito-secuencial">
+
+In a **sequential circuit** the output depends on the inputs **and on what happened before**. What it remembers is called its **state**. It is achieved by doing what was forbidden in topic 8: taking an output back to the input.
+
+</Explica>
+
+<Explica concepto="latch-sr">
+
+The simplest is the **SR latch**, two crossed NOR gates. It stores one bit, Q.
+
+<Diagrama nombre="tema-12/latch" />
+
+| S | R | Q |
+|---|---|---|
+| 0 | 0 | stays as it was |
+| 1 | 0 | 1 (set) |
+| 0 | 1 | 0 (reset) |
+| 1 | 1 | forbidden |
+
+S and R are the two buttons: one turns on, the other turns off and, with neither pressed, **it remembers**. Both at once makes no sense: both outputs would be 0 and, on letting go, there is no knowing what would remain.
+
+</Explica>
+
+<Explica concepto="latch-d">
+
+The **D latch** removes the forbidden case: it has a data input, D, and a permission, C. With **C = 1** it is transparent: Q copies D all the time. With **C = 0** it closes and keeps the last value.
+
+</Explica>
+
+## The clock
+
+<Explica concepto="senal-de-reloj">
+
+In a large circuit, each signal arrives when it can. To avoid chaos, all the memory elements change **at the same time**, to the beat of a signal that goes up and down endlessly: the **clock** (*clk*). A **cycle** goes from one rise to the next.
+
+</Explica>
+
+<Explica concepto="periodo-y-frecuencia">
+
+The **period** T is how long a cycle lasts, and the **frequency** f, how many there are per second: **f = 1 / T**.
+
+With a period of 1 ns there are 1000 million cycles per second: 1 GHz. To avoid getting tangled up in zeros: MHz = 1000 / ns. With T = 5 ns, f = 200 MHz.
+
+</Explica>
+
+<Explica concepto="flanco">
+
+The **rising edge** is the instant when the clock goes from 0 to 1. A **flip-flop** only looks at its inputs **at that instant**; for the rest of the cycle, it ignores them. In drawings it is marked with a triangle, >.
+
+</Explica>
+
+## The D flip-flop
+
+<Explica concepto="biestable-d">
+
+The **D flip-flop** copies D to Q **at each edge** and keeps it until the next one. It is written **Q⁺ = D**, where Q⁺ is the value Q will have after the edge.
+
+<Diagrama nombre="tema-12/biestable" />
+
+</Explica>
+
+<Explica concepto="leer-un-cronograma-con-reloj">
+
+In these timing diagrams the edge is **at the start** of each cycle. Q takes the value D had **just before**, that is, in the previous cycle:
+
+<Diagrama nombre="tema-12/crono-d" />
+
+D rises in cycle 2 and Q, in cycle 3. A D flip-flop **delays by one cycle** whatever it receives.
+
+</Explica>
+
+<Explica concepto="latch-o-biestable">
+
+The difference from the latch is when it pays attention. The latch, **all the time** that C = 1; the flip-flop, **one instant** per cycle. That is why with flip-flops the output can be taken back to the input without it looping out of control: it moves forward one step per cycle.
+
+</Explica>
+
+<Explica concepto="biestable-con-permiso">
+
+Often there is no need to store in every cycle. With an **enable** E: if E = 1, it stores D; if E = 0, it stays as it is. Inside it is a multiplexer that chooses between the new value and the one already there: **Q⁺ = E'Q + ED**.
+
+<Diagrama nombre="tema-12/permiso" />
+
+</Explica>
+
+<Explica concepto="puesta-a-cero">
+
+When switched on, a flip-flop may be 0 or 1. The **reset** input sets it to 0, usually **without waiting for the clock**. That way all circuits start in a known state.
+
+</Explica>
+
+## Other flip-flops
+
+<Explica concepto="biestable-jk">
+
+The **JK flip-flop** is like the SR, but with no forbidden case: with both at 1, it **toggles**.
+
+| J | K | Q⁺ | |
+|---|---|---|---|
+| 0 | 0 | Q | stays |
+| 0 | 1 | 0 | resets |
+| 1 | 0 | 1 | sets |
+| 1 | 1 | Q' | toggles |
+
+As an expression, **Q⁺ = JQ' + K'Q**.
+
+</Explica>
+
+<Explica concepto="biestable-t">
+
+The **T flip-flop** has a single input: with T = 0 it stays and with T = 1 it **toggles**. **Q⁺ = T ⊕ Q**. With T = 1 always, Q completes a full turn every **two** cycles: a signal with half the frequency of the clock.
+
+</Explica>
+
+<Explica concepto="convertir-biestables">
+
+With a D flip-flop and a few gates you can make any other: just put the expression of Q⁺ on D. To make a T, D = T ⊕ Q; for a JK, D = JQ' + K'Q.
+
+</Explica>
+
+## Speed
+
+<Explica concepto="periodo-minimo">
+
+Between two edges there must be time for everything: for the flip-flop to output its new value, for the signal to cross the gates and for the data to arrive **a little before** the next edge (the **setup** time).
+
+**T ≥ flip-flop output + longest path + setup**
+
+**Example.** With 1 ns of output, 6 ns of gates and 1 ns of setup, T = **8 ns**, that is, **125 MHz**. The slowest path of the whole circuit decides the speed for everyone.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 12](../../ejercicios/tema-12/), unless stated otherwise, flip-flops are triggered on the rising edge, which is at the start of each cycle.

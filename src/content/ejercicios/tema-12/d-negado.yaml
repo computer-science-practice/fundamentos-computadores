@@ -1,0 +1,33 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-d
+- biestable-t
+enunciado:
+  es: Se conecta Q' a la entrada D de un biestable, con Q = 0 al empezar. Completa Q.
+  en: Q' is connected to input D of a flip-flop, with Q = 0 at the start. Complete Q.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - Q
+  - '0'
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: En cada flanco guarda lo contrario de lo que tiene.
+  en: At each edge it stores the opposite of what it has.
+explicacion:
+  es: 'D = Q'': cambia siempre, como un T con T = 1. Divide la frecuencia entre 2. Ver [[biestable-t]].'
+  en: 'D = Q'': it always toggles, like a T with T = 1. It divides the frequency by 2. See [[biestable-t]].'

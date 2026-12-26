@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- biestable-jk
+enunciado:
+  es: Un biestable JK tiene J = K = 1 y Q = 0. ¿Cuánto vale Q tras tres flancos?
+  en: A JK flip-flop has J = K = 1 and Q = 0. What is Q after three edges?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Cambia en cada flanco.
+  en: It toggles at each edge.
+explicacion:
+  es: 0 → 1 → 0 → 1. Ver [[biestable-jk]].
+  en: 0 → 1 → 0 → 1. See [[biestable-jk]].

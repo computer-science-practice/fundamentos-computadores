@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- biestable-jk
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Un biestable JK tiene J = 1 y K = x. Completa Q.
+  en: A JK flip-flop has J = 1 and K = x. Complete Q.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - x
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - Q
+  - '0'
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: Escribe J y K en cada ciclo, o sustituye en Q⁺ = JQ' + K'Q.
+  en: Write J and K in each cycle, or substitute in Q⁺ = JQ' + K'Q.
+explicacion:
+  es: 'Q: 0 1 0 1 0 1 1. Ver [[biestable-jk]].'
+  en: 'Q: 0 1 0 1 0 1 1. See [[biestable-jk]].'

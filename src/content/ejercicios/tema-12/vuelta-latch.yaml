@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- latch-o-biestable
+enunciado:
+  es: Se lleva Q' a la entrada D de un latch abierto con C = 1. ¿Qué pasa?
+  en: Q' is taken to input D of a latch open with C = 1. What happens?
+opciones:
+- texto:
+    es: Q se queda como estaba
+    en: Q stays as it was
+  porque:
+    es: Para eso C tendría que ser 0.
+    en: For that, C would have to be 0.
+- texto:
+    es: Q cambia una sola vez
+    en: Q changes only once
+  porque:
+    es: Eso haría un biestable en cada flanco.
+    en: That is what a flip-flop would do at each edge.
+- texto:
+    es: Q se queda siempre en 1
+    en: Q always stays at 1
+  porque:
+    es: Con Q = 1 llega un 0.
+    en: With Q = 1 a 0 arrives.
+- texto:
+    es: Q cambia sin parar
+    en: Q keeps changing
+  correcta: true
+  porque:
+    es: 'Está abierto: cada cambio provoca otro.'
+    en: 'It is open: each change causes another.'
+pistas:
+- es: Con C = 1 es como un cable.
+  en: With C = 1 it is like a wire.
+explicacion:
+  es: Con un biestable, en cambio, cambia una vez por ciclo. Ver [[latch-o-biestable]].
+  en: With a flip-flop, on the other hand, it changes once per cycle. See [[latch-o-biestable]].

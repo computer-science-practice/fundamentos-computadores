@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- biestable-d
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Un biestable D guarda la entrada x del ciclo anterior, y se llama p. ¿Qué expresión vale 1 justo
+    el ciclo en que x acaba de pasar de 0 a 1?
+  en: A D flip-flop stores input x from the previous cycle, called p. Which expression is 1 exactly in
+    the cycle when x has just gone from 0 to 1?
+opciones:
+- texto:
+    es: xp'
+    en: xp'
+  correcta: true
+  porque:
+    es: Ahora vale 1 y antes valía 0.
+    en: It is 1 now and it was 0 before.
+- texto:
+    es: x'p
+    en: x'p
+  porque:
+    es: Eso detecta la bajada.
+    en: That detects the fall.
+- texto:
+    es: xp
+    en: xp
+  porque:
+    es: Vale 1 si lleva al menos dos ciclos a 1.
+    en: It is 1 if it has been 1 for at least two cycles.
+- texto:
+    es: x ⊕ p
+    en: x ⊕ p
+  porque:
+    es: Detecta cualquier cambio, también la bajada.
+    en: It detects any change, the fall too.
+pistas:
+- es: Ahora 1 y antes 0.
+  en: 1 now and 0 before.
+explicacion:
+  es: Así se cuenta una sola vez cada pulsación de un botón. Ver [[biestable-d]].
+  en: That way each press of a button is counted only once. See [[biestable-d]].

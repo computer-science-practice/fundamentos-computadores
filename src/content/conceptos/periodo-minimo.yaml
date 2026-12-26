@@ -1,0 +1,10 @@
+nombre: { es: "Periodo mínimo", en: "Minimum period" }
+tipo: regla
+definicion:
+  es: "T ≥ tiempo de salida del biestable + camino más largo + tiempo de preparación."
+  en: "T ≥ output time of the flip-flop + longest path + setup time."
+ejemplo:
+  es: "1 + 6 + 1 = 8 ns → 125 MHz"
+  en: "1 + 6 + 1 = 8 ns → 125 MHz"
+alias: { es: ["tiempo de preparación"], en: ["setup time"] }
+relacionados: [retardo, periodo-y-frecuencia]

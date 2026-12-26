@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- latch-sr
+enunciado:
+  es: Un latch SR guarda un 0. Llega S = 1, R = 0 y después S = 0, R = 0. ¿Qué guarda al final?
+  en: An SR latch stores a 0. It receives S = 1, R = 0 and then S = 0, R = 0. What does it store at the
+    end?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: S pone y 00 recuerda.
+  en: S sets and 00 remembers.
+explicacion:
+  es: Ver [[latch-sr]].
+  en: See [[latch-sr]].

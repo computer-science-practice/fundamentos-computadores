@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flanco
+enunciado:
+  es: ¿Qué es un flanco de subida?
+  en: What is a rising edge?
+opciones:
+- texto:
+    es: El tiempo entre dos subidas
+    en: The time between two rises
+  porque:
+    es: Eso es el periodo.
+    en: That is the period.
+- texto:
+    es: El instante en que cambia el dato
+    en: The instant when the data change
+  porque:
+    es: El dato puede cambiar cuando sea.
+    en: The data can change at any time.
+- texto:
+    es: El instante en que el reloj pasa de 0 a 1
+    en: The instant when the clock goes from 0 to 1
+  correcta: true
+  porque:
+    es: Es cuando los biestables miran sus entradas.
+    en: It is when flip-flops look at their inputs.
+- texto:
+    es: El tiempo que el reloj está a 1
+    en: The time the clock is at 1
+  porque:
+    es: Un flanco es un instante, no un rato.
+    en: An edge is an instant, not a while.
+pistas:
+- es: Es un instante, no un intervalo.
+  en: It is an instant, not an interval.
+explicacion:
+  es: Ver [[flanco]].
+  en: See [[flanco]].

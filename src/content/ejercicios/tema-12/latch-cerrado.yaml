@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- latch-d
+enunciado:
+  es: Un latch D con Q = 1 y C = 0 recibe D = 0. ¿Cuánto vale Q?
+  en: A D latch with Q = 1 and C = 0 receives D = 0. What is Q?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Está cerrado.
+  en: It is closed.
+explicacion:
+  es: Con C = 0 guarda lo último. Ver [[latch-d]].
+  en: With C = 0 it keeps the last value. See [[latch-d]].

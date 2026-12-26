@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- biestable-t
+enunciado:
+  es: ¿Qué hay que poner en la entrada T para pasar de cada valor de Q al siguiente?
+  en: What must be put on input T to go from each value of Q to the next?
+columnas:
+- Q
+- Q⁺
+- T
+filas:
+- - '0'
+  - '0'
+  - ?0
+- - '0'
+  - '1'
+  - ?1
+- - '1'
+  - '0'
+  - ?1
+- - '1'
+  - '1'
+  - ?0
+pistas:
+- es: T = 1 si cambia.
+  en: T = 1 if it toggles.
+explicacion:
+  es: T = Q ⊕ Q⁺. Ver [[biestable-t]].
+  en: T = Q ⊕ Q⁺. See [[biestable-t]].

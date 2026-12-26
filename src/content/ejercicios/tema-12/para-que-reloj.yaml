@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- senal-de-reloj
+enunciado:
+  es: ¿Para qué sirve el reloj de un circuito?
+  en: What is the clock of a circuit for?
+opciones:
+- texto:
+    es: Para dar corriente al circuito
+    en: To power the circuit
+  porque:
+    es: De eso se encarga la alimentación.
+    en: The power supply takes care of that.
+- texto:
+    es: Para que toda la memoria cambie a la vez
+    en: So that all the memory changes at the same time
+  correcta: true
+  porque:
+    es: Así todos esperan a que las señales lleguen.
+    en: That way everyone waits for the signals to arrive.
+- texto:
+    es: Para saber qué hora es
+    en: To know what time it is
+  porque:
+    es: 'No cuenta horas: solo marca el ritmo.'
+    en: 'It does not count hours: it only sets the beat.'
+- texto:
+    es: Para que las puertas tarden menos
+    en: So that the gates take less time
+  porque:
+    es: El retardo no depende del reloj.
+    en: The delay does not depend on the clock.
+pistas:
+- es: Piensa en el director de una orquesta.
+  en: Think of the conductor of an orchestra.
+explicacion:
+  es: Ver [[senal-de-reloj]].
+  en: See [[senal-de-reloj]].

@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- biestable-jk
+enunciado:
+  es: En un biestable JK, ¿qué hay que poner en J y K para pasar de cada valor de Q al siguiente? Escribe
+    X donde dé igual.
+  en: In a JK flip-flop, what must be put on J and K to go from each value of Q to the next? Write X where
+    it does not matter.
+columnas:
+- Q
+- Q⁺
+- J
+- K
+filas:
+- - '0'
+  - '0'
+  - ?0
+  - ?X
+- - '0'
+  - '1'
+  - ?1
+  - ?X
+- - '1'
+  - '0'
+  - ?X
+  - ?1
+- - '1'
+  - '1'
+  - ?X
+  - ?0
+pistas:
+- es: 'Si Q = 0, K no hace nada: borrar un 0 lo deja igual, y J decide.'
+  en: 'If Q = 0, K does nothing: resetting a 0 leaves it the same, and J decides.'
+explicacion:
+  es: 'De 0 a 1 valen 10 (pone) y 11 (cambia): J = 1 y K = X. Ver [[biestable-jk]].'
+  en: 'From 0 to 1, both 10 (sets) and 11 (toggles) work: J = 1 and K = X. See [[biestable-jk]].'

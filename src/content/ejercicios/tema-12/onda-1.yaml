@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- leer-un-cronograma-con-reloj
+- biestable-d
+enunciado:
+  es: Completa la salida Q de un biestable D.
+  en: Complete the output Q of a D flip-flop.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - D
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+- - Q
+  - '0'
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+onda: true
+titulos: true
+pistas:
+- es: 'Mira las entradas del ciclo anterior: con ellas se escribe el valor de este.'
+  en: 'Look at the inputs of the previous cycle: with them you write the value of this one.'
+explicacion:
+  es: 'Q: 0 0 1 1 0 1 0 0. Es D, un ciclo más tarde. Ver [[leer-un-cronograma-con-reloj]].'
+  en: 'Q: 0 0 1 1 0 1 0 0. It is D, one cycle later. See [[leer-un-cronograma-con-reloj]].'

@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- biestable-t
+enunciado:
+  es: 'Tres biestables T con T = 1 están en cadena: la salida de cada uno es el reloj del siguiente. El
+    reloj del primero va a 80 MHz. ¿Qué frecuencia tiene la salida del tercero?'
+  en: 'Three T flip-flops with T = 1 are chained: the output of each is the clock of the next. The clock
+    of the first runs at 80 MHz. What is the frequency of the output of the third?'
+base: 10
+solucion: '10'
+unidad:
+  es: MHz
+  en: MHz
+pistas:
+- es: Cada uno divide entre 2.
+  en: Each one divides by 2.
+explicacion:
+  es: 80 / 2 / 2 / 2 = 10. Ver [[biestable-t]].
+  en: 80 / 2 / 2 / 2 = 10. See [[biestable-t]].

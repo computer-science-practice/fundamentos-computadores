@@ -48,7 +48,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Sequential circuits
 
-12. Memory and clock: flip-flops
+12. [Memory and clock: flip-flops](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
 13. Registers, counters and RAM
 14. State graphs
 15. From graph to circuit

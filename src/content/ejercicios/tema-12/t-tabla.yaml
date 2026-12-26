@@ -1,0 +1,30 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- biestable-t
+enunciado:
+  es: Completa la tabla de un biestable T.
+  en: Complete the table of a T flip-flop.
+columnas:
+- T
+- Q
+- Q⁺
+filas:
+- - '0'
+  - '0'
+  - ?0
+- - '0'
+  - '1'
+  - ?1
+- - '1'
+  - '0'
+  - ?1
+- - '1'
+  - '1'
+  - ?0
+pistas:
+- es: T = 1 cambia; T = 0 deja como está.
+  en: T = 1 toggles; T = 0 leaves it as it is.
+explicacion:
+  es: Q⁺ = T ⊕ Q. Ver [[biestable-t]].
+  en: Q⁺ = T ⊕ Q. See [[biestable-t]].

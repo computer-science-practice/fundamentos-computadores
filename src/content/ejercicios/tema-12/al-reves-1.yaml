@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-t
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Se conoce la salida Q de un biestable T. Completa lo que había en la entrada T en los seis primeros
+    ciclos.
+  en: The output Q of a T flip-flop is known. Complete what was on input T in the first six cycles.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - Q
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - T
+  - ?1
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+titulos: true
+pistas:
+- es: En el ciclo 7, Q vale 0. T = 1 donde Q cambia en el ciclo siguiente.
+  en: In cycle 7, Q is 0. T = 1 where Q changes in the next cycle.
+explicacion:
+  es: 'T: 1 0 1 1 1 0. Ver [[biestable-t]].'
+  en: 'T: 1 0 1 1 1 0. See [[biestable-t]].'

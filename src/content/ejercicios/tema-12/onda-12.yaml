@@ -1,0 +1,55 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- biestable-con-permiso
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Completa la salida Q de un biestable D con permiso E.
+  en: Complete the output Q of a D flip-flop with enable E.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - D
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - E
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+- - Q
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: 'Mira las entradas del ciclo anterior: con ellas se escribe el valor de este.'
+  en: 'Look at the inputs of the previous cycle: with them you write the value of this one.'
+explicacion:
+  es: 'Q: 1 0 0 0 1 1 1 1. Ver [[biestable-con-permiso]].'
+  en: 'Q: 1 0 0 0 1 1 1 1. See [[biestable-con-permiso]].'

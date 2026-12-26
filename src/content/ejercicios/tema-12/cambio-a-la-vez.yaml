@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- biestable-d
+- senal-de-reloj
+enunciado:
+  es: Dos biestables D guardan a = 0 y b = 1. La salida de cada uno va a la entrada del otro. ¿Qué hay
+    después de un flanco?
+  en: Two D flip-flops store a = 0 and b = 1. The output of each goes to the input of the other. What
+    is there after one edge?
+opciones:
+- texto:
+    es: a = 1 y b = 0
+    en: a = 1 and b = 0
+  correcta: true
+  porque:
+    es: Los dos copian el valor viejo del otro.
+    en: Both copy the old value of the other.
+- texto:
+    es: a = 0 y b = 1
+    en: a = 0 and b = 1
+  porque:
+    es: En cada flanco se guarda la entrada.
+    en: At each edge the input is stored.
+- texto:
+    es: a = 1 y b = 1
+    en: a = 1 and b = 1
+  porque:
+    es: Así sería si b copiara el a nuevo.
+    en: That would be if b copied the new a.
+- texto:
+    es: a = 0 y b = 0
+    en: a = 0 and b = 0
+  porque:
+    es: Así sería si a copiara el b nuevo.
+    en: That would be if a copied the new b.
+pistas:
+- es: Cambian a la vez.
+  en: They change at the same time.
+explicacion:
+  es: Se intercambian sin necesitar un sitio de paso. Ver [[biestable-d]].
+  en: They swap without needing a place in between. See [[biestable-d]].

@@ -1,0 +1,37 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- biestable-t
+- leer-un-cronograma-con-reloj
+enunciado:
+  es: Completa la salida Q de un biestable T.
+  en: Complete the output Q of a T flip-flop.
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - T
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+- - Q
+  - '0'
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+onda: true
+titulos: true
+pistas:
+- es: Con T = 1 en un ciclo, Q cambia en el siguiente.
+  en: With T = 1 in a cycle, Q changes in the next one.
+explicacion:
+  es: 'Q: 0 0 1 0 0. Ver [[biestable-t]].'
+  en: 'Q: 0 0 1 0 0. See [[biestable-t]].'

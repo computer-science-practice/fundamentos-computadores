@@ -1,0 +1,6 @@
+nombre: { es: "Latch o biestable", en: "Latch or flip-flop" }
+tipo: regla
+definicion:
+  es: "El latch hace caso a D todo el tiempo que está abierto; el biestable, solo en el flanco."
+  en: "The latch pays attention to D all the time it is open; the flip-flop, only at the edge."
+relacionados: [latch-d, biestable-d]

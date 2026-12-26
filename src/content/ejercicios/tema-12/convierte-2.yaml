@@ -1,0 +1,21 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- convertir-biestables
+enunciado:
+  es: Se quiere hacer un biestable JK con un biestable D y puertas. Escribe la función que va en la entrada
+    D.
+  en: You want to make a JK flip-flop from a D flip-flop and gates. Write the function that goes on input
+    D.
+variables:
+- J
+- K
+- Q
+solucion: JQ' + K'Q
+nombre: D
+pistas:
+- es: En D se pone la expresión de Q⁺.
+  en: The expression of Q⁺ goes on D.
+explicacion:
+  es: D = JQ' + K'Q. Ver [[convertir-biestables]].
+  en: D = JQ' + K'Q. See [[convertir-biestables]].

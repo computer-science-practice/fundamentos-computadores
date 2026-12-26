@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- biestable-t
+enunciado:
+  es: Un biestable T tiene siempre T = 1. El reloj va a 100 MHz. ¿Qué frecuencia tiene Q?
+  en: A T flip-flop always has T = 1. The clock runs at 100 MHz. What is the frequency of Q?
+base: 10
+solucion: '50'
+unidad:
+  es: MHz
+  en: MHz
+pistas:
+- es: Q necesita dos ciclos para volver a empezar.
+  en: Q needs two cycles to start over.
+explicacion:
+  es: 100 / 2 = 50. Ver [[biestable-t]].
+  en: 100 / 2 = 50. See [[biestable-t]].

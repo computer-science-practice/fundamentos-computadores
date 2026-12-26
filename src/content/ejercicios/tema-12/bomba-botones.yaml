@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- latch-sr
+enunciado:
+  es: Un botón enciende la bomba y otro la apaga. Al soltarlos, sigue como estaba. ¿Qué se conecta a S?
+    El otro va a R.
+  en: One button turns the pump on and another turns it off. When released, it stays as it was. What is
+    connected to S? The other goes to R.
+opciones:
+- texto:
+    es: A S, el de encender
+    en: To S, the one that turns on
+  correcta: true
+  porque:
+    es: Q es la bomba.
+    en: Q is the pump.
+- texto:
+    es: 'Ninguno: S siempre a 0'
+    en: 'Neither: S always at 0'
+  porque:
+    es: No se podría encender.
+    en: It could not be turned on.
+- texto:
+    es: Los dos, y R siempre a 0
+    en: Both, and R always at 0
+  porque:
+    es: No se podría apagar.
+    en: It could not be turned off.
+- texto:
+    es: A S, el de apagar
+    en: To S, the one that turns off
+  porque:
+    es: S pone un 1, y la bomba encendida es 1.
+    en: S sets a 1, and the pump on is 1.
+pistas:
+- es: S es "poner" y R, "borrar".
+  en: S is "set" and R, "reset".
+explicacion:
+  es: Ver [[latch-sr]].
+  en: See [[latch-sr]].

@@ -1,0 +1,6 @@
+nombre: { es: "Biestable T", en: "T flip-flop" }
+tipo: definicion
+definicion:
+  es: "Con T = 0 se queda y con T = 1 cambia: Q⁺ = T ⊕ Q."
+  en: "With T = 0 it stays and with T = 1 it toggles: Q⁺ = T ⊕ Q."
+relacionados: [biestable-jk, o-exclusiva]

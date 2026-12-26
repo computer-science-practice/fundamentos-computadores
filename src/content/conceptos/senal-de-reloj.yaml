@@ -1,0 +1,7 @@
+nombre: { es: "Reloj", en: "Clock" }
+tipo: definicion
+definicion:
+  es: "Señal que sube y baja a ritmo fijo y marca cuándo cambian todos los elementos de memoria."
+  en: "Signal that goes up and down at a fixed rate and marks when all the memory elements change."
+alias: { es: ["clk", "ciclo de reloj"], en: ["clk", "clock cycle"] }
+relacionados: [flanco, periodo-y-frecuencia]

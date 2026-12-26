@@ -1,0 +1,8 @@
+tipo: circuito
+descripcion: "Biestable D con permiso. Un multiplexor con selección E elige entre la salida Q del biestable (0) y D (1), y va a la entrada del biestable.|D flip-flop with enable. A multiplexer with selection E chooses between the output Q of the flip-flop (0) and D (1), and goes to the input of the flip-flop."
+piezas:
+  i: { tipo: entrada, nombre: D, en: [0, 2.6] }
+  m: { tipo: bloque, forma: mux, izquierda: ['i0:0', 'i1:1'], abajo: ['s:=E'], derecha: ['q:'], en: [1, 1] }
+  f: { tipo: bloque, nombre: "", izquierda: ['d:D'], derecha: ['q:Q'], reloj: true, en: [2, 1] }
+  q: { tipo: salida, nombre: Q, en: [3, 1.4] }
+cables: ["i > m.i1", "m.q > f.d", "f.q > q", "f.q > m.i0"]

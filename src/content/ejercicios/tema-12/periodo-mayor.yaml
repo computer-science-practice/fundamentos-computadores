@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- periodo-y-frecuencia
+enunciado:
+  es: Un reloj pasa de 100 MHz a 200 MHz. ¿Qué le pasa a su periodo?
+  en: A clock goes from 100 MHz to 200 MHz. What happens to its period?
+opciones:
+- texto:
+    es: Se reduce a la mitad
+    en: It is halved
+  correcta: true
+  porque:
+    es: De 10 ns a 5 ns.
+    en: From 10 ns to 5 ns.
+- texto:
+    es: Se reduce a la cuarta parte
+    en: It is reduced to a quarter
+  porque:
+    es: La frecuencia solo se ha doblado.
+    en: The frequency has only doubled.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: f = 1 / T.
+    en: f = 1 / T.
+- texto:
+    es: Se duplica
+    en: It doubles
+  porque:
+    es: A más ciclos por segundo, ciclos más cortos.
+    en: With more cycles per second, shorter cycles.
+pistas:
+- es: f = 1 / T.
+  en: f = 1 / T.
+explicacion:
+  es: Ver [[periodo-y-frecuencia]].
+  en: See [[periodo-y-frecuencia]].

@@ -1,0 +1,9 @@
+nombre: { es: "Convertir biestables", en: "Converting flip-flops" }
+tipo: metodo
+definicion:
+  es: "Para hacer un biestable con un D se pone en la entrada D la expresión de su Q⁺."
+  en: "To make a flip-flop from a D one, put the expression of its Q⁺ on input D."
+ejemplo:
+  es: "T: D = T ⊕ Q"
+  en: "T: D = T ⊕ Q"
+relacionados: [biestable-d, biestable-jk, biestable-t]
