@@ -1,0 +1,14 @@
+/* Estilos propios de Fundamentos de Computadores. */
+
+/* Paleta: el malva apagado de su logo (tono 316). En modo claro, un tono oscuro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(316, 18%, 17%);
+	--sl-color-accent: hsl(316, 28%, 69%);
+	--sl-color-accent-high: hsl(316, 42%, 88%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(316, 38%, 93%);
+	--sl-color-accent: hsl(316, 30%, 36%);
+	--sl-color-accent-high: hsl(316, 34%, 22%);
+}
