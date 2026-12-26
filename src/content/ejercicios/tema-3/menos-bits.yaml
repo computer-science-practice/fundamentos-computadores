@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- naturales-en-binario
+- dar-la-vuelta
+enunciado:
+  es: Un natural de 8 bits, 1001 0110, se copia en un sitio de 4 bits y se pierden los de delante. ¿Cuánto
+    vale la copia, en decimal?
+  en: An 8-bit natural number, 1001 0110, is copied into a 4-bit place and the front bits are lost. What
+    is the copy worth, in decimal?
+base: 10
+solucion: '6'
+pistas:
+- es: Quedan los cuatro de la derecha.
+  en: The four on the right are left.
+explicacion:
+  es: 'Quedan 0110, que es 6: el resto de dividir 150 entre 16. Ver [[dar-la-vuelta|dar la vuelta]].'
+  en: '0110 is left, which is 6: the remainder of dividing 150 by 16. See [[dar-la-vuelta|wrapping around]].'

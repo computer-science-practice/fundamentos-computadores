@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazamiento
+enunciado:
+  es: Se desplaza 1110₂ 2 puestos a la izquierda, con sitio de sobra. ¿Cuánto vale el resultado, en decimal?
+  en: 1110₂ is shifted 2 places to the left, with room to spare. What is the result worth, in decimal?
+base: 10
+solucion: '56'
+pistas:
+- es: Cada puesto multiplica por 2.
+  en: Each place multiplies by 2.
+explicacion:
+  es: 14 × 2² = 56. Ver [[desplazamiento]].
+  en: 14 × 2² = 56. See [[desplazamiento]].

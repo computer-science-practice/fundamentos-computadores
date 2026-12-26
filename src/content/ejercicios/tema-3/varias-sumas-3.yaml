@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- dar-la-vuelta
+- desbordamiento
+enunciado:
+  es: Un registro de 4 bits, que empieza en 0, va sumando 9, 14, 12, 7. ¿Qué valor queda y cuántas sumas
+    han desbordado?
+  en: A 4-bit register, starting at 0, adds 9, 14, 12, 7 one after another. Which value is left and how
+    many additions overflowed?
+columnas:
+- es: Valor final
+  en: Final value
+- es: Desbordamientos
+  en: Overflows
+filas:
+- - ?10
+  - ?2
+casillas: dec
+pistas:
+- es: Haz las sumas de una en una y resta 16 cuando se pase de 15.
+  en: Do the additions one by one and subtract 16 when it goes past 15.
+explicacion:
+  es: 'Tras cada suma queda: 9, 7, 3, 10. Hay 2 [[desbordamiento|desbordamientos]].'
+  en: 'After each addition the value is: 9, 7, 3, 10. There are 2 [[desbordamiento|overflows]].'

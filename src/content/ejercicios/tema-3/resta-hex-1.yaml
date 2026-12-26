@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- sumar-en-hexadecimal
+- resta-binaria
+enunciado:
+  es: Calcula F3C₁₆ − 2D9₁₆, en hexadecimal.
+  en: Compute F3C₁₆ − 2D9₁₆, in hexadecimal.
+base: 16
+solucion: C63
+pistas:
+- es: Al pedir prestada una, llegan 16.
+  en: When you borrow one, 16 come in.
+explicacion:
+  es: Sale C63₁₆; en decimal, 3900 − 729 = 3171. Se comprueba [[sumar-en-hexadecimal|sumando]].
+  en: The result is C63₁₆; in decimal, 3900 − 729 = 3171. Check it by [[sumar-en-hexadecimal|adding]].

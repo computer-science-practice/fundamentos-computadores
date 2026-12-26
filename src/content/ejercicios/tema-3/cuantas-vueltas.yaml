@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- dar-la-vuelta
+enunciado:
+  es: Un contador de 8 bits empieza en 0 y cuenta 1000 pulsos. ¿Qué marca al final?
+  en: An 8-bit counter starts at 0 and counts 1000 pulses. What does it show at the end?
+base: 10
+solucion: '232'
+pistas:
+- es: Da la vuelta cada 256 pulsos.
+  en: It wraps around every 256 pulses.
+explicacion:
+  es: '1000 = 3 × 256 + 232: da tres vueltas y se queda en 232. Ver [[dar-la-vuelta|dar la vuelta]].'
+  en: '1000 = 3 × 256 + 232: it goes round three times and stops at 232. See [[dar-la-vuelta|wrapping
+    around]].'

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazamiento
+enunciado:
+  es: Se desplaza 101₂ 3 puestos a la izquierda, con sitio de sobra. ¿Cuánto vale el resultado, en decimal?
+  en: 101₂ is shifted 3 places to the left, with room to spare. What is the result worth, in decimal?
+base: 10
+solucion: '40'
+pistas:
+- es: Cada puesto multiplica por 2.
+  en: Each place multiplies by 2.
+explicacion:
+  es: 5 × 2³ = 40. Ver [[desplazamiento]].
+  en: 5 × 2³ = 40. See [[desplazamiento]].

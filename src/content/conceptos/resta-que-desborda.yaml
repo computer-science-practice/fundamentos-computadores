@@ -1,0 +1,9 @@
+nombre: { es: "Resta que desborda", en: "Subtraction that overflows" }
+tipo: regla
+definicion:
+  es: "Entre naturales, si el número que se resta es mayor, la última columna se queda debiendo una y el resultado no vale."
+  en: "Between natural numbers, if the number subtracted is larger, the last column is left owing one and the result is not valid."
+ejemplo:
+  es: "Con 4 bits, 5 − 9 deja 1100, que es 12."
+  en: "With 4 bits, 5 − 9 leaves 1100, which is 12."
+relacionados: [resta-binaria, desbordamiento]

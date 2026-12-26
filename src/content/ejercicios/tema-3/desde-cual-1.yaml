@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- desbordamiento
+- rango-de-los-naturales
+enunciado:
+  es: Con naturales de 8 bits, ¿cuál es el menor número que, sumado a 77, desborda?
+  en: With 8-bit natural numbers, which is the smallest number that overflows when added to 77?
+base: 10
+solucion: '179'
+pistas:
+- es: La suma tiene que llegar a 256.
+  en: The sum has to reach 256.
+explicacion:
+  es: 256 − 77 = 179. Con uno menos, la suma es 255 y cabe justo. Ver [[desbordamiento]].
+  en: 256 − 77 = 179. With one less, the sum is 255 and just fits. See [[desbordamiento|overflow]].

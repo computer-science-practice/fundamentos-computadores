@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- resta-binaria
+enunciado:
+  es: Alguien ha calculado 1010 − 0011 = 0101. ¿Cómo se ve que está mal sin repetir la resta?
+  en: Someone has computed 1010 − 0011 = 0101. How can you see that it is wrong without repeating the
+    subtraction?
+opciones:
+- texto:
+    es: Porque hay préstamos
+    en: Because there are borrows
+  porque:
+    es: Los préstamos son normales.
+    en: Borrows are normal.
+- texto:
+    es: 0101 + 0011 no da 1010
+    en: 0101 + 0011 does not give 1010
+  correcta: true
+  porque:
+    es: Da 1000. El resultado correcto es 0111.
+    en: It gives 1000. The right result is 0111.
+- texto:
+    es: 0101 + 1010 no da 0011
+    en: 0101 + 1010 does not give 0011
+  porque:
+    es: No hay por qué sumar esos dos.
+    en: There is no reason to add those two.
+- texto:
+    es: Porque 1010 es par
+    en: Because 1010 is even
+  porque:
+    es: 'Par menos impar da impar, y 0101 lo es: eso no falla.'
+    en: 'Even minus odd gives odd, and 0101 is odd: that is not the problem.'
+pistas:
+- es: Resultado más sustraendo tiene que dar el minuendo.
+  en: Result plus subtrahend must give the minuend.
+explicacion:
+  es: La [[resta-binaria|resta]] se comprueba sumando.
+  en: '[[resta-binaria|Subtraction]] is checked by adding.'

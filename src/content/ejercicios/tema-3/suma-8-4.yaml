@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: media
+conceptos:
+- suma-binaria
+- acarreo
+enunciado:
+  es: Suma en binario. Da el resultado con 8 bits.
+  en: Add in binary. Give the result with 8 bits.
+figura:
+  codigo:
+    es: "  1001 1100\n+ 0101 0111\n  ---------"
+    en: "  1001 1100\n+ 0101 0111\n  ---------"
+base: 2
+solucion: 1111 0011
+cifras: 8
+pistas:
+- es: Apunta los acarreos encima de cada columna.
+  en: Write the carries above each column.
+explicacion:
+  es: '156 + 87 = 243: cabe en 8 bits. Ver [[suma-binaria|suma en binario]].'
+  en: '156 + 87 = 243: it fits in 8 bits. See [[suma-binaria|binary addition]].'

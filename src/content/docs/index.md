@@ -33,7 +33,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 1. [Qué es un computador](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
 2. [Sistemas de numeración y cambios de base](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
-3. Números naturales en binario
+3. [Números naturales en binario](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 4. Números enteros
 5. Números con decimales: coma fija y coma flotante
 6. Texto, imagen, sonido y otros códigos

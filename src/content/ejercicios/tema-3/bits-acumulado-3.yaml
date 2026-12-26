@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-de-los-naturales
+- desbordamiento
+enunciado:
+  es: Se suman 24 medidas, cada una de 0 a 250. ¿Cuántos bits necesita como mínimo el total para no desbordar
+    nunca?
+  en: 24 measurements are added, each from 0 to 250. How many bits does the total need at least so that
+    it never overflows?
+base: 10
+solucion: '13'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 'Calcula el caso peor: todas al máximo.'
+  en: 'Work out the worst case: all at the maximum.'
+explicacion:
+  es: 24 × 250 = 6000. Con 12 bits se llega a 4095; con 13, a 8191. Ver [[rango-de-los-naturales|rango]].
+  en: 24 × 250 = 6000. With 12 bits you reach 4095; with 13, 8191. See [[rango-de-los-naturales|range]].

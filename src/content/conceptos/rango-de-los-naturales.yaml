@@ -1,0 +1,13 @@
+nombre: { es: "Rango de los naturales", en: "Range of natural numbers" }
+tipo: regla
+definicion:
+  es: "Con n bits se representan los números de 0 a 2ⁿ − 1."
+  en: "With n bits you can represent the numbers from 0 to 2ⁿ − 1."
+formula: "0 … 2ⁿ − 1"
+ejemplo:
+  es: "Con 8 bits, de 0 a 255."
+  en: "With 8 bits, from 0 to 255."
+relacionados: [combinaciones-de-bits, desbordamiento]
+errores:
+  - es: "Creer que el 256 cabe en 8 bits: caben 256 números, y el último es el 255."
+    en: "Believing that 256 fits in 8 bits: 256 numbers fit, and the last one is 255."

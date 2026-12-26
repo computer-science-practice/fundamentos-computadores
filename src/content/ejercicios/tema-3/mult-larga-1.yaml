@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- multiplicacion-binaria
+enunciado:
+  es: Multiplica en binario 1 1101₂ × 1101₂.
+  en: Multiply in binary 1 1101₂ × 1101₂.
+base: 2
+solucion: 1 0111 1001
+pistas:
+- es: Suma las copias desplazadas de dos en dos.
+  en: Add the shifted copies two at a time.
+- es: Comprueba en decimal.
+  en: Check in decimal.
+explicacion:
+  es: 29 × 13 = 377 = 1 0111 1001₂. Ver [[multiplicacion-binaria|multiplicación]].
+  en: 29 × 13 = 377 = 1 0111 1001₂. See [[multiplicacion-binaria|multiplication]].

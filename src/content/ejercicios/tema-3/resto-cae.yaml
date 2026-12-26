@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- desplazamiento
+enunciado:
+  es: ¿Qué se pierde al desplazar un natural 3 puestos a la derecha?
+  en: What is lost when a natural number is shifted 3 places to the right?
+opciones:
+- texto:
+    es: El bit más significativo
+    en: The most significant bit
+  porque:
+    es: Se caen los de la derecha.
+    en: The ones on the right fall off.
+- texto:
+    es: El cociente de dividirlo entre 8
+    en: The quotient of dividing it by 8
+  porque:
+    es: Eso es lo que queda.
+    en: That is what remains.
+- texto:
+    es: Nada, si el número es par
+    en: Nothing, if the number is even
+  porque:
+    es: 10 = 1010₂ es par y pierde el 010.
+    en: 10 = 1010₂ is even and loses 010.
+- texto:
+    es: El resto de dividirlo entre 8
+    en: The remainder of dividing it by 8
+  correcta: true
+  porque:
+    es: Los 3 bits que se caen son justo ese resto.
+    en: The 3 bits that fall off are exactly that remainder.
+pistas:
+- es: 2³ = 8.
+  en: 2³ = 8.
+explicacion:
+  es: Un [[desplazamiento]] a la derecha divide y olvida el resto.
+  en: A right [[desplazamiento|shift]] divides and forgets the remainder.

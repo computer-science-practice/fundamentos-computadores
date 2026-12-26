@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- desbordamiento
+- rango-de-los-naturales
+enunciado:
+  es: Con naturales de 4 bits, ¿cuál es el menor número que, sumado a 9, desborda?
+  en: With 4-bit natural numbers, which is the smallest number that overflows when added to 9?
+base: 10
+solucion: '7'
+pistas:
+- es: La suma tiene que llegar a 16.
+  en: The sum has to reach 16.
+explicacion:
+  es: 16 − 9 = 7. Con uno menos, la suma es 15 y cabe justo. Ver [[desbordamiento]].
+  en: 16 − 9 = 7. With one less, the sum is 15 and just fits. See [[desbordamiento|overflow]].

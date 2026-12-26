@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazamiento
+enunciado:
+  es: Se desplaza 10 1100₂ (que vale 44) 2 puestos a la derecha. ¿Cuánto vale el resultado, en decimal?
+  en: 10 1100₂ (which is worth 44) is shifted 2 places to the right. What is the result worth, in decimal?
+base: 10
+solucion: '11'
+pistas:
+- es: Se divide entre 2 por cada puesto, y el resto se pierde.
+  en: It is divided by 2 for each place, and the remainder is lost.
+explicacion:
+  es: 44 entre 4, sin decimales, es 11. Ver [[desplazamiento]].
+  en: 44 divided by 4, without decimals, is 11. See [[desplazamiento]].

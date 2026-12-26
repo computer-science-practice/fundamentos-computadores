@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- suma-binaria
+enunciado:
+  es: Suma en binario. Da el resultado con 4 bits.
+  en: Add in binary. Give the result with 4 bits.
+figura:
+  codigo:
+    es: "  0101\n+ 0110\n  ----"
+    en: "  0101\n+ 0110\n  ----"
+base: 2
+solucion: '1011'
+cifras: 4
+pistas:
+- es: 1 + 1 es 0 y se lleva 1.
+  en: 1 + 1 is 0 and carry 1.
+explicacion:
+  es: 5 + 6 = 11, que es 1011₂. Ver [[suma-binaria|suma en binario]].
+  en: 5 + 6 = 11, which is 1011₂. See [[suma-binaria|binary addition]].

@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-de-los-naturales
+- desbordamiento
+enunciado:
+  es: Se suman 7 medidas, cada una de 0 a 100. ¿Cuántos bits necesita como mínimo el total para no desbordar
+    nunca?
+  en: 7 measurements are added, each from 0 to 100. How many bits does the total need at least so that
+    it never overflows?
+base: 10
+solucion: '10'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 'Calcula el caso peor: todas al máximo.'
+  en: 'Work out the worst case: all at the maximum.'
+explicacion:
+  es: 7 × 100 = 700. Con 9 bits se llega a 511; con 10, a 1023. Ver [[rango-de-los-naturales|rango]].
+  en: 7 × 100 = 700. With 9 bits you reach 511; with 10, 1023. See [[rango-de-los-naturales|range]].

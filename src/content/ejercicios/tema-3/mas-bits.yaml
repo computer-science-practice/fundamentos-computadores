@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- naturales-en-binario
+enunciado:
+  es: Un natural de 4 bits, 1010, se copia en un sitio de 8 bits. ¿Cómo queda?
+  en: A 4-bit natural number, 1010, is copied into an 8-bit place. What does it look like?
+base: 2
+solucion: 0000 1010
+cifras: 8
+pistas:
+- es: El valor no puede cambiar.
+  en: The value cannot change.
+explicacion:
+  es: 'Se completa con ceros a la izquierda: sigue siendo 10. Ver [[naturales-en-binario|naturales en
+    binario]].'
+  en: 'It is filled in with leading zeros: it is still 10. See [[naturales-en-binario|natural numbers
+    in binary]].'

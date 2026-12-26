@@ -1,0 +1,10 @@
+nombre: { es: "Desplazamiento", en: "Shift" }
+tipo: definicion
+definicion:
+  es: "Mover todos los bits: k puestos a la izquierda multiplica por 2ᵏ; a la derecha, divide entre 2ᵏ y pierde el resto."
+  en: "Moving all the bits: k places left multiplies by 2ᵏ; right, it divides by 2ᵏ and loses the remainder."
+ejemplo:
+  es: "1101₂, dos a la izquierda, es 110100₂: 13 × 4 = 52."
+  en: "1101₂, two to the left, is 110100₂: 13 × 4 = 52."
+alias: { es: ["shift", "desplazar"], en: ["shift left", "shift right"] }
+relacionados: [multiplicacion-binaria, ceros-a-la-izquierda]

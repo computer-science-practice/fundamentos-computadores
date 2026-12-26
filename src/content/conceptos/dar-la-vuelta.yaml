@@ -1,0 +1,11 @@
+nombre: { es: "Dar la vuelta", en: "Wrapping around" }
+tipo: regla
+definicion:
+  es: "Con n bits, los resultados se quedan con el resto de dividir entre 2ⁿ: después del mayor viene el 0."
+  en: "With n bits, results keep the remainder of dividing by 2ⁿ: after the largest number comes 0."
+formula: "resultado = (a + b) mod 2ⁿ"
+ejemplo:
+  es: "Con 8 bits, 250 + 10 da 4."
+  en: "With 8 bits, 250 + 10 gives 4."
+alias: { es: ["módulo", "aritmética modular"], en: ["modulo", "modular arithmetic", "wraparound"] }
+relacionados: [desbordamiento]

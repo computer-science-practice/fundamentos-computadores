@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- rango-de-los-naturales
+enunciado:
+  es: El programa de un riego guarda los segundos en 8 bits. ¿Cuál es el riego más largo que se puede
+    programar?
+  en: A watering program stores the seconds in 8 bits. What is the longest watering that can be programmed?
+opciones:
+- texto:
+    es: 255 segundos
+    en: 255 seconds
+  correcta: true
+  porque:
+    es: Es 2⁸ − 1.
+    en: It is 2⁸ − 1.
+- texto:
+    es: 256 segundos
+    en: 256 seconds
+  porque:
+    es: Hay 256 valores, pero uno es el 0.
+    en: There are 256 values, but one of them is 0.
+- texto:
+    es: 8 segundos
+    en: 8 seconds
+  porque:
+    es: 8 es el número de bits.
+    en: 8 is the number of bits.
+- texto:
+    es: 128 segundos
+    en: 128 seconds
+  porque:
+    es: Es el peso del primer bit, no la suma de todos.
+    en: It is the weight of the first bit, not the sum of all.
+pistas:
+- es: El 0 también ocupa una combinación.
+  en: 0 also takes up one combination.
+explicacion:
+  es: '[[rango-de-los-naturales|De 0 a 2ⁿ − 1]]: con 8 bits, hasta 255.'
+  en: '[[rango-de-los-naturales|From 0 to 2ⁿ − 1]]: with 8 bits, up to 255.'

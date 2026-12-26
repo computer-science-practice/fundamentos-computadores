@@ -1,0 +1,9 @@
+nombre: { es: "Sumar en hexadecimal", en: "Adding in hexadecimal" }
+tipo: metodo
+definicion:
+  es: "Como en decimal, pero se lleva una al llegar a 16."
+  en: "As in decimal, but you carry one when you reach 16."
+ejemplo:
+  es: "2A8₁₆ + 19C₁₆ = 444₁₆"
+  en: "2A8₁₆ + 19C₁₆ = 444₁₆"
+relacionados: [suma-binaria, hexadecimal]

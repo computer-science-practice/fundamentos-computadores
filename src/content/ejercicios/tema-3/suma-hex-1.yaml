@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sumar-en-hexadecimal
+enunciado:
+  es: Calcula 3A₁₆ + 27₁₆, en hexadecimal.
+  en: Compute 3A₁₆ + 27₁₆, in hexadecimal.
+base: 16
+solucion: '61'
+pistas:
+- es: Se lleva una al llegar a 16.
+  en: Carry one when you reach 16.
+explicacion:
+  es: Sale 61₁₆; en decimal, 58 + 39 = 97. Ver [[sumar-en-hexadecimal|sumar en hexadecimal]].
+  en: The result is 61₁₆; in decimal, 58 + 39 = 97. See [[sumar-en-hexadecimal|adding in hexadecimal]].

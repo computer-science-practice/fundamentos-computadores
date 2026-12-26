@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: media
+conceptos:
+- rango-de-los-naturales
+- desbordamiento
+enunciado:
+  es: Se suman dos naturales de 8 bits. ¿Cuántos bits bastan siempre para que el resultado no desborde?
+  en: Two 8-bit natural numbers are added. How many bits are always enough for the result not to overflow?
+base: 10
+solucion: '9'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: El mayor caso es 255 + 255.
+  en: The largest case is 255 + 255.
+explicacion:
+  es: 255 + 255 = 510, que cabe en 9 bits (hasta 511). El acarreo de salida es ese noveno bit. Ver [[desbordamiento]].
+  en: 255 + 255 = 510, which fits in 9 bits (up to 511). The carry out is that ninth bit. See [[desbordamiento|overflow]].

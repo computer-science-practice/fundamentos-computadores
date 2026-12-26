@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- dar-la-vuelta
+enunciado:
+  es: Un contador de 4 bits marca 1111 y suma uno más. ¿Qué marca?
+  en: A 4-bit counter shows 1111 and adds one more. What does it show?
+base: 2
+solucion: '0000'
+cifras: 4
+pistas:
+- es: Es como pasar de 9999 en un contador de cuatro cifras.
+  en: It is like going past 9999 on a four-digit counter.
+explicacion:
+  es: '15 + 1 = 16, que no cabe: los cuatro bits que quedan son 0000. Los números [[dar-la-vuelta|dan
+    la vuelta]].'
+  en: '15 + 1 = 16, which does not fit: the four bits left are 0000. Numbers [[dar-la-vuelta|wrap around]].'

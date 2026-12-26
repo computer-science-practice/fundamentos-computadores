@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- rango-de-los-naturales
+enunciado:
+  es: Un depósito tiene 500 litros. ¿Cuántos bits hacen falta para guardar cuántos litros quedan, de 0
+    a 500?
+  en: A tank holds 500 litres. How many bits are needed to store how many litres are left, from 0 to 500?
+base: 10
+solucion: '9'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Busca el primer n con 2ⁿ − 1 ≥ 500.
+  en: Look for the first n with 2ⁿ − 1 ≥ 500.
+explicacion:
+  es: Con 8 bits se llega a 255; con 9, a 511. Ver [[rango-de-los-naturales|rango]].
+  en: With 8 bits you reach 255; with 9, 511. See [[rango-de-los-naturales|range]].

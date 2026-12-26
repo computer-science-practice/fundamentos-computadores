@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- sumar-en-hexadecimal
+- desbordamiento
+enunciado:
+  es: Con naturales de 16 bits, ¿qué queda, en hexadecimal, al sumar F0F0₁₆ + 2345₁₆?
+  en: With 16-bit natural numbers, what is left, in hexadecimal, when adding F0F0₁₆ + 2345₁₆?
+base: 16
+solucion: '1435'
+cifras: 4
+pistas:
+- es: 16 bits son 4 cifras hexadecimales.
+  en: 16 bits are 4 hexadecimal digits.
+explicacion:
+  es: 'F0F0 + 2345 = 11435, que tiene cinco cifras: quedan las cuatro últimas, 1435. Hay [[desbordamiento]].'
+  en: 'F0F0 + 2345 = 11435, which has five digits: the last four are left, 1435. There is [[desbordamiento|overflow]].'

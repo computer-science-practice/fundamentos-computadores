@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desplazamiento
+enunciado:
+  es: ¿Qué hay que hacerle a un número binario para multiplicarlo por 16?
+  en: What do you have to do to a binary number to multiply it by 16?
+opciones:
+- texto:
+    es: Añadirle dieciséis ceros por la derecha
+    en: Add sixteen zeros on the right
+  porque:
+    es: Eso multiplica por 2¹⁶.
+    en: That multiplies by 2¹⁶.
+- texto:
+    es: Añadirle cuatro ceros por la izquierda
+    en: Add four zeros on the left
+  porque:
+    es: No cambiaría su valor.
+    en: That would not change its value.
+- texto:
+    es: Añadirle cuatro ceros por la derecha
+    en: Add four zeros on the right
+  correcta: true
+  porque:
+    es: '16 = 2⁴: cuatro puestos.'
+    en: '16 = 2⁴: four places.'
+- texto:
+    es: Añadirle un cero por la derecha
+    en: Add one zero on the right
+  porque:
+    es: Eso multiplica por 2.
+    en: That multiplies by 2.
+pistas:
+- es: ¿Qué potencia de 2 es 16?
+  en: Which power of 2 is 16?
+explicacion:
+  es: '[[desplazamiento|Desplazar]] k puestos multiplica por 2ᵏ.'
+  en: '[[desplazamiento|Shifting]] k places multiplies by 2ᵏ.'

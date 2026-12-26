@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- resta-binaria
+enunciado:
+  es: Resta en binario. Da el resultado con 5 bits.
+  en: Subtract in binary. Give the result with 5 bits.
+figura:
+  codigo:
+    es: "  1 1011\n- 0 1010\n  ------"
+    en: "  1 1011\n- 0 1010\n  ------"
+base: 2
+solucion: 1 0001
+cifras: 5
+pistas:
+- es: Cuando es 0 − 1, se pide una prestada y se resta en la columna siguiente.
+  en: When it is 0 − 1, borrow one and subtract it in the next column.
+explicacion:
+  es: 27 − 10 = 17, que es 1 0001₂. Ver [[resta-binaria|resta en binario]].
+  en: 27 − 10 = 17, which is 1 0001₂. See [[resta-binaria|binary subtraction]].

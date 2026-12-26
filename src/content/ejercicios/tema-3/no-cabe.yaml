@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rango-de-los-naturales
+enunciado:
+  es: ¿Cuál de estos números naturales no cabe en 6 bits?
+  en: Which of these natural numbers does not fit in 6 bits?
+opciones:
+- texto:
+    es: '32'
+    en: '32'
+  porque:
+    es: Es 10 0000.
+    en: It is 10 0000.
+- texto:
+    es: '64'
+    en: '64'
+  correcta: true
+  porque:
+    es: Con 6 bits se llega a 63.
+    en: With 6 bits you reach 63.
+- texto:
+    es: '63'
+    en: '63'
+  porque:
+    es: 'Es justo el mayor: 11 1111.'
+    en: 'It is exactly the largest: 11 1111.'
+- texto:
+    es: '0'
+    en: '0'
+  porque:
+    es: Es 00 0000.
+    en: It is 00 0000.
+pistas:
+- es: ¿Cuánto es 2⁶ − 1?
+  en: What is 2⁶ − 1?
+explicacion:
+  es: 'Con n bits se llega a 2ⁿ − 1: ver [[rango-de-los-naturales|rango]].'
+  en: 'With n bits you reach 2ⁿ − 1: see [[rango-de-los-naturales|range]].'

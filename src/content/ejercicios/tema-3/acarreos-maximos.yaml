@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- acarreo
+enunciado:
+  es: En una suma de dos naturales de 8 bits, ¿cuántas columnas pueden sacar acarreo, como mucho?
+  en: When adding two 8-bit natural numbers, how many columns can produce a carry, at most?
+base: 10
+solucion: '8'
+pistas:
+- es: Prueba con 1111 1111 + 0000 0001.
+  en: Try 1111 1111 + 0000 0001.
+explicacion:
+  es: 'En 1111 1111 + 0000 0001 el [[acarreo]] nace en la primera columna y pasa por todas: las 8.'
+  en: 'In 1111 1111 + 0000 0001 the [[acarreo|carry]] is born in the first column and goes through all
+    of them: all 8.'

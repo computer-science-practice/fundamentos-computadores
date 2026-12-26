@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- resta-que-desborda
+- dar-la-vuelta
+enunciado:
+  es: Con naturales de 4 bits se calcula 5 − 9. ¿Qué número queda guardado, en decimal?
+  en: With 4-bit natural numbers, 5 − 9 is computed. Which number is stored, in decimal?
+base: 10
+solucion: '12'
+pistas:
+- es: 'La rueda gira hacia atrás: antes del 0 está el 15.'
+  en: 'The wheel turns backwards: before 0 comes 15.'
+explicacion:
+  es: 5 − 9 = −4 → −4 + 16 = 12. La resta [[resta-que-desborda|desborda]].
+  en: 5 − 9 = −4 → −4 + 16 = 12. The subtraction [[resta-que-desborda|overflows]].

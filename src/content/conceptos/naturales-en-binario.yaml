@@ -1,0 +1,10 @@
+nombre: { es: "Naturales en binario", en: "Natural numbers in binary" }
+tipo: definicion
+definicion:
+  es: "Representación de 0, 1, 2, 3… en binario, completada con ceros a la izquierda hasta llenar los bits."
+  en: "Representation of 0, 1, 2, 3… in binary, filled in with leading zeros until the bits are full."
+ejemplo:
+  es: "23 con 8 bits es 0001 0111."
+  en: "23 with 8 bits is 0001 0111."
+alias: { es: ["binario sin signo", "números sin signo"], en: ["unsigned binary", "unsigned numbers"] }
+relacionados: [rango-de-los-naturales, ceros-a-la-izquierda]

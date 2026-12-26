@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- suma-binaria
+- resta-binaria
+enunciado:
+  es: ¿Qué natural de 8 bits hay que sumar a 0101 1101 para que dé 1100 0011?
+  en: Which 8-bit natural number must be added to 0101 1101 to get 1100 0011?
+base: 2
+solucion: 0110 0110
+cifras: 8
+pistas:
+- es: Es una resta.
+  en: It is a subtraction.
+explicacion:
+  es: 195 − 93 = 102 = 0110 0110₂. Se comprueba con la [[suma-binaria|suma]].
+  en: 195 − 93 = 102 = 0110 0110₂. Check it with the [[suma-binaria|addition]].

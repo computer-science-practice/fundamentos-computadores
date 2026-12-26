@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sumar-en-hexadecimal
+enunciado:
+  es: Calcula 1B6₁₆ + 7C₁₆, en hexadecimal.
+  en: Compute 1B6₁₆ + 7C₁₆, in hexadecimal.
+base: 16
+solucion: '232'
+pistas:
+- es: Se lleva una al llegar a 16.
+  en: Carry one when you reach 16.
+explicacion:
+  es: Sale 232₁₆; en decimal, 438 + 124 = 562. Ver [[sumar-en-hexadecimal|sumar en hexadecimal]].
+  en: The result is 232₁₆; in decimal, 438 + 124 = 562. See [[sumar-en-hexadecimal|adding in hexadecimal]].

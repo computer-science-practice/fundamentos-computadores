@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sumar-en-hexadecimal
+enunciado:
+  es: Calcula 2E9₁₆ + 138₁₆, en hexadecimal.
+  en: Compute 2E9₁₆ + 138₁₆, in hexadecimal.
+base: 16
+solucion: '421'
+pistas:
+- es: Se lleva una al llegar a 16.
+  en: Carry one when you reach 16.
+explicacion:
+  es: Sale 421₁₆; en decimal, 745 + 312 = 1057. Ver [[sumar-en-hexadecimal|sumar en hexadecimal]].
+  en: The result is 421₁₆; in decimal, 745 + 312 = 1057. See [[sumar-en-hexadecimal|adding in hexadecimal]].

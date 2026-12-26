@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-de-los-naturales
+- desbordamiento
+enunciado:
+  es: Se suman 40 medidas, cada una de 0 a 1023. ¿Cuántos bits necesita como mínimo el total para no desbordar
+    nunca?
+  en: 40 measurements are added, each from 0 to 1023. How many bits does the total need at least so that
+    it never overflows?
+base: 10
+solucion: '16'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 'Calcula el caso peor: todas al máximo.'
+  en: 'Work out the worst case: all at the maximum.'
+explicacion:
+  es: 40 × 1023 = 40920. Con 15 bits se llega a 32767; con 16, a 65535. Ver [[rango-de-los-naturales|rango]].
+  en: 40 × 1023 = 40920. With 15 bits you reach 32767; with 16, 65535. See [[rango-de-los-naturales|range]].

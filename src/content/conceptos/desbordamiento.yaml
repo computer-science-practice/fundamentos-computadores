@@ -1,0 +1,10 @@
+nombre: { es: "Desbordamiento", en: "Overflow" }
+tipo: definicion
+definicion:
+  es: "Un resultado desborda cuando no cabe en los bits que hay. En la suma de naturales, cuando el acarreo de salida es 1."
+  en: "A result overflows when it does not fit in the available bits. When adding natural numbers, when the carry out is 1."
+ejemplo:
+  es: "Con 8 bits, 200 + 100 deja 44."
+  en: "With 8 bits, 200 + 100 leaves 44."
+alias: { es: ["overflow"], en: ["overflow"] }
+relacionados: [rango-de-los-naturales, acarreo, dar-la-vuelta]

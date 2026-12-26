@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- rango-de-los-naturales
+enunciado:
+  es: ¿Qué le pasa al mayor natural que se puede guardar si se añade un bit?
+  en: What happens to the largest natural number that can be stored if one bit is added?
+opciones:
+- texto:
+    es: Se multiplica por 10
+    en: It is multiplied by 10
+  porque:
+    es: Eso pasa al añadir una cifra decimal.
+    en: That happens when you add a decimal digit.
+- texto:
+    es: Aumenta en 1
+    en: It goes up by 1
+  porque:
+    es: Eso pasa con el número de bits.
+    en: That happens to the number of bits.
+- texto:
+    es: Pasa a ser justo el doble
+    en: It becomes exactly twice as large
+  porque:
+    es: El doble de 255 es 510, y con 9 bits se llega a 511.
+    en: Twice 255 is 510, and with 9 bits you reach 511.
+- texto:
+    es: Pasa a ser el doble más 1
+    en: It becomes twice as large plus 1
+  correcta: true
+  porque:
+    es: De 2ⁿ − 1 a 2ⁿ⁺¹ − 1 = 2 × (2ⁿ − 1) + 1.
+    en: From 2ⁿ − 1 to 2ⁿ⁺¹ − 1 = 2 × (2ⁿ − 1) + 1.
+pistas:
+- es: Compara 255 y 511.
+  en: Compare 255 and 511.
+explicacion:
+  es: 2 × 255 + 1 = 511. Ver [[rango-de-los-naturales|rango]].
+  en: 2 × 255 + 1 = 511. See [[rango-de-los-naturales|range]].

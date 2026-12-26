@@ -1,0 +1,168 @@
+---
+title: 'Topic 3. Natural numbers in binary'
+description: 'Which numbers fit in some bits, how to add and subtract in binary, what overflow is and how to multiply and divide by moving bits.'
+sidebar:
+  label: '3. Natural numbers in binary'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A visitor counter has a four-digit display. It shows 9999, one more person comes in and 0000 appears. Nobody added wrongly: there was no room for anything else. The same happens to a computer, because
+it keeps each number in a place of fixed size. In this topic you add and subtract in binary, and learn to know when the result does not fit.
+
+## What fits
+
+<Explica concepto="naturales-en-binario">
+
+The **natural numbers** are 0, 1, 2, 3… To store them, plain binary is used, with leading zeros until the bits are filled. This is also called **unsigned binary**, because there is no room for negative numbers.
+
+</Explica>
+
+<Explica concepto="rango-de-los-naturales">
+
+The **range** is the set of numbers that can be represented. With n bits there are 2ⁿ combinations and the first one is spent on 0, so you get as far as **2ⁿ − 1**:
+
+from **0** to **2ⁿ − 1**
+
+| Bits | Largest number |
+|---|---|
+| 4 | 15 |
+| 8 | 255 |
+| 12 | 4095 |
+| 16 | 65,535 |
+
+**Example.** The watering tank holds 1000 litres. With 9 bits you reach 511, which is not enough; with 10 you reach 1023. **10 bits** are needed.
+
+The classic mistake is in the powers: 256 **does not fit** in 8 bits. 256 different numbers fit, but the last one is 255.
+
+</Explica>
+
+## Adding
+
+<Explica concepto="suma-binaria">
+
+You add by columns, from right to left, as in decimal. The only thing that changes is when you carry:
+
+- 0 + 0 = 0
+- 0 + 1 = 1
+- 1 + 1 = 10: write **0 and carry 1**
+- 1 + 1 + 1 = 11: write **1 and carry 1**
+
+```text
+ carries    1111
+            01011     11
+          + 00111    + 7
+          -------    ---
+            10010     18
+```
+
+With bits there is nothing else to learn: those four lines are the whole addition table.
+
+</Explica>
+
+<Explica concepto="acarreo">
+
+What you "carry" from one column to the next is called the **carry**. In each column you add **three** bits: the two from the numbers and the carry coming from the right. The result has two parts: the bit you write and the carry that goes out.
+
+In the first column nothing comes in, that is, a 0 comes in. The one leaving the last column is called the **carry out**, and it is the key to what comes next.
+
+</Explica>
+
+<Explica concepto="desbordamiento">
+
+A result **overflows** when it does not fit in the available bits. When adding natural numbers you see it at once: there is overflow **if the carry out is 1**.
+
+**Example.** 200 + 100 with 8 bits:
+
+```text
+            1100 1000    200
+          + 0110 0100  + 100
+          -----------
+        (1) 0010 1100     44
+```
+
+The 8 bits on the right remain, which are worth 44. The 1 that did not fit is missing, and it weighed 256: 300 − 256 = **44**.
+
+</Explica>
+
+<Explica concepto="dar-la-vuelta">
+
+The n-bit numbers form a **wheel**: after 2ⁿ − 1 comes 0 again. Adding with n bits means adding and, if you go past the end, **subtracting 2ⁿ**; in other words, keeping the remainder of dividing by 2ⁿ.
+
+With 8 bits, 250 + 10 gives 4. It is what the four-digit counter does when going from 9999 to 0000, and what a clock does when you add 3 hours to 11 o'clock and it shows 2.
+
+</Explica>
+
+## Subtracting
+
+<Explica concepto="resta-binaria">
+
+Also by columns. When there is a 0 on top and a 1 below, you cannot take it away, so you **borrow** from the next column: 10 − 1 = 1, and you owe one. What you owe is called the **borrow**, and it is subtracted in the next column.
+
+```text
+            1100     12
+          - 0101    - 5
+ borrows    111
+          ------    ---
+            0111      7
+```
+
+Column by column, from the right: 0 − 1 is not possible, so borrow: 1, and one is owed. 0 − 0 − 1 is not possible either: 1, and another is owed. 1 − 1 − 1 is not possible either: 1, and another is owed. 1 − 0 − 1 = 0.
+
+Check it by adding: 0111 + 0101 = 1100.
+
+</Explica>
+
+<Explica concepto="resta-que-desborda">
+
+Between natural numbers, if what you take away is **larger**, the result would be negative and does not exist. You notice it because the last column **is left owing one**: that is also an overflow.
+
+With 4 bits, 5 − 9 is left owing, and the bits that come out are 1100, which is 12: the wheel has turned backwards. In the next topic, those same bits will be used to write negative numbers.
+
+</Explica>
+
+## Multiplying and dividing by moving bits
+
+<Explica concepto="desplazamiento">
+
+**Shifting** left by one place means adding a 0 on the right: each bit now weighs twice as much, so the number is **multiplied by 2**. With k places, by **2ᵏ**.
+
+Shifting right means removing bits on the right: it **divides by 2ᵏ** and the remainder is lost.
+
+- 1101₂ (13), two places to the left: 110100₂, which is 13 × 4 = **52**.
+- 1101₂ (13), two places to the right: 11₂, which is **3**. 13 / 4 gives 3 with 1 left over: the remainder is precisely what fell off, 01.
+
+With a fixed number of bits, shifting left may make a 1 fall off the front: then there is overflow too.
+
+</Explica>
+
+<Explica concepto="multiplicacion-binaria">
+
+Multiplying by another number is **adding shifted copies**. As each digit is 0 or 1, there are no tables: either you write the copy or you do not.
+
+```text
+            1011       11
+          x  101     x  5
+          ------
+            1011      11 x 1
+         + 1011       11 x 4
+          ------
+          110111       55
+```
+
+The product of an n-bit number and an m-bit number always fits in **n + m bits**.
+
+</Explica>
+
+<Explica concepto="sumar-en-hexadecimal">
+
+In hexadecimal you add in the same way, and you carry one **when you reach 16**. It is the quick way of adding addresses.
+
+**Example.** 2A8₁₆ + 19C₁₆: 8 + 12 = 20 = 16 + 4, write 4 and carry 1. 10 + 9 + 1 = 20, again 4 and carry 1. 2 + 1 + 1 = 4. The result is **444₁₆**.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 3](../../ejercicios/tema-3/), before adding, ask yourself whether the result will fit. That is half of the subject.

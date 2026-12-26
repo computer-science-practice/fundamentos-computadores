@@ -12,7 +12,7 @@ A full explanation of each topic in the subject.
 
 1. [What a computer is](tema-1/)
 2. [Number systems and base conversion](tema-2/)
-3. Natural numbers in binary
+3. [Natural numbers in binary](tema-3/)
 4. Integers
 5. Numbers with a fractional part: fixed and floating point
 6. Text, images, sound and other codes

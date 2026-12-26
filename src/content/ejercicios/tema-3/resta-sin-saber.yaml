@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- dar-la-vuelta
+- resta-que-desborda
+enunciado:
+  es: Con 8 bits, ¿qué natural hay que sumar a cualquier x para que quede x − 1?
+  en: With 8 bits, which natural number must be added to any x to leave x − 1?
+base: 10
+solucion: '255'
+pistas:
+- es: Dar casi una vuelta entera es como ir un paso atrás.
+  en: Going almost all the way round is like taking one step back.
+explicacion:
+  es: x + 255 = x − 1 + 256, y los 256 se pierden al [[dar-la-vuelta|dar la vuelta]]. De aquí salen los
+    negativos del tema 4.
+  en: x + 255 = x − 1 + 256, and the 256 is lost when [[dar-la-vuelta|wrapping around]]. The negative
+    numbers of topic 4 come from here.

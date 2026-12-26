@@ -1,0 +1,54 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- acarreo
+- suma-binaria
+enunciado:
+  es: Haz la suma y apunta el acarreo que sale de cada columna.
+  en: Do the addition and write the carry out of each column.
+columnas:
+- es: Columna
+  en: Column
+- '5'
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+filas:
+- - es: Acarreo que sale
+    en: Carry out
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+- - a
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+- - b
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+- - a + b
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+titulos: true
+pistas:
+- es: Empieza por la columna 0. El acarreo que sale de una columna llega a la siguiente.
+  en: Start with column 0. The carry out of one column goes into the next.
+explicacion:
+  es: 22 + 11 = 33 = 10 0001₂. Ver [[acarreo]].
+  en: 22 + 11 = 33 = 10 0001₂. See [[acarreo|carry]].

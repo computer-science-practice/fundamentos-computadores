@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sumar-en-hexadecimal
+enunciado:
+  es: Calcula 8F₁₆ + 45₁₆, en hexadecimal.
+  en: Compute 8F₁₆ + 45₁₆, in hexadecimal.
+base: 16
+solucion: D4
+pistas:
+- es: Se lleva una al llegar a 16.
+  en: Carry one when you reach 16.
+explicacion:
+  es: Sale D4₁₆; en decimal, 143 + 69 = 212. Ver [[sumar-en-hexadecimal|sumar en hexadecimal]].
+  en: The result is D4₁₆; in decimal, 143 + 69 = 212. See [[sumar-en-hexadecimal|adding in hexadecimal]].

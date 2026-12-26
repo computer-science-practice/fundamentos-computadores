@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- multiplicacion-binaria
+enunciado:
+  es: Multiplica en binario 11 0011₂ × 1 0110₂.
+  en: Multiply in binary 11 0011₂ × 1 0110₂.
+base: 2
+solucion: 100 0110 0010
+pistas:
+- es: Suma las copias desplazadas de dos en dos.
+  en: Add the shifted copies two at a time.
+- es: Comprueba en decimal.
+  en: Check in decimal.
+explicacion:
+  es: 51 × 22 = 1122 = 100 0110 0010₂. Ver [[multiplicacion-binaria|multiplicación]].
+  en: 51 × 22 = 1122 = 100 0110 0010₂. See [[multiplicacion-binaria|multiplication]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- sumar-en-hexadecimal
+enunciado:
+  es: ¿Cuánto es 9₁₆ + 5₁₆, en hexadecimal?
+  en: What is 9₁₆ + 5₁₆, in hexadecimal?
+base: 16
+solucion: E
+pistas:
+- es: Suma en decimal y busca la letra.
+  en: Add in decimal and look for the letter.
+explicacion:
+  es: 9 + 5 = 14, que es E. No se lleva nada hasta [[sumar-en-hexadecimal|llegar a 16]].
+  en: 9 + 5 = 14, which is E. Nothing is carried until you [[sumar-en-hexadecimal|reach 16]].

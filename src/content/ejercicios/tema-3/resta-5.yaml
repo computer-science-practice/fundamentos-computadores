@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- resta-binaria
+enunciado:
+  es: Resta en binario. Da el resultado con 6 bits.
+  en: Subtract in binary. Give the result with 6 bits.
+figura:
+  codigo:
+    es: "  11 0010\n- 01 0101\n  -------"
+    en: "  11 0010\n- 01 0101\n  -------"
+base: 2
+solucion: 01 1101
+cifras: 6
+pistas:
+- es: Cuando es 0 − 1, se pide una prestada y se resta en la columna siguiente.
+  en: When it is 0 − 1, borrow one and subtract it in the next column.
+explicacion:
+  es: 50 − 21 = 29, que es 01 1101₂. Ver [[resta-binaria|resta en binario]].
+  en: 50 − 21 = 29, which is 01 1101₂. See [[resta-binaria|binary subtraction]].

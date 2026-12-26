@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desbordamiento
+- dar-la-vuelta
+enunciado:
+  es: Con naturales de 8 bits se calcula 180 + 100. ¿Qué número queda guardado, en decimal?
+  en: With 8-bit natural numbers, 180 + 100 is computed. Which number is stored, in decimal?
+base: 10
+solucion: '24'
+pistas:
+- es: Lo que no cabe pesa 256.
+  en: What does not fit weighs 256.
+explicacion:
+  es: '180 + 100 = 280, que pasa de 255. Queda 280 − 256 = 24: hay [[desbordamiento]].'
+  en: '180 + 100 = 280, which is more than 255. 280 − 256 = 24 is left: there is [[desbordamiento|overflow]].'

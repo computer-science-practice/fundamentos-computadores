@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- rango-de-los-naturales
+enunciado:
+  es: Un depósito tiene 90 litros. ¿Cuántos bits hacen falta para guardar cuántos litros quedan, de 0
+    a 90?
+  en: A tank holds 90 litres. How many bits are needed to store how many litres are left, from 0 to 90?
+base: 10
+solucion: '7'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Busca el primer n con 2ⁿ − 1 ≥ 90.
+  en: Look for the first n with 2ⁿ − 1 ≥ 90.
+explicacion:
+  es: Con 6 bits se llega a 63; con 7, a 127. Ver [[rango-de-los-naturales|rango]].
+  en: With 6 bits you reach 63; with 7, 127. See [[rango-de-los-naturales|range]].

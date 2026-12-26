@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- rango-de-los-naturales
+- desbordamiento
+enunciado:
+  es: Un campo de 12 bits guarda un contador que hoy vale 3000 y crece 25 cada día. ¿Dentro de cuántos
+    días deja de caber?
+  en: A 12-bit field holds a counter that is 3000 today and grows by 25 every day. In how many days will
+    it stop fitting?
+base: 10
+solucion: '44'
+unidad:
+  es: días
+  en: days
+pistas:
+- es: Con 12 bits se llega a 4095.
+  en: With 12 bits you reach 4095.
+explicacion:
+  es: 43 días después vale 3000 + 1075 = 4075, que cabe; al día 44, 4100, que no. Ver [[desbordamiento]].
+  en: 43 days later it is 3000 + 1075 = 4075, which fits; on day 44, 4100, which does not. See [[desbordamiento|overflow]].

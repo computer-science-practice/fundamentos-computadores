@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- resta-que-desborda
+- dar-la-vuelta
+enunciado:
+  es: Con naturales de 8 bits se calcula 10 − 20. ¿Qué número queda guardado, en decimal?
+  en: With 8-bit natural numbers, 10 − 20 is computed. Which number is stored, in decimal?
+base: 10
+solucion: '246'
+pistas:
+- es: 'La rueda gira hacia atrás: antes del 0 está el 255.'
+  en: 'The wheel turns backwards: before 0 comes 255.'
+explicacion:
+  es: 10 − 20 = −10 → −10 + 256 = 246. La resta [[resta-que-desborda|desborda]].
+  en: 10 − 20 = −10 → −10 + 256 = 246. The subtraction [[resta-que-desborda|overflows]].

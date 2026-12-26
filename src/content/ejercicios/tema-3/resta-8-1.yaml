@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- resta-binaria
+enunciado:
+  es: Resta en binario. Da el resultado con 8 bits.
+  en: Subtract in binary. Give the result with 8 bits.
+figura:
+  codigo:
+    es: "  1100 1000\n- 0100 1011\n  ---------"
+    en: "  1100 1000\n- 0100 1011\n  ---------"
+base: 2
+solucion: 0111 1101
+cifras: 8
+pistas:
+- es: Lo que se debe se quita en la columna siguiente. Comprueba sumando.
+  en: What is owed is taken away in the next column. Check by adding.
+explicacion:
+  es: 200 − 75 = 125. Ver [[resta-binaria|resta en binario]].
+  en: 200 − 75 = 125. See [[resta-binaria|binary subtraction]].

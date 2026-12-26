@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resta-que-desborda
+enunciado:
+  es: Al restar a − b con naturales de 8 bits, la última columna se queda debiendo una. ¿Qué se sabe seguro?
+  en: When subtracting a − b with 8-bit natural numbers, the last column is left owing one. What do you
+    know for certain?
+opciones:
+- texto:
+    es: Que a < b
+    en: That a < b
+  correcta: true
+  porque:
+    es: Solo entonces falta.
+    en: Only then is there not enough.
+- texto:
+    es: Que a = b
+    en: That a = b
+  porque:
+    es: Entonces el resultado es 0 y no se debe nada.
+    en: Then the result is 0 and nothing is owed.
+- texto:
+    es: Que b es mayor que 127
+    en: That b is greater than 127
+  porque:
+    es: Con 5 − 9 también se debe.
+    en: With 5 − 9 it is owed too.
+- texto:
+    es: Que a > b
+    en: That a > b
+  porque:
+    es: Entonces la resta cabe.
+    en: Then the subtraction fits.
+pistas:
+- es: Piensa en 5 − 9 y en 9 − 5.
+  en: Think of 5 − 9 and 9 − 5.
+explicacion:
+  es: 'Es la forma de comparar dos naturales con una [[resta-que-desborda|resta]]: así lo hace un procesador.'
+  en: 'It is how to compare two natural numbers with a [[resta-que-desborda|subtraction]]: that is how
+    a processor does it.'

@@ -1,0 +1,169 @@
+---
+title: 'Tema 3. Números naturales en binario'
+description: 'Qué números caben en unos bits, cómo se suma y se resta en binario, qué es el desbordamiento y cómo se multiplica y divide moviendo bits.'
+sidebar:
+  label: '3. Números naturales en binario'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Un contador de visitas lleva una pantalla de cuatro cifras. Marca 9999, entra una persona más y aparece 0000. Nadie se ha equivocado al sumar: es que no cabía otra cosa. A un computador le pasa lo mismo, porque
+guarda cada número en un sitio de tamaño fijo. En este tema se suma y se resta en binario, y se aprende a saber cuándo el resultado no cabe.
+
+## Lo que cabe
+
+<Explica concepto="naturales-en-binario">
+
+Los **números naturales** son 0, 1, 2, 3… Para guardarlos se usa el binario tal cual, con ceros a la izquierda hasta llenar los bits. A esta manera se la llama también **binario sin signo**, porque no hay sitio para números negativos.
+
+</Explica>
+
+<Explica concepto="rango-de-los-naturales">
+
+El **rango** es el conjunto de números que se pueden representar. Con n bits hay 2ⁿ combinaciones y la primera se gasta en el 0, así que se llega hasta **2ⁿ − 1**:
+
+de **0** a **2ⁿ − 1**
+
+| Bits | Mayor número |
+|---|---|
+| 4 | 15 |
+| 8 | 255 |
+| 12 | 4095 |
+| 16 | 65 535 |
+
+**Ejemplo.** El depósito de riego tiene 1000 litros. Con 9 bits se llega a 511 y no basta; con 10 se llega a 1023. Hacen falta **10 bits**.
+
+El fallo clásico está en las potencias: el 256 **no cabe** en 8 bits. Caben 256 números distintos, pero el último es el 255.
+
+</Explica>
+
+## Sumar
+
+<Explica concepto="suma-binaria">
+
+Se suma por columnas, de derecha a izquierda, como en decimal. Lo único que cambia es cuándo se lleva una:
+
+- 0 + 0 = 0
+- 0 + 1 = 1
+- 1 + 1 = 10: se escribe **0 y se lleva 1**
+- 1 + 1 + 1 = 11: se escribe **1 y se lleva 1**
+
+```text
+ acarreos   1111
+            01011     11
+          + 00111    + 7
+          -------    ---
+            10010     18
+```
+
+Con bits no hay nada más que aprender: esas cuatro líneas son toda la tabla de sumar.
+
+</Explica>
+
+<Explica concepto="acarreo">
+
+Lo que "se lleva" de una columna a la siguiente se llama **acarreo**. En una columna se suman **tres** bits: los dos de los números y el acarreo que llega de la derecha. El resultado tiene dos partes: el bit que se escribe y el acarreo que sale.
+
+En la primera columna no llega nada, es decir, llega un 0. El que sale de la última se llama **acarreo de salida**, y ahí está la clave de lo que viene.
+
+</Explica>
+
+<Explica concepto="desbordamiento">
+
+Un resultado **desborda** cuando no cabe en los bits que hay. En la suma de naturales se ve enseguida: hay desbordamiento **si el acarreo de salida es 1**.
+
+**Ejemplo.** 200 + 100 con 8 bits:
+
+```text
+            1100 1000    200
+          + 0110 0100  + 100
+          -----------
+        (1) 0010 1100     44
+```
+
+Quedan los 8 bits de la derecha, que valen 44. Falta el 1 que no cupo, que pesaba 256: 300 − 256 = **44**.
+
+</Explica>
+
+<Explica concepto="dar-la-vuelta">
+
+Los números de n bits forman una **rueda**: después del 2ⁿ − 1 viene otra vez el 0. Sumar con n bits es sumar y, si se pasa, **restar 2ⁿ**; o sea, quedarse con el resto de dividir entre 2ⁿ.
+
+Con 8 bits, 250 + 10 da 4. Es lo que hace el contador de cuatro cifras al pasar de 9999 a 0000, y lo que hace un reloj cuando a las 11 se le suman 3 horas y marca las 2.
+
+</Explica>
+
+## Restar
+
+<Explica concepto="resta-binaria">
+
+También por columnas. Cuando arriba hay un 0 y abajo un 1, no se puede quitar, así que se **pide prestado** a la columna siguiente: 10 − 1 = 1, y se debe una. Lo que se debe se llama **llevada negativa** o **préstamo** (*borrow*), y se resta en la columna siguiente.
+
+```text
+            1100     12
+          - 0101    - 5
+ préstamos  111
+          ------    ---
+            0111      7
+```
+
+Columna a columna, desde la derecha: 0 − 1 no se puede, se pide: 1, y se debe una. 0 − 0 − 1 tampoco: 1, y se debe otra. 1 − 1 − 1 tampoco: 1, y se debe otra. 1 − 0 − 1 = 0.
+
+Se comprueba sumando: 0111 + 0101 = 1100.
+
+</Explica>
+
+<Explica concepto="resta-que-desborda">
+
+Entre naturales, si lo que se quita es **mayor**, el resultado sería negativo y no existe. Se nota en que la última columna **se queda debiendo una**: también es un desbordamiento.
+
+Con 4 bits, 5 − 9 se queda debiendo, y los bits que salen son 1100, que es 12: la rueda ha girado hacia atrás. En el tema siguiente, esos mismos bits van a servir para escribir los negativos.
+
+</Explica>
+
+## Multiplicar y dividir moviendo bits
+
+<Explica concepto="desplazamiento">
+
+**Desplazar** a la izquierda un puesto es añadir un 0 por la derecha: cada bit pasa a pesar el doble, así que el número se **multiplica por 2**. Con k puestos, por **2ᵏ**.
+
+Desplazar a la derecha es quitar bits por la derecha: se **divide entre 2ᵏ** y se pierde el resto.
+
+- 1101₂ (13), dos puestos a la izquierda: 110100₂, que es 13 × 4 = **52**.
+- 1101₂ (13), dos puestos a la derecha: 11₂, que es **3**. 13 / 4 da 3 y sobra 1: el resto es justo lo que se ha caído, 01.
+
+Con un número fijo de bits, al desplazar a la izquierda se puede caer algún 1 por delante: entonces también hay desbordamiento.
+
+</Explica>
+
+<Explica concepto="multiplicacion-binaria">
+
+Multiplicar por otro número es **sumar copias desplazadas**. Como cada cifra es 0 o 1, no hay tablas: o se pone la copia, o no se pone.
+
+```text
+            1011       11
+          x  101     x  5
+          ------
+            1011      11 x 1
+         + 1011       11 x 4
+          ------
+          110111       55
+```
+
+El producto de un número de n bits por otro de m bits cabe siempre en **n + m bits**.
+
+
+</Explica>
+
+<Explica concepto="sumar-en-hexadecimal">
+
+En hexadecimal se suma igual, y se lleva una **al llegar a 16**. Es la forma rápida de sumar direcciones.
+
+**Ejemplo.** 2A8₁₆ + 19C₁₆: 8 + 12 = 20 = 16 + 4, se escribe 4 y se lleva 1. 10 + 9 + 1 = 20, otra vez 4 y se lleva 1. 2 + 1 + 1 = 4. Sale **444₁₆**.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 3](../../ejercicios/tema-3/), antes de sumar pregúntate si el resultado va a caber. Es la mitad de la asignatura.

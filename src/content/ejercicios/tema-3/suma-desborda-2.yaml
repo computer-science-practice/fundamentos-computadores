@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desbordamiento
+- dar-la-vuelta
+enunciado:
+  es: Con naturales de 8 bits se calcula 255 + 3. ¿Qué número queda guardado, en decimal?
+  en: With 8-bit natural numbers, 255 + 3 is computed. Which number is stored, in decimal?
+base: 10
+solucion: '2'
+pistas:
+- es: Lo que no cabe pesa 256.
+  en: What does not fit weighs 256.
+explicacion:
+  es: '255 + 3 = 258, que pasa de 255. Queda 258 − 256 = 2: hay [[desbordamiento]].'
+  en: '255 + 3 = 258, which is more than 255. 258 − 256 = 2 is left: there is [[desbordamiento|overflow]].'

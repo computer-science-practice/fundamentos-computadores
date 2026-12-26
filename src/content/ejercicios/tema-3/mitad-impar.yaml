@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desplazamiento
+enunciado:
+  es: Un natural impar n se desplaza un puesto a la derecha y luego uno a la izquierda. ¿Qué queda?
+  en: An odd natural number n is shifted one place to the right and then one to the left. What is left?
+opciones:
+- texto:
+    es: n / 2
+    en: n / 2
+  porque:
+    es: El segundo desplazamiento vuelve a duplicar.
+    en: The second shift doubles it again.
+- texto:
+    es: n − 1
+    en: n − 1
+  correcta: true
+  porque:
+    es: Se pierde el último 1 y vuelve un 0.
+    en: The last 1 is lost and a 0 comes back.
+- texto:
+    es: n + 1
+    en: n + 1
+  porque:
+    es: Se pierde, no se gana.
+    en: It is lost, not gained.
+- texto:
+    es: n
+    en: n
+  porque:
+    es: Solo si fuera par.
+    en: Only if it were even.
+pistas:
+- es: Prueba con 7.
+  en: Try 7.
+explicacion:
+  es: '7 → 3 → 6: el bit que se cae valía 1. Ver [[desplazamiento]].'
+  en: '7 → 3 → 6: the bit that falls off was worth 1. See [[desplazamiento|shift]].'

@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- desplazamiento
+enunciado:
+  es: Con 8 bits, x = 1011 0101. Se desplaza 3 puestos a la derecha y después 3 a la izquierda. ¿Qué queda?
+  en: With 8 bits, x = 1011 0101. It is shifted 3 places to the right and then 3 to the left. What is
+    left?
+base: 2
+solucion: 1011 0000
+cifras: 8
+pistas:
+- es: Lo que se cae por la derecha no vuelve.
+  en: What falls off the right does not come back.
+explicacion:
+  es: 'Se pierden los 3 bits de la derecha y vuelven como ceros: es el mayor múltiplo de 8 que no pasa
+    de x. Ver [[desplazamiento]].'
+  en: 'The 3 bits on the right are lost and come back as zeros: it is the largest multiple of 8 not greater
+    than x. See [[desplazamiento|shift]].'

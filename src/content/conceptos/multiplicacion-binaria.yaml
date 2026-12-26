@@ -1,0 +1,9 @@
+nombre: { es: "Multiplicación en binario", en: "Binary multiplication" }
+tipo: metodo
+definicion:
+  es: "Se suman copias de un número, desplazadas a los puestos donde el otro tiene un 1."
+  en: "Add copies of one number, shifted to the places where the other has a 1."
+ejemplo:
+  es: "1011 × 101 = 1011 + 101100 = 110111 (11 × 5 = 55)"
+  en: "1011 × 101 = 1011 + 101100 = 110111 (11 × 5 = 55)"
+relacionados: [desplazamiento, suma-binaria]

@@ -1,0 +1,48 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- resta-binaria
+enunciado:
+  es: Haz la resta. En cada columna, apunta si hay que pedir prestada una (1) o no (0).
+  en: Do the subtraction. In each column, write whether you have to borrow one (1) or not (0).
+columnas:
+- es: Columna
+  en: Column
+- '4'
+- '3'
+- '2'
+- '1'
+- '0'
+filas:
+- - a
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - b
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+- - es: Préstamo que se pide
+    en: Borrow
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+- - a − b
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+titulos: true
+pistas:
+- es: En cada columna se quitan el bit de b y lo que se pidió en la columna anterior.
+  en: In each column you take away the bit of b and what was borrowed in the previous column.
+explicacion:
+  es: 29 − 14 = 15 = 1111₂. Ver [[resta-binaria|resta en binario]].
+  en: 29 − 14 = 15 = 1111₂. See [[resta-binaria|binary subtraction]].

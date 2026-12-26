@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- sumar-en-hexadecimal
+- resta-binaria
+enunciado:
+  es: Calcula A50₁₆ − 7B₁₆, en hexadecimal.
+  en: Compute A50₁₆ − 7B₁₆, in hexadecimal.
+base: 16
+solucion: 9D5
+pistas:
+- es: Al pedir prestada una, llegan 16.
+  en: When you borrow one, 16 come in.
+explicacion:
+  es: Sale 9D5₁₆; en decimal, 2640 − 123 = 2517. Se comprueba [[sumar-en-hexadecimal|sumando]].
+  en: The result is 9D5₁₆; in decimal, 2640 − 123 = 2517. Check it by [[sumar-en-hexadecimal|adding]].

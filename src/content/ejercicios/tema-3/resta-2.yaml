@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- resta-binaria
+enunciado:
+  es: Resta en binario. Da el resultado con 4 bits.
+  en: Subtract in binary. Give the result with 4 bits.
+figura:
+  codigo:
+    es: "  1110\n- 1001\n  ----"
+    en: "  1110\n- 1001\n  ----"
+base: 2
+solucion: '0101'
+cifras: 4
+pistas:
+- es: Cuando es 0 − 1, se pide una prestada y se resta en la columna siguiente.
+  en: When it is 0 − 1, borrow one and subtract it in the next column.
+explicacion:
+  es: 14 − 9 = 5, que es 0101₂. Ver [[resta-binaria|resta en binario]].
+  en: 14 − 9 = 5, which is 0101₂. See [[resta-binaria|binary subtraction]].

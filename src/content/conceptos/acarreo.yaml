@@ -1,0 +1,7 @@
+nombre: { es: "Acarreo", en: "Carry" }
+tipo: definicion
+definicion:
+  es: "Lo que pasa de una columna de la suma a la siguiente. El que sale de la última es el acarreo de salida."
+  en: "What goes from one column of the addition to the next. The one leaving the last column is the carry out."
+alias: { es: ["llevada", "carry", "acarreo de salida"], en: ["carry out", "carry bit"] }
+relacionados: [suma-binaria, desbordamiento]

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- desplazamiento
+enunciado:
+  es: Un número de 8 bits, 1101 0011, se desplaza 2 puestos a la derecha. Los huecos se llenan con ceros.
+    ¿Qué 8 bits quedan?
+  en: An 8-bit number, 1101 0011, is shifted 2 places to the right. The gaps are filled with zeros. Which
+    8 bits are left?
+base: 2
+solucion: 0011 0100
+cifras: 8
+pistas:
+- es: Los bits que se salen se pierden.
+  en: The bits that go off the end are lost.
+explicacion:
+  es: Queda 0011 0100. Ver [[desplazamiento]].
+  en: The result is 0011 0100. See [[desplazamiento]].

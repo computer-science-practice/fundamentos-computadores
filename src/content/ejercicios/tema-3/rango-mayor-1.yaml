@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- rango-de-los-naturales
+enunciado:
+  es: ¿Cuál es el mayor número natural que cabe en 5 bits?
+  en: What is the largest natural number that fits in 5 bits?
+base: 10
+solucion: '31'
+pistas:
+- es: Es uno menos que una potencia de 2.
+  en: It is one less than a power of 2.
+explicacion:
+  es: 2⁵ − 1 = 31. Ver [[rango-de-los-naturales|rango]].
+  en: 2⁵ − 1 = 31. See [[rango-de-los-naturales|range]].

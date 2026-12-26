@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- desplazamiento
+enunciado:
+  es: Se desplaza 1 0111₂ (que vale 23) 1 puesto a la derecha. ¿Cuánto vale el resultado, en decimal?
+  en: 1 0111₂ (which is worth 23) is shifted 1 place to the right. What is the result worth, in decimal?
+base: 10
+solucion: '11'
+pistas:
+- es: Se divide entre 2 por cada puesto, y el resto se pierde.
+  en: It is divided by 2 for each place, and the remainder is lost.
+explicacion:
+  es: 23 entre 2, sin decimales, es 11. Ver [[desplazamiento]].
+  en: 23 divided by 2, without decimals, is 11. See [[desplazamiento]].

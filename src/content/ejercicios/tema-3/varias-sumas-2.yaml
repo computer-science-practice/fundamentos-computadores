@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- dar-la-vuelta
+- desbordamiento
+enunciado:
+  es: Un registro de 8 bits, que empieza en 0, va sumando 200, 130, 250. ¿Qué valor queda y cuántas sumas
+    han desbordado?
+  en: A 8-bit register, starting at 0, adds 200, 130, 250 one after another. Which value is left and how
+    many additions overflowed?
+columnas:
+- es: Valor final
+  en: Final value
+- es: Desbordamientos
+  en: Overflows
+filas:
+- - ?68
+  - ?2
+casillas: dec
+pistas:
+- es: Haz las sumas de una en una y resta 256 cuando se pase de 255.
+  en: Do the additions one by one and subtract 256 when it goes past 255.
+explicacion:
+  es: 'Tras cada suma queda: 200, 74, 68. Hay 2 [[desbordamiento|desbordamientos]].'
+  en: 'After each addition the value is: 200, 74, 68. There are 2 [[desbordamiento|overflows]].'

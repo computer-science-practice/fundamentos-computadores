@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desbordamiento
+enunciado:
+  es: Al sumar dos naturales de 8 bits, ¿cómo se sabe que el resultado no ha cabido?
+  en: When adding two 8-bit natural numbers, how do you know that the result did not fit?
+opciones:
+- texto:
+    es: El primer bit del resultado es 1
+    en: The first bit of the result is 1
+  porque:
+    es: Eso solo dice que vale 128 o más.
+    en: That only says it is worth 128 or more.
+- texto:
+    es: Hay algún acarreo por el camino
+    en: There is some carry along the way
+  porque:
+    es: Los acarreos de en medio son normales.
+    en: Carries in the middle are normal.
+- texto:
+    es: El acarreo de salida es 1
+    en: The carry out is 1
+  correcta: true
+  porque:
+    es: Es el bit de peso 256, que no tiene sitio.
+    en: It is the bit that weighs 256, which has no room.
+- texto:
+    es: El resultado es 0
+    en: The result is 0
+  porque:
+    es: 0 + 0 también da 0.
+    en: 0 + 0 also gives 0.
+pistas:
+- es: ¿Dónde iría el noveno bit?
+  en: Where would the ninth bit go?
+explicacion:
+  es: Hay [[desbordamiento]] si sale un 1 de la última columna.
+  en: There is [[desbordamiento|overflow]] if a 1 comes out of the last column.

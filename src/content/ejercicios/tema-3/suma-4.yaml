@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- suma-binaria
+enunciado:
+  es: Suma en binario. Da el resultado con 5 bits.
+  en: Add in binary. Give the result with 5 bits.
+figura:
+  codigo:
+    es: "  1 0110\n+ 0 0111\n  ------"
+    en: "  1 0110\n+ 0 0111\n  ------"
+base: 2
+solucion: 1 1101
+cifras: 5
+pistas:
+- es: 1 + 1 es 0 y se lleva 1.
+  en: 1 + 1 is 0 and carry 1.
+explicacion:
+  es: 22 + 7 = 29, que es 1 1101₂. Ver [[suma-binaria|suma en binario]].
+  en: 22 + 7 = 29, which is 1 1101₂. See [[suma-binaria|binary addition]].

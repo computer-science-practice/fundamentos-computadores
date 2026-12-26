@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- resta-binaria
+enunciado:
+  es: Resta en binario. Da el resultado con 8 bits.
+  en: Subtract in binary. Give the result with 8 bits.
+figura:
+  codigo:
+    es: "  1011 0000\n- 0110 0011\n  ---------"
+    en: "  1011 0000\n- 0110 0011\n  ---------"
+base: 2
+solucion: 0100 1101
+cifras: 8
+pistas:
+- es: Lo que se debe se quita en la columna siguiente. Comprueba sumando.
+  en: What is owed is taken away in the next column. Check by adding.
+explicacion:
+  es: 176 − 99 = 77. Ver [[resta-binaria|resta en binario]].
+  en: 176 − 99 = 77. See [[resta-binaria|binary subtraction]].

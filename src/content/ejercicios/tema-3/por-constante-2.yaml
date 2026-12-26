@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- desplazamiento
+- multiplicacion-binaria
+enunciado:
+  es: Para multiplicar un número x por 9 sin multiplicador, se suman dos copias desplazadas de x. ¿Cuántos
+    puestos a la izquierda se desplaza cada una?
+  en: To multiply a number x by 9 without a multiplier, two shifted copies of x are added. How many places
+    to the left is each one shifted?
+columnas:
+- es: Copia más desplazada
+  en: Copy shifted more
+- es: Copia menos desplazada
+  en: Copy shifted less
+filas:
+- - ?3
+  - ?0
+casillas: dec
+pistas:
+- es: Escribe 9 en binario.
+  en: Write 9 in binary.
+explicacion:
+  es: '9 = 1001₂ = 8 + 1: 3 y 0 puestos. Con x = 12: 96 + 12 = 108. Ver [[multiplicacion-binaria|multiplicación]].'
+  en: '9 = 1001₂ = 8 + 1: 3 and 0 places. With x = 12: 96 + 12 = 108. See [[multiplicacion-binaria|multiplication]].'

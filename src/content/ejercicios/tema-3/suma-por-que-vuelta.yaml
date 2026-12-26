@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- dar-la-vuelta
+- desbordamiento
+enunciado:
+  es: Con 8 bits, una suma de naturales ha dado 20 y ha habido desbordamiento. ¿Cuál era el resultado
+    de verdad?
+  en: With 8 bits, an addition of natural numbers gave 20 and there was overflow. What was the true result?
+base: 10
+solucion: '276'
+pistas:
+- es: Añade el peso del bit que no cupo.
+  en: Add the weight of the bit that did not fit.
+explicacion:
+  es: 20 + 256 = 276. La suma de dos números de 8 bits nunca llega a dar [[dar-la-vuelta|dos vueltas]].
+  en: 20 + 256 = 276. The sum of two 8-bit numbers never [[dar-la-vuelta|goes round twice]].

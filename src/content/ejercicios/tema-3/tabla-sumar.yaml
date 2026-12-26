@@ -1,0 +1,43 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- suma-binaria
+enunciado:
+  es: Completa lo que se escribe y lo que se lleva en cada columna.
+  en: Fill in what is written and what is carried in each column.
+columnas:
+- a
+- b
+- es: Llega
+  en: Carry in
+- es: Se escribe
+  en: Written
+- es: Se lleva
+  en: Carry out
+filas:
+- - '0'
+  - '1'
+  - '0'
+  - ?1
+  - ?0
+- - '1'
+  - '1'
+  - '0'
+  - ?0
+  - ?1
+- - '0'
+  - '1'
+  - '1'
+  - ?0
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?1
+pistas:
+- es: Cuenta los unos de la fila y escríbelo en binario.
+  en: Count the ones in the row and write it in binary.
+explicacion:
+  es: 'Son cero, uno, dos o tres unos: 00, 01, 10 u 11. Ver [[suma-binaria|suma en binario]].'
+  en: 'There are zero, one, two or three ones: 00, 01, 10 or 11. See [[suma-binaria|binary addition]].'

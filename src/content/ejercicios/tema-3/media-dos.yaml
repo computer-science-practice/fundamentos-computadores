@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desplazamiento
+- desbordamiento
+enunciado:
+  es: Para hacer la media de dos temperaturas de 8 bits se suman y se desplaza el resultado un puesto
+    a la derecha, siempre con 8 bits. Con 150 y 130, ¿qué sale?
+  en: To average two 8-bit temperatures, they are added and the result is shifted one place to the right,
+    always with 8 bits. With 150 and 130, what comes out?
+opciones:
+- texto:
+    es: '280'
+    en: '280'
+  porque:
+    es: No cabe en 8 bits.
+    en: It does not fit in 8 bits.
+- texto:
+    es: '12'
+    en: '12'
+  correcta: true
+  porque:
+    es: '280 no cabe: queda 24, y la mitad es 12.'
+    en: '280 does not fit: 24 is left, and half of it is 12.'
+- texto:
+    es: '140'
+    en: '140'
+  porque:
+    es: Es la media de verdad, pero la suma ha desbordado antes.
+    en: That is the true average, but the addition overflowed first.
+- texto:
+    es: '24'
+    en: '24'
+  porque:
+    es: Falta dividir entre 2.
+    en: It still has to be divided by 2.
+pistas:
+- es: Mira si la suma cabe antes de dividir.
+  en: See whether the sum fits before dividing.
+explicacion:
+  es: El [[desbordamiento]] se produce en la suma, antes del [[desplazamiento]]. La suma necesitaba 9 bits.
+  en: The [[desbordamiento|overflow]] happens in the addition, before the [[desplazamiento|shift]]. The
+    sum needed 9 bits.

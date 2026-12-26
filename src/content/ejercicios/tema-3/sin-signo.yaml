@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- naturales-en-binario
+enunciado:
+  es: En 8 bits hay guardado 1000 0001 y se sabe que es un natural. ¿Qué número es?
+  en: 8 bits hold 1000 0001 and we know it is a natural number. Which number is it?
+opciones:
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: El primer bit también cuenta.
+    en: The first bit counts too.
+- texto:
+    es: '81'
+    en: '81'
+  porque:
+    es: Es la escritura en hexadecimal, no el valor.
+    en: That is how it is written in hexadecimal, not its value.
+- texto:
+    es: '129'
+    en: '129'
+  correcta: true
+  porque:
+    es: '128 + 1: los ocho bits son peso.'
+    en: '128 + 1: all eight bits are weights.'
+- texto:
+    es: −1
+    en: −1
+  porque:
+    es: Un natural no tiene signo.
+    en: A natural number has no sign.
+pistas:
+- es: Suma los pesos de los unos.
+  en: Add the weights of the ones.
+explicacion:
+  es: En los [[naturales-en-binario|naturales]], todos los bits son cifras.
+  en: In [[naturales-en-binario|natural numbers]], all the bits are digits.

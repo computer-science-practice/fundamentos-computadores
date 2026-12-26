@@ -1,0 +1,22 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- dar-la-vuelta
+- rango-de-los-naturales
+enunciado:
+  es: Un aparato cuenta en 16 bits las décimas de segundo que lleva encendido. ¿Cuántos segundos enteros
+    pasan antes de que el contador vuelva a 0?
+  en: A device counts in 16 bits the tenths of a second it has been on. How many whole seconds go by before
+    the counter returns to 0?
+base: 10
+solucion: '6553'
+unidad:
+  es: s
+  en: s
+pistas:
+- es: Da la vuelta al contar 2¹⁶ décimas.
+  en: It wraps around after counting 2¹⁶ tenths.
+explicacion:
+  es: '2¹⁶ = 65 536 décimas, que son 6553,6 segundos: menos de dos horas. Ver [[dar-la-vuelta|dar la vuelta]].'
+  en: '2¹⁶ = 65,536 tenths, which is 6553.6 seconds: less than two hours. See [[dar-la-vuelta|wrapping
+    around]].'

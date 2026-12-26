@@ -1,0 +1,10 @@
+nombre: { es: "Resta en binario", en: "Binary subtraction" }
+tipo: metodo
+definicion:
+  es: "Se resta por columnas desde la derecha. Si arriba no hay bastante, se pide una prestada y se resta en la columna siguiente."
+  en: "Subtract by columns from the right. If there is not enough on top, borrow one and subtract it in the next column."
+ejemplo:
+  es: "1100 − 0101 = 0111 (12 − 5 = 7)"
+  en: "1100 − 0101 = 0111 (12 − 5 = 7)"
+alias: { es: ["préstamo", "borrow"], en: ["borrow"] }
+relacionados: [suma-binaria, resta-que-desborda]

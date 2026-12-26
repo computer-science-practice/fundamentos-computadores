@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplicacion-binaria
+enunciado:
+  es: Multiplica en binario 1001₂ × 110₂.
+  en: Multiply in binary 1001₂ × 110₂.
+base: 2
+solucion: 11 0110
+pistas:
+- es: Suma una copia del primero, desplazada, por cada 1 del segundo.
+  en: Add one shifted copy of the first for each 1 in the second.
+explicacion:
+  es: 10010 + 100100 = 110110; en decimal, 9 × 6 = 54. Ver [[multiplicacion-binaria|multiplicación]].
+  en: 10010 + 100100 = 110110; in decimal, 9 × 6 = 54. See [[multiplicacion-binaria|multiplication]].

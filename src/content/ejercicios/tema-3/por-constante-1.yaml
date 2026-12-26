@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- desplazamiento
+- multiplicacion-binaria
+enunciado:
+  es: Para multiplicar un número x por 10 sin multiplicador, se suman dos copias desplazadas de x. ¿Cuántos
+    puestos a la izquierda se desplaza cada una?
+  en: To multiply a number x by 10 without a multiplier, two shifted copies of x are added. How many places
+    to the left is each one shifted?
+columnas:
+- es: Copia más desplazada
+  en: Copy shifted more
+- es: Copia menos desplazada
+  en: Copy shifted less
+filas:
+- - ?3
+  - ?1
+casillas: dec
+pistas:
+- es: Escribe 10 en binario.
+  en: Write 10 in binary.
+explicacion:
+  es: '10 = 1010₂ = 8 + 2: 3 y 1 puestos. Con x = 7: 56 + 14 = 70. Ver [[multiplicacion-binaria|multiplicación]].'
+  en: '10 = 1010₂ = 8 + 2: 3 and 1 places. With x = 7: 56 + 14 = 70. See [[multiplicacion-binaria|multiplication]].'

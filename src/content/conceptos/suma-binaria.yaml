@@ -1,0 +1,9 @@
+nombre: { es: "Suma en binario", en: "Binary addition" }
+tipo: metodo
+definicion:
+  es: "Se suma por columnas desde la derecha: 1 + 1 es 0 y se lleva 1; 1 + 1 + 1 es 1 y se lleva 1."
+  en: "Add by columns from the right: 1 + 1 is 0 and carry 1; 1 + 1 + 1 is 1 and carry 1."
+ejemplo:
+  es: "1011 + 0111 = 10010 (11 + 7 = 18)"
+  en: "1011 + 0111 = 10010 (11 + 7 = 18)"
+relacionados: [acarreo, desbordamiento]

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desbordamiento
+enunciado:
+  es: ¿Verdadero o falso? Con 4 bits, la suma de naturales 1001 + 1000 desborda.
+  en: True or false? With 4 bits, the addition of natural numbers 1001 + 1000 overflows.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Pasa los dos a decimal y compara con 15.
+  en: Convert both to decimal and compare with 15.
+explicacion:
+  es: 9 + 8 = 17, y con 4 bits se llega a 15. Ver [[desbordamiento]].
+  en: 9 + 8 = 17, and with 4 bits you reach 15. See [[desbordamiento|overflow]].
