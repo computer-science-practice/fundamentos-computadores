@@ -1,0 +1,139 @@
+---
+title: 'Topic 10. Blocks that select and encode'
+description: 'Multiplexers, decoders, encoders and ROM memories: what they do and how to build any function with them.'
+sidebar:
+  label: '10. Blocks that select and encode'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Nobody designs a computer gate by gate. There are a few parts that are repeated so often that they are drawn as a **box**: you know what they do and forget what is inside. In this topic, those that select and those that change codes; in the next one, those that compute.
+
+<Explica concepto="bus">
+
+Data travel in groups of wires. A **bus** is a group of wires that together carry a piece of data of several bits. It is drawn as a single thick line, with a stroke and the number of bits.
+
+</Explica>
+
+## Choosing: the multiplexer
+
+<Explica concepto="multiplexor">
+
+A **multiplexer** (MUX) has several data inputs and **one** output. The **selection** inputs say, in binary, which one goes through. With n selection bits there are **2ⁿ inputs**.
+
+<Diagrama nombre="tema-10/mux" />
+
+With s = 0, a comes out; with s = 1, b comes out. Inside it is **f = s'a + sb**. In the greenhouse, s chooses whether the panel shows the temperature or the humidity.
+
+</Explica>
+
+<Explica concepto="multiplexor-de-buses">
+
+If the inputs are buses, the multiplexer lets a **whole piece of data** through. It is as many one-bit multiplexers as there are bits, with the same selection. By putting some after others you choose between more data:
+
+<Diagrama nombre="tema-10/cadena" />
+
+With t = 1, C comes out, whatever s is. With t = 0, s decides.
+
+</Explica>
+
+<Explica concepto="funcion-con-multiplexor">
+
+A multiplexer builds **any function**. The variables go to the selection, and on each input goes the value of the function in that row. And you can save half: with the first variables at the selection, each input gets **0, 1, c or c'**.
+
+**Example.** f = a'c + ab, with a and b at the selection. Look at the rows two by two:
+
+| a | b | f with c = 0 | f with c = 1 | Input |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 1 | c |
+| 0 | 1 | 0 | 1 | c |
+| 1 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 1 |
+
+<Diagrama nombre="tema-10/funcion-mux" />
+
+</Explica>
+
+## Pointing: the decoder
+
+<Explica concepto="descodificador">
+
+A **decoder** does the opposite of summarising: it receives a number of n bits and sets to 1 **only the output with that number**, out of 2ⁿ. With input 10, output 2 lights up and the others stay at 0. It is used for pointing: which light turns on, which device answers.
+
+</Explica>
+
+<Explica concepto="entrada-de-habilitacion">
+
+Many blocks have an **enable** input, E. With E = 1 they work; with E = 0, a decoder sets **all** its outputs to 0.
+
+</Explica>
+
+<Explica concepto="funcion-con-descodificador">
+
+Each output of a decoder is a **minterm**: output 5, with inputs a, b and c, is ab'c. That is why an OR of the outputs where the function is 1 is enough.
+
+<Diagrama nombre="tema-10/descodificador" />
+
+f is 1 in rows 1 and 2: it is a ⊕ b.
+
+</Explica>
+
+## Summarising: the encoder
+
+<Explica concepto="codificador">
+
+An **encoder** goes the other way: one of its 2ⁿ inputs is 1, and it gives **its number** in n bits. With a keypad of 8 keys, it says which one was pressed with only 3 wires.
+
+</Explica>
+
+<Explica concepto="codificador-con-prioridad">
+
+What if several are 1? The **priority encoder** gives the number of the **highest** one. It usually has another output, v (valid), which is 1 if there is any: that way "input 0" is told apart from "none".
+
+| i₃ | i₂ | i₁ | i₀ | s₁ | s₀ | v |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 0 | 0 | 1 | X | 0 | 1 | 1 |
+| 0 | 1 | X | X | 1 | 0 | 1 |
+| 1 | X | X | X | 1 | 1 | 1 |
+
+In an input, X means "whatever it is".
+
+</Explica>
+
+## Storing the table: the ROM
+
+<Explica concepto="memoria-rom">
+
+A **ROM memory** stores data that do not change. It has an **address** as input and, at the output, the **data** written there. It is not erased when switched off. It is a table made into a part: that is why it is a combinational circuit.
+
+</Explica>
+
+<Explica concepto="tamano-de-una-rom">
+
+With n address bits there are **2ⁿ words**; if each one has m bits, the ROM is 2ⁿ × m and stores 2ⁿ · m bits.
+
+**Example.** 10 address bits and 8-bit data: 1024 × 8 = 8192 bits, 1 KiB.
+
+</Explica>
+
+<Explica concepto="funcion-con-rom">
+
+A ROM computes **several functions at once** without simplifying anything: the variables go to the address and each word holds the row of the table.
+
+**Example.** The square of a 2-bit number needs 4 words of 4 bits: 0000, 0001, 0100 and 1001. In hexadecimal, 0, 1, 4, 9.
+
+The price is the size: each extra variable **doubles** it.
+
+</Explica>
+
+## Which one to use
+
+For a small function, gates. To choose between data, a multiplexer. With many outputs of the same variables, a ROM.
+
+## Practice
+
+In the [exercises for topic 10](../../ejercicios/tema-10/), in the drawings the number of each input or output is inside the block, and the signal that reaches it, outside.

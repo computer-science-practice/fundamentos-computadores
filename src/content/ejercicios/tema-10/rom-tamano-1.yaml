@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-una-rom
+enunciado:
+  es: ¿Cuántos bits guarda una ROM con 4 bits de dirección y datos de 8 bits?
+  en: How many bits does a ROM with 4 address bits and 8-bit data store?
+base: 10
+solucion: '128'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Palabras por bits.
+  en: Words times bits.
+explicacion:
+  es: 2⁴ × 8 = 128. Ver [[tamano-de-una-rom]].
+  en: 2⁴ × 8 = 128. See [[tamano-de-una-rom]].

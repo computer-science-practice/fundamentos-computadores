@@ -1,0 +1,12 @@
+nombre: { es: "Funciones con una ROM", en: "Functions with a ROM" }
+tipo: metodo
+definicion:
+  es: "Las variables van a la dirección y en cada palabra se escribe la fila de la tabla. Cada salida es una función."
+  en: "The variables go to the address and each word holds the row of the table. Each output is a function."
+ejemplo:
+  es: "Cuadrado de 2 bits: 0, 1, 4, 9."
+  en: "Square of 2 bits: 0, 1, 4, 9."
+relacionados: [memoria-rom, tabla-de-verdad]
+errores:
+  - es: "Olvidar que cada variable más duplica el tamaño."
+    en: "Forgetting that each extra variable doubles the size."

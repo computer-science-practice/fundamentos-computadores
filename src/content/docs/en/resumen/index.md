@@ -22,7 +22,7 @@ A condensed version of each topic, for revision.
 7. [Boolean algebra and logic functions](tema-7/)
 8. [Logic gates](tema-8/)
 9. [Simplifying with Karnaugh maps](tema-9/)
-10. Blocks that select and encode
+10. [Blocks that select and encode](tema-10/)
 11. Blocks that compute
 
 ## Sequential circuits

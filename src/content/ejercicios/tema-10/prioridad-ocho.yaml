@@ -1,0 +1,24 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- codificador-con-prioridad
+enunciado:
+  es: La salida s₁ de un codificador con prioridad de 4 entradas (i₃, la más alta) es una función de i₃,
+    i₂, i₁ e i₀. Llamándolas a, b, c y d, escribe la suma mínima de s₁. Si no hay ninguna entrada a 1,
+    vale 0.
+  en: Output s₁ of a priority encoder with 4 inputs (i₃, the highest) is a function of i₃, i₂, i₁ and
+    i₀. Calling them a, b, c and d, write the minimal sum of s₁. If no input is 1, it is 0.
+variables:
+- a
+- b
+- c
+- d
+solucion: a + b
+forma: minima
+nombre: s1
+pistas:
+- es: El número es 2 o 3 cuando gana a o b.
+  en: The number is 2 or 3 when a or b wins.
+explicacion:
+  es: s₁ = a + b. Ver [[codificador-con-prioridad]].
+  en: s₁ = a + b. See [[codificador-con-prioridad]].

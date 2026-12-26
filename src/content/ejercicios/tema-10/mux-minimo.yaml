@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: ¿Cuál es el multiplexor más pequeño con el que se hace cualquier función de 5 variables, si en sus
+    entradas puede ir 0, 1, una variable o su negación?
+  en: Which is the smallest multiplexer that can compute any function of 5 variables, if its inputs can
+    receive 0, 1, a variable or its negation?
+opciones:
+- texto:
+    es: De 16 entradas
+    en: With 16 inputs
+  correcta: true
+  porque:
+    es: Cuatro variables a la selección y la quinta, en las entradas.
+    en: Four variables at the selection and the fifth, on the inputs.
+- texto:
+    es: De 32 entradas
+    en: With 32 inputs
+  porque:
+    es: Vale, pero sobra la mitad.
+    en: It works, but half is not needed.
+- texto:
+    es: De 8 entradas
+    en: With 8 inputs
+  porque:
+    es: Quedarían dos variables para cada entrada.
+    en: Two variables would be left for each input.
+- texto:
+    es: De 5 entradas
+    en: With 5 inputs
+  porque:
+    es: Hay que cubrir 32 filas.
+    en: 32 rows have to be covered.
+pistas:
+- es: Cada entrada se ocupa de dos filas.
+  en: Each input takes care of two rows.
+explicacion:
+  es: 32 / 2 = 16. Ver [[funcion-con-multiplexor]].
+  en: 32 / 2 = 16. See [[funcion-con-multiplexor]].

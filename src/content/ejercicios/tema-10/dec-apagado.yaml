@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- entrada-de-habilitacion
+enunciado:
+  es: Un descodificador de 2 a 4 tiene E = 0 y entrada 11. ¿Cuántas salidas están a 1?
+  en: A 2-to-4 decoder has E = 0 and input 11. How many outputs are 1?
+base: 10
+solucion: '0'
+pistas:
+- es: E es la habilitación.
+  en: E is the enable input.
+explicacion:
+  es: 'Con E = 0 está apagado: ninguna. Ver [[entrada-de-habilitacion]].'
+  en: 'With E = 0 it is off: none. See [[entrada-de-habilitacion]].'

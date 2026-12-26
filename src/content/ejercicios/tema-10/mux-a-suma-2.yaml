@@ -1,0 +1,41 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: Escribe la suma mínima de f.
+  en: Write the minimal sum of f.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'Multiplexor de 4 entradas con selección ab y salida f: 00, c, 01, c, 10, 1, 11, 0|Multiplexer
+      with 4 inputs, selection ab and output f: 00, c, 01, c, 10, 1, 11, 0'
+    piezas:
+      m:
+        tipo: bloque
+        forma: mux
+        en:
+        - 0
+        - 0
+        izquierda:
+        - i0:00=c
+        - i1:01=c
+        - i2:10=1
+        - i3:11=0
+        abajo:
+        - s:=ab
+        derecha:
+        - q:=f
+    cables: []
+variables:
+- a
+- b
+- c
+solucion: a'c + ab'
+forma: minima
+pistas:
+- es: Haz la tabla de a, b y c, de dos en dos filas, y después el mapa.
+  en: Make the table of a, b and c, two rows at a time, and then the map.
+explicacion:
+  es: 'f vale 1 en 001, 011, 100, 101: a''c + ab''. Ver [[funcion-con-multiplexor]].'
+  en: 'f is 1 at 001, 011, 100, 101: a''c + ab''. See [[funcion-con-multiplexor]].'

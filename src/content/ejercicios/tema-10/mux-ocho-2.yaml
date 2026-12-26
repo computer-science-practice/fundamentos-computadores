@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: 'f(a, b, c, d) vale 1 solo en las filas 0, 2, 5, 7, 8, 9, 12 y 13. Se construye con un multiplexor
+    de 8 entradas y abc en la selección. ¿Qué va en cada entrada: 0, 1, d o d''?'
+  en: 'f(a, b, c, d) is 1 only in rows 0, 2, 5, 7, 8, 9, 12 and 13. It is built with an 8-input multiplexer
+    and abc at the selection. What goes on each input: 0, 1, d or d''?'
+columnas:
+- '000'
+- '001'
+- '010'
+- '011'
+- '100'
+- '101'
+- '110'
+- '111'
+filas:
+- - ?d'
+  - ?d'
+  - ?d
+  - ?d
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+casillas: texto
+pistas:
+- es: La entrada k se ocupa de las filas 2k y 2k + 1.
+  en: Input k takes care of rows 2k and 2k + 1.
+explicacion:
+  es: 000 → d', 001 → d', 010 → d, 011 → d, 100 → 1, 101 → 0, 110 → 1, 111 → 0. Ver [[funcion-con-multiplexor]].
+  en: 000 → d', 001 → d', 010 → d, 011 → d, 100 → 1, 101 → 0, 110 → 1, 111 → 0. See [[funcion-con-multiplexor]].

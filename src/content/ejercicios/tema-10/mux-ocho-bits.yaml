@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplexor-de-buses
+enunciado:
+  es: Un multiplexor elige entre 4 datos de 8 bits. ¿Cuántos multiplexores de un bit y 4 entradas lleva
+    dentro?
+  en: A multiplexer chooses between 4 pieces of 8-bit data. How many one-bit, 4-input multiplexers does
+    it have inside?
+base: 10
+solucion: '8'
+pistas:
+- es: Uno por cada bit del dato.
+  en: One for each bit of the data.
+explicacion:
+  es: Cada uno elige un bit, con la misma selección para todos. Ver [[multiplexor-de-buses]].
+  en: Each one picks one bit, with the same selection for all. See [[multiplexor-de-buses]].

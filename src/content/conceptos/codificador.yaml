@@ -1,0 +1,9 @@
+nombre: { es: "Codificador", en: "Encoder" }
+tipo: definicion
+definicion:
+  es: "Bloque que da en binario el número de la entrada que está a 1."
+  en: "Block that gives in binary the number of the input that is 1."
+ejemplo:
+  es: "Tecla 5 de 8 → 101"
+  en: "Key 5 of 8 → 101"
+relacionados: [descodificador, codificador-con-prioridad]

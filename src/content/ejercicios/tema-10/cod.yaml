@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificador
+enunciado:
+  es: En un codificador de 8 entradas, numeradas de 0 a 7, está a 1 solo la entrada 6. ¿Qué sale?
+  en: In an encoder with 8 inputs, numbered 0 to 7, only input 6 is 1. What comes out?
+base: 2
+solucion: '110'
+cifras: 3
+pistas:
+- es: Su número, en binario.
+  en: Its number, in binary.
+explicacion:
+  es: 6 = 110. Ver [[codificador]].
+  en: 6 = 110. See [[codificador]].

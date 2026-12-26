@@ -24,3 +24,4 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 7. [Boolean algebra and logic functions](tema-7/) · [exam](tema-7/examen/)
 8. [Logic gates](tema-8/) · [exam](tema-8/examen/)
 9. [Simplifying with Karnaugh maps](tema-9/) · [exam](tema-9/examen/)
+10. [Blocks that select and encode](tema-10/) · [exam](tema-10/examen/)

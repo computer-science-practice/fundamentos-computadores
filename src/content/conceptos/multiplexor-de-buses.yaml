@@ -1,0 +1,6 @@
+nombre: { es: "Multiplexor de buses", en: "Bus multiplexer" }
+tipo: definicion
+definicion:
+  es: "Multiplexor cuyas entradas son datos de varios bits: pasa uno entero."
+  en: "Multiplexer whose inputs are pieces of data of several bits: a whole one goes through."
+relacionados: [multiplexor, bus]

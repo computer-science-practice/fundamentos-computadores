@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-rom
+enunciado:
+  es: ¿Qué le pasa a lo guardado en una ROM al apagar el computador?
+  en: What happens to what is stored in a ROM when the computer is switched off?
+opciones:
+- texto:
+    es: Se queda solo la primera palabra
+    en: Only the first word remains
+  porque:
+    es: No distingue unas de otras.
+    en: It does not tell them apart.
+- texto:
+    es: Se conserva
+    en: It is kept
+  correcta: true
+  porque:
+    es: Por eso guarda el programa de arranque.
+    en: That is why it stores the start-up program.
+- texto:
+    es: Se borra entero
+    en: It is erased completely
+  porque:
+    es: Eso le pasa a la memoria principal.
+    en: That happens to main memory.
+- texto:
+    es: Se pasa al disco
+    en: It is moved to the disk
+  porque:
+    es: No hace falta moverlo.
+    en: There is no need to move it.
+pistas:
+- es: Son datos que no cambian.
+  en: They are data that do not change.
+explicacion:
+  es: Ver [[memoria-rom]].
+  en: See [[memoria-rom]].

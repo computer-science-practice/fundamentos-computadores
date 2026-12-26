@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-una-rom
+enunciado:
+  es: A una ROM de 64 × 8 se le añade un bit de dirección. ¿Cuántos bits guarda ahora?
+  en: One address bit is added to a 64 × 8 ROM. How many bits does it store now?
+base: 10
+solucion: '1024'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Se duplican las palabras.
+  en: The words double.
+explicacion:
+  es: 128 × 8 = 1024. Ver [[tamano-de-una-rom]].
+  en: 128 × 8 = 1024. See [[tamano-de-una-rom]].

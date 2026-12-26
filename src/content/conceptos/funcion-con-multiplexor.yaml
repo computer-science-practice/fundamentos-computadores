@@ -1,0 +1,9 @@
+nombre: { es: "Función con un multiplexor", en: "Function with a multiplexer" }
+tipo: metodo
+definicion:
+  es: "Las primeras variables van a la selección y en cada entrada se pone 0, 1, la última variable o su negación, según lo que valga la función."
+  en: "The first variables go to the selection and each input gets 0, 1, the last variable or its negation, depending on the value of the function."
+ejemplo:
+  es: "f = a'c + ab: c, c, 0 y 1"
+  en: "f = a'c + ab: c, c, 0 and 1"
+relacionados: [multiplexor, tabla-de-verdad]

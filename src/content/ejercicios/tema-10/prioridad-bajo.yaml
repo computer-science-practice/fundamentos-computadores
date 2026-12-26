@@ -1,0 +1,24 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- codificador-con-prioridad
+- metodo-de-karnaugh
+enunciado:
+  es: La salida s₀ de un codificador con prioridad de 4 entradas (a, la más alta; después b, c y d) vale
+    1 cuando gana a o gana c. Escribe su suma mínima.
+  en: Output s₀ of a priority encoder with 4 inputs (a, the highest; then b, c and d) is 1 when a wins
+    or c wins. Write its minimal sum.
+variables:
+- a
+- b
+- c
+- d
+solucion: a + b'c
+forma: minima
+nombre: s0
+pistas:
+- es: c gana si a y b son 0.
+  en: c wins if a and b are 0.
+explicacion:
+  es: a + a'b'c = a + b'c. Ver [[codificador-con-prioridad]].
+  en: a + a'b'c = a + b'c. See [[codificador-con-prioridad]].

@@ -1,0 +1,37 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- multiplexor
+enunciado:
+  es: ¿Qué función hace el circuito? Vale cualquier expresión.
+  en: Which function does the circuit compute? Any expression is accepted.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'Multiplexor de 2 entradas con selección b y salida f: 0, a, 1, 1|Multiplexer with 2
+      inputs, selection b and output f: 0, a, 1, 1'
+    piezas:
+      m:
+        tipo: bloque
+        forma: mux
+        en:
+        - 0
+        - 0
+        izquierda:
+        - i0:0=a
+        - i1:1=1
+        abajo:
+        - s:=b
+        derecha:
+        - q:=f
+    cables: []
+variables:
+- a
+- b
+solucion: a + b
+pistas:
+- es: f = s'x + sy, con x en la entrada 0 e y en la 1. Aquí la selección es b.
+  en: f = s'x + sy, with x at input 0 and y at input 1. Here the selection is b.
+explicacion:
+  es: f = b'·a + b·1 = a + b. Ver [[multiplexor]].
+  en: f = b'·a + b·1 = a + b. See [[multiplexor]].

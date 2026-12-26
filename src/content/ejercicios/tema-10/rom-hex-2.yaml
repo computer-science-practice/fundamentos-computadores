@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM de 8 × 4 recibe un número natural n de 3 bits y da n + 3 (así se obtiene un código en exceso
+    3). Escribe su contenido en hexadecimal.
+  en: A 8 × 4 ROM receives a natural number n of 3 bits and gives n + 3 (this gives an excess-3 code).
+    Write its contents in hexadecimal.
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - ?3
+  - ?4
+  - ?5
+  - ?6
+  - ?7
+  - ?8
+  - ?9
+  - ?A
+casillas: hex
+pistas:
+- es: Calcula en decimal y pasa cada resultado a 1 cifra hexadecimal.
+  en: Calculate in decimal and turn each result into 1 hexadecimal digit.
+explicacion:
+  es: 3 → 6 = 6₁₆, 6 → 9 = 9₁₆, 7 → 10 = A₁₆. Ver [[funcion-con-rom]].
+  en: 3 → 6 = 6₁₆, 6 → 9 = 9₁₆, 7 → 10 = A₁₆. See [[funcion-con-rom]].

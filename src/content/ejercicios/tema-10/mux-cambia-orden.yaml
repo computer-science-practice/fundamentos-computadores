@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: 'Un multiplexor de 4 entradas hace f con ab en la selección y las entradas 00: c, 01: 0, 10: 1,
+    11: c''. Alguien conecta la selección al revés, ba. ¿Qué función sale?'
+  en: 'A 4-input multiplexer computes f with ab at the selection and inputs 00: c, 01: 0, 10: 1, 11: c''.
+    Someone connects the selection the wrong way round, ba. Which function comes out?'
+opciones:
+- texto:
+    es: abc + a'b + a'b'c'
+    en: abc + a'b + a'b'c'
+  porque:
+    es: Las entradas 00 y 11 no cambian.
+    en: Inputs 00 and 11 do not change.
+- texto:
+    es: a'b'c + a'b + abc'
+    en: a'b'c + a'b + abc'
+  correcta: true
+  porque:
+    es: Con a = 0 y b = 1 llega 10, y pasa el 1.
+    en: With a = 0 and b = 1, 10 arrives, and the 1 goes through.
+- texto:
+    es: a'b'c' + ab' + abc
+    en: a'b'c' + ab' + abc
+  porque:
+    es: Se han negado los datos, no cambiado la selección.
+    en: The data have been negated, not the selection changed.
+- texto:
+    es: a'b'c + ab' + abc'
+    en: a'b'c + ab' + abc'
+  porque:
+    es: Esa es la de la selección bien puesta.
+    en: That is the one with the selection properly connected.
+pistas:
+- es: Solo se intercambian las entradas 01 y 10.
+  en: Only inputs 01 and 10 are swapped.
+explicacion:
+  es: Ver [[funcion-con-multiplexor]].
+  en: See [[funcion-con-multiplexor]].

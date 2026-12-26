@@ -1,0 +1,80 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplexor-de-buses
+enunciado:
+  es: Con A = 7E, B = 12 y C = D4 (en hexadecimal), s = 1 y t = 1, ¿cuánto vale F?
+  en: With A = 7E, B = 12 and C = D4 (in hexadecimal), s = 1 and t = 1, what is F?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: El primer multiplexor elige entre A (s = 0) y B (s = 1); el segundo, entre su salida
+      (t = 0) y C (t = 1), y da F.|The first multiplexer chooses between A (s = 0) and B (s = 1); the
+      second, between its output (t = 0) and C (t = 1), and gives F.
+    piezas:
+      a:
+        tipo: entrada
+        en:
+        - 0
+        - 0
+        nombre: A
+      b:
+        tipo: entrada
+        en:
+        - 0
+        - 2
+        nombre: B
+      c:
+        tipo: entrada
+        en:
+        - 0
+        - 5
+        nombre: C
+      m:
+        tipo: bloque
+        en:
+        - 1
+        - 0
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - s:=s
+        derecha:
+        - 'q:'
+      n:
+        tipo: bloque
+        en:
+        - 2
+        - 2.5
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1
+        abajo:
+        - s:=t
+        derecha:
+        - q:=F
+    cables:
+    - de: a
+      a: m.i0
+      bits: 8
+    - de: b
+      a: m.i1
+      bits: 8
+    - de: m.q
+      a: n.i0
+      bits: 8
+    - de: c
+      a: n.i1
+      bits: 8
+base: 16
+solucion: D4
+cifras: 2
+pistas:
+- es: Empieza por el último multiplexor.
+  en: Start with the last multiplexer.
+explicacion:
+  es: 't = 1: pasa C. Ver [[multiplexor-de-buses]].'
+  en: 't = 1: C goes through. See [[multiplexor-de-buses]].'

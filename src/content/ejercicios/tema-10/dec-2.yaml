@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- descodificador
+enunciado:
+  es: A un descodificador de 3 a 8 le llega 110. Completa sus salidas.
+  en: A 3-to-8 decoder receives 110. Complete its outputs.
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+pistas:
+- es: Solo una salida vale 1.
+  en: Only one output is 1.
+explicacion:
+  es: '110 es 6: solo la salida 6. Ver [[descodificador]].'
+  en: '110 is 6: only output 6. See [[descodificador]].'

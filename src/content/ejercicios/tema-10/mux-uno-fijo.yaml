@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- multiplexor
+enunciado:
+  es: En un multiplexor de 2 entradas, a la 0 le llega siempre 1 y a la 1, a. La selección es s. ¿Qué
+    función hace?
+  en: In a 2-input multiplexer, input 0 always receives 1 and input 1 receives a. The selection is s.
+    Which function does it compute?
+opciones:
+- texto:
+    es: s' + a
+    en: s' + a
+  correcta: true
+  porque:
+    es: s' · 1 + sa = s' + sa = s' + a.
+    en: s' · 1 + sa = s' + sa = s' + a.
+- texto:
+    es: s'a
+    en: s'a
+  porque:
+    es: Con s = 1 y a = 1 sale 1.
+    en: With s = 1 and a = 1 it gives 1.
+- texto:
+    es: s + a
+    en: s + a
+  porque:
+    es: Con s = 0 pasa el 1, no con s = 1.
+    en: The 1 goes through with s = 0, not with s = 1.
+- texto:
+    es: sa
+    en: sa
+  porque:
+    es: Con s = 0 sale 1.
+    en: With s = 0 it gives 1.
+pistas:
+- es: s'x + sy, y después la absorción.
+  en: s'x + sy, and then absorption.
+explicacion:
+  es: Ver [[multiplexor]].
+  en: See [[multiplexor]].

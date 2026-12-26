@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descodificador
+- entrada-de-habilitacion
+enunciado:
+  es: En un descodificador de 2 a 4 se conecta un dato x a la habilitación E. ¿Qué hace el circuito?
+  en: In a 2-to-4 decoder, a data bit x is connected to the enable E. What does the circuit do?
+opciones:
+- texto:
+    es: Elige una de cuatro entradas y la saca como x
+    en: It picks one of four inputs and outputs it as x
+  porque:
+    es: 'Eso es un multiplexor: va al revés.'
+    en: 'That is a multiplexer: it goes the other way.'
+- texto:
+    es: Suma x al número de la entrada
+    en: It adds x to the number at the input
+  porque:
+    es: Un descodificador no suma.
+    en: A decoder does not add.
+- texto:
+    es: Pone x en las cuatro salidas a la vez
+    en: It puts x on all four outputs at once
+  porque:
+    es: Las no elegidas quedan a 0.
+    en: The ones not chosen stay at 0.
+- texto:
+    es: Lleva x a la salida elegida; las demás, a 0
+    en: It takes x to the chosen output; the others, to 0
+  correcta: true
+  porque:
+    es: La salida elegida vale 1 solo si x = 1.
+    en: The chosen output is 1 only if x = 1.
+pistas:
+- es: ¿Qué sale con x = 0? ¿Y con x = 1?
+  en: What comes out with x = 0? And with x = 1?
+explicacion:
+  es: 'Reparte un dato entre varios destinos: se llama demultiplexor. Ver [[entrada-de-habilitacion]].'
+  en: 'It distributes a piece of data among several destinations: it is called a demultiplexer. See [[entrada-de-habilitacion]].'

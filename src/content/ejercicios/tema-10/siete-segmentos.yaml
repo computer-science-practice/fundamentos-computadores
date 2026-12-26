@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM recibe una cifra en BCD y da los 7 segmentos de una pantalla y un punto. ¿Cuántas de sus
+    palabras no se usan nunca?
+  en: A ROM receives a BCD digit and gives the 7 segments of a display and a dot. How many of its words
+    are never used?
+base: 10
+solucion: '6'
+pistas:
+- es: 4 bits de dirección.
+  en: 4 address bits.
+explicacion:
+  es: 16 palabras y solo 10 cifras. Ver [[funcion-con-rom]].
+  en: 16 words and only 10 digits. See [[funcion-con-rom]].

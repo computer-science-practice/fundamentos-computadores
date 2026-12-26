@@ -1,0 +1,6 @@
+nombre: { es: "Codificador con prioridad", en: "Priority encoder" }
+tipo: definicion
+definicion:
+  es: "Codificador que, si hay varias entradas a 1, da el número de la más alta. Otra salida dice si hay alguna."
+  en: "Encoder that, if several inputs are 1, gives the number of the highest one. Another output says whether there is any."
+relacionados: [codificador]

@@ -1,0 +1,43 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- funcion-con-multiplexor
+- metodo-de-karnaugh
+enunciado:
+  es: Escribe la suma mínima de f(a, b, c, d).
+  en: Write the minimal sum of f(a, b, c, d).
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'Multiplexor de 4 entradas con selección ab y salida f: 00, c, 01, d'', 10, 1, 11, 0|Multiplexer
+      with 4 inputs, selection ab and output f: 00, c, 01, d'', 10, 1, 11, 0'
+    piezas:
+      m:
+        tipo: bloque
+        forma: mux
+        en:
+        - 0
+        - 0
+        izquierda:
+        - i0:00=c
+        - i1:01=d'
+        - i2:10=1
+        - i3:11=0
+        abajo:
+        - s:=ab
+        derecha:
+        - q:=f
+    cables: []
+variables:
+- a
+- b
+- c
+- d
+solucion: a'bd' + ab' + b'c
+forma: minima
+pistas:
+- es: Cada entrada llena una fila del mapa de Karnaugh.
+  en: Each input fills one row of the Karnaugh map.
+explicacion:
+  es: f vale 1 en 0010, 0011, 0100, 0110, 1000, 1001, 1010, 1011. Ver [[funcion-con-multiplexor]].
+  en: f is 1 at 0010, 0011, 0100, 0110, 1000, 1001, 1010, 1011. See [[funcion-con-multiplexor]].

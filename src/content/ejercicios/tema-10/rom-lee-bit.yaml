@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- memoria-rom
+enunciado:
+  es: 'Una ROM de 8 palabras de 4 bits guarda, desde la dirección 0, estos datos en hexadecimal: 5, C,
+    1, 9, E, 0, 3, 8. ¿Qué bits salen con la dirección 100?'
+  en: 'A ROM of 8 words of 4 bits stores, from address 0, these data in hexadecimal: 5, C, 1, 9, E, 0,
+    3, 8. Which bits come out with address 100?'
+base: 2
+solucion: '1110'
+cifras: 4
+pistas:
+- es: 100 es la dirección 4, y se empieza en 0.
+  en: 100 is address 4, and you start at 0.
+explicacion:
+  es: 100 = 4 → E = 1110. Ver [[memoria-rom]].
+  en: 100 = 4 → E = 1110. See [[memoria-rom]].

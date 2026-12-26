@@ -1,0 +1,58 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- entrada-de-habilitacion
+- funcion-con-descodificador
+enunciado:
+  es: Escribe la suma mínima de f(a, b, c).
+  en: Write the minimal sum of f(a, b, c).
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Descodificador de 2 a 4 con entradas a, b y habilitación c. Las salidas 1, 3 van a un
+      OR, que da f.|2-to-4 decoder with inputs a, b and enable c. Outputs 1, 3 go to an OR, which gives
+      f.
+    piezas:
+      m:
+        tipo: bloque
+        nombre: DEC
+        en:
+        - 0
+        - 0
+        izquierda:
+        - a1:a1=a
+        - a0:a0=b
+        derecha:
+        - d0:0
+        - d1:1
+        - d2:2
+        - d3:3
+        abajo:
+        - e:E=c
+      o:
+        tipo: or
+        en:
+        - 1
+        - 1.68
+      f:
+        tipo: salida
+        nombre: f
+        en:
+        - 2
+        - 2.1799999999999997
+    cables:
+    - m.d1 > o.1
+    - m.d3 > o.2
+    - o.q > f
+variables:
+- a
+- b
+- c
+solucion: bc
+forma: minima
+pistas:
+- es: 'La c enciende y apaga el bloque: multiplica a todo.'
+  en: 'c switches the block on and off: it multiplies everything.'
+explicacion:
+  es: f = c(a'b + ab) = bc. Ver [[entrada-de-habilitacion]].
+  en: f = c(a'b + ab) = bc. See [[entrada-de-habilitacion]].

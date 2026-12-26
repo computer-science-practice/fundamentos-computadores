@@ -1,0 +1,51 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- funcion-con-descodificador
+enunciado:
+  es: ¿Cuánto vale f con a = 1 y b = 0?
+  en: What is f with a = 1 and b = 0?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Descodificador de 2 a 4 con entradas a, b. Las salidas 0, 2 van a un OR, que da f.|2-to-4
+      decoder with inputs a, b. Outputs 0, 2 go to an OR, which gives f.
+    piezas:
+      m:
+        tipo: bloque
+        nombre: DEC
+        en:
+        - 0
+        - 0
+        izquierda:
+        - a1:a1=a
+        - a0:a0=b
+        derecha:
+        - d0:0
+        - d1:1
+        - d2:2
+        - d3:3
+      o:
+        tipo: or
+        en:
+        - 1
+        - 0.84
+      f:
+        tipo: salida
+        nombre: f
+        en:
+        - 2
+        - 1.3399999999999999
+    cables:
+    - m.d0 > o.1
+    - m.d2 > o.2
+    - o.q > f
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: 10 enciende la salida 2. ¿Llega al OR?
+  en: 10 lights up output 2. Does it reach the OR?
+explicacion:
+  es: '10 → 2, y la salida 2 entra en el OR: f = 1. Ver [[funcion-con-descodificador]].'
+  en: '10 → 2, and output 2 goes into the OR: f = 1. See [[funcion-con-descodificador]].'

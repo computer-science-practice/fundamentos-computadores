@@ -1,0 +1,5 @@
+tipo: circuito
+descripcion: "Multiplexor de cuatro entradas con selección ab: en 00, c; en 01, c; en 10, 0; en 11, 1. Salida f.|Four-input multiplexer with selection ab: at 00, c; at 01, c; at 10, 0; at 11, 1. Output f."
+piezas:
+  m: { tipo: bloque, forma: mux, izquierda: ['i0:00=c', 'i1:01=c', 'i2:10=0', 'i3:11=1'], abajo: ['s:=ab'], derecha: ['q:=f'], en: [0, 0] }
+cables: []

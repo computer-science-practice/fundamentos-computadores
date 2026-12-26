@@ -1,0 +1,42 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- memoria-rom
+enunciado:
+  es: '¿Qué dato da esta ROM con la dirección 10?
+
+
+    | Dirección | Dato |
+
+    | --- | --- |
+
+    | 00 | 3A |
+
+    | 01 | 07 |
+
+    | 10 | F0 |
+
+    | 11 | 15 |'
+  en: 'Which data does this ROM give with address 10?
+
+
+    | Address | Data |
+
+    | --- | --- |
+
+    | 00 | 3A |
+
+    | 01 | 07 |
+
+    | 10 | F0 |
+
+    | 11 | 15 |'
+base: 16
+solucion: F0
+cifras: 2
+pistas:
+- es: Busca la fila de esa dirección.
+  en: Look for the row of that address.
+explicacion:
+  es: 10 → F0. Ver [[memoria-rom]].
+  en: 10 → F0. See [[memoria-rom]].

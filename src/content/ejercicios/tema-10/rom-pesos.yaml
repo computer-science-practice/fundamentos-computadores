@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM de 8 × 4 guarda, desde la dirección 000, los datos 0, 1, 1, 2, 1, 2, 2, 3. ¿Qué calcula
+    de los tres bits de la dirección?
+  en: An 8 × 4 ROM stores, from address 000, the data 0, 1, 1, 2, 1, 2, 2, 3. What does it calculate from
+    the three address bits?
+opciones:
+- texto:
+    es: La mitad del número
+    en: Half of the number
+  porque:
+    es: 100 es 4 y daría 2.
+    en: 100 is 4 and would give 2.
+- texto:
+    es: El resto al dividir entre 3
+    en: The remainder when dividing by 3
+  porque:
+    es: 011 es 3 y daría 0.
+    en: 011 is 3 and would give 0.
+- texto:
+    es: El número más alto a 1
+    en: The highest one at 1
+  porque:
+    es: Con 100 daría 2.
+    en: With 100 it would give 2.
+- texto:
+    es: Cuántos son 1
+    en: How many are 1
+  correcta: true
+  porque:
+    es: 011 → 2 y 111 → 3.
+    en: 011 → 2 and 111 → 3.
+pistas:
+- es: Escribe las direcciones en binario al lado.
+  en: Write the addresses in binary next to them.
+explicacion:
+  es: Ver [[funcion-con-rom]].
+  en: See [[funcion-con-rom]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- memoria-rom
+enunciado:
+  es: La salida de una ROM de 8 × 3 se usa como dirección de la misma ROM, y así una y otra vez. Desde
+    la dirección 0 guarda 3, 5, 0, 6, 1, 7, 2, 4. Se empieza en la dirección 0. ¿Qué dato sale en la quinta
+    lectura?
+  en: The output of an 8 × 3 ROM is used as the address of the same ROM, over and over. From address 0
+    it stores 3, 5, 0, 6, 1, 7, 2, 4. It starts at address 0. Which data comes out in the fifth read?
+base: 10
+solucion: '3'
+pistas:
+- es: 'Primera lectura: dirección 0, sale 3.'
+  en: 'First read: address 0, 3 comes out.'
+explicacion:
+  es: 0 → 3 → 6 → 2 → 0 → 3. Ver [[memoria-rom]].
+  en: 0 → 3 → 6 → 2 → 0 → 3. See [[memoria-rom]].

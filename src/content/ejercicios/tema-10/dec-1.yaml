@@ -1,0 +1,23 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- descodificador
+enunciado:
+  es: A un descodificador de 2 a 4 le llega 11. Completa sus salidas.
+  en: A 2-to-4 decoder receives 11. Complete its outputs.
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+filas:
+- - ?0
+  - ?0
+  - ?0
+  - ?1
+pistas:
+- es: Solo una salida vale 1.
+  en: Only one output is 1.
+explicacion:
+  es: '11 es 3: solo la salida 3. Ver [[descodificador]].'
+  en: '11 is 3: only output 3. See [[descodificador]].'

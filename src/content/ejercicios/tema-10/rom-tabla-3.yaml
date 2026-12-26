@@ -1,0 +1,38 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM recibe como dirección un número natural n de 3 bits y da cuántos unos tiene n en binario,
+    con 2 bits. Completa su contenido.
+  en: A ROM receives as address a natural number n of 3 bits and gives how many ones n has in binary,
+    with 2 bits. Complete its contents.
+columnas:
+- es: Dirección
+  en: Address
+- es: Dato
+  en: Data
+filas:
+- - '000'
+  - ?00
+- - '001'
+  - ?01
+- - '010'
+  - ?01
+- - '011'
+  - ?10
+- - '100'
+  - ?01
+- - '101'
+  - ?10
+- - '110'
+  - ?10
+- - '111'
+  - ?11
+casillas: bin
+pistas:
+- es: 'Fila a fila: pasa n a decimal, calcula y vuelve a binario.'
+  en: 'Row by row: turn n into decimal, calculate and go back to binary.'
+explicacion:
+  es: 0 → 0, 1 → 1, 2 → 1, 3 → 2, 4 → 1, 5 → 2, 6 → 2, 7 → 3. Ver [[funcion-con-rom]].
+  en: 0 → 0, 1 → 1, 2 → 1, 3 → 2, 4 → 1, 5 → 2, 6 → 2, 7 → 3. See [[funcion-con-rom]].

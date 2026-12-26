@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM de 8 × 4 recibe abc y da, de izquierda a derecha, los bits x = a + bc', y = (ab)', z = c
+    y t = a ⊕ c. Escribe su contenido en hexadecimal.
+  en: An 8 × 4 ROM receives abc and gives, from left to right, the bits x = a + bc', y = (ab)', z = c
+    and t = a ⊕ c. Write its contents in hexadecimal.
+columnas:
+- '000'
+- '001'
+- '010'
+- '011'
+- '100'
+- '101'
+- '110'
+- '111'
+filas:
+- - ?4
+  - ?7
+  - ?C
+  - ?7
+  - ?D
+  - ?E
+  - ?9
+  - ?A
+casillas: hex
+pistas:
+- es: Haz la tabla con las cuatro columnas y lee cada fila como una cifra hexadecimal.
+  en: Make the table with the four columns and read each row as a hexadecimal digit.
+explicacion:
+  es: 000 → 0100 = 4, 001 → 0111 = 7… Ver [[funcion-con-rom]].
+  en: 000 → 0100 = 4, 001 → 0111 = 7… See [[funcion-con-rom]].

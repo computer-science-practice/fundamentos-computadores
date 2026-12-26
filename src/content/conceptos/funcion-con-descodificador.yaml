@@ -1,0 +1,9 @@
+nombre: { es: "Función con un descodificador", en: "Function with a decoder" }
+tipo: metodo
+definicion:
+  es: "Un OR de las salidas del descodificador en que la función vale 1, porque cada salida es un mintérmino."
+  en: "An OR of the decoder outputs where the function is 1, because each output is a minterm."
+ejemplo:
+  es: "a ⊕ b: un OR de las salidas 1 y 2."
+  en: "a ⊕ b: an OR of outputs 1 and 2."
+relacionados: [descodificador, mintermino]

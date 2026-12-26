@@ -1,0 +1,139 @@
+---
+title: 'Tema 10. Bloques que eligen y codifican'
+description: 'Multiplexores, descodificadores, codificadores y memorias ROM: qué hacen y cómo se construye con ellos cualquier función.'
+sidebar:
+  label: '10. Bloques que eligen y codifican'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Nadie diseña un computador puerta a puerta. Hay unas pocas piezas que se repiten tanto que se dibujan como una **caja**: se sabe qué hacen y se olvida lo de dentro. En este tema, las que eligen y las que cambian de código; en el siguiente, las que calculan.
+
+<Explica concepto="bus">
+
+Los datos viajan en grupos de cables. Un **bus** es un grupo de cables que llevan juntos un dato de varios bits. Se dibuja como una sola línea gruesa, con una raya y el número de bits.
+
+</Explica>
+
+## Elegir: el multiplexor
+
+<Explica concepto="multiplexor">
+
+Un **multiplexor** (MUX) tiene varias entradas de datos y **una** salida. Las entradas de **selección** dicen, en binario, cuál pasa. Con n bits de selección hay **2ⁿ entradas**.
+
+<Diagrama nombre="tema-10/mux" />
+
+Con s = 0 sale a; con s = 1 sale b. Por dentro es **f = s'a + sb**. En el invernadero, s elige si el panel enseña la temperatura o la humedad.
+
+</Explica>
+
+<Explica concepto="multiplexor-de-buses">
+
+Si las entradas son buses, el multiplexor deja pasar un **dato entero**. Son tantos multiplexores de un bit como bits, con la misma selección. Poniendo unos detrás de otros se elige entre más datos:
+
+<Diagrama nombre="tema-10/cadena" />
+
+Con t = 1 sale C, sea cual sea s. Con t = 0 decide s.
+
+</Explica>
+
+<Explica concepto="funcion-con-multiplexor">
+
+Un multiplexor construye **cualquier función**. Las variables van a la selección y en cada entrada se pone lo que vale la función en esa fila. Y se ahorra la mitad: con las primeras variables en la selección, en cada entrada va **0, 1, c o c'**.
+
+**Ejemplo.** f = a'c + ab, con a y b en la selección. Se miran las filas de dos en dos:
+
+| a | b | f con c = 0 | f con c = 1 | Entrada |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 1 | c |
+| 0 | 1 | 0 | 1 | c |
+| 1 | 0 | 0 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 1 |
+
+<Diagrama nombre="tema-10/funcion-mux" />
+
+</Explica>
+
+## Señalar: el descodificador
+
+<Explica concepto="descodificador">
+
+Un **descodificador** hace lo contrario de resumir: le llega un número de n bits y pone a 1 **solo la salida que tiene ese número**, de 2ⁿ que hay. Con entrada 10 se enciende la salida 2 y las demás quedan a 0. Sirve para señalar: qué luz se enciende, qué aparato contesta.
+
+</Explica>
+
+<Explica concepto="entrada-de-habilitacion">
+
+Muchos bloques tienen una entrada de **habilitación**, E (de *enable*). Con E = 1 funcionan; con E = 0, un descodificador pone **todas** las salidas a 0.
+
+</Explica>
+
+<Explica concepto="funcion-con-descodificador">
+
+Cada salida de un descodificador es un **mintérmino**: la 5, con entradas a, b y c, es ab'c. Por eso basta un OR de las salidas en que la función vale 1.
+
+<Diagrama nombre="tema-10/descodificador" />
+
+f vale 1 en las filas 1 y 2: es a ⊕ b.
+
+</Explica>
+
+## Resumir: el codificador
+
+<Explica concepto="codificador">
+
+Un **codificador** hace el camino de vuelta: de sus 2ⁿ entradas hay una a 1, y da **su número** en n bits. Con un teclado de 8 teclas, dice cuál se ha pulsado con solo 3 cables.
+
+</Explica>
+
+<Explica concepto="codificador-con-prioridad">
+
+¿Y si hay varias a 1? El **codificador con prioridad** da el número de la **más alta**. Suele tener otra salida, v (válido), que vale 1 si hay alguna: así se distingue "la entrada 0" de "ninguna".
+
+| i₃ | i₂ | i₁ | i₀ | s₁ | s₀ | v |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 0 | 0 | 1 | X | 0 | 1 | 1 |
+| 0 | 1 | X | X | 1 | 0 | 1 |
+| 1 | X | X | X | 1 | 1 | 1 |
+
+En una entrada, la X significa "valga lo que valga".
+
+</Explica>
+
+## Guardar la tabla: la ROM
+
+<Explica concepto="memoria-rom">
+
+Una **memoria ROM** guarda datos que no cambian. Tiene una **dirección** de entrada y, a la salida, el **dato** escrito en ella. No se borra al apagar. Es una tabla hecha pieza: por eso es un circuito combinacional.
+
+</Explica>
+
+<Explica concepto="tamano-de-una-rom">
+
+Con n bits de dirección hay **2ⁿ palabras**; si cada una tiene m bits, la ROM es de 2ⁿ × m y guarda 2ⁿ · m bits.
+
+**Ejemplo.** 10 bits de dirección y datos de 8: 1024 × 8 = 8192 bits, 1 KiB.
+
+</Explica>
+
+<Explica concepto="funcion-con-rom">
+
+Una ROM hace **varias funciones a la vez** sin simplificar nada: las variables van a la dirección y en cada palabra se escribe la fila de la tabla.
+
+**Ejemplo.** El cuadrado de un número de 2 bits necesita 4 palabras de 4 bits: 0000, 0001, 0100 y 1001. En hexadecimal, 0, 1, 4, 9.
+
+El precio es el tamaño: cada variable más lo **duplica**.
+
+</Explica>
+
+## Cuál usar
+
+Con una función pequeña, puertas. Para elegir entre datos, un multiplexor. Con muchas salidas de las mismas variables, una ROM.
+
+## Para practicar
+
+En los [ejercicios del tema 10](../../ejercicios/tema-10/), en los dibujos, el número de cada entrada o salida va dentro del bloque y la señal que le llega, fuera.

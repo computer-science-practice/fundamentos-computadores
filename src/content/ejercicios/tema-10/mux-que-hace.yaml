@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- multiplexor
+enunciado:
+  es: ¿Qué hace un multiplexor?
+  en: What does a multiplexer do?
+opciones:
+- texto:
+    es: Pone a 1 una de sus salidas
+    en: It sets one of its outputs to 1
+  porque:
+    es: Eso es un descodificador.
+    en: That is a decoder.
+- texto:
+    es: Guarda un dato para más tarde
+    en: It stores a piece of data for later
+  porque:
+    es: No tiene memoria.
+    en: It has no memory.
+- texto:
+    es: Suma todas sus entradas
+    en: It adds all its inputs
+  porque:
+    es: Con un OR salen todas mezcladas.
+    en: With an OR they all come out mixed.
+- texto:
+    es: Deja pasar una de sus entradas
+    en: It lets one of its inputs through
+  correcta: true
+  porque:
+    es: La que dice la selección.
+    en: The one given by the selection.
+pistas:
+- es: Tiene muchas entradas y una salida.
+  en: It has many inputs and one output.
+explicacion:
+  es: Ver [[multiplexor]].
+  en: See [[multiplexor]].

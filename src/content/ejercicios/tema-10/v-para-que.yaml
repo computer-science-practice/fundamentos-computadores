@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- codificador-con-prioridad
+enunciado:
+  es: ¿Para qué sirve la salida v de un codificador con prioridad?
+  en: What is the v output of a priority encoder for?
+opciones:
+- texto:
+    es: Para dar el bit de más peso del número
+    en: To give the most significant bit of the number
+  porque:
+    es: El número va en s₁ y s₀.
+    en: The number is in s₁ and s₀.
+- texto:
+    es: Para encender y apagar el codificador
+    en: To switch the encoder on and off
+  porque:
+    es: Eso sería una entrada, no una salida.
+    en: That would be an input, not an output.
+- texto:
+    es: Para distinguir la entrada 0 de que no haya ninguna
+    en: To tell input 0 from there being none
+  correcta: true
+  porque:
+    es: En los dos casos el número es 00.
+    en: In both cases the number is 00.
+- texto:
+    es: Para decir si hay más de una entrada a 1
+    en: To say whether more than one input is 1
+  porque:
+    es: v es 1 con una o con varias.
+    en: v is 1 with one or with several.
+pistas:
+- es: ¿Qué número sale si no hay ninguna entrada a 1?
+  en: Which number comes out if no input is 1?
+explicacion:
+  es: Ver [[codificador-con-prioridad]].
+  en: See [[codificador-con-prioridad]].

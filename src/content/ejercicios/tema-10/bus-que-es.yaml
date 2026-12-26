@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bus
+enunciado:
+  es: En un dibujo, una línea gruesa lleva una raya y un 16. ¿Qué es?
+  en: In a drawing, a thick line has a stroke and a 16. What is it?
+opciones:
+- texto:
+    es: Un bus de 16 bits
+    en: A 16-bit bus
+  correcta: true
+  porque:
+    es: Dieciséis cables dibujados como uno.
+    en: Sixteen wires drawn as one.
+- texto:
+    es: Un cable que se repite en 16 sitios
+    en: A wire that is repeated in 16 places
+  porque:
+    es: Eso se marca con puntos de unión.
+    en: That is marked with joint dots.
+- texto:
+    es: Un cable que lleva siempre un 16
+    en: A wire that always carries a 16
+  porque:
+    es: El número dice cuántos cables hay, no qué llevan.
+    en: The number says how many wires there are, not what they carry.
+- texto:
+    es: Una señal con 16 ns de retardo
+    en: A signal with 16 ns of delay
+  porque:
+    es: El retardo no se pone en el cable.
+    en: Delay is not written on the wire.
+pistas:
+- es: Dice cuántos bits viajan juntos.
+  en: It says how many bits travel together.
+explicacion:
+  es: Ver [[bus]].
+  en: See [[bus]].

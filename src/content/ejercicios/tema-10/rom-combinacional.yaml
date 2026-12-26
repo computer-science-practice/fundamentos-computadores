@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-rom
+- circuito-combinacional
+enunciado:
+  es: ¿Por qué una ROM es un circuito combinacional?
+  en: Why is a ROM a combinational circuit?
+opciones:
+- texto:
+    es: Su salida depende solo de la dirección de ahora
+    en: Its output depends only on the current address
+  correcta: true
+  porque:
+    es: Misma dirección, mismo dato, siempre.
+    en: Same address, same data, always.
+- texto:
+    es: Porque guarda datos que se pueden cambiar
+    en: Because it stores data that can be changed
+  porque:
+    es: Los de una ROM no cambian.
+    en: Those of a ROM do not change.
+- texto:
+    es: Porque combina varias memorias en una
+    en: Because it combines several memories into one
+  porque:
+    es: La palabra no viene de ahí.
+    en: That is not where the word comes from.
+- texto:
+    es: Porque se construye con puertas NAND
+    en: Because it is built with NAND gates
+  porque:
+    es: Eso no lo decide.
+    en: That does not decide it.
+pistas:
+- es: ¿Depende de lo que pasó antes?
+  en: Does it depend on what happened before?
+explicacion:
+  es: Ver [[memoria-rom]].
+  en: See [[memoria-rom]].

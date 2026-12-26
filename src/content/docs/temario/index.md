@@ -22,7 +22,7 @@ Explicación completa de cada tema de la asignatura.
 7. [Álgebra de Boole y funciones lógicas](tema-7/)
 8. [Puertas lógicas](tema-8/)
 9. [Simplificar con mapas de Karnaugh](tema-9/)
-10. Bloques que eligen y codifican
+10. [Bloques que eligen y codifican](tema-10/)
 11. Bloques que calculan
 
 ## Circuitos secuenciales

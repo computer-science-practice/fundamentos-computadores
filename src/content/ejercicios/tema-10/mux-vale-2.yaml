@@ -1,0 +1,38 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplexor
+enunciado:
+  es: ¿Qué sale del multiplexor?
+  en: What comes out of the multiplexer?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'Multiplexor de 4 entradas con selección 01 y salida f: 00, 1, 01, 0, 10, 1, 11, 1|Multiplexer
+      with 4 inputs, selection 01 and output f: 00, 1, 01, 0, 10, 1, 11, 1'
+    piezas:
+      m:
+        tipo: bloque
+        forma: mux
+        en:
+        - 0
+        - 0
+        izquierda:
+        - i0:00=1
+        - i1:01=0
+        - i2:10=1
+        - i3:11=1
+        abajo:
+        - s:=01
+        derecha:
+        - q:=f
+    cables: []
+base: 2
+solucion: '0'
+cifras: 1
+pistas:
+- es: Lee la selección en binario.
+  en: Read the selection in binary.
+explicacion:
+  es: 01 es la entrada 1, que vale 0. Ver [[multiplexor]].
+  en: 01 is input 1, which is 0. See [[multiplexor]].

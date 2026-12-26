@@ -1,0 +1,10 @@
+nombre: { es: "Multiplexor", en: "Multiplexer" }
+tipo: definicion
+definicion:
+  es: "Bloque que deja pasar una de sus entradas: la que dicen, en binario, las entradas de selección."
+  en: "Block that lets one of its inputs through: the one given, in binary, by the selection inputs."
+ejemplo:
+  es: "De dos entradas: f = s'a + sb"
+  en: "With two inputs: f = s'a + sb"
+alias: { es: ["MUX"], en: ["MUX"] }
+relacionados: [multiplexor-de-buses, funcion-con-multiplexor, descodificador]

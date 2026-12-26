@@ -1,0 +1,56 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- multiplexor
+- metodo-de-karnaugh
+enunciado:
+  es: Escribe la suma mínima de f(a, b, c).
+  en: Write the minimal sum of f(a, b, c).
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: El primer multiplexor, con selección a, elige entre b' (0) y c (1). El segundo, con selección
+      c, entre la salida del primero (0) y b (1), y da f.|The first multiplexer, with selection a, chooses
+      between b' (0) and c (1). The second, with selection c, between the output of the first (0) and
+      b (1), and gives f.
+    piezas:
+      m:
+        tipo: bloque
+        en:
+        - 0
+        - 0
+        forma: mux
+        izquierda:
+        - i0:0=b'
+        - i1:1=c
+        abajo:
+        - s:=a
+        derecha:
+        - 'q:'
+      n:
+        tipo: bloque
+        en:
+        - 1
+        - 0.5
+        forma: mux
+        izquierda:
+        - i0:0
+        - i1:1=b
+        abajo:
+        - s:=c
+        derecha:
+        - q:=f
+    cables:
+    - m.q > n.i0
+variables:
+- a
+- b
+- c
+solucion: a'b'c' + bc
+forma: minima
+pistas:
+- es: Escribe cada multiplexor como s'x + sy.
+  en: Write each multiplexer as s'x + sy.
+explicacion:
+  es: f = c'(a'·b' + a·c) + c·b = a'b'c' + bc. Ver [[multiplexor]].
+  en: f = c'(a'·b' + a·c) + c·b = a'b'c' + bc. See [[multiplexor]].

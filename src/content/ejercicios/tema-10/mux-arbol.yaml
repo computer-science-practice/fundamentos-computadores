@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- multiplexor
+enunciado:
+  es: ¿Cuántos multiplexores de 2 entradas hacen falta para uno de 8?
+  en: How many 2-input multiplexers are needed for one with 8?
+base: 10
+solucion: '7'
+pistas:
+- es: 'Como un torneo: cada uno elimina a uno.'
+  en: 'Like a tournament: each one eliminates one.'
+explicacion:
+  es: 4 + 2 + 1 = 7. La primera fila usa el bit de menos peso de la selección. Ver [[multiplexor]].
+  en: 4 + 2 + 1 = 7. The first row uses the least significant selection bit. See [[multiplexor]].

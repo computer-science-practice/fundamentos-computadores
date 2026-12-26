@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- funcion-con-descodificador
+enunciado:
+  es: f(a, b, c) = ab + c' se hace con un descodificador de 3 a 8 y un OR. ¿Cuántas entradas tiene el
+    OR?
+  en: f(a, b, c) = ab + c' is built with a 3-to-8 decoder and an OR. How many inputs does the OR have?
+base: 10
+solucion: '5'
+pistas:
+- es: ¿En cuántas filas vale 1?
+  en: In how many rows is it 1?
+explicacion:
+  es: 000, 010, 100, 110 y 111. Ver [[funcion-con-descodificador]].
+  en: 000, 010, 100, 110 and 111. See [[funcion-con-descodificador]].

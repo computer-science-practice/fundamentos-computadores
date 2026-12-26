@@ -1,0 +1,5 @@
+tipo: circuito
+descripcion: "Multiplexor de dos entradas: a en la 0 y b en la 1, con selección s y salida f.|Two-input multiplexer: a at 0 and b at 1, with selection s and output f."
+piezas:
+  m: { tipo: bloque, forma: mux, nombre: MUX, izquierda: ['i0:0=a', 'i1:1=b'], abajo: ['s:=s'], derecha: ['q:=f'], en: [0, 0] }
+cables: []

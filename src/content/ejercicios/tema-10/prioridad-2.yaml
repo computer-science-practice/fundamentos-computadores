@@ -1,0 +1,23 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- codificador-con-prioridad
+enunciado:
+  es: A un codificador con prioridad le llega i₃i₂i₁i₀ = 1011. Completa sus salidas; si no hay ninguna
+    entrada a 1, el número es 00.
+  en: A priority encoder receives i₃i₂i₁i₀ = 1011. Complete its outputs; if no input is 1, the number
+    is 00.
+columnas:
+- s1
+- s0
+- v
+filas:
+- - ?1
+  - ?1
+  - ?1
+pistas:
+- es: Busca el primer 1 por la izquierda.
+  en: Look for the first 1 from the left.
+explicacion:
+  es: La más alta es la 3. Ver [[codificador-con-prioridad]].
+  en: The highest is 3. See [[codificador-con-prioridad]].

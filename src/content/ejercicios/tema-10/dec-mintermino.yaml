@@ -1,0 +1,19 @@
+tipo: funcion
+dificultad: baja
+conceptos:
+- funcion-con-descodificador
+enunciado:
+  es: Un descodificador de 3 a 8 recibe a, b y c, con a la de más peso. ¿Qué producto es su salida 3?
+  en: A 3-to-8 decoder receives a, b and c, with a the most significant. Which product is its output 3?
+variables:
+- a
+- b
+- c
+solucion: a'bc
+forma: canonica
+pistas:
+- es: Escribe 3 en binario.
+  en: Write 3 in binary.
+explicacion:
+  es: '3 = 011: a''bc. Ver [[funcion-con-descodificador]].'
+  en: '3 = 011: a''bc. See [[funcion-con-descodificador]].'

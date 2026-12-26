@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplexor
+enunciado:
+  es: Hay que elegir entre 6 datos con un multiplexor. ¿Cuántos bits de selección hacen falta?
+  en: You have to choose between 6 pieces of data with a multiplexer. How many selection bits are needed?
+base: 10
+solucion: '3'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 2² = 4 no llega.
+  en: 2² = 4 is not enough.
+explicacion:
+  es: 2³ = 8 ≥ 6; sobran dos entradas. Ver [[multiplexor]].
+  en: 2³ = 8 ≥ 6; two inputs are left over. See [[multiplexor]].

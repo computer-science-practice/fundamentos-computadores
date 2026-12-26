@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- descodificador
+- entrada-de-habilitacion
+enunciado:
+  es: ¿Cuántos descodificadores de 2 a 4 con habilitación hacen falta para uno de 4 a 16, usando uno para
+    elegir a los demás?
+  en: How many 2-to-4 decoders with enable are needed for a 4-to-16 one, using one of them to pick the
+    others?
+base: 10
+solucion: '5'
+pistas:
+- es: Cuatro grupos de cuatro salidas.
+  en: Four groups of four outputs.
+explicacion:
+  es: Cuatro dan las 16 salidas, y otro, con los dos bits de más peso, enciende uno de los cuatro por
+    su E. Ver [[entrada-de-habilitacion]].
+  en: Four give the 16 outputs, and another, with the two most significant bits, switches on one of the
+    four through its E. See [[entrada-de-habilitacion]].

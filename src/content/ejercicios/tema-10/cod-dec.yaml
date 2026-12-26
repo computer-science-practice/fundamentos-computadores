@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- codificador
+- descodificador
+enunciado:
+  es: Un codificador de 8 a 3 se conecta a un descodificador de 3 a 8. Se enciende solo la entrada 5 del
+    primero. ¿Qué sale del segundo?
+  en: An 8-to-3 encoder is connected to a 3-to-8 decoder. Only input 5 of the first is lit. What comes
+    out of the second?
+opciones:
+- texto:
+    es: Solo la salida 5 encendida
+    en: Only output 5 lit
+  correcta: true
+  porque:
+    es: El segundo deshace lo que hizo el primero.
+    en: The second undoes what the first did.
+- texto:
+    es: Las salidas 0 y 2 encendidas
+    en: Outputs 0 and 2 lit
+  porque:
+    es: Esos son los unos de 101, no su valor.
+    en: Those are the ones of 101, not its value.
+- texto:
+    es: Todas apagadas
+    en: All off
+  porque:
+    es: Un descodificador habilitado enciende una.
+    en: An enabled decoder lights one up.
+- texto:
+    es: El número 101
+    en: The number 101
+  porque:
+    es: Eso va por los tres cables del medio.
+    en: That goes through the three wires in the middle.
+pistas:
+- es: 'Sigue el dato: 5 → 101 → ?'
+  en: 'Follow the data: 5 → 101 → ?'
+explicacion:
+  es: Ver [[descodificador]].
+  en: See [[descodificador]].

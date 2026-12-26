@@ -1,0 +1,7 @@
+nombre: { es: "Memoria ROM", en: "ROM memory" }
+tipo: definicion
+definicion:
+  es: "Memoria con datos que no cambian: a cada dirección le corresponde el dato escrito en ella. No se borra al apagar."
+  en: "Memory with data that do not change: each address has the data written in it. It is not erased when switched off."
+alias: { es: ["ROM", "read-only memory"], en: ["ROM", "read-only memory"] }
+relacionados: [tamano-de-una-rom, funcion-con-rom]

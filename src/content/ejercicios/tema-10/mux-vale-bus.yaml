@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplexor-de-buses
+enunciado:
+  es: 'Un multiplexor de buses de 8 bits tiene 4 entradas: en la 00 llega 2B; en la 01, 90; en la 10,
+    FF; en la 11, 0C (en hexadecimal). ¿Qué sale con la selección 11?'
+  en: 'An 8-bit bus multiplexer has 4 inputs: at 00 arrives 2B; at 01, 90; at 10, FF; at 11, 0C (in hexadecimal).
+    What comes out with selection 11?'
+base: 16
+solucion: 0C
+cifras: 2
+pistas:
+- es: Pasa el dato entero.
+  en: The whole piece of data goes through.
+explicacion:
+  es: 11 → 0C. Ver [[multiplexor-de-buses]].
+  en: 11 → 0C. See [[multiplexor-de-buses]].

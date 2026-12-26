@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: Completa la tabla de f.
+  en: Complete the table of f.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: 'Multiplexor de 4 entradas con selección ab y salida f: 00, 0, 01, d, 10, d, 11, 1|Multiplexer
+      with 4 inputs, selection ab and output f: 00, 0, 01, d, 10, d, 11, 1'
+    piezas:
+      m:
+        tipo: bloque
+        forma: mux
+        en:
+        - 0
+        - 0
+        izquierda:
+        - i0:00=0
+        - i1:01=d
+        - i2:10=d
+        - i3:11=1
+        abajo:
+        - s:=ab
+        derecha:
+        - q:=f
+    cables: []
+columnas:
+- a
+- b
+- d
+- f
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - ?1
+- - '1'
+  - '0'
+  - '0'
+  - ?0
+- - '1'
+  - '0'
+  - '1'
+  - ?1
+- - '1'
+  - '1'
+  - '0'
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - ?1
+pistas:
+- es: ab elige la entrada; mira lo que lleva.
+  en: ab picks the input; see what it carries.
+explicacion:
+  es: 00 → 0, 01 → d, 10 → d, 11 → 1. Ver [[funcion-con-multiplexor]].
+  en: 00 → 0, 01 → d, 10 → d, 11 → 1. See [[funcion-con-multiplexor]].

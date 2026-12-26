@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificador
+enunciado:
+  es: Un codificador tiene 4 salidas. ¿Cuántas entradas puede distinguir, como mucho?
+  en: An encoder has 4 outputs. How many inputs can it tell apart, at most?
+base: 10
+solucion: '16'
+pistas:
+- es: Con 4 bits se escriben los números de 0 a 15.
+  en: With 4 bits you write the numbers from 0 to 15.
+explicacion:
+  es: 2⁴ = 16. Ver [[codificador]].
+  en: 2⁴ = 16. See [[codificador]].

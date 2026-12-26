@@ -1,0 +1,33 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- funcion-con-descodificador
+enunciado:
+  es: Un descodificador de 3 a 8 recibe a, b y c, con a la de más peso. Marca con 1 las salidas que van
+    al OR para obtener f = a'bc + ac', y con 0 las demás.
+  en: A 3-to-8 decoder receives a, b and c, with a the most significant. Mark with 1 the outputs that
+    go to the OR to get f = a'bc + ac', and with 0 the others.
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+pistas:
+- es: Son las filas en que f vale 1.
+  en: They are the rows where f is 1.
+explicacion:
+  es: Filas 011, 100, 110. Ver [[funcion-con-descodificador]].
+  en: Rows 011, 100, 110. See [[funcion-con-descodificador]].

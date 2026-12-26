@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tamano-de-una-rom
+- funcion-con-rom
+enunciado:
+  es: 'Una ROM hace de tabla de multiplicar: recibe dos números de 4 bits y da su producto. ¿Cuántos bits
+    guarda, con el dato justo para que quepa?'
+  en: 'A ROM acts as a multiplication table: it receives two 4-bit numbers and gives their product. How
+    many bits does it store, with data just wide enough?'
+base: 10
+solucion: '2048'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 15 × 15 = 225.
+  en: 15 × 15 = 225.
+explicacion:
+  es: '8 bits de dirección y 8 de dato: 256 × 8 = 2048. Ver [[tamano-de-una-rom]].'
+  en: '8 address bits and 8 data bits: 256 × 8 = 2048. See [[tamano-de-una-rom]].'

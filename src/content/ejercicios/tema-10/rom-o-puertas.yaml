@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-con-rom
+- coste-de-un-circuito
+enunciado:
+  es: Una función de 20 variables es a ⊕ b, y las otras 18 no influyen. ¿Por qué no conviene una ROM?
+  en: A function of 20 variables is a ⊕ b, and the other 18 have no influence. Why is a ROM not a good
+    choice?
+opciones:
+- texto:
+    es: Porque una ROM solo hace sumas de productos cortas
+    en: Because a ROM only computes short sums of products
+  porque:
+    es: Hace cualquier función.
+    en: It computes any function.
+- texto:
+    es: Porque una ROM no puede dar un solo bit
+    en: Because a ROM cannot give a single bit
+  porque:
+    es: Puede ser de palabras de 1 bit.
+    en: It can have 1-bit words.
+- texto:
+    es: Tendría más de un millón de palabras, y basta un XOR
+    en: It would have over a million words, and one XOR is enough
+  correcta: true
+  porque:
+    es: 2²⁰ = 1 048 576.
+    en: 2²⁰ = 1,048,576.
+- texto:
+    es: Porque habría que cambiar su contenido a menudo
+    en: Because its contents would have to be changed often
+  porque:
+    es: La función no cambia.
+    en: The function does not change.
+pistas:
+- es: ¿Cuántas palabras tiene?
+  en: How many words does it have?
+explicacion:
+  es: Ver [[funcion-con-rom]].
+  en: See [[funcion-con-rom]].

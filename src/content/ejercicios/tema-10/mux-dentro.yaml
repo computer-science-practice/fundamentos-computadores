@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplexor
+enunciado:
+  es: ¿Cuántas puertas AND tiene por dentro un multiplexor de 4 entradas de un bit, hecho como suma de
+    productos?
+  en: How many AND gates does a one-bit 4-input multiplexer have inside, made as a sum of products?
+base: 10
+solucion: '4'
+pistas:
+- es: Un producto por cada entrada.
+  en: One product for each input.
+explicacion:
+  es: f = s₁'s₀'i₀ + s₁'s₀i₁ + s₁s₀'i₂ + s₁s₀i₃. Ver [[multiplexor]].
+  en: f = s₁'s₀'i₀ + s₁'s₀i₁ + s₁s₀'i₂ + s₁s₀i₃. See [[multiplexor]].

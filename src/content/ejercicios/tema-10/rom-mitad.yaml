@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tamano-de-una-rom
+enunciado:
+  es: Una ROM de 256 × 8 guarda el cuadrado de cada número de 0 a 255, pero solo caben los 8 bits de menos
+    peso. ¿Qué dato, en hexadecimal, hay en la dirección 20 (decimal)?
+  en: A 256 × 8 ROM stores the square of each number from 0 to 255, but only the 8 least significant bits
+    fit. Which data, in hexadecimal, is at address 20 (decimal)?
+base: 16
+solucion: '90'
+cifras: 2
+pistas:
+- es: 400 − 256.
+  en: 400 − 256.
+explicacion:
+  es: '20² = 400 = 190₁₆, y quedan los 8 últimos bits: 90₁₆. Ver [[tamano-de-una-rom]].'
+  en: '20² = 400 = 190₁₆, and the last 8 bits remain: 90₁₆. See [[tamano-de-una-rom]].'

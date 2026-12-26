@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- descodificador
+enunciado:
+  es: ¿Cuántas salidas tiene un descodificador con 4 entradas?
+  en: How many outputs does a decoder with 4 inputs have?
+base: 10
+solucion: '16'
+pistas:
+- es: Una por cada número posible.
+  en: One for each possible number.
+explicacion:
+  es: 2⁴ = 16. Ver [[descodificador]].
+  en: 2⁴ = 16. See [[descodificador]].

@@ -1,0 +1,26 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: 'Se construye f = a''b'' + c con un multiplexor de 4 entradas y ab en la selección. ¿Qué va en cada
+    entrada: 0, 1, c o c''?'
+  en: 'f = a''b'' + c is built with a 4-input multiplexer and ab at the selection. What goes on each input:
+    0, 1, c or c''?'
+columnas:
+- '00'
+- '01'
+- '10'
+- '11'
+filas:
+- - ?1
+  - ?c
+  - ?c
+  - ?c
+casillas: texto
+pistas:
+- es: Sustituye a y b por cada pareja y mira qué queda.
+  en: Replace a and b with each pair and see what is left.
+explicacion:
+  es: 00 → 1, 01 → c, 10 → c, 11 → c. Ver [[funcion-con-multiplexor]].
+  en: 00 → 1, 01 → c, 10 → c, 11 → c. See [[funcion-con-multiplexor]].

@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM de 8 × 8 recibe un número natural n de 3 bits y da 10n (diez veces n). Escribe su contenido
+    en hexadecimal.
+  en: A 8 × 8 ROM receives a natural number n of 3 bits and gives 10n (ten times n). Write its contents
+    in hexadecimal.
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - ?00
+  - ?0A
+  - ?14
+  - ?1E
+  - ?28
+  - ?32
+  - ?3C
+  - ?46
+casillas: hex
+pistas:
+- es: Calcula en decimal y pasa cada resultado a 2 cifras hexadecimales.
+  en: Calculate in decimal and turn each result into 2 hexadecimal digits.
+explicacion:
+  es: 3 → 30 = 1E₁₆, 6 → 60 = 3C₁₆, 7 → 70 = 46₁₆. Ver [[funcion-con-rom]].
+  en: 3 → 30 = 1E₁₆, 6 → 60 = 3C₁₆, 7 → 70 = 46₁₆. See [[funcion-con-rom]].

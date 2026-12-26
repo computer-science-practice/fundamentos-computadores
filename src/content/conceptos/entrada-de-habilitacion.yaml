@@ -1,0 +1,7 @@
+nombre: { es: "Entrada de habilitación", en: "Enable input" }
+tipo: definicion
+definicion:
+  es: "Entrada que enciende o apaga un bloque. Con E = 0, un descodificador pone todas sus salidas a 0."
+  en: "Input that switches a block on or off. With E = 0, a decoder sets all its outputs to 0."
+alias: { es: ["enable"], en: ["enable"] }
+relacionados: [descodificador]

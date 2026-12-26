@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplexor
+enunciado:
+  es: ¿Cuántos bits de selección necesita un multiplexor de 8 entradas?
+  en: How many selection bits does a multiplexer with 8 inputs need?
+base: 10
+solucion: '3'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: Con n bits se eligen 2ⁿ cosas.
+  en: With n bits you choose among 2ⁿ things.
+explicacion:
+  es: 2³ = 8. Ver [[multiplexor]].
+  en: 2³ = 8. See [[multiplexor]].

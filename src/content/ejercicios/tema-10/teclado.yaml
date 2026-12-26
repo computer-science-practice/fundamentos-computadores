@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codificador
+enunciado:
+  es: Un teclado de 16 teclas tiene que decir con pocos cables cuál se pulsa. ¿Qué bloque se usa?
+  en: A keypad with 16 keys has to say with few wires which one is pressed. Which block is used?
+opciones:
+- texto:
+    es: Un codificador, con 4 salidas
+    en: An encoder, with 4 outputs
+  correcta: true
+  porque:
+    es: De 16 entradas a su número.
+    en: From 16 inputs to their number.
+- texto:
+    es: Un descodificador, con 16 salidas
+    en: A decoder, with 16 outputs
+  porque:
+    es: 'Va al revés: de número a salida.'
+    en: 'It goes the other way: from number to output.'
+- texto:
+    es: Una ROM, con 4 bits de dirección
+    en: A ROM, with 4 address bits
+  porque:
+    es: La dirección ya sería el número de la tecla.
+    en: The address would already be the number of the key.
+- texto:
+    es: Un multiplexor, con 4 bits de selección
+    en: A multiplexer, with 4 selection bits
+  porque:
+    es: Elige una entrada, pero no dice cuál está pulsada.
+    en: It picks an input, but does not say which one is pressed.
+pistas:
+- es: De una entrada encendida a un número.
+  en: From a lit input to a number.
+explicacion:
+  es: Ver [[codificador]].
+  en: See [[codificador]].

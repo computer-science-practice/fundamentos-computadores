@@ -1,0 +1,23 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM de 16 × 8 se usa para hacer funciones lógicas. ¿Cuántas hace a la vez y de cuántas variables?
+  en: A 16 × 8 ROM is used to compute logic functions. How many does it compute at once, and of how many
+    variables?
+columnas:
+- es: Funciones
+  en: Functions
+- es: Variables
+  en: Variables
+filas:
+- - ?8
+  - ?4
+casillas: dec
+pistas:
+- es: Cada bit de dato es una función.
+  en: Each data bit is a function.
+explicacion:
+  es: 16 = 2⁴ direcciones, 4 variables; 8 bits de dato, 8 funciones. Ver [[funcion-con-rom]].
+  en: 16 = 2⁴ addresses, 4 variables; 8 data bits, 8 functions. See [[funcion-con-rom]].

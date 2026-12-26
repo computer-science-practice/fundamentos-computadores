@@ -1,0 +1,62 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- funcion-con-descodificador
+enunciado:
+  es: Escribe la suma mínima de f.
+  en: Write the minimal sum of f.
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Descodificador de 3 a 8 con entradas a, b, c. Las salidas 3, 5, 6, 7 van a un OR, que
+      da f.|3-to-8 decoder with inputs a, b, c. Outputs 3, 5, 6, 7 go to an OR, which gives f.
+    piezas:
+      m:
+        tipo: bloque
+        nombre: DEC
+        en:
+        - 0
+        - 0
+        izquierda:
+        - a2:a2=a
+        - a1:a1=b
+        - a0:a0=c
+        derecha:
+        - d0:0
+        - d1:1
+        - d2:2
+        - d3:3
+        - d4:4
+        - d5:5
+        - d6:6
+        - d7:7
+      o:
+        tipo: or
+        en:
+        - 1
+        - 4.2
+        entradas: 4
+      f:
+        tipo: salida
+        nombre: f
+        en:
+        - 2
+        - 4.7
+    cables:
+    - m.d3 > o.1
+    - m.d5 > o.2
+    - m.d6 > o.3
+    - m.d7 > o.4
+    - o.q > f
+variables:
+- a
+- b
+- c
+solucion: ab + ac + bc
+forma: minima
+pistas:
+- es: Cada salida es un mintérmino.
+  en: Each output is a minterm.
+explicacion:
+  es: a'bc + ab'c + abc' + abc = ab + ac + bc. Ver [[funcion-con-descodificador]].
+  en: a'bc + ab'c + abc' + abc = ab + ac + bc. See [[funcion-con-descodificador]].

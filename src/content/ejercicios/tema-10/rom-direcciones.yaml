@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-una-rom
+enunciado:
+  es: Una ROM tiene 32 palabras. ¿Cuántos bits de dirección necesita?
+  en: A ROM has 32 words. How many address bits does it need?
+base: 10
+solucion: '5'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 2ⁿ = 32.
+  en: 2ⁿ = 32.
+explicacion:
+  es: 2⁵ = 32. Ver [[tamano-de-una-rom]].
+  en: 2⁵ = 32. See [[tamano-de-una-rom]].

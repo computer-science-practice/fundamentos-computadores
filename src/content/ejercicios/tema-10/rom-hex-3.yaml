@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- funcion-con-rom
+enunciado:
+  es: Una ROM de 8 × 4 recibe un número natural n de 3 bits y da n escrito en código Gray de 4 bits. Escribe
+    su contenido en hexadecimal.
+  en: A 8 × 4 ROM receives a natural number n of 3 bits and gives n written in 4-bit Gray code. Write
+    its contents in hexadecimal.
+columnas:
+- '0'
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - ?0
+  - ?1
+  - ?3
+  - ?2
+  - ?6
+  - ?7
+  - ?5
+  - ?4
+casillas: hex
+pistas:
+- es: Calcula en decimal y pasa cada resultado a 1 cifra hexadecimal.
+  en: Calculate in decimal and turn each result into 1 hexadecimal digit.
+explicacion:
+  es: 3 → 2 = 2₁₆, 6 → 5 = 5₁₆, 7 → 4 = 4₁₆. Ver [[funcion-con-rom]].
+  en: 3 → 2 = 2₁₆, 6 → 5 = 5₁₆, 7 → 4 = 4₁₆. See [[funcion-con-rom]].

@@ -1,0 +1,6 @@
+nombre: { es: "Bus", en: "Bus" }
+tipo: definicion
+definicion:
+  es: "Grupo de cables que llevan juntos un dato de varios bits."
+  en: "Group of wires that together carry a piece of data of several bits."
+relacionados: [multiplexor-de-buses]

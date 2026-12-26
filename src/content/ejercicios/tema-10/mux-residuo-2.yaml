@@ -1,0 +1,20 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- funcion-con-multiplexor
+enunciado:
+  es: f(a, b, c, d) vale 1 solo en las filas 1, 2, 3, 6, 8, 12 y 13. Se construye con un multiplexor de
+    4 entradas y ab en la selección. Escribe la función de c y d que va en la entrada 10.
+  en: f(a, b, c, d) is 1 only in rows 1, 2, 3, 6, 8, 12 and 13. It is built with a 4-input multiplexer
+    and ab at the selection. Write the function of c and d that goes on input 10.
+variables:
+- c
+- d
+solucion: c'd'
+nombre: i
+pistas:
+- es: La entrada 10 se ocupa de las filas 8 a 11.
+  en: Input 10 takes care of rows 8 to 11.
+explicacion:
+  es: 00 → c + d, 01 → cd', 10 → c'd', 11 → c'. Ver [[funcion-con-multiplexor]].
+  en: 00 → c + d, 01 → cd', 10 → c'd', 11 → c'. See [[funcion-con-multiplexor]].

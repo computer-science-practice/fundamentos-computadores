@@ -1,0 +1,10 @@
+nombre: { es: "Descodificador", en: "Decoder" }
+tipo: definicion
+definicion:
+  es: "Bloque con n entradas y 2ⁿ salidas que pone a 1 solo la salida cuyo número recibe."
+  en: "Block with n inputs and 2ⁿ outputs that sets to 1 only the output whose number it receives."
+ejemplo:
+  es: "Con 10 se enciende la salida 2."
+  en: "With 10, output 2 lights up."
+alias: { es: ["decodificador", "DEC"], en: ["DEC"] }
+relacionados: [entrada-de-habilitacion, codificador]

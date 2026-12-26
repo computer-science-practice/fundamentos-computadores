@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- descodificador
+enunciado:
+  es: En el invernadero hay 8 válvulas y solo puede abrirse una a la vez. El controlador da el número
+    de la válvula. ¿Qué bloque la abre?
+  en: In the greenhouse there are 8 valves and only one can open at a time. The controller gives the number
+    of the valve. Which block opens it?
+opciones:
+- texto:
+    es: Un descodificador de 3 a 8
+    en: A 3-to-8 decoder
+  correcta: true
+  porque:
+    es: De número a una sola salida encendida.
+    en: From a number to a single lit output.
+- texto:
+    es: Un OR de 8 entradas
+    en: An 8-input OR
+  porque:
+    es: No distingue unas de otras.
+    en: It does not tell them apart.
+- texto:
+    es: Un codificador de 8 a 3
+    en: An 8-to-3 encoder
+  porque:
+    es: Va de la válvula al número.
+    en: It goes from the valve to the number.
+- texto:
+    es: Un multiplexor de 8 entradas
+    en: An 8-input multiplexer
+  porque:
+    es: Tiene una sola salida.
+    en: It has a single output.
+pistas:
+- es: Entra un número y sale una señal por válvula.
+  en: A number goes in and one signal per valve comes out.
+explicacion:
+  es: Ver [[descodificador]].
+  en: See [[descodificador]].

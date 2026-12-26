@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- codificador-con-prioridad
+enunciado:
+  es: Un codificador con prioridad de 4 entradas tiene i₂ = 1 e i₀ = 1, y las demás a 0. ¿Qué número sale?
+  en: A priority encoder with 4 inputs has i₂ = 1 and i₀ = 1, and the others at 0. Which number comes
+    out?
+base: 2
+solucion: '10'
+cifras: 2
+pistas:
+- es: Gana la más alta.
+  en: The highest one wins.
+explicacion:
+  es: 'Gana la 2: 10. Ver [[codificador-con-prioridad]].'
+  en: '2 wins: 10. See [[codificador-con-prioridad]].'

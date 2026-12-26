@@ -1,0 +1,9 @@
+tipo: circuito
+descripcion: "Dos multiplexores de buses de 8 bits. El primero elige entre A (s = 0) y B (s = 1). El segundo, entre la salida del primero (t = 0) y C (t = 1), y da F.|Two multiplexers of 8-bit buses. The first chooses between A (s = 0) and B (s = 1). The second, between the output of the first (t = 0) and C (t = 1), and gives F."
+piezas:
+  a: { tipo: entrada, nombre: A, en: [0, 0] }
+  b: { tipo: entrada, nombre: B, en: [0, 2] }
+  c: { tipo: entrada, nombre: C, en: [0, 5] }
+  m: { tipo: bloque, forma: mux, izquierda: ['i0:0', 'i1:1'], abajo: ['s:=s'], derecha: ['q:'], en: [1, 0] }
+  n: { tipo: bloque, forma: mux, izquierda: ['i0:0', 'i1:1'], abajo: ['s:=t'], derecha: ['q:=F'], en: [2, 2.5] }
+cables: [{ de: a, a: m.i0, bits: 8 }, { de: b, a: m.i1, bits: 8 }, { de: m.q, a: n.i0, bits: 8 }, { de: c, a: n.i1, bits: 8 }]

@@ -1,0 +1,9 @@
+nombre: { es: "Tamaño de una ROM", en: "Size of a ROM" }
+tipo: regla
+definicion:
+  es: "Con n bits de dirección y m de dato: 2ⁿ palabras de m bits, 2ⁿ · m bits en total."
+  en: "With n address bits and m data bits: 2ⁿ words of m bits, 2ⁿ · m bits in all."
+ejemplo:
+  es: "10 y 8 bits: 1024 × 8 = 8192 bits."
+  en: "10 and 8 bits: 1024 × 8 = 8192 bits."
+relacionados: [memoria-rom, combinaciones-de-bits]
