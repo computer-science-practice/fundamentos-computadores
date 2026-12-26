@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ascii
+enunciado:
+  es: ¿Qué texto es, en ASCII, 53 4F 4C (en hexadecimal)? `A` es 41 y `a`, 61.
+  en: Which text is 53 55 4E (in hexadecimal) in ASCII? `A` is 41 and `a`, 61.
+opciones:
+- texto:
+    es: '`LOS`'
+    en: '`NUS`'
+  porque:
+    es: Se lee de izquierda a derecha.
+    en: It is read from left to right.
+- texto:
+    es: '`sol`'
+    en: '`sun`'
+  porque:
+    es: Las minúsculas empiezan en 61.
+    en: Lower case starts at 61.
+- texto:
+    es: '`SOL`'
+    en: '`SUN`'
+  correcta: true
+  porque:
+    es: Cada par de cifras es un carácter.
+    en: Each pair of digits is a character.
+- texto:
+    es: '`TPM`'
+    en: '`TVO`'
+  porque:
+    es: La `A` es 41, no 40.
+    en: '`A` is 41, not 40.'
+pistas:
+- es: 41 es la A; cuenta desde ahí, en hexadecimal.
+  en: 41 is A; count from there, in hexadecimal.
+explicacion:
+  es: Ver [[ascii]].
+  en: See [[ascii]].

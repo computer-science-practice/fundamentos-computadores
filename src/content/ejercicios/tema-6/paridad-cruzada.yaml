@@ -1,0 +1,51 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- bit-de-paridad
+enunciado:
+  es: 'Se envían tres grupos de 4 bits, cada uno con su bit de paridad par, y al final la paridad par
+    de cada columna. Uno de los bits de datos ha cambiado por el camino. ¿Cuál?
+
+
+    |  | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Paridad |
+
+    | --- | --- | --- | --- | --- | --- |
+
+    | Grupo 1 | 1 | 0 | 1 | 1 | 1 |
+
+    | Grupo 2 | 0 | 1 | 0 | 0 | 0 |
+
+    | Grupo 3 | 1 | 1 | 1 | 0 | 1 |
+
+    | Columnas | 0 | 0 | 1 | 1 |  |'
+  en: 'Three groups of 4 bits are sent, each with its even parity bit, and at the end the even parity
+    of each column. One of the data bits changed on the way. Which one?
+
+
+    |  | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Parity |
+
+    | --- | --- | --- | --- | --- | --- |
+
+    | Group 1 | 1 | 0 | 1 | 1 | 1 |
+
+    | Group 2 | 0 | 1 | 0 | 0 | 0 |
+
+    | Group 3 | 1 | 1 | 1 | 0 | 1 |
+
+    | Columns | 0 | 0 | 1 | 1 |  |'
+columnas:
+- es: Grupo
+  en: Group
+- Bit
+filas:
+- - ?2
+  - ?3
+casillas: dec
+pistas:
+- es: Busca la fila y la columna que no cuadran.
+  en: Look for the row and the column that do not match.
+explicacion:
+  es: 'El grupo 2 y la columna 3 no tienen paridad par: el error está donde se cruzan. Con dos paridades
+    se puede hasta corregir. Ver [[bit-de-paridad]].'
+  en: 'Group 2 and column 3 do not have even parity: the error is where they cross. With two parities
+    it can even be corrected. See [[bit-de-paridad]].'

@@ -17,3 +17,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 3. [Números naturales en binario](tema-3/) · [examen](tema-3/examen/)
 4. [Números enteros](tema-4/) · [examen](tema-4/examen/)
 5. [Números con decimales: coma fija y coma flotante](tema-5/) · [examen](tema-5/examen/)
+6. [Texto, imagen, sonido y otros códigos](tema-6/) · [examen](tema-6/examen/)

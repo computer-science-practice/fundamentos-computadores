@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- bit-de-paridad
+enunciado:
+  es: ¿Qué bit de paridad impar le corresponde a 1000011?
+  en: Which odd parity bit goes with 1000011?
+base: 2
+solucion: '0'
+cifras: 1
+pistas:
+- es: Cuenta los unos.
+  en: Count the ones.
+explicacion:
+  es: Tiene 3 unos; con un 0, el total es impar. Ver [[bit-de-paridad]].
+  en: It has 3 ones; with a 0, the total is odd. See [[bit-de-paridad]].

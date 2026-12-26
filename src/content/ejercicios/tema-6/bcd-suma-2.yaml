@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- bcd
+enunciado:
+  es: Se suman 47 y 36, escritos en BCD, y el resultado también va en BCD con 8 bits. ¿Cuál es?
+  en: 47 and 36, written in BCD, are added, and the result is also in BCD with 8 bits. Which is it?
+base: 2
+solucion: 1000 0011
+cifras: 8
+pistas:
+- es: 'Suma cifra a cifra en decimal: se lleva una al llegar a 10, no a 16.'
+  en: 'Add digit by digit in decimal: carry when you reach 10, not 16.'
+explicacion:
+  es: 47 + 36 = 83 → 1000 0011. Sumando los bits sin más saldría 0111 1101, que no es BCD. Ver [[bcd]].
+  en: 47 + 36 = 83 → 1000 0011. Just adding the bits would give 0111 1101, which is not BCD. See [[bcd]].

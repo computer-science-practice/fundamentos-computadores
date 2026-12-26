@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- utf-8
+enunciado:
+  es: ¿Cuántos bytes ocupa "jardín" en UTF-8? Las letras con tilde ocupan 2 bytes y el €, 3.
+  en: How many bytes does "jardín" take up in UTF-8? Accented letters take up 2 bytes and €, 3.
+base: 10
+solucion: '7'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Los caracteres del ASCII, espacio incluido, ocupan uno.
+  en: ASCII characters, including the space, take up one.
+explicacion:
+  es: Tiene 6 caracteres y 7 bytes. Ver [[utf-8]].
+  en: It has 6 characters and 7 bytes. See [[utf-8]].

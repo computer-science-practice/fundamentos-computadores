@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tamano-de-un-sonido
+enunciado:
+  es: ¿Cuántos minutos enteros de sonido a 48 000 Hz, con 16 bits y dos canales, caben sin comprimir en
+    100 MB (100 000 000 bytes)?
+  en: How many whole minutes of sound at 48,000 Hz, with 16 bits and two channels, fit uncompressed in
+    100 MB (100,000,000 bytes)?
+base: 10
+solucion: '8'
+unidad:
+  es: minutos
+  en: minutes
+pistas:
+- es: Calcula lo que ocupa un minuto.
+  en: Work out what one minute takes up.
+explicacion:
+  es: 48 000 × 2 × 2 × 60 = 11 520 000 bytes por minuto; caben 8 enteros. Ver [[tamano-de-un-sonido]].
+  en: 48,000 × 2 × 2 × 60 = 11,520,000 bytes per minute; 8 whole ones fit. See [[tamano-de-un-sonido]].

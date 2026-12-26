@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ascii
+enunciado:
+  es: ¿Qué texto es, en ASCII, 52 69 65 67 6F (en hexadecimal)? `A` es 41 y `a`, 61.
+  en: Which text is 57 61 74 65 72 (in hexadecimal) in ASCII? `A` is 41 and `a`, 61.
+opciones:
+- texto:
+    es: '`Riego`'
+    en: '`Water`'
+  correcta: true
+  porque:
+    es: Cada par de cifras es un carácter.
+    en: Each pair of digits is a character.
+- texto:
+    es: '`ogeiR`'
+    en: '`retaW`'
+  porque:
+    es: Se lee de izquierda a derecha.
+    en: It is read from left to right.
+- texto:
+    es: '`Sjfhp`'
+    en: '`Xbufs`'
+  porque:
+    es: La `A` es 41, no 40.
+    en: '`A` is 41, not 40.'
+- texto:
+    es: '`rIEGO`'
+    en: '`wATER`'
+  porque:
+    es: Las minúsculas empiezan en 61.
+    en: Lower case starts at 61.
+pistas:
+- es: 41 es la A; cuenta desde ahí, en hexadecimal.
+  en: 41 is A; count from there, in hexadecimal.
+explicacion:
+  es: Ver [[ascii]].
+  en: See [[ascii]].

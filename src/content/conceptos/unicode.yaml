@@ -1,0 +1,9 @@
+nombre: { es: "Unicode", en: "Unicode" }
+tipo: definicion
+definicion:
+  es: "Tabla única que da un número a los caracteres de todas las escrituras. Los 128 primeros son los del ASCII."
+  en: "Single table that gives a number to the characters of all writing systems. The first 128 are those of ASCII."
+ejemplo:
+  es: "ñ es U+00F1."
+  en: "ñ is U+00F1."
+relacionados: [utf-8, ascii]

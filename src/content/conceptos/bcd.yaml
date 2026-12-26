@@ -1,0 +1,13 @@
+nombre: { es: "BCD", en: "BCD" }
+tipo: definicion
+definicion:
+  es: "Código en que cada cifra decimal se escribe por separado con 4 bits."
+  en: "Code in which each decimal digit is written separately with 4 bits."
+ejemplo:
+  es: "93 → 1001 0011"
+  en: "93 → 1001 0011"
+alias: { es: ["decimal codificado en binario"], en: ["binary-coded decimal"] }
+relacionados: [binario]
+errores:
+  - es: "Confundirlo con el número en binario: 93 es 101 1101."
+    en: "Confusing it with the number in binary: 93 is 101 1101."

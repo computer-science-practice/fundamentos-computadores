@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sonido-en-bits
+enunciado:
+  es: Se graba un sonido con 8 bits por muestra en lugar de 16. ¿Qué se pierde?
+  en: A sound is recorded with 8 bits per sample instead of 16. What is lost?
+opciones:
+- texto:
+    es: La mitad de los segundos
+    en: Half of the seconds
+  porque:
+    es: La duración no cambia.
+    en: The duration does not change.
+- texto:
+    es: Uno de los dos canales
+    en: One of the two channels
+  porque:
+    es: Los canales son otra decisión.
+    en: Channels are another decision.
+- texto:
+    es: Detalle en la altura de cada medida
+    en: Detail in the height of each measurement
+  correcta: true
+  porque:
+    es: De 65 536 alturas se pasa a 256.
+    en: From 65,536 heights you go down to 256.
+- texto:
+    es: Los tonos más agudos
+    en: The highest tones
+  porque:
+    es: Eso depende de la frecuencia de muestreo.
+    en: That depends on the sampling rate.
+pistas:
+- es: Los bits de cada muestra dicen cuántos valores puede tomar.
+  en: The bits of each sample say how many values it can take.
+explicacion:
+  es: Ver [[sonido-en-bits]].
+  en: See [[sonido-en-bits]].

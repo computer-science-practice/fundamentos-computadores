@@ -1,0 +1,22 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- compresion
+enunciado:
+  es: 'Un dibujo en blanco y negro se guarda por repeticiones: cada tramo de píxeles iguales ocupa un
+    byte, con 1 bit para el color y 7 para la longitud (hasta 127). ¿Cuántos bytes ocupa una fila de 300
+    píxeles, todos blancos?'
+  en: 'A black-and-white drawing is stored with run-length encoding: each run of equal pixels takes up
+    one byte, with 1 bit for the colour and 7 for the length (up to 127). How many bytes does a row of
+    300 pixels, all white, take up?'
+base: 10
+solucion: '3'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: '300 no cabe en 7 bits: hay que partirlo.'
+  en: '300 does not fit in 7 bits: it has to be split.'
+explicacion:
+  es: '127 + 127 + 46 = 300: tres tramos. Sin comprimir serían 300 / 8 = 37,5 bytes. Ver [[compresion]].'
+  en: '127 + 127 + 46 = 300: three runs. Uncompressed it would be 300 / 8 = 37.5 bytes. See [[compresion]].'

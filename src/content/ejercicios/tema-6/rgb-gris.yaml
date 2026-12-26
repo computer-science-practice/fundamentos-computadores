@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- imagen-en-bits
+enunciado:
+  es: En RGB con un byte por color, ¿qué color es (128, 128, 128)?
+  en: In RGB with one byte per colour, which colour is (128, 128, 128)?
+opciones:
+- texto:
+    es: Un rojo oscuro
+    en: A dark red
+  porque:
+    es: Tendría el verde y el azul a cero.
+    en: Green and blue would be zero.
+- texto:
+    es: Blanco
+    en: White
+  porque:
+    es: Es (255, 255, 255).
+    en: That is (255, 255, 255).
+- texto:
+    es: Un gris
+    en: A grey
+  correcta: true
+  porque:
+    es: Los tres iguales dan un gris, entre el negro y el blanco.
+    en: All three equal give a grey, between black and white.
+- texto:
+    es: Un verde
+    en: A green
+  porque:
+    es: 'El verde no destaca: los tres son iguales.'
+    en: 'Green does not stand out: all three are equal.'
+pistas:
+- es: (0, 0, 0) es negro y (255, 255, 255), blanco.
+  en: (0, 0, 0) is black and (255, 255, 255), white.
+explicacion:
+  es: Ver [[imagen-en-bits]].
+  en: See [[imagen-en-bits]].

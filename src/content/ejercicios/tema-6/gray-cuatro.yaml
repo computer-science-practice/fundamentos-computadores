@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- codigo-gray
+enunciado:
+  es: En el código Gray de 3 bits, el último es 100. ¿Cuál es el siguiente al 0100 en el de 4 bits?
+  en: In 3-bit Gray code, the last one is 100. Which comes after 0100 in the 4-bit one?
+base: 2
+solucion: '1100'
+cifras: 4
+pistas:
+- es: Al acabar la lista de 3 bits se pone un 1 delante y se recorre al revés.
+  en: When the 3-bit list ends, put a 1 in front and go through it backwards.
+explicacion:
+  es: '0100 es el 7; el 8 es el mismo con un 1 delante: 1100. Ver [[codigo-gray]].'
+  en: '0100 is 7; 8 is the same with a 1 in front: 1100. See [[codigo-gray]].'

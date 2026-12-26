@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- bcd
+enunciado:
+  es: Escribe 206 en BCD.
+  en: Write 206 in BCD.
+base: 2
+solucion: 0010 0000 0110
+cifras: 12
+pistas:
+- es: Cada cifra, por separado, con 4 bits.
+  en: Each digit, separately, with 4 bits.
+explicacion:
+  es: 2 = 0010, 0 = 0000, 6 = 0110. Ver [[bcd]].
+  en: 2 = 0010, 0 = 0000, 6 = 0110. See [[bcd]].

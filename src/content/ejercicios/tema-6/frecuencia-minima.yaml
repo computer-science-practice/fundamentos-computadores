@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- sonido-en-bits
+enunciado:
+  es: Se quiere grabar un silbido de 3000 Hz. ¿Con qué frecuencia de muestreo no se pierde?
+  en: You want to record a 3000 Hz whistle. With which sampling rate is it not lost?
+opciones:
+- texto:
+    es: 4000 Hz
+    en: 4000 Hz
+  porque:
+    es: Hace falta más del doble.
+    en: More than twice is needed.
+- texto:
+    es: 8000 Hz
+    en: 8000 Hz
+  correcta: true
+  porque:
+    es: Es más del doble de 3000.
+    en: It is more than twice 3000.
+- texto:
+    es: 3000 Hz
+    en: 3000 Hz
+  porque:
+    es: 'Se tomaría una muestra por vibración: siempre a la misma altura.'
+    en: 'One sample per vibration would be taken: always at the same height.'
+- texto:
+    es: 5000 Hz
+    en: 5000 Hz
+  porque:
+    es: El doble son 6000.
+    en: Twice as much is 6000.
+pistas:
+- es: Hace falta más del doble.
+  en: More than twice is needed.
+explicacion:
+  es: Ver [[sonido-en-bits]].
+  en: See [[sonido-en-bits]].

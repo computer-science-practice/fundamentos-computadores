@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ascii
+enunciado:
+  es: En ASCII, `G` es 0100 0111. ¿Cómo es `g`?
+  en: In ASCII, `G` is 0100 0111. What is `g`?
+base: 2
+solucion: 0110 0111
+cifras: 8
+pistas:
+- es: De mayúscula a minúscula hay 32.
+  en: From upper to lower case there are 32.
+explicacion:
+  es: Se suma 32, que es poner a 1 el bit de ese peso. Ver [[ascii]].
+  en: Add 32, which means setting the bit of that weight to 1. See [[ascii]].

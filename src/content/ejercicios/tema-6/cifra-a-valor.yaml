@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ascii
+enunciado:
+  es: Un programa recibe el carácter `8`, que en ASCII es el 56. ¿Qué tiene que restar para obtener el
+    número 8?
+  en: A program receives the character `8`, which in ASCII is 56. What must it subtract to get the number
+    8?
+base: 10
+solucion: '48'
+pistas:
+- es: Es el código del `0`.
+  en: It is the code of `0`.
+explicacion:
+  es: 56 − 48 = 8. Ver [[ascii]].
+  en: 56 − 48 = 8. See [[ascii]].

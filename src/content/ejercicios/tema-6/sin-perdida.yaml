@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compresion
+enunciado:
+  es: ¿Qué compresión hay que usar para el código de un programa?
+  en: Which compression must be used for the code of a program?
+opciones:
+- texto:
+    es: Cualquiera de las dos
+    en: Either of them
+  porque:
+    es: Solo una devuelve el original.
+    en: Only one gives back the original.
+- texto:
+    es: 'Ninguna: un programa no se puede comprimir'
+    en: 'None: a program cannot be compressed'
+  porque:
+    es: Un ZIP lo hace todos los días.
+    en: A ZIP file does it every day.
+- texto:
+    es: Con pérdida, porque ocupa menos
+    en: Lossy, because it takes up less space
+  porque:
+    es: Lo que se tira no vuelve.
+    en: What is thrown away does not come back.
+- texto:
+    es: Sin pérdida
+    en: Lossless
+  correcta: true
+  porque:
+    es: Un solo carácter distinto puede estropearlo.
+    en: A single different character can break it.
+pistas:
+- es: ¿Se puede cambiar "un poco" un programa?
+  en: Can a program change "a little"?
+explicacion:
+  es: Ver [[compresion]].
+  en: See [[compresion]].

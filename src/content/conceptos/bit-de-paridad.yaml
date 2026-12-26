@@ -1,0 +1,13 @@
+nombre: { es: "Bit de paridad", en: "Parity bit" }
+tipo: definicion
+definicion:
+  es: "Bit añadido para que el número total de unos sea par (o impar, si se acuerda así). Descubre los errores de un bit."
+  en: "Bit added so that the total number of ones is even (or odd, if so agreed). It detects one-bit errors."
+ejemplo:
+  es: "Con paridad par, a 1010001 se le añade un 1."
+  en: "With even parity, 1010001 gets a 1."
+alias: { es: ["paridad par", "paridad impar", "detección de errores"], en: ["even parity", "odd parity", "error detection"] }
+relacionados: [bit]
+errores:
+  - es: "Creer que descubre dos errores: la cuenta vuelve a cuadrar."
+    en: "Believing that it detects two errors: the count matches again."

@@ -36,7 +36,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 3. [Natural numbers in binary](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
 4. [Integers](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. [Numbers with a fractional part: fixed and floating point](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
-6. Text, images, sound and other codes
+6. [Text, images, sound and other codes](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 
 ### Combinational circuits
 

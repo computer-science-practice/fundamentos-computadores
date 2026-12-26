@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-una-imagen
+enunciado:
+  es: ¿Cuántos bytes ocupa, sin comprimir, una imagen de 200 × 100 píxeles con 24 bits por píxel?
+  en: How many bytes does an uncompressed image of 200 × 100 pixels with 24 bits per pixel take up?
+base: 10
+solucion: '60000'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Pasa los bits por píxel a bytes.
+  en: Turn the bits per pixel into bytes.
+explicacion:
+  es: 200 × 100 × 3 = 60 000 bytes. Ver [[tamano-de-una-imagen]].
+  en: 200 × 100 × 3 = 60,000 bytes. See [[tamano-de-una-imagen]].

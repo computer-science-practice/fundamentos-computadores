@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compresion
+enunciado:
+  es: Con la codificación por repeticiones, cada tramo ocupa un byte de longitud y otro de color. ¿Qué
+    pasa con una fila de 100 píxeles, de un byte cada uno, en la que nunca hay dos iguales seguidos?
+  en: With run-length encoding, each run takes up one byte for the length and another for the colour.
+    What happens with a row of 100 pixels, of one byte each, where there are never two equal ones in a
+    row?
+opciones:
+- texto:
+    es: Sigue ocupando 100 bytes
+    en: It still takes up 100 bytes
+  porque:
+    es: Cada tramo añade el byte de la longitud.
+    en: Each run adds the length byte.
+- texto:
+    es: Baja a 50 bytes
+    en: It goes down to 50 bytes
+  porque:
+    es: No hay repeticiones que aprovechar.
+    en: There are no repetitions to use.
+- texto:
+    es: No se puede codificar
+    en: It cannot be encoded
+  porque:
+    es: 'Se puede: son tramos de longitud 1.'
+    en: 'It can: they are runs of length 1.'
+- texto:
+    es: Pasa a ocupar 200 bytes
+    en: It goes on to take up 200 bytes
+  correcta: true
+  porque:
+    es: 'Son 100 tramos de 2 bytes: el doble que sin comprimir.'
+    en: 'There are 100 runs of 2 bytes: twice as much as uncompressed.'
+pistas:
+- es: ¿Cuántos tramos hay?
+  en: How many runs are there?
+explicacion:
+  es: Una [[compresion|compresión]] puede empeorar las cosas si los datos no se repiten.
+  en: '[[compresion|Compression]] can make things worse if the data do not repeat.'

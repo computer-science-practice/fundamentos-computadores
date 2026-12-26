@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sonido-en-bits
+enunciado:
+  es: ¿Qué es una muestra de un sonido digital?
+  en: What is a sample of a digital sound?
+opciones:
+- texto:
+    es: Cada uno de los dos canales
+    en: Each of the two channels
+  porque:
+    es: Cada canal tiene sus muestras.
+    en: Each channel has its own samples.
+- texto:
+    es: La altura de la onda en un instante
+    en: The height of the wave at one instant
+  correcta: true
+  porque:
+    es: Se toman miles por segundo.
+    en: Thousands are taken every second.
+- texto:
+    es: Una nota musical
+    en: A musical note
+  porque:
+    es: La muestra no sabe de notas.
+    en: A sample knows nothing about notes.
+- texto:
+    es: Un segundo de grabación
+    en: One second of recording
+  porque:
+    es: En un segundo hay miles.
+    en: There are thousands in one second.
+pistas:
+- es: Es una medida.
+  en: It is a measurement.
+explicacion:
+  es: Ver [[sonido-en-bits]].
+  en: See [[sonido-en-bits]].

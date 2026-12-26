@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-una-imagen
+enunciado:
+  es: Una foto en color (24 bits por píxel) ocupa 60 000 bytes sin comprimir. ¿Cuántos bytes ocuparía
+    en grises, con 8 bits por píxel?
+  en: A colour photo (24 bits per pixel) takes up 60,000 bytes uncompressed. How many bytes would it take
+    up in greys, with 8 bits per pixel?
+base: 10
+solucion: '20000'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: ¿Cuántas veces menos bits por píxel?
+  en: How many times fewer bits per pixel?
+explicacion:
+  es: 60000 / 3 = 20000. Ver [[tamano-de-una-imagen]].
+  en: 60000 / 3 = 20000. See [[tamano-de-una-imagen]].

@@ -1,0 +1,9 @@
+nombre: { es: "Tamaño de un sonido", en: "Size of a sound" }
+tipo: regla
+definicion:
+  es: "Sin comprimir: frecuencia × bits por muestra × canales × segundos."
+  en: "Uncompressed: rate × bits per sample × channels × seconds."
+ejemplo:
+  es: "Un segundo de CD en estéreo: 176 400 bytes."
+  en: "One second of CD in stereo: 176,400 bytes."
+relacionados: [sonido-en-bits, compresion]

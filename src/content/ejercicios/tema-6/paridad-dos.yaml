@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bit-de-paridad
+enunciado:
+  es: Un byte con paridad impar llega con dos bits cambiados. ¿Qué pasa?
+  en: A byte with odd parity arrives with two bits changed. What happens?
+opciones:
+- texto:
+    es: El receptor lo da por bueno
+    en: The receiver takes it as good
+  correcta: true
+  porque:
+    es: El número de unos sigue siendo impar.
+    en: The number of ones is still odd.
+- texto:
+    es: El receptor lo descubre y sabe cuáles son
+    en: The receiver detects it and knows which ones
+  porque:
+    es: Ni con un error sabe cuál es.
+    en: Even with one error it does not know which it is.
+- texto:
+    es: Depende de si eran ceros o unos
+    en: It depends on whether they were zeros or ones
+  porque:
+    es: En cualquier caso, la cuenta cambia en 0 o en 2.
+    en: In any case, the count changes by 0 or 2.
+- texto:
+    es: El receptor lo descubre, pero no sabe cuáles son
+    en: The receiver detects it, but does not know which ones
+  porque:
+    es: Eso pasa con un solo error.
+    en: That happens with a single error.
+pistas:
+- es: ¿En cuánto puede cambiar el número de unos?
+  en: By how much can the number of ones change?
+explicacion:
+  es: Con dos cambios, la [[bit-de-paridad|paridad]] queda igual.
+  en: With two changes, the [[bit-de-paridad|parity]] stays the same.

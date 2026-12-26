@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- imagen-en-bits
+enunciado:
+  es: ¿Cuántos píxeles tiene una imagen de 40 × 30?
+  en: How many pixels does a 40 × 30 image have?
+base: 10
+solucion: '1200'
+pistas:
+- es: Es una cuadrícula.
+  en: It is a grid.
+explicacion:
+  es: 40 × 30 = 1200. Ver [[imagen-en-bits]].
+  en: 40 × 30 = 1200. See [[imagen-en-bits]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tamano-de-una-imagen
+enunciado:
+  es: ¿Cuántos bytes ocupa, sin comprimir, una imagen de 100 × 50 píxeles con 8 bits por píxel?
+  en: How many bytes does an uncompressed image of 100 × 50 pixels with 8 bits per pixel take up?
+base: 10
+solucion: '5000'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Pasa los bits por píxel a bytes.
+  en: Turn the bits per pixel into bytes.
+explicacion:
+  es: 100 × 50 × 1 = 5000 bytes. Ver [[tamano-de-una-imagen]].
+  en: 100 × 50 × 1 = 5000 bytes. See [[tamano-de-una-imagen]].

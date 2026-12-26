@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- unicode
+- utf-8
+enunciado:
+  es: ¿Qué diferencia hay entre Unicode y UTF-8?
+  en: What is the difference between Unicode and UTF-8?
+opciones:
+- texto:
+    es: 'Ninguna: son dos nombres de lo mismo'
+    en: 'None: they are two names for the same thing'
+  porque:
+    es: Hay otras formas de guardar Unicode, como UTF-16.
+    en: There are other ways of storing Unicode, such as UTF-16.
+- texto:
+    es: Unicode es para textos y UTF-8, para imágenes
+    en: Unicode is for texts and UTF-8, for images
+  porque:
+    es: Los dos son para textos.
+    en: Both are for texts.
+- texto:
+    es: Unicode numera los caracteres y UTF-8 dice cómo se guardan
+    en: Unicode numbers the characters and UTF-8 says how they are stored
+  correcta: true
+  porque:
+    es: Una es la tabla; la otra, la forma de escribirla en bytes.
+    en: One is the table; the other, the way of writing it in bytes.
+- texto:
+    es: UTF-8 solo tiene 256 caracteres y Unicode, muchos más
+    en: UTF-8 only has 256 characters and Unicode, many more
+  porque:
+    es: UTF-8 puede guardarlos todos, con varios bytes.
+    en: UTF-8 can store them all, using several bytes.
+pistas:
+- es: ¿Cuál habla de bytes?
+  en: Which one talks about bytes?
+explicacion:
+  es: Ver [[utf-8]].
+  en: See [[utf-8]].

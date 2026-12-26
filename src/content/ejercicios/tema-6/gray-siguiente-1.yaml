@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codigo-gray
+enunciado:
+  es: En el código Gray de 4 bits, el 5 es 0111, el 6 es 0101 y el 8 es 1100. ¿Cuál es el 7?
+  en: In 4-bit Gray code, 5 is 0111, 6 is 0101 and 8 is 1100. Which is 7?
+base: 2
+solucion: '0100'
+cifras: 4
+pistas:
+- es: Tiene que diferenciarse en un bit de los dos vecinos.
+  en: It has to differ in one bit from both neighbours.
+explicacion:
+  es: 0101 → 0100 → 1100. Ver [[codigo-gray]].
+  en: 0101 → 0100 → 1100. See [[codigo-gray]].

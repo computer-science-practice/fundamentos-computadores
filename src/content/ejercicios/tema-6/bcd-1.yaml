@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- bcd
+enunciado:
+  es: Escribe 47 en BCD.
+  en: Write 47 in BCD.
+base: 2
+solucion: 0100 0111
+cifras: 8
+pistas:
+- es: Cada cifra, por separado, con 4 bits.
+  en: Each digit, separately, with 4 bits.
+explicacion:
+  es: 4 = 0100, 7 = 0111. Ver [[bcd]].
+  en: 4 = 0100, 7 = 0111. See [[bcd]].

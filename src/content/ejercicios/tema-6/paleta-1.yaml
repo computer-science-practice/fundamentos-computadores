@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- imagen-en-bits
+- tamano-de-una-imagen
+enunciado:
+  es: Un dibujo de 80 × 40 píxeles usa solo 200 colores. Se guarda, para cada píxel, el número de su color,
+    con los mínimos bits. ¿Cuántos bytes ocupan los píxeles?
+  en: A drawing of 80 × 40 pixels uses only 200 colours. For each pixel, the number of its colour is stored,
+    with as few bits as possible. How many bytes do the pixels take up?
+base: 10
+solucion: '3200'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: ¿Cuántos bits hacen falta para distinguir 200 colores?
+  en: How many bits are needed to tell 200 colours apart?
+explicacion:
+  es: '2⁸ = 256 ≥ 200: 8 bits. 3200 × 8 / 8 = 3200. Ver [[imagen-en-bits]].'
+  en: '2⁸ = 256 ≥ 200: 8 bits. 3200 × 8 / 8 = 3200. See [[imagen-en-bits]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- bit-de-paridad
+enunciado:
+  es: Se reciben estos bytes con paridad par. ¿Cuál ha llegado mal seguro?
+  en: These bytes are received with even parity. Which one has certainly arrived wrong?
+opciones:
+- texto:
+    es: 1111 1111
+    en: 1111 1111
+  porque:
+    es: Tiene ocho.
+    en: It has eight.
+- texto:
+    es: 0000 0000
+    en: 0000 0000
+  porque:
+    es: Cero también es par.
+    en: Zero is even too.
+- texto:
+    es: 1011 0001
+    en: 1011 0001
+  porque:
+    es: Tiene cuatro.
+    en: It has four.
+- texto:
+    es: 1011 0000
+    en: 1011 0000
+  correcta: true
+  porque:
+    es: Tiene tres unos.
+    en: It has three ones.
+pistas:
+- es: Cuenta los unos de cada uno.
+  en: Count the ones in each.
+explicacion:
+  es: Ver [[bit-de-paridad]].
+  en: See [[bit-de-paridad]].

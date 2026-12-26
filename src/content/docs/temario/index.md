@@ -15,7 +15,7 @@ Explicación completa de cada tema de la asignatura.
 3. [Números naturales en binario](tema-3/)
 4. [Números enteros](tema-4/)
 5. [Números con decimales: coma fija y coma flotante](tema-5/)
-6. Texto, imagen, sonido y otros códigos
+6. [Texto, imagen, sonido y otros códigos](tema-6/)
 
 ## Circuitos combinacionales
 

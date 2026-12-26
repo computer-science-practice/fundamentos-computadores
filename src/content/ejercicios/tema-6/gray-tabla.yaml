@@ -1,0 +1,35 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- codigo-gray
+enunciado:
+  es: Construye el código Gray de 3 bits a partir del de 2 bits.
+  en: Build the 3-bit Gray code from the 2-bit one.
+columnas:
+- es: Número
+  en: Number
+- Gray
+filas:
+- - '0'
+  - '000'
+- - '1'
+  - '001'
+- - '2'
+  - ?011
+- - '3'
+  - ?010
+- - '4'
+  - ?110
+- - '5'
+  - ?111
+- - '6'
+  - ?101
+- - '7'
+  - ?100
+casillas: bin
+pistas:
+- es: La lista de 2 bits con un 0 delante y, después, al revés con un 1.
+  en: The 2-bit list with a 0 in front and then backwards with a 1.
+explicacion:
+  es: 00, 01, 11, 10 con un 0 delante; 10, 11, 01, 00 con un 1. Ver [[codigo-gray]].
+  en: 00, 01, 11, 10 with a 0 in front; 10, 11, 01, 00 with a 1. See [[codigo-gray]].

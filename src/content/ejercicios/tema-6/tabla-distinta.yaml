@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codigo-de-caracteres
+enunciado:
+  es: Abres un texto y en lugar de "año" lees "aÃ±o". ¿Qué ha pasado?
+  en: You open a text and instead of "año" you read "aÃ±o". What happened?
+opciones:
+- texto:
+    es: Se ha leído con otra tabla de caracteres
+    en: It was read with another character table
+  correcta: true
+  porque:
+    es: Los bytes están bien; se interpretan mal.
+    en: The bytes are fine; they are interpreted wrongly.
+- texto:
+    es: El archivo está estropeado y ha perdido bytes
+    en: The file is damaged and has lost bytes
+  porque:
+    es: Con la tabla correcta se lee perfectamente.
+    en: With the right table it reads perfectly.
+- texto:
+    es: El texto está comprimido con pérdida
+    en: The text is compressed with loss
+  porque:
+    es: Entonces no se vería casi nada legible.
+    en: Then almost nothing would be readable.
+- texto:
+    es: El teclado no tiene la letra ñ
+    en: The keyboard does not have the letter ñ
+  porque:
+    es: El teclado no interviene al leer.
+    en: The keyboard plays no part in reading.
+pistas:
+- es: 'La ñ se ha convertido en dos caracteres: en UTF-8 ocupa dos bytes.'
+  en: 'The ñ has become two characters: in UTF-8 it takes up two bytes.'
+explicacion:
+  es: Ver [[codigo-de-caracteres]].
+  en: See [[codigo-de-caracteres]].

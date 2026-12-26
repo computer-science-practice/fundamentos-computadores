@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- codigo-gray
+enunciado:
+  es: Un sensor de giro pasa de 3 (011) a 4 (100) en binario, y sus tres bits no cambian justo a la vez.
+    ¿Qué se puede leer durante un instante?
+  en: A rotation sensor goes from 3 (011) to 4 (100) in binary, and its three bits do not change at exactly
+    the same time. What may be read for an instant?
+opciones:
+- texto:
+    es: Solo 3 o 4
+    en: Only 3 or 4
+  porque:
+    es: Eso pasa con Gray, donde cambia un bit.
+    en: That happens with Gray, where one bit changes.
+- texto:
+    es: 'Nada: el sensor se apaga'
+    en: 'Nothing: the sensor switches off'
+  porque:
+    es: Siempre se lee algo.
+    en: Something is always read.
+- texto:
+    es: Cualquier número del 0 al 7
+    en: Any number from 0 to 7
+  correcta: true
+  porque:
+    es: Cada bit puede ser el de antes o el de después.
+    en: Each bit may be the old one or the new one.
+- texto:
+    es: Solo números pares
+    en: Only even numbers
+  porque:
+    es: El último bit también puede tardar.
+    en: The last bit may be late too.
+pistas:
+- es: Los tres bits cambian. ¿Cuántas mezclas hay?
+  en: All three bits change. How many mixtures are there?
+explicacion:
+  es: Los tres bits son distintos, así que hay 2³ mezclas. Con [[codigo-gray|Gray]] solo hay dos.
+  en: All three bits are different, so there are 2³ mixtures. With [[codigo-gray|Gray]] there are only
+    two.

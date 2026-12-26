@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- utf-8
+enunciado:
+  es: Un campo admite 10 bytes en UTF-8. ¿Cuál de estos textos no cabe?
+  en: A field allows 10 bytes in UTF-8. Which of these texts does not fit?
+opciones:
+- texto:
+    es: '`invernader`'
+    en: '`invernader`'
+  porque:
+    es: 'Son 10 letras del ASCII: 10 bytes.'
+    en: 'It has 10 ASCII letters: 10 bytes.'
+- texto:
+    es: '`semilleros`'
+    en: '`semilleros`'
+  porque:
+    es: '10 letras del ASCII: 10 bytes.'
+    en: '10 ASCII letters: 10 bytes.'
+- texto:
+    es: '`montañitas`'
+    en: '`montañitas`'
+  correcta: true
+  porque:
+    es: 'Tiene 10 letras, y la ñ ocupa 2 bytes: 11.'
+    en: 'It has 10 letters, and ñ takes up 2 bytes: 11.'
+- texto:
+    es: '`cañón`'
+    en: '`cañón`'
+  porque:
+    es: '5 letras, y dos ocupan 2 bytes: 7.'
+    en: '5 letters, two of which take up 2 bytes: 7.'
+pistas:
+- es: Suma un byte por cada letra que no esté en el ASCII.
+  en: Add one byte for each letter that is not in ASCII.
+explicacion:
+  es: Ver [[utf-8]].
+  en: See [[utf-8]].

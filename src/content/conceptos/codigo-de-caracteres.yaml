@@ -1,0 +1,7 @@
+nombre: { es: "Código de caracteres", en: "Character code" }
+tipo: definicion
+definicion:
+  es: "Tabla que asigna un número a cada letra, cifra y signo. Para leer un texto hay que usar la misma con que se escribió."
+  en: "Table that assigns a number to each letter, digit and symbol. To read a text you have to use the same one it was written with."
+alias: { es: ["juego de caracteres", "codificación"], en: ["character set", "encoding"] }
+relacionados: [ascii, unicode, utf-8]

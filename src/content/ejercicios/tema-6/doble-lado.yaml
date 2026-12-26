@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-una-imagen
+enunciado:
+  es: A una imagen se le duplican el ancho y el alto. ¿Por cuánto se multiplica lo que ocupa sin comprimir?
+  en: The width and the height of an image are doubled. By how much is its uncompressed size multiplied?
+base: 10
+solucion: '4'
+pistas:
+- es: Son dos factores.
+  en: There are two factors.
+explicacion:
+  es: 2 × 2 = 4 veces más píxeles. Ver [[tamano-de-una-imagen]].
+  en: 2 × 2 = 4 times as many pixels. See [[tamano-de-una-imagen]].

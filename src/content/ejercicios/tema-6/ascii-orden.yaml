@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ascii
+enunciado:
+  es: Se ordenan palabras comparando sus códigos ASCII. ¿Cuál queda la primera?
+  en: Words are sorted by comparing their ASCII codes. Which one comes first?
+opciones:
+- texto:
+    es: '`Zumo`'
+    en: '`Zumo`'
+  correcta: true
+  porque:
+    es: La `Z` es 90 y todas las minúsculas pasan de 96.
+    en: '`Z` is 90 and all lower-case letters are above 96.'
+- texto:
+    es: '`agua`'
+    en: '`agua`'
+  porque:
+    es: La `a` es 97, mayor que cualquier mayúscula.
+    en: '`a` is 97, greater than any capital.'
+- texto:
+    es: '`zanja`'
+    en: '`zanja`'
+  porque:
+    es: La `z` es 122.
+    en: '`z` is 122.'
+- texto:
+    es: '`barro`'
+    en: '`barro`'
+  porque:
+    es: La `b` es 98.
+    en: '`b` is 98.'
+pistas:
+- es: Mira solo la primera letra, y si es mayúscula.
+  en: Look only at the first letter, and whether it is a capital.
+explicacion:
+  es: En [[ascii]] las mayúsculas van antes que las minúsculas.
+  en: In [[ascii]] capitals come before lower case.

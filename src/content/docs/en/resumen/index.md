@@ -15,7 +15,7 @@ A condensed version of each topic, for revision.
 3. [Natural numbers in binary](tema-3/)
 4. [Integers](tema-4/)
 5. [Numbers with a fractional part: fixed and floating point](tema-5/)
-6. Text, images, sound and other codes
+6. [Text, images, sound and other codes](tema-6/)
 
 ## Combinational circuits
 

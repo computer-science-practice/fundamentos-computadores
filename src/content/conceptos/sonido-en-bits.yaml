@@ -1,0 +1,10 @@
+nombre: { es: "Sonido en bits", en: "Sound in bits" }
+tipo: definicion
+definicion:
+  es: "Se mide la onda a intervalos iguales. Cada medida es una muestra, y hay que tomar más del doble de las vibraciones por segundo del tono más agudo."
+  en: "The wave is measured at equal intervals. Each measurement is a sample, and you have to take more than twice the vibrations per second of the highest tone."
+ejemplo:
+  es: "El CD: 44 100 muestras por segundo de 16 bits."
+  en: "CDs: 44,100 samples per second of 16 bits."
+alias: { es: ["muestreo", "frecuencia de muestreo", "muestra", "hercio"], en: ["sampling", "sampling rate", "sample", "hertz"] }
+relacionados: [analogico-y-digital, tamano-de-un-sonido]

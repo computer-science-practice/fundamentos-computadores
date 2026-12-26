@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ascii
+enunciado:
+  es: ¿Cuántos caracteres distintos hay en el código ASCII?
+  en: How many different characters are there in the ASCII code?
+base: 10
+solucion: '128'
+pistas:
+- es: Usa 7 bits.
+  en: It uses 7 bits.
+explicacion:
+  es: 2⁷ = 128. Ver [[ascii]].
+  en: 2⁷ = 128. See [[ascii]].

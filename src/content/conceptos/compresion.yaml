@@ -1,0 +1,10 @@
+nombre: { es: "Compresión", en: "Compression" }
+tipo: definicion
+definicion:
+  es: "Escribir los datos con menos bits. Sin pérdida se recupera el original; con pérdida se tira lo que casi no se nota."
+  en: "Writing data with fewer bits. Lossless recovers the original; lossy throws away what is hardly noticeable."
+ejemplo:
+  es: "Por repeticiones: BBBBBBNNB → 6B 2N 1B"
+  en: "Run-length: WWWWWWBBW → 6W 2B 1W"
+alias: { es: ["run-length", "compresión sin pérdida", "compresión con pérdida"], en: ["run-length encoding", "RLE", "lossless compression", "lossy compression"] }
+relacionados: [tamano-de-una-imagen, tamano-de-un-sonido]

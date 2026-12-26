@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- imagen-en-bits
+enunciado:
+  es: ¿Cuántos colores distintos puede tener un píxel con 4 bits?
+  en: How many different colours can a pixel have with 4 bits?
+base: 10
+solucion: '16'
+pistas:
+- es: Con b bits hay 2ᵇ combinaciones.
+  en: With b bits there are 2ᵇ combinations.
+explicacion:
+  es: 2⁴ = 16. Ver [[imagen-en-bits]].
+  en: 2⁴ = 16. See [[imagen-en-bits]].

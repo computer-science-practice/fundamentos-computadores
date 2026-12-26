@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- bcd
+enunciado:
+  es: ¿Cuántas combinaciones de 8 bits no se usan nunca en BCD?
+  en: How many 8-bit combinations are never used in BCD?
+base: 10
+solucion: '156'
+pistas:
+- es: Con 8 bits en BCD se va de 00 a 99.
+  en: With 8 bits in BCD you go from 00 to 99.
+explicacion:
+  es: 256 − 100 = 156. Ver [[bcd]].
+  en: 256 − 100 = 156. See [[bcd]].

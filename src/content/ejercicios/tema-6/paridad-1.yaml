@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- bit-de-paridad
+enunciado:
+  es: ¿Qué bit de paridad par le corresponde a 0110100?
+  en: Which even parity bit goes with 0110100?
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Cuenta los unos.
+  en: Count the ones.
+explicacion:
+  es: Tiene 3 unos; con un 1, el total es par. Ver [[bit-de-paridad]].
+  en: It has 3 ones; with a 1, the total is even. See [[bit-de-paridad]].

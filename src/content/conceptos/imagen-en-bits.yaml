@@ -1,0 +1,10 @@
+nombre: { es: "Imagen en bits", en: "Images in bits" }
+tipo: definicion
+definicion:
+  es: "Cuadrícula de píxeles con el color de cada uno. La resolución es ancho × alto; la profundidad de color, los bits de cada píxel."
+  en: "Grid of pixels with the colour of each one. The resolution is width × height; the colour depth, the bits of each pixel."
+ejemplo:
+  es: "RGB: 8 bits de rojo, 8 de verde y 8 de azul."
+  en: "RGB: 8 bits of red, 8 of green and 8 of blue."
+alias: { es: ["píxel", "resolución de una imagen", "RGB", "profundidad de color"], en: ["pixel", "image resolution", "RGB", "colour depth"] }
+relacionados: [tamano-de-una-imagen, combinaciones-de-bits]

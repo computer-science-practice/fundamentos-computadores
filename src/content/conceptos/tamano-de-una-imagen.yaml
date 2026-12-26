@@ -1,0 +1,9 @@
+nombre: { es: "Tamaño de una imagen", en: "Size of an image" }
+tipo: regla
+definicion:
+  es: "Sin comprimir: ancho × alto × bits por píxel. Entre 8, en bytes."
+  en: "Uncompressed: width × height × bits per pixel. Divided by 8, in bytes."
+ejemplo:
+  es: "640 × 480 × 24 bits = 921 600 bytes"
+  en: "640 × 480 × 24 bits = 921,600 bytes"
+relacionados: [imagen-en-bits, compresion]

@@ -1,0 +1,153 @@
+---
+title: 'Tema 6. Texto, imagen, sonido y otros códigos'
+description: 'Cómo se convierten en bits las letras, las fotos y los sonidos, cuánto ocupan, y otros códigos útiles: BCD, Gray, paridad y compresión.'
+sidebar:
+  label: '6. Texto, imagen, sonido y otros códigos'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El panel del invernadero enseña un aviso, "Ventana abierta", una foto de la cámara y, si algo va mal, suena una alarma. Nada de eso es un número, y sin embargo en la memoria solo hay números. La solución es siempre la misma: hacer una **tabla**
+o una **medida** que asigne un número a cada cosa, y que todos usen la misma.
+
+## Texto
+
+<Explica concepto="codigo-de-caracteres">
+
+Un **código de caracteres** es una tabla que da un número a cada letra, cifra y signo. Escribir "sol" en memoria es guardar tres números. Leerlo bien exige usar **la misma tabla** con que se escribió: si no, aparece "niÃ±o" donde ponía "niño".
+
+</Explica>
+
+<Explica concepto="ascii">
+
+El **ASCII**, de los años 60, usa **7 bits**: 128 caracteres. Casi siempre se guarda en un byte, con un 0 delante. No hace falta sabérselo, pero sí cómo está ordenado:
+
+| Caracteres | Decimal | Hexadecimal |
+|---|---|---|
+| Espacio | 32 | 20 |
+| `0` a `9` | 48 a 57 | 30 a 39 |
+| `A` a `Z` | 65 a 90 | 41 a 5A |
+| `a` a `z` | 97 a 122 | 61 a 7A |
+
+Los 32 primeros no se ven: son órdenes, como el salto de línea (10).
+
+- Las letras van seguidas: si la A es 65, la E es 65 + 4 = 69.
+- De mayúscula a minúscula hay **32**, un solo bit de diferencia.
+- La cifra `7` **no es el número 7**: es el 55. Para tener su valor se resta 48.
+
+</Explica>
+
+<Explica concepto="unicode">
+
+En el ASCII no hay ñ, ni á, ni €, ni ninguna letra griega o china. **Unicode** es una tabla única para todas las escrituras del mundo, y para los emojis: más de 150 000 caracteres, cada uno con su número, que se escribe U+ y en hexadecimal. La ñ es U+00F1. Los 128 primeros son **los mismos que en ASCII**.
+
+</Explica>
+
+<Explica concepto="utf-8">
+
+Unicode dice qué número tiene cada carácter; **UTF-8** dice cómo se guarda. Usa **de 1 a 4 bytes** según el carácter:
+
+| Carácter | Bytes | En hexadecimal |
+|---|---|---|
+| `A` | 1 | 41 |
+| `ñ` | 2 | C3 B1 |
+| `€` | 3 | E2 82 AC |
+| 😀 | 4 | F0 9F 98 80 |
+
+Como los caracteres del ASCII ocupan un byte y son iguales, un texto en inglés antiguo ya es UTF-8. Hoy lo usa casi toda la web. Una consecuencia: contar bytes **no es** contar letras. "niño" tiene 4 letras y 5 bytes.
+
+</Explica>
+
+## Imagen
+
+<Explica concepto="imagen-en-bits">
+
+Una foto se divide en una cuadrícula de puntos, los **píxeles**, y se guarda el color de cada uno. La **resolución** es cuántos hay: ancho × alto. La **profundidad de color** es cuántos bits se dedican a cada uno, y con b bits hay 2ᵇ colores.
+
+Lo habitual es **RGB**: un byte para el rojo, otro para el verde y otro para el azul. Son 24 bits y 2²⁴, casi 16,8 millones de colores. (255, 0, 0) es rojo; (255, 255, 255), blanco; (0, 0, 0), negro.
+
+</Explica>
+
+<Explica concepto="tamano-de-una-imagen">
+
+Sin comprimir, una imagen ocupa
+
+**ancho × alto × bits por píxel**
+
+**Ejemplo.** La cámara del invernadero hace fotos de 640 × 480 con 24 bits: 307 200 píxeles × 3 bytes = **921 600 bytes**, casi 1 MB.
+
+</Explica>
+
+## Sonido
+
+<Explica concepto="sonido-en-bits">
+
+El sonido es una onda, algo analógico. Para guardarlo se **mide su altura muchas veces por segundo**, a intervalos iguales. Cada medida es una **muestra**. Hay dos decisiones:
+
+- La **frecuencia de muestreo**: cuántas muestras por segundo, en hercios (Hz). Para no perder un tono hay que tomar **más del doble** de muestras que sus vibraciones por segundo. El oído llega a unos 20 000 Hz, y por eso el CD usa 44 100.
+- Los **bits por muestra**: con cuánto detalle se mide cada una. El CD usa 16, que dan 65 536 alturas.
+
+</Explica>
+
+<Explica concepto="tamano-de-un-sonido">
+
+Sin comprimir ocupa
+
+**frecuencia × bits por muestra × canales × segundos**
+
+**Ejemplo.** Un minuto en calidad de CD, en estéreo (dos canales): 44 100 × 2 bytes × 2 canales = 176 400 bytes por segundo, y por 60, **10 584 000 bytes**, algo más de 10 MB.
+
+</Explica>
+
+## Comprimir
+
+<Explica concepto="compresion">
+
+**Comprimir** es escribir lo mismo con menos bits, aprovechando que los datos se repiten.
+
+- **Sin pérdida**: se recupera el original exacto. ZIP, PNG, FLAC. Es la única que vale para un programa o un texto.
+- **Con pérdida**: se tira lo que casi no se nota. JPEG, MP3. Comprime mucho más, pero lo que se tira no vuelve.
+
+La idea sin pérdida más sencilla es la **codificación por repeticiones** (*run-length*): en lugar de los datos, cuántas veces seguidas sale cada uno. BBBBBBNNB se guarda como 6B 2N 1B. Funciona muy bien con un dibujo de colores planos y muy mal con una foto, donde nada se repite.
+
+</Explica>
+
+## Otros códigos
+
+<Explica concepto="bcd">
+
+En **BCD** se escribe **cada cifra decimal por separado**, con 4 bits. Es cómodo para las pantallas de cifras y para no perder decimales con el dinero.
+
+93 en BCD es **1001 0011**. En binario es 101 1101: no es lo mismo. Las seis combinaciones de 1010 a 1111 no se usan, así que BCD gasta más bits.
+
+</Explica>
+
+<Explica concepto="codigo-gray">
+
+En el **código Gray** dos números seguidos se diferencian **en un solo bit**:
+
+| Número | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| Binario | 000 | 001 | 010 | 011 | 100 | 101 | 110 | 111 |
+| Gray | 000 | 001 | 011 | 010 | 110 | 111 | 101 | 100 |
+
+Se usa en los mandos que giran y en los sensores de posición: en binario, de 011 a 100 cambian los tres bits, y si uno llega un instante antes se lee un número disparatado. Con Gray, como mucho se lee el de al lado. Con 2 bits, el orden 00, 01, 11, 10 volverá en el tema 9.
+
+Para construir el de un bit más se escribe la lista con un 0 delante y, después, **la misma lista al revés** con un 1 delante.
+
+</Explica>
+
+<Explica concepto="bit-de-paridad">
+
+Los datos se pueden estropear por el camino. El **bit de paridad** es un bit de más que se elige para que el número total de unos sea **par** (paridad par) o **impar** (paridad impar). Quien recibe los cuenta: si no cuadra, algo ha cambiado.
+
+**Ejemplo.** Con paridad par, a 1011001 se le añade un **0**, porque ya tiene cuatro unos; a 1010001, un **1**.
+
+Descubre un error de **un** bit, o de tres. Si cambian **dos**, la cuenta vuelve a cuadrar y no se entera. Y tampoco dice cuál ha cambiado.
+
+</Explica>
+
+## Para practicar
+
+Con los [ejercicios del tema 6](../../ejercicios/tema-6/) acaba la primera parte: ya se puede escribir cualquier cosa con ceros y unos. En la segunda empiezan los circuitos que hacen algo con ellos.

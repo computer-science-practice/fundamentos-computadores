@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-un-sonido
+enunciado:
+  es: ¿Cuántos bytes ocupan, sin comprimir, 4 segundos de sonido a 22 050 Hz, con 16 bits por muestra
+    y un canal?
+  en: How many bytes do 4 seconds of uncompressed sound take up at 22,050 Hz, with 16 bits per sample
+    and one channel?
+base: 10
+solucion: '176400'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Primero los bytes de un segundo.
+  en: First the bytes of one second.
+explicacion:
+  es: 22 050 × 2 × 1 × 4 = 176 400. Ver [[tamano-de-un-sonido]].
+  en: 22,050 × 2 × 1 × 4 = 176,400. See [[tamano-de-un-sonido]].

@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tamano-de-una-imagen
+- multiplos-del-byte
+enunciado:
+  es: ¿Cuántos MiB ocupan, sin comprimir, 3 imágenes de 1024 × 512 píxeles con 24 bits por píxel?
+  en: How many MiB do 3 uncompressed images of 1024 × 512 pixels with 24 bits per pixel take up?
+base: 10
+solucion: '4.5'
+unidad:
+  es: MiB
+  en: MiB
+pistas:
+- es: 1 MiB = 2²⁰ bytes.
+  en: 1 MiB = 2²⁰ bytes.
+explicacion:
+  es: '1024 × 512 × 3 × 3 = 4 718 592 bytes, entre 2²⁰: 4,5 MiB. Ver [[tamano-de-una-imagen]].'
+  en: '1024 × 512 × 3 × 3 = 4,718,592 bytes, divided by 2²⁰: 4.5 MiB. See [[tamano-de-una-imagen]].'

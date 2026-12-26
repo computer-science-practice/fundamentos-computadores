@@ -4,9 +4,9 @@ conceptos:
 - errores-de-la-coma-flotante
 - escribir-en-coma-flotante
 enunciado:
-  es: Suma 1 × 2⁻¹ y 1,001 × 2³ (mantisas en binario) y escribe el resultado en un formato con 1 bit de
+  es: Suma 1,001 × 2³ y 1 × 2⁻¹ (mantisas en binario) y escribe el resultado en un formato con 1 bit de
     signo, 4 de exponente (exceso 7) y 5 de mantisa, con el 1 implícito.
-  en: Add 1 × 2⁻¹ and 1.001 × 2³ (mantissas in binary) and write the result in a format with 1 sign bit,
+  en: Add 1.001 × 2³ and 1 × 2⁻¹ (mantissas in binary) and write the result in a format with 1 sign bit,
     4 exponent bits (excess 7) and 5 mantissa bits, with the implicit 1.
 columnas:
 - S
@@ -21,5 +21,5 @@ pistas:
 - es: 'Iguala los exponentes: mueve la coma del más pequeño.'
   en: 'Make the exponents equal: move the point of the smaller one.'
 explicacion:
-  es: 'Con el mismo exponente, 1 + 10010 = 10011, por 2⁻¹: es 9,5. Ver [[errores-de-la-coma-flotante]].'
-  en: 'With the same exponent, 1 + 10010 = 10011, times 2⁻¹: it is 9.5. See [[errores-de-la-coma-flotante]].'
+  es: 'Con el mismo exponente, 1,001 + 0,0001 = 1,0011, por 2³: es 9,5. Ver [[errores-de-la-coma-flotante]].'
+  en: 'With the same exponent, 1.001 + 0.0001 = 1.0011, times 2³: it is 9.5. See [[errores-de-la-coma-flotante]].'

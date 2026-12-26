@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tamano-de-un-sonido
+enunciado:
+  es: Un sonido de un canal, con 16 bits por muestra, ocupa 480 000 bytes sin comprimir y dura 30 segundos.
+    ¿Con qué frecuencia de muestreo se grabó?
+  en: A one-channel sound, with 16 bits per sample, takes up 480,000 bytes uncompressed and lasts 30 seconds.
+    At which sampling rate was it recorded?
+base: 10
+solucion: '8000'
+unidad:
+  es: Hz
+  en: Hz
+pistas:
+- es: ¿Cuántas muestras hay en total?
+  en: How many samples are there in all?
+explicacion:
+  es: '480000 / 2 = 240000 muestras, entre 30 segundos: 8000 Hz. Ver [[tamano-de-un-sonido]].'
+  en: '480000 / 2 = 240000 samples, divided by 30 seconds: 8000 Hz. See [[tamano-de-un-sonido]].'

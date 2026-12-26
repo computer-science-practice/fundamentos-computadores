@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ascii
+enunciado:
+  es: En ASCII, `A` es el 65. ¿Qué número es `D`?
+  en: In ASCII, `A` is 65. Which number is `D`?
+base: 10
+solucion: '68'
+pistas:
+- es: Las letras van seguidas.
+  en: The letters are consecutive.
+explicacion:
+  es: '`D`: 65 + 3 = 68. Ver [[ascii]].'
+  en: '`D`: 65 + 3 = 68. See [[ascii]].'

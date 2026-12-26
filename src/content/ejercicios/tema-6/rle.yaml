@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- compresion
+enunciado:
+  es: Una fila de una imagen es BBBBNNNNNNBB. Con la codificación por repeticiones, ¿cuántas veces seguidas
+    sale cada color?
+  en: A row of an image is WWWWBBBBBBWW. With run-length encoding, how many times in a row does each colour
+    appear?
+columnas:
+- es: Primer tramo
+  en: First run
+- es: Segundo
+  en: Second
+- es: Tercero
+  en: Third
+filas:
+- - ?4
+  - ?6
+  - ?2
+casillas: dec
+pistas:
+- es: Cuenta hasta que cambie la letra.
+  en: Count until the letter changes.
+explicacion:
+  es: 4B 6N 2B. Ver [[compresion]].
+  en: 4W 6B 2W. See [[compresion]].

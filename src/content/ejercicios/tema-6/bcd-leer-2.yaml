@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- bcd
+enunciado:
+  es: ¿Qué número es 0010 0111 0001 en BCD?
+  en: Which number is 0010 0111 0001 in BCD?
+base: 10
+solucion: '271'
+pistas:
+- es: Cada grupo de 4 bits es una cifra decimal.
+  en: Each group of 4 bits is a decimal digit.
+explicacion:
+  es: 2, 7, 1. Ver [[bcd]].
+  en: 2, 7, 1. See [[bcd]].

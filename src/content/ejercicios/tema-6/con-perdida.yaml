@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compresion
+enunciado:
+  es: ¿Cuál de estos formatos tira parte de la información para ocupar menos?
+  en: Which of these formats throws away part of the information to take up less space?
+opciones:
+- texto:
+    es: JPEG
+    en: JPEG
+  correcta: true
+  porque:
+    es: Quita detalles de la foto que casi no se notan.
+    en: It removes details of the photo that are hardly noticeable.
+- texto:
+    es: ZIP
+    en: ZIP
+  porque:
+    es: Devuelve los archivos exactos.
+    en: It gives back the exact files.
+- texto:
+    es: PNG
+    en: PNG
+  porque:
+    es: Comprime sin perder nada.
+    en: It compresses without losing anything.
+- texto:
+    es: FLAC
+    en: FLAC
+  porque:
+    es: Es de sonido, y sin pérdida.
+    en: It is for sound, and lossless.
+pistas:
+- es: Es el de las fotos de la cámara.
+  en: It is the one for camera photos.
+explicacion:
+  es: Ver [[compresion]].
+  en: See [[compresion]].

@@ -1,0 +1,153 @@
+---
+title: 'Topic 6. Text, images, sound and other codes'
+description: 'How letters, photos and sounds are turned into bits, how much space they take up, and other useful codes: BCD, Gray, parity and compression.'
+sidebar:
+  label: '6. Text, images, sound and other codes'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The greenhouse panel shows a message, "Window open", a photo from the camera and, if something goes wrong, an alarm sounds. None of that is a number, and yet in memory there are only numbers. The solution is always the same: make a **table**
+or a **measurement** that assigns a number to each thing, and have everyone use the same one.
+
+## Text
+
+<Explica concepto="codigo-de-caracteres">
+
+A **character code** is a table that gives a number to each letter, digit and symbol. Writing "sun" in memory means storing three numbers. Reading it properly requires using **the same table** it was written with: otherwise, "niÃ±o" appears where it said "niño".
+
+</Explica>
+
+<Explica concepto="ascii">
+
+**ASCII**, from the 1960s, uses **7 bits**: 128 characters. It is almost always stored in a byte, with a 0 in front. You do not need to know it by heart, but you do need to know how it is ordered:
+
+| Characters | Decimal | Hexadecimal |
+|---|---|---|
+| Space | 32 | 20 |
+| `0` to `9` | 48 to 57 | 30 to 39 |
+| `A` to `Z` | 65 to 90 | 41 to 5A |
+| `a` to `z` | 97 to 122 | 61 to 7A |
+
+The first 32 cannot be seen: they are commands, such as the line break (10).
+
+- The letters are consecutive: if A is 65, E is 65 + 4 = 69.
+- From upper case to lower case there are **32**, a difference of a single bit.
+- The digit `7` **is not the number 7**: it is 55. To get its value, subtract 48.
+
+</Explica>
+
+<Explica concepto="unicode">
+
+In ASCII there is no ñ, no á, no €, and no Greek or Chinese letters. **Unicode** is a single table for all the writing systems of the world, and for emojis: more than 150,000 characters, each with its number, written U+ and in hexadecimal. ñ is U+00F1. The first 128 are **the same as in ASCII**.
+
+</Explica>
+
+<Explica concepto="utf-8">
+
+Unicode says which number each character has; **UTF-8** says how it is stored. It uses **1 to 4 bytes** depending on the character:
+
+| Character | Bytes | In hexadecimal |
+|---|---|---|
+| `A` | 1 | 41 |
+| `ñ` | 2 | C3 B1 |
+| `€` | 3 | E2 82 AC |
+| 😀 | 4 | F0 9F 98 80 |
+
+As ASCII characters take up one byte and are the same, an old text in English is already UTF-8. Today almost the whole web uses it. One consequence: counting bytes is **not** counting letters. "niño" has 4 letters and 5 bytes.
+
+</Explica>
+
+## Images
+
+<Explica concepto="imagen-en-bits">
+
+A photo is divided into a grid of dots, the **pixels**, and the colour of each one is stored. The **resolution** is how many there are: width × height. The **colour depth** is how many bits are given to each one, and with b bits there are 2ᵇ colours.
+
+The usual choice is **RGB**: one byte for red, another for green and another for blue. That is 24 bits and 2²⁴, almost 16.8 million colours. (255, 0, 0) is red; (255, 255, 255), white; (0, 0, 0), black.
+
+</Explica>
+
+<Explica concepto="tamano-de-una-imagen">
+
+Without compression, an image takes up
+
+**width × height × bits per pixel**
+
+**Example.** The greenhouse camera takes photos of 640 × 480 with 24 bits: 307,200 pixels × 3 bytes = **921,600 bytes**, almost 1 MB.
+
+</Explica>
+
+## Sound
+
+<Explica concepto="sonido-en-bits">
+
+Sound is a wave, something analogue. To store it, **its height is measured many times per second**, at equal intervals. Each measurement is a **sample**. There are two decisions:
+
+- The **sampling rate**: how many samples per second, in hertz (Hz). In order not to lose a tone you have to take **more than twice** as many samples as its vibrations per second. The ear reaches about 20,000 Hz, which is why CDs use 44,100.
+- The **bits per sample**: how finely each one is measured. CDs use 16, which give 65,536 heights.
+
+</Explica>
+
+<Explica concepto="tamano-de-un-sonido">
+
+Without compression it takes up
+
+**rate × bits per sample × channels × seconds**
+
+**Example.** One minute in CD quality, in stereo (two channels): 44,100 × 2 bytes × 2 channels = 176,400 bytes per second, and times 60, **10,584,000 bytes**, a little over 10 MB.
+
+</Explica>
+
+## Compressing
+
+<Explica concepto="compresion">
+
+**Compressing** means writing the same with fewer bits, taking advantage of the fact that data repeat.
+
+- **Lossless**: the exact original is recovered. ZIP, PNG, FLAC. It is the only kind that works for a program or a text.
+- **Lossy**: what is hardly noticeable is thrown away. JPEG, MP3. It compresses much more, but what is thrown away does not come back.
+
+The simplest lossless idea is **run-length encoding**: instead of the data, how many times in a row each one appears. WWWWWWBBW is stored as 6W 2B 1W. It works very well with a drawing in flat colours and very badly with a photo, where nothing repeats.
+
+</Explica>
+
+## Other codes
+
+<Explica concepto="bcd">
+
+In **BCD** **each decimal digit is written separately**, with 4 bits. It is handy for digit displays and for not losing decimals with money.
+
+93 in BCD is **1001 0011**. In binary it is 101 1101: not the same. The six combinations from 1010 to 1111 are not used, so BCD needs more bits.
+
+</Explica>
+
+<Explica concepto="codigo-gray">
+
+In **Gray code** two consecutive numbers differ **in a single bit**:
+
+| Number | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| Binary | 000 | 001 | 010 | 011 | 100 | 101 | 110 | 111 |
+| Gray | 000 | 001 | 011 | 010 | 110 | 111 | 101 | 100 |
+
+It is used in rotary knobs and position sensors: in binary, from 011 to 100 all three bits change, and if one arrives an instant earlier a wild number is read. With Gray, at worst the neighbouring number is read. With 2 bits, the order 00, 01, 11, 10 will come back in topic 9.
+
+To build the one with one more bit, write the list with a 0 in front and then **the same list backwards** with a 1 in front.
+
+</Explica>
+
+<Explica concepto="bit-de-paridad">
+
+Data can get damaged on the way. The **parity bit** is an extra bit chosen so that the total number of ones is **even** (even parity) or **odd** (odd parity). The receiver counts them: if it does not match, something has changed.
+
+**Example.** With even parity, 1011001 gets a **0**, because it already has four ones; 1010001 gets a **1**.
+
+It detects an error in **one** bit, or in three. If **two** change, the count matches again and it goes unnoticed. And it does not say which one changed either.
+
+</Explica>
+
+## Practice
+
+The [exercises for topic 6](../../ejercicios/tema-6/) close the first part: now anything can be written with zeros and ones. In the second part come the circuits that do something with them.

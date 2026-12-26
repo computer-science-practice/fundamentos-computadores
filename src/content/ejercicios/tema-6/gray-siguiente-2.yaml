@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- codigo-gray
+enunciado:
+  es: En el código Gray de 4 bits, el 10 es 1111, el 11 es 1110 y el 13 es 1011. ¿Cuál es el 12?
+  en: In 4-bit Gray code, 10 is 1111, 11 is 1110 and 13 is 1011. Which is 12?
+base: 2
+solucion: '1010'
+cifras: 4
+pistas:
+- es: Tiene que diferenciarse en un bit de los dos vecinos.
+  en: It has to differ in one bit from both neighbours.
+explicacion:
+  es: 1110 → 1010 → 1011. Ver [[codigo-gray]].
+  en: 1110 → 1010 → 1011. See [[codigo-gray]].

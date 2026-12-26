@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- bcd
+enunciado:
+  es: El byte 0100 0010, leído como binario, es 66. ¿Y leído como BCD?
+  en: The byte 0100 0010, read as binary, is 66. And read as BCD?
+base: 10
+solucion: '42'
+pistas:
+- es: Sepáralo en dos grupos.
+  en: Split it into two groups.
+explicacion:
+  es: 0100 = 4 y 0010 = 2. Ver [[bcd]].
+  en: 0100 = 4 and 0010 = 2. See [[bcd]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- compresion
+- tamano-de-una-imagen
+enunciado:
+  es: Una foto de 2000 × 1500 píxeles con 24 bits por píxel ocupa, en JPEG, 750 000 bytes. ¿Cuántas veces
+    menos que sin comprimir?
+  en: A photo of 2000 × 1500 pixels with 24 bits per pixel takes up 750,000 bytes in JPEG. How many times
+    less than uncompressed?
+base: 10
+solucion: '12'
+pistas:
+- es: Calcula primero lo que ocuparía sin comprimir.
+  en: First work out what it would take up uncompressed.
+explicacion:
+  es: '2000 × 1500 × 3 = 9 000 000 bytes, entre 750 000: 12. Ver [[compresion]].'
+  en: '2000 × 1500 × 3 = 9,000,000 bytes, divided by 750,000: 12. See [[compresion]].'

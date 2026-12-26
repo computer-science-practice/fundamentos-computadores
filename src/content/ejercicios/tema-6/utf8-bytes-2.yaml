@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- utf-8
+enunciado:
+  es: ¿Cuántos bytes ocupa "5 €" en UTF-8? Las letras con tilde ocupan 2 bytes y el €, 3.
+  en: How many bytes does "5 €" take up in UTF-8? Accented letters take up 2 bytes and €, 3.
+base: 10
+solucion: '5'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Los caracteres del ASCII, espacio incluido, ocupan uno.
+  en: ASCII characters, including the space, take up one.
+explicacion:
+  es: Tiene 3 caracteres y 5 bytes. Ver [[utf-8]].
+  en: It has 3 characters and 5 bytes. See [[utf-8]].

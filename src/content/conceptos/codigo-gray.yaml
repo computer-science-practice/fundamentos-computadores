@@ -1,0 +1,9 @@
+nombre: { es: "Código Gray", en: "Gray code" }
+tipo: definicion
+definicion:
+  es: "Código en que dos números seguidos se diferencian en un solo bit."
+  en: "Code in which two consecutive numbers differ in a single bit."
+ejemplo:
+  es: "Con 2 bits: 00, 01, 11, 10."
+  en: "With 2 bits: 00, 01, 11, 10."
+relacionados: [binario]

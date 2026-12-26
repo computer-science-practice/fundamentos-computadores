@@ -1,0 +1,12 @@
+nombre: { es: "UTF-8", en: "UTF-8" }
+tipo: definicion
+definicion:
+  es: "Forma de guardar Unicode con 1 a 4 bytes por carácter. Los del ASCII ocupan uno."
+  en: "Way of storing Unicode with 1 to 4 bytes per character. ASCII ones take up one."
+ejemplo:
+  es: "\"niño\" ocupa 5 bytes: la ñ, dos."
+  en: "\"niño\" takes up 5 bytes: ñ takes two."
+relacionados: [unicode, byte]
+errores:
+  - es: "Suponer que cada letra es un byte."
+    en: "Assuming that each letter is one byte."

@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-un-sonido
+enunciado:
+  es: ¿Cuántos bytes ocupan, sin comprimir, 10 segundos de sonido a 8000 Hz, con 8 bits por muestra y
+    un canal?
+  en: How many bytes do 10 seconds of uncompressed sound take up at 8000 Hz, with 8 bits per sample and
+    one channel?
+base: 10
+solucion: '80000'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Primero los bytes de un segundo.
+  en: First the bytes of one second.
+explicacion:
+  es: 8000 × 1 × 1 × 10 = 80 000. Ver [[tamano-de-un-sonido]].
+  en: 8000 × 1 × 1 × 10 = 80,000. See [[tamano-de-un-sonido]].

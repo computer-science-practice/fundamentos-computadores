@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tamano-de-un-sonido
+enunciado:
+  es: ¿Cuántos bytes ocupan, sin comprimir, 5 segundos de sonido a 44 100 Hz, con 16 bits por muestra
+    y dos canales?
+  en: How many bytes do 5 seconds of uncompressed sound take up at 44,100 Hz, with 16 bits per sample
+    and two channels?
+base: 10
+solucion: '882000'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Primero los bytes de un segundo.
+  en: First the bytes of one second.
+explicacion:
+  es: 44 100 × 2 × 2 × 5 = 882 000. Ver [[tamano-de-un-sonido]].
+  en: 44,100 × 2 × 2 × 5 = 882,000. See [[tamano-de-un-sonido]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- codigo-gray
+enunciado:
+  es: ¿Qué tiene de especial el código Gray?
+  en: What is special about Gray code?
+opciones:
+- texto:
+    es: Descubre los errores de transmisión
+    en: It detects transmission errors
+  porque:
+    es: Eso lo hace la paridad.
+    en: Parity does that.
+- texto:
+    es: De un número al siguiente cambia un solo bit
+    en: From one number to the next a single bit changes
+  correcta: true
+  porque:
+    es: Así una lectura a medias no da un disparate.
+    en: That way a reading made halfway does not give nonsense.
+- texto:
+    es: Sirve para sumar más deprisa
+    en: It makes adding faster
+  porque:
+    es: 'Al revés: no se puede sumar por columnas.'
+    en: 'The opposite: you cannot add by columns.'
+- texto:
+    es: Usa menos bits que el binario
+    en: It uses fewer bits than binary
+  porque:
+    es: Usa los mismos.
+    en: It uses the same number.
+pistas:
+- es: Mira la lista 00, 01, 11, 10.
+  en: Look at the list 00, 01, 11, 10.
+explicacion:
+  es: Ver [[codigo-gray]].
+  en: See [[codigo-gray]].

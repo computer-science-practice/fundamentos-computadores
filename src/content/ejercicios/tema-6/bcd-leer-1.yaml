@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- bcd
+enunciado:
+  es: ¿Qué número es 0101 1000 en BCD?
+  en: Which number is 0101 1000 in BCD?
+base: 10
+solucion: '58'
+pistas:
+- es: Cada grupo de 4 bits es una cifra decimal.
+  en: Each group of 4 bits is a decimal digit.
+explicacion:
+  es: 5, 8. Ver [[bcd]].
+  en: 5, 8. See [[bcd]].

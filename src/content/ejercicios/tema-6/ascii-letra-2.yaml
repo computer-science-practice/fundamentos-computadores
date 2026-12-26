@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ascii
+enunciado:
+  es: En ASCII, `A` es el 65. ¿Qué número es `M`?
+  en: In ASCII, `A` is 65. Which number is `M`?
+base: 10
+solucion: '77'
+pistas:
+- es: Las letras van seguidas.
+  en: The letters are consecutive.
+explicacion:
+  es: '`M`: 65 + 12 = 77. Ver [[ascii]].'
+  en: '`M`: 65 + 12 = 77. See [[ascii]].'

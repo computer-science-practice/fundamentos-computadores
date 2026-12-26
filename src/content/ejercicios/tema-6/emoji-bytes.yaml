@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- utf-8
+enunciado:
+  es: Un mensaje de 20 caracteres tiene 17 del ASCII, dos "ó" y un emoji de los que ocupan 4 bytes. ¿Cuántos
+    bytes ocupa en UTF-8?
+  en: A message of 20 characters has 17 from ASCII, two "ó" and one emoji of the kind that takes up 4 bytes.
+    How many bytes does it take up in UTF-8?
+base: 10
+solucion: '25'
+unidad:
+  es: bytes
+  en: bytes
+pistas:
+- es: Cada "ó" ocupa 2 bytes.
+  en: Each "ó" takes up 2 bytes.
+explicacion:
+  es: 17 + 2 × 2 + 4 = 25. Ver [[utf-8]].
+  en: 17 + 2 × 2 + 4 = 25. See [[utf-8]].

@@ -1,0 +1,12 @@
+nombre: { es: "ASCII", en: "ASCII" }
+tipo: definicion
+definicion:
+  es: "Código de caracteres de 7 bits, con 128 caracteres: letras sin tilde, cifras, signos y órdenes."
+  en: "7-bit character code, with 128 characters: letters without accents, digits, symbols and commands."
+ejemplo:
+  es: "`0` = 48, `A` = 65, `a` = 97"
+  en: "`0` = 48, `A` = 65, `a` = 97"
+relacionados: [codigo-de-caracteres, unicode]
+errores:
+  - es: "Confundir la cifra `7`, que es el 55, con el número 7."
+    en: "Confusing the digit `7`, which is 55, with the number 7."
