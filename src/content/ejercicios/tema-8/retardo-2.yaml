@@ -1,0 +1,29 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- retardo
+enunciado:
+  es: Cada NOT tarda 1 ns y cada una de las demás puertas, 2 ns. ¿Cuál es el retardo del circuito?
+  en: Each NOT takes 1 ns and each of the other gates, 2 ns. What is the delay of the circuit?
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      f: a'b + c
+    salidas:
+    - f
+base: 10
+solucion: '5'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Busca el camino más lento de una entrada a la salida.
+  en: Look for the slowest path from an input to the output.
+explicacion:
+  es: 'El camino más lento pasa por NOT, AND, OR: 1 + 2 + 2 = 5 ns. Ver [[retardo]].'
+  en: 'The slowest path goes through NOT, AND, OR: 1 + 2 + 2 = 5 ns. See [[retardo]].'

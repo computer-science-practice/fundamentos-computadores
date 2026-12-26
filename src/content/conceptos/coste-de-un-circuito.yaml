@@ -1,0 +1,6 @@
+nombre: { es: "Coste de un circuito", en: "Cost of a circuit" }
+tipo: definicion
+definicion:
+  es: "Número de puertas que necesita. Lo que se repite se construye una sola vez."
+  en: "Number of gates it needs. What is repeated is built only once."
+relacionados: [construir-un-circuito, simplificar-con-leyes]

@@ -1,0 +1,9 @@
+nombre: { es: "Todo con NAND", en: "Everything with NAND" }
+tipo: regla
+definicion:
+  es: "Con puertas NAND se hace cualquier circuito, porque con ellas se hacen NOT, AND y OR. Con NOR también."
+  en: "Any circuit can be made with NAND gates, because NOT, AND and OR can be made with them. With NOR too."
+ejemplo:
+  es: "a' = (aa)'; a + b = (a'b')'"
+  en: "a' = (aa)'; a + b = (a'b')'"
+relacionados: [nand-y-nor, leyes-de-de-morgan]

@@ -1,0 +1,4 @@
+tipo: circuito
+variables: [a, b, c, d]
+funciones: { f: "((ab)'(cd)')'" }
+negadas: true

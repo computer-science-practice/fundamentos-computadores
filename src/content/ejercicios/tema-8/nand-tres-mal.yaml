@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- puertas-de-varias-entradas
+enunciado:
+  es: ¿Qué función sale de un NAND de a y b seguido de otro NAND con c?
+  en: Which function comes out of a NAND of a and b followed by another NAND with c?
+opciones:
+- texto:
+    es: abc
+    en: abc
+  porque:
+    es: 'Son dos negaciones, pero no se anulan: están en sitios distintos.'
+    en: 'There are two negations, but they do not cancel out: they are in different places.'
+- texto:
+    es: ab + c'
+    en: ab + c'
+  correcta: true
+  porque:
+    es: ((ab)'c)' = ab + c'.
+    en: ((ab)'c)' = ab + c'.
+- texto:
+    es: a'b' + c'
+    en: a'b' + c'
+  porque:
+    es: 'El primer NAND queda negado entero: ab.'
+    en: 'The first NAND is negated as a whole: ab.'
+- texto:
+    es: (abc)'
+    en: (abc)'
+  porque:
+    es: Eso es un solo NAND de tres entradas.
+    en: That is a single three-input NAND.
+pistas:
+- es: Escríbelo y aplica De Morgan.
+  en: Write it and apply De Morgan.
+explicacion:
+  es: Ver [[puertas-de-varias-entradas]].
+  en: See [[puertas-de-varias-entradas]].

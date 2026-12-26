@@ -1,0 +1,60 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- nand-universal
+- analizar-un-circuito
+enunciado:
+  es: Todas las puertas son NAND. Completa la tabla y verás qué función es f.
+  en: All the gates are NAND. Complete the table and you will see which function f is.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    funciones:
+      x: (ab)'
+      y: (xa)'
+      z: (xb)'
+      f: (yz)'
+    salidas:
+    - f
+    negadas: true
+columnas:
+- a
+- b
+- x
+- y
+- z
+- f
+filas:
+- - '0'
+  - '0'
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+- - '0'
+  - '1'
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+- - '1'
+  - '0'
+  - ?1
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+  - ?0
+pistas:
+- es: x = (ab)', y = (xa)', z = (xb)' y f = (yz)'.
+  en: x = (ab)', y = (xa)', z = (xb)' and f = (yz)'.
+explicacion:
+  es: 'f = a ⊕ b: un XOR con cuatro NAND. Ver [[nand-universal]].'
+  en: 'f = a ⊕ b: an XOR with four NANDs. See [[nand-universal]].'

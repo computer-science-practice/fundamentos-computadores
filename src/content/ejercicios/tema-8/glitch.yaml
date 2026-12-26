@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- retardo
+- cronograma
+enunciado:
+  es: f = a + a' debería valer siempre 1. El NOT tarda 1 ns. ¿Qué puede pasar cuando a baja de 1 a 0?
+  en: f = a + a' should always be 1. The NOT takes 1 ns. What may happen when a goes from 1 to 0?
+opciones:
+- texto:
+    es: Que f baje a 0 un instante y vuelva a 1
+    en: f drops to 0 for an instant and returns to 1
+  correcta: true
+  porque:
+    es: Durante 1 ns, a y a' son 0.
+    en: For 1 ns, both a and a' are 0.
+- texto:
+    es: Que f se quede en 0 para siempre
+    en: f stays at 0 for ever
+  porque:
+    es: En cuanto contesta el NOT, vuelve a 1.
+    en: As soon as the NOT answers, it returns to 1.
+- texto:
+    es: 'Nada: a + a'' = 1 siempre'
+    en: 'Nothing: a + a'' = 1 always'
+  porque:
+    es: Es verdad en el papel, pero el NOT llega tarde.
+    en: It is true on paper, but the NOT arrives late.
+- texto:
+    es: Que f suba a 2 un instante
+    en: f rises to 2 for an instant
+  porque:
+    es: Solo hay ceros y unos.
+    en: There are only zeros and ones.
+pistas:
+- es: ¿Cuánto vale a' justo después del cambio?
+  en: What is a' right after the change?
+explicacion:
+  es: Por eso no se mira la salida hasta que pasa el [[retardo]].
+  en: That is why the output is not looked at until the [[retardo]] has passed.

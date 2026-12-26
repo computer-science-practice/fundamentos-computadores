@@ -1,0 +1,13 @@
+nombre: { es: "Retardo", en: "Delay" }
+tipo: definicion
+definicion:
+  es: "Tiempo que tarda una puerta en contestar. El de un circuito es el de su camino más largo."
+  en: "Time a gate takes to answer. That of a circuit is the one of its longest path."
+ejemplo:
+  es: "AND, NOT y AND, con 2, 1 y 2: 5 unidades."
+  en: "AND, NOT and AND, with 2, 1 and 2: 5 units."
+alias: { es: ["camino crítico"], en: ["critical path"] }
+relacionados: [circuito-de-dos-niveles]
+errores:
+  - es: "Sumar los retardos de todas las puertas."
+    en: "Adding the delays of all the gates."

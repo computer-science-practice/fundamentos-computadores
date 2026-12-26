@@ -1,0 +1,11 @@
+tipo: circuito
+descripcion: "Los símbolos de las puertas. Arriba: AND, con el lado de salida redondo; OR, con el lado de entrada curvo y la salida en punta; NOT, un triángulo con una bolita. Abajo: NAND, NOR y XNOR, que son AND, OR y XOR con una bolita en la salida; XOR, un OR con otra curva delante.|The gate symbols. Above: AND, with a round output side; OR, with a curved input side and a pointed output; NOT, a triangle with a bubble. Below: NAND, NOR and XNOR, which are AND, OR and XOR with a bubble at the output; XOR, an OR with another curve in front."
+piezas:
+  a: { tipo: and, nombre: AND, en: [0, 0] }
+  b: { tipo: or, nombre: OR, en: [1, 0] }
+  c: { tipo: xor, nombre: XOR, en: [2, 0] }
+  g: { tipo: not, nombre: NOT, en: [3, 0] }
+  d: { tipo: nand, nombre: NAND, en: [0, 3] }
+  e: { tipo: nor, nombre: NOR, en: [1, 3] }
+  f: { tipo: xnor, nombre: XNOR, en: [2, 3] }
+cables: []

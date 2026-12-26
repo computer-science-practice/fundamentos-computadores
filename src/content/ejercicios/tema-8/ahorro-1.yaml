@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- coste-de-un-circuito
+- simplificar-con-leyes
+enunciado:
+  es: ¿Cuántas puertas (NOT, AND y OR) se ahorran al simplificar f = ab'c' + ab'c + abc' + abc hasta una
+    suma mínima antes de construirla?
+  en: How many gates (NOT, AND and OR) are saved by simplifying f = ab'c' + ab'c + abc' + abc to a minimal
+    sum before building it?
+base: 10
+solucion: '7'
+pistas:
+- es: Cuenta las de antes, con cada NOT una sola vez, y las de después.
+  en: Count the ones before, with each NOT only once, and the ones after.
+explicacion:
+  es: 'Antes, 7. Simplificada, f = a: 0. Se ahorran 7. Ver [[coste-de-un-circuito]].'
+  en: 'Before, 7. Simplified, f = a: 0. That saves 7. See [[coste-de-un-circuito]].'

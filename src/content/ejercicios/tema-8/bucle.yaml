@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-combinacional
+enunciado:
+  es: La salida de una puerta vuelve, por un cable, a una de sus entradas. ¿Es un circuito combinacional?
+  en: The output of a gate goes back, through a wire, to one of its inputs. Is it a combinational circuit?
+opciones:
+- texto:
+    es: Sí, si la puerta es un AND o un OR
+    en: Yes, if the gate is an AND or an OR
+  porque:
+    es: 'La puerta da igual: importa la vuelta.'
+    en: 'The gate does not matter: the loop does.'
+- texto:
+    es: Sí, pero tarda el doble
+    en: Yes, but it takes twice as long
+  porque:
+    es: No es cuestión de retardo.
+    en: It is not a matter of delay.
+- texto:
+    es: 'No: puede depender del valor de antes'
+    en: 'No: it may depend on the earlier value'
+  correcta: true
+  porque:
+    es: Con vueltas aparece la memoria.
+    en: With loops, memory appears.
+- texto:
+    es: Sí, siempre que tenga una sola salida
+    en: Yes, as long as it has a single output
+  porque:
+    es: El número de salidas no importa.
+    en: The number of outputs does not matter.
+pistas:
+- es: ¿Basta con saber las entradas de ahora?
+  en: Is knowing the current inputs enough?
+explicacion:
+  es: Así se construye la memoria, que llega en el tema 12. Ver [[circuito-combinacional]].
+  en: That is how memory is built, which comes in topic 12. See [[circuito-combinacional]].

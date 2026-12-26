@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: media
+conceptos:
+- circuito-de-dos-niveles
+- suma-de-productos-con-nand
+enunciado:
+  es: En cierta tecnología un NAND tarda 1 ns, y un AND o un OR, 2 ns. ¿Cuánto tiempo se gana al pasar
+    a NAND un circuito de dos niveles, sin contar los NOT?
+  en: In a certain technology a NAND takes 1 ns, and an AND or an OR, 2 ns. How much time is gained by
+    converting a two-level circuit to NAND, not counting the NOTs?
+base: 10
+solucion: '2'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Cada camino pasa por dos puertas.
+  en: Each path goes through two gates.
+explicacion:
+  es: De 2 + 2 = 4 ns a 1 + 1 = 2 ns. Ver [[suma-de-productos-con-nand]].
+  en: From 2 + 2 = 4 ns to 1 + 1 = 2 ns. See [[suma-de-productos-con-nand]].

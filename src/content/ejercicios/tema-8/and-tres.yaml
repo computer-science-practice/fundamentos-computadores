@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- puertas-de-varias-entradas
+enunciado:
+  es: Un AND de tres entradas recibe 1, 1 y 0. ¿Qué sale?
+  en: A three-input AND receives 1, 1 and 0. What comes out?
+base: 2
+solucion: '0'
+cifras: 1
+pistas:
+- es: ¿Son 1 todas?
+  en: Are they all 1?
+explicacion:
+  es: Basta un 0 para que el AND dé 0. Ver [[puertas-de-varias-entradas]].
+  en: One 0 is enough for the AND to give 0. See [[puertas-de-varias-entradas]].

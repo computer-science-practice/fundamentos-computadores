@@ -1,0 +1,131 @@
+---
+title: 'Tema 8. Puertas lógicas'
+description: 'Los símbolos de las puertas, cómo se lee un circuito, cómo se construye y por qué basta con puertas NAND.'
+sidebar:
+  label: '8. Puertas lógicas'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Las expresiones del tema 7 se pueden **construir**. Cada operación es una pequeña pieza hecha con transistores: le entran unos y ceros en forma de tensiones y sale el resultado.
+
+## Las puertas
+
+<Explica concepto="puerta-logica">
+
+Una **puerta lógica** es un circuito que hace una operación lógica. Las entradas se dibujan a la izquierda y la salida, a la derecha.
+
+<Diagrama nombre="tema-8/puertas" />
+
+Arriba, AND (ab), OR (a + b), XOR (a ⊕ b) y NOT (a'). Abajo, NAND, NOR y XNOR. La **bolita** significa siempre lo mismo: negado.
+
+</Explica>
+
+<Explica concepto="puertas-de-varias-entradas">
+
+Las puertas AND, OR, NAND, NOR y XOR pueden tener **más de dos entradas**. AND vale 1 si **todas** son 1; OR, si hay **alguna**; XOR, si los unos son **impares**. NAND y NOR niegan el resultado del final: NAND de a, b y c es (abc)'.
+
+Con AND y OR da igual poner una de tres entradas que dos de dos en fila. Con NAND no: ((ab)'c)' no es (abc)'.
+
+</Explica>
+
+## Del circuito a la función
+
+<Explica concepto="circuito-combinacional">
+
+En un **circuito combinacional** la salida depende **solo de las entradas de ese momento**. No recuerda nada. Para eso no puede haber vueltas: ningún cable lleva la salida de una puerta de vuelta hacia sus propias entradas.
+
+</Explica>
+
+<Explica concepto="analizar-un-circuito">
+
+**Analizar** un circuito es averiguar qué función hace. Se va de izquierda a derecha escribiendo en cada cable la expresión que lleva.
+
+<Diagrama nombre="tema-8/analizar" />
+
+- x = ab
+- y = b + c
+- después del NOT, x' = (ab)'
+- **f = (ab)'(b + c)**
+
+Con la expresión ya se puede hacer la tabla o simplificar: f = (a' + b')(b + c) = a'b + a'c + b'c, y a'c sobra: f = a'b + b'c. El punto negro indica que dos cables están unidos; si se cruzan sin punto, no.
+
+</Explica>
+
+## De la función al circuito
+
+<Explica concepto="construir-un-circuito">
+
+Para **construir** el circuito de una expresión se pone una puerta por cada operación, en el mismo orden en que se calcularía: primero las negaciones, después los productos y al final las sumas.
+
+**Ejemplo.** La ventana del invernadero, v = cl' + b:
+
+<Diagrama nombre="tema-8/ventana" />
+
+Desde una frase, el camino completo es: frase → tabla o expresión → simplificar → circuito.
+
+</Explica>
+
+<Explica concepto="coste-de-un-circuito">
+
+Simplificar ahorra piezas. Una forma sencilla de comparar es **contar puertas**; lo que se repite se hace una sola vez y se reparte.
+
+**Ejemplo.** La forma canónica de la ventana, c'l'b + c'lb + cl'b' + cl'b + clb, necesita 9 puertas: 3 NOT, 5 AND y un OR. cl' + b, solo **3**.
+
+</Explica>
+
+<Explica concepto="circuito-de-dos-niveles">
+
+Una suma de productos da un **circuito de dos niveles**: una fila de AND y, detrás, un OR. Las negaciones de las variables no se cuentan como nivel, porque muchas veces ya están disponibles. Es una forma rápida, y vale para **cualquier** función.
+
+</Explica>
+
+## El tiempo
+
+<Explica concepto="retardo">
+
+Una puerta no contesta al instante: tarda unas milésimas o centésimas de nanosegundo. Es su **retardo**. El de un circuito es el de su **camino más largo**, porque hay que esperar a la última señal.
+
+**Ejemplo.** En el circuito de analizar, con 2 unidades por cada AND y OR y 1 por cada NOT, el camino de arriba es AND, NOT y AND: 2 + 1 + 2 = **5**. El de abajo, OR y AND: 4. El circuito tarda 5.
+
+</Explica>
+
+<Explica concepto="cronograma">
+
+Un **cronograma** dibuja cómo cambian las señales con el tiempo: abajo es 0 y arriba, 1. Aquí, f = a + b, sin contar el retardo:
+
+<Diagrama nombre="tema-8/cronograma" />
+
+Para completarlo se mira instante por instante, como si cada uno fuera una fila de la tabla.
+
+</Explica>
+
+## Solo con NAND
+
+<Explica concepto="nand-universal">
+
+Con puertas **NAND** se puede hacer **todo**, y con NOR también. Interesa porque son las más baratas de fabricar: un AND de verdad suele ser un NAND seguido de un NOT.
+
+- NOT: a' = (aa)', las dos entradas unidas.
+- AND: ab = ((ab)')', un NAND y otro que lo niega.
+- OR: a + b = (a'b')', por De Morgan: negar las dos entradas y un NAND.
+
+</Explica>
+
+<Explica concepto="suma-de-productos-con-nand">
+
+Una suma de productos pasa a NAND sin tocar el dibujo: **se cambian todas las puertas por NAND**, los AND y el OR. Es De Morgan:
+
+ab + cd = ((ab)'(cd)')'
+
+<Diagrama nombre="tema-8/nand" />
+
+Si un producto tiene una sola variable, llega directa al OR y hay que **negarla**: ab + c = ((ab)'c')'.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 8](../../ejercicios/tema-8/) hay que leer circuitos, elegir el que corresponde a una función, contar puertas, medir retardos y pasar a NAND.

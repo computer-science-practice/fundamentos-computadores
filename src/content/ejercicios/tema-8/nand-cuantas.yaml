@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- suma-de-productos-con-nand
+- coste-de-un-circuito
+enunciado:
+  es: f = a'b + bc' + d se construye solo con puertas NAND, del número de entradas que haga falta, y las
+    variables solo están sin negar. ¿Cuántas puertas NAND hacen falta?
+  en: f = a'b + bc' + d is built only with NAND gates, with as many inputs as needed, and the variables
+    are only available without negation. How many NAND gates are needed?
+base: 10
+solucion: '6'
+pistas:
+- es: Un NAND por negación, uno por producto y el del final. Cuidado con d.
+  en: One NAND per negation, one per product and the final one. Careful with d.
+explicacion:
+  es: a', c' y d' son 3; a'b y bc', 2; y el final, 1. f = ((a'b)'(bc')'d')'. Ver [[suma-de-productos-con-nand]].
+  en: a', c' and d' are 3; a'b and bc', 2; and the final one, 1. f = ((a'b)'(bc')'d')'. See [[suma-de-productos-con-nand]].

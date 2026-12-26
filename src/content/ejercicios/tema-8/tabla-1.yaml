@@ -1,0 +1,41 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- analizar-un-circuito
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla del circuito.
+  en: Complete the table of the circuit.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    funciones:
+      f: (a'b)'
+    salidas:
+    - f
+columnas:
+- a
+- b
+- f
+filas:
+- - '0'
+  - '0'
+  - ?1
+- - '0'
+  - '1'
+  - ?0
+- - '1'
+  - '0'
+  - ?1
+- - '1'
+  - '1'
+  - ?1
+pistas:
+- es: Saca antes la expresión.
+  en: Get the expression first.
+explicacion:
+  es: f = (a'b)'. Ver [[analizar-un-circuito]].
+  en: f = (a'b)'. See [[analizar-un-circuito]].

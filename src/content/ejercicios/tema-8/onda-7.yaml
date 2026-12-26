@@ -1,0 +1,63 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- cronograma
+enunciado:
+  es: Completa el cronograma de f = a ⊕ b ⊕ c, sin contar el retardo.
+  en: Complete the timing diagram of f = a ⊕ b ⊕ c, ignoring the delay.
+columnas:
+- es: Señal
+  en: Signal
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - a
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+- - b
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '0'
+- - c
+  - '1'
+  - '0'
+  - '0'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+- - f
+  - ?1
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+onda: true
+titulos: true
+pistas:
+- es: Cada instante es una fila de la tabla de verdad.
+  en: Each instant is a row of the truth table.
+explicacion:
+  es: 'f = a ⊕ b ⊕ c: 1 1 1 1 0 1 0 1. Ver [[cronograma]].'
+  en: 'f = a ⊕ b ⊕ c: 1 1 1 1 0 1 0 1. See [[cronograma]].'

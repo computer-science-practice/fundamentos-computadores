@@ -1,0 +1,27 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: ¿Cuánto vale la salida con a = 0, b = 1 y c = 0?
+  en: What is the output with a = 0, b = 1 and c = 0?
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      f: a'b + c
+    salidas:
+    - f
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Escribe el valor de cada cable, de izquierda a derecha.
+  en: Write the value of each wire, from left to right.
+explicacion:
+  es: f = 1. Ver [[analizar-un-circuito]].
+  en: f = 1. See [[analizar-un-circuito]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- puerta-logica
+enunciado:
+  es: ¿Qué puerta deja pasar un dato d cuando k = 1 y da 0 cuando k = 0?
+  en: Which gate lets a data bit d through when k = 1 and gives 0 when k = 0?
+opciones:
+- texto:
+    es: XOR
+    en: XOR
+  porque:
+    es: Con k = 1 niega d.
+    en: With k = 1 it negates d.
+- texto:
+    es: OR
+    en: OR
+  porque:
+    es: Con k = 1 da siempre 1.
+    en: With k = 1 it always gives 1.
+- texto:
+    es: AND
+    en: AND
+  correcta: true
+  porque:
+    es: d · 1 = d y d · 0 = 0.
+    en: d · 1 = d and d · 0 = 0.
+- texto:
+    es: NOR
+    en: NOR
+  porque:
+    es: Con k = 1 da siempre 0.
+    en: With k = 1 it always gives 0.
+pistas:
+- es: Prueba k = 0 en cada una.
+  en: Try k = 0 in each one.
+explicacion:
+  es: Ver [[puerta-logica]].
+  en: See [[puerta-logica]].

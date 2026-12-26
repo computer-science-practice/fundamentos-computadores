@@ -1,0 +1,9 @@
+nombre: { es: "Analizar un circuito", en: "Analysing a circuit" }
+tipo: metodo
+definicion:
+  es: "Escribir, de izquierda a derecha, la expresión que lleva cada cable hasta llegar a la salida."
+  en: "Write, from left to right, the expression each wire carries until you reach the output."
+ejemplo:
+  es: "x = ab, y = b + c, f = x'y = (ab)'(b + c)"
+  en: "x = ab, y = b + c, f = x'y = (ab)'(b + c)"
+relacionados: [construir-un-circuito, tabla-de-verdad]

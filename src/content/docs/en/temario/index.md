@@ -20,7 +20,7 @@ A full explanation of each topic in the subject.
 ## Combinational circuits
 
 7. [Boolean algebra and logic functions](tema-7/)
-8. Logic gates
+8. [Logic gates](tema-8/)
 9. Simplifying with Karnaugh maps
 10. Blocks that select and encode
 11. Blocks that compute

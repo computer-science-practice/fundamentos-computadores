@@ -1,0 +1,71 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerta-logica
+enunciado:
+  es: ¿Qué función hace esta puerta?
+  en: Which function does this gate compute?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Una puerta NOR|A NOR gate
+    piezas:
+      a:
+        tipo: entrada
+        nombre: a
+        en:
+        - 0
+        - 0
+      b:
+        tipo: entrada
+        nombre: b
+        en:
+        - 0
+        - 2
+      g:
+        tipo: nor
+        en:
+        - 1
+        - 0.5
+      s:
+        tipo: salida
+        nombre: f
+        en:
+        - 2
+        - 1
+    cables:
+    - a > g.1
+    - b > g.2
+    - g.q > s
+opciones:
+- texto:
+    es: (a + b)'
+    en: (a + b)'
+  correcta: true
+  porque:
+    es: Es una puerta NOR.
+    en: It is an NOR gate.
+- texto:
+    es: a'b' + ab
+    en: a'b' + ab
+  porque:
+    es: Eso es un XNOR.
+    en: That is an XNOR.
+- texto:
+    es: (ab)'
+    en: (ab)'
+  porque:
+    es: Eso es un NAND, con la entrada recta.
+    en: That is a NAND, with a straight input side.
+- texto:
+    es: a + b
+    en: a + b
+  porque:
+    es: Falta la bolita.
+    en: The bubble is missing.
+pistas:
+- es: Mira el lado de las entradas y si lleva bolita.
+  en: Look at the input side and whether it has a bubble.
+explicacion:
+  es: Ver [[puerta-logica]].
+  en: See [[puerta-logica]].

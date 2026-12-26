@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-productos-con-nand
+enunciado:
+  es: Al pasar ab + c a puertas NAND, ¿qué hay que hacer con c?
+  en: When converting ab + c to NAND gates, what must be done with c?
+opciones:
+- texto:
+    es: Multiplicarla por b
+    en: Multiply it by b
+  porque:
+    es: Cambiaría la función.
+    en: It would change the function.
+- texto:
+    es: Negarla antes de la última puerta
+    en: Negate it before the last gate
+  correcta: true
+  porque:
+    es: ((ab)'c')' = ab + c.
+    en: ((ab)'c')' = ab + c.
+- texto:
+    es: Ponerla en la primera puerta
+    en: Put it in the first gate
+  porque:
+    es: Saldría (abc)'.
+    en: You would get (abc)'.
+- texto:
+    es: 'Nada: entra tal cual'
+    en: 'Nothing: it goes in as it is'
+  porque:
+    es: ((ab)'c)' es ab + c'.
+    en: ((ab)'c)' is ab + c'.
+pistas:
+- es: Escribe la expresión y aplica De Morgan.
+  en: Write the expression and apply De Morgan.
+explicacion:
+  es: Ver [[suma-de-productos-con-nand]].
+  en: See [[suma-de-productos-con-nand]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- construir-un-circuito
+enunciado:
+  es: Una alarma suena si está armada (a) y se abre la puerta (p) o la ventana (v). ¿Qué circuito es?
+  en: An alarm sounds if it is armed (a) and the door (p) or the window (v) is opened. Which circuit is
+    it?
+opciones:
+- texto:
+    es: Un AND de a y p, y su salida a un OR con v
+    en: An AND of a and p, and its output to an OR with v
+  porque:
+    es: 'ap + v: la ventana sonaría sin armar.'
+    en: 'ap + v: the window would sound without being armed.'
+- texto:
+    es: Un AND de p y v, y su salida a un OR con a
+    en: An AND of p and v, and its output to an OR with a
+  porque:
+    es: Sonaría solo con armarla.
+    en: It would sound just by arming it.
+- texto:
+    es: Un OR de p y v, y su salida a un AND con a
+    en: An OR of p and v, and its output to an AND with a
+  correcta: true
+  porque:
+    es: a(p + v).
+    en: a(p + v).
+- texto:
+    es: Un AND de las tres
+    en: An AND of all three
+  porque:
+    es: Habría que abrir puerta y ventana.
+    en: Both door and window would have to be opened.
+pistas:
+- es: Escribe la función con paréntesis.
+  en: Write the function with parentheses.
+explicacion:
+  es: Ver [[construir-un-circuito]].
+  en: See [[construir-un-circuito]].

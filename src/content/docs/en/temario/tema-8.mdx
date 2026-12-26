@@ -1,0 +1,131 @@
+---
+title: 'Topic 8. Logic gates'
+description: 'The gate symbols, how to read a circuit, how to build one and why NAND gates are enough.'
+sidebar:
+  label: '8. Logic gates'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The expressions from topic 7 can be **built**. Each operation is a small part made with transistors: ones and zeros go in as voltages and the result comes out.
+
+## The gates
+
+<Explica concepto="puerta-logica">
+
+A **logic gate** is a circuit that performs a logic operation. The inputs are drawn on the left and the output on the right.
+
+<Diagrama nombre="tema-8/puertas" />
+
+Above, AND (ab), OR (a + b), XOR (a ⊕ b) and NOT (a'). Below, NAND, NOR and XNOR. The **bubble** always means the same: negated.
+
+</Explica>
+
+<Explica concepto="puertas-de-varias-entradas">
+
+AND, OR, NAND, NOR and XOR gates can have **more than two inputs**. AND is 1 if **all** are 1; OR, if there is **any**; XOR, if the number of ones is **odd**. NAND and NOR negate the final result: NAND of a, b and c is (abc)'.
+
+With AND and OR it makes no difference whether you use one gate with three inputs or two with two in a row. With NAND it does: ((ab)'c)' is not (abc)'.
+
+</Explica>
+
+## From the circuit to the function
+
+<Explica concepto="circuito-combinacional">
+
+In a **combinational circuit** the output depends **only on the inputs at that moment**. It remembers nothing. For that there must be no loops: no wire takes the output of a gate back to its own inputs.
+
+</Explica>
+
+<Explica concepto="analizar-un-circuito">
+
+**Analysing** a circuit means finding out which function it computes. Go from left to right writing on each wire the expression it carries.
+
+<Diagrama nombre="tema-8/analizar" />
+
+- x = ab
+- y = b + c
+- after the NOT, x' = (ab)'
+- **f = (ab)'(b + c)**
+
+With the expression you can now make the table or simplify: f = (a' + b')(b + c) = a'b + a'c + b'c, and a'c is not needed: f = a'b + b'c. The black dot shows that two wires are joined; if they cross without a dot, they are not.
+
+</Explica>
+
+## From the function to the circuit
+
+<Explica concepto="construir-un-circuito">
+
+To **build** the circuit of an expression, use one gate for each operation, in the same order in which you would work it out: first the negations, then the products and finally the sums.
+
+**Example.** The greenhouse window, v = cl' + b:
+
+<Diagrama nombre="tema-8/ventana" />
+
+From a sentence, the whole path is: sentence → table or expression → simplify → circuit.
+
+</Explica>
+
+<Explica concepto="coste-de-un-circuito">
+
+Simplifying saves parts. A simple way to compare is to **count gates**; what is repeated is made only once and shared.
+
+**Example.** The canonical form of the window, c'l'b + c'lb + cl'b' + cl'b + clb, needs 9 gates: 3 NOT, 5 AND and one OR. cl' + b, only **3**.
+
+</Explica>
+
+<Explica concepto="circuito-de-dos-niveles">
+
+A sum of products gives a **two-level circuit**: a row of ANDs and, behind them, an OR. The negations of the variables are not counted as a level, because they are often already available. It is a fast form, and it works for **any** function.
+
+</Explica>
+
+## Time
+
+<Explica concepto="retardo">
+
+A gate does not answer instantly: it takes a few thousandths or hundredths of a nanosecond. That is its **delay**. That of a circuit is the one of its **longest path**, because you have to wait for the last signal.
+
+**Example.** In the circuit analysed above, with 2 units for each AND and OR and 1 for each NOT, the upper path is AND, NOT and AND: 2 + 1 + 2 = **5**. The lower one, OR and AND: 4. The circuit takes 5.
+
+</Explica>
+
+<Explica concepto="cronograma">
+
+A **timing diagram** draws how signals change over time: low is 0 and high, 1. Here, f = a + b, ignoring the delay:
+
+<Diagrama nombre="tema-8/cronograma" />
+
+To complete it, look at it instant by instant, as if each one were a row of the table.
+
+</Explica>
+
+## Only with NAND
+
+<Explica concepto="nand-universal">
+
+With **NAND** gates you can do **everything**, and with NOR too. It matters because they are the cheapest to make: a real AND is usually a NAND followed by a NOT.
+
+- NOT: a' = (aa)', both inputs joined.
+- AND: ab = ((ab)')', one NAND and another that negates it.
+- OR: a + b = (a'b')', by De Morgan: negate both inputs and a NAND.
+
+</Explica>
+
+<Explica concepto="suma-de-productos-con-nand">
+
+A sum of products becomes NAND without touching the drawing: **all the gates are changed to NAND**, the ANDs and the OR. It is De Morgan:
+
+ab + cd = ((ab)'(cd)')'
+
+<Diagrama nombre="tema-8/nand" />
+
+If a product has a single variable, it goes straight to the OR and it has to be **negated**: ab + c = ((ab)'c')'.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 8](../../ejercicios/tema-8/) you have to read circuits, choose the one that matches a function, count gates, measure delays and convert to NAND.

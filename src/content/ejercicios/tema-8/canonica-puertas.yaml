@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- circuito-de-dos-niveles
+- forma-canonica
+enunciado:
+  es: Una función de 4 variables vale 1 en 5 filas. ¿Cuántas puertas AND y OR tiene, como mucho, el circuito
+    de su forma canónica, sin contar los NOT?
+  en: A function of 4 variables is 1 in 5 rows. How many AND and OR gates does the circuit of its canonical
+    form have, not counting the NOTs?
+base: 10
+solucion: '6'
+pistas:
+- es: Un AND por cada mintérmino.
+  en: One AND for each minterm.
+explicacion:
+  es: 5 AND de cuatro entradas y un OR de cinco. Ver [[circuito-de-dos-niveles]].
+  en: 5 four-input ANDs and one five-input OR. See [[circuito-de-dos-niveles]].

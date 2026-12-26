@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-productos-con-nand
+enunciado:
+  es: f = ab + c'd se construye solo con NAND, teniendo ya c'. ¿Cuál es la expresión?
+  en: f = ab + c'd is built only with NAND, with c' already available. Which is the expression?
+opciones:
+- texto:
+    es: (abc'd)'
+    en: (abc'd)'
+  porque:
+    es: Es un solo NAND de cuatro entradas.
+    en: It is a single four-input NAND.
+- texto:
+    es: ((ab)'(c'd)')'
+    en: ((ab)'(c'd)')'
+  correcta: true
+  porque:
+    es: Los AND y el OR pasan a NAND.
+    en: The ANDs and the OR become NAND.
+- texto:
+    es: ((ab)' + (c'd)')'
+    en: ((ab)' + (c'd)')'
+  porque:
+    es: El de fuera es un NOR.
+    en: The outer one is a NOR.
+- texto:
+    es: (ab)'(c'd)'
+    en: (ab)'(c'd)'
+  porque:
+    es: Falta la negación del final.
+    en: The final negation is missing.
+pistas:
+- es: Todas las puertas pasan a NAND.
+  en: All the gates become NAND.
+explicacion:
+  es: Ver [[suma-de-productos-con-nand]].
+  en: See [[suma-de-productos-con-nand]].

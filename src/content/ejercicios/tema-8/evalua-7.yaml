@@ -1,0 +1,32 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: ¿Cuánto vale la salida con a = 1, b = 1, c = 1, d = 0 y e = 1?
+  en: What is the output with a = 1, b = 1, c = 1, d = 0 and e = 1?
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    - d
+    - e
+    funciones:
+      x: (ab)' ⊕ c
+      y: (x + d)'
+      f: y ⊕ e
+    salidas:
+    - f
+    negadas: true
+base: 2
+solucion: '1'
+cifras: 1
+pistas:
+- es: Escribe el valor de cada cable, de izquierda a derecha.
+  en: Write the value of each wire, from left to right.
+explicacion:
+  es: x = 1; y = 0; f = 1. Ver [[analizar-un-circuito]].
+  en: x = 1; y = 0; f = 1. See [[analizar-un-circuito]].

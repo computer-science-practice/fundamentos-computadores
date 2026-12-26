@@ -1,0 +1,35 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: Escribe la función del circuito como suma mínima.
+  en: Write the function of the circuit as a minimal sum.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      x: (a + c)'
+      y: b'c
+      f: (x + y)'
+    salidas:
+    - f
+    negadas: true
+variables:
+- a
+- b
+- c
+solucion: bc + ac'
+forma: minima
+pistas:
+- es: Escribe en cada cable la expresión que lleva.
+  en: Write on each wire the expression it carries.
+explicacion:
+  es: x = (a + c)', y = b'c, f = (x + y)'; f = (((a + c)') + b'c)' = (a + c)(b + c') = ab + ac' + bc =
+    bc + ac'. Ver [[analizar-un-circuito]].
+  en: x = (a + c)', y = b'c, f = (x + y)'; f = (((a + c)') + b'c)' = (a + c)(b + c') = ab + ac' + bc =
+    bc + ac'. See [[analizar-un-circuito]].

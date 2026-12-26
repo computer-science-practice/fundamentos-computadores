@@ -1,0 +1,8 @@
+tipo: cronograma
+ciclos: 6
+reloj: false
+tiempos: true
+senales:
+  - { nombre: a, v: "001101" }
+  - { nombre: b, v: "010110" }
+  - { nombre: f, v: "011111" }

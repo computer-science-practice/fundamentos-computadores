@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- coste-de-un-circuito
+enunciado:
+  es: 'Un circuito tiene dos salidas: f = ab + c'' y g = ab + d. ¿Cuántas puertas hacen falta como mínimo
+    con esas expresiones?'
+  en: 'A circuit has two outputs: f = ab + c'' and g = ab + d. How many gates are needed at least with
+    those expressions?'
+base: 10
+solucion: '4'
+pistas:
+- es: ¿Qué parte se repite?
+  en: Which part is repeated?
+explicacion:
+  es: Un NOT, un solo AND para las dos y dos OR. Ver [[coste-de-un-circuito]].
+  en: One NOT, a single AND for both and two ORs. See [[coste-de-un-circuito]].

@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- puertas-de-varias-entradas
+- retardo
+enunciado:
+  es: Se quiere el bit de paridad de 8 bits con puertas XOR de dos entradas, cada una de 1 ns. ¿Cuál es
+    el menor retardo posible?
+  en: You want the parity bit of 8 bits with two-input XOR gates, each taking 1 ns. What is the smallest
+    possible delay?
+base: 10
+solucion: '3'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: 'No las pongas en fila: por parejas, como un torneo.'
+  en: 'Do not put them in a row: in pairs, like a tournament.'
+explicacion:
+  es: '4 puertas, después 2 y después 1: tres niveles. En fila serían 7. Ver [[retardo]].'
+  en: '4 gates, then 2 and then 1: three levels. In a row it would be 7. See [[retardo]].'

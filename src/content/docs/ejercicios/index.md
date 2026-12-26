@@ -22,3 +22,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 ## Circuitos combinacionales
 
 7. [Álgebra de Boole y funciones lógicas](tema-7/) · [examen](tema-7/examen/)
+8. [Puertas lógicas](tema-8/) · [examen](tema-8/examen/)

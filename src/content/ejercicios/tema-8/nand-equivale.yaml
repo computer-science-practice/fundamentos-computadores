@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nand-universal
+- leyes-de-de-morgan
+enunciado:
+  es: ¿Con qué se puede sustituir un NAND de a y b sin que cambie la función?
+  en: What can replace a NAND of a and b without changing the function?
+opciones:
+- texto:
+    es: Un AND con las dos entradas negadas
+    en: An AND with both inputs negated
+  porque:
+    es: a'b' es un NOR.
+    en: a'b' is a NOR.
+- texto:
+    es: Un OR con la salida negada
+    en: An OR with its output negated
+  porque:
+    es: Eso es un NOR.
+    en: That is a NOR.
+- texto:
+    es: Un OR con las dos entradas negadas
+    en: An OR with both inputs negated
+  correcta: true
+  porque:
+    es: (ab)' = a' + b'.
+    en: (ab)' = a' + b'.
+- texto:
+    es: Un XOR con una entrada negada
+    en: An XOR with one input negated
+  porque:
+    es: Eso es un XNOR.
+    en: That is an XNOR.
+pistas:
+- es: De Morgan.
+  en: De Morgan.
+explicacion:
+  es: Ver [[leyes-de-de-morgan]].
+  en: See [[leyes-de-de-morgan]].

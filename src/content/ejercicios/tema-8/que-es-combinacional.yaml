@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-combinacional
+enunciado:
+  es: ¿Qué distingue a un circuito combinacional?
+  en: What characterises a combinational circuit?
+opciones:
+- texto:
+    es: Tiene una sola salida
+    en: It has a single output
+  porque:
+    es: Puede tener varias.
+    en: It can have several.
+- texto:
+    es: No tiene ningún retardo
+    en: It has no delay at all
+  porque:
+    es: Todas las puertas tardan algo.
+    en: All gates take some time.
+- texto:
+    es: Su salida solo depende de lo que entra ahora
+    en: Its output depends only on the current inputs
+  correcta: true
+  porque:
+    es: No recuerda lo que pasó antes.
+    en: It does not remember what happened before.
+- texto:
+    es: Usa solo puertas de una clase
+    en: It uses only one kind of gate
+  porque:
+    es: Puede mezclar las que quiera.
+    en: It can mix any kinds.
+pistas:
+- es: Piensa en si tiene memoria.
+  en: Think about whether it has memory.
+explicacion:
+  es: Ver [[circuito-combinacional]].
+  en: See [[circuito-combinacional]].

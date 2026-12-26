@@ -1,0 +1,22 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- construir-un-circuito
+enunciado:
+  es: Se construye f = ab' + c. ¿Qué puertas hacen falta?
+  en: f = ab' + c is built. Which gates are needed?
+columnas:
+- NOT
+- AND
+- OR
+filas:
+- - ?1
+  - ?1
+  - ?1
+casillas: dec
+pistas:
+- es: Una puerta por operación.
+  en: One gate per operation.
+explicacion:
+  es: f = ab' + c. Ver [[construir-un-circuito]].
+  en: f = ab' + c. See [[construir-un-circuito]].

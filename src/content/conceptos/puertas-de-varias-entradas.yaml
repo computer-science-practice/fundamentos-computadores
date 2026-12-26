@@ -1,0 +1,12 @@
+nombre: { es: "Puertas de varias entradas", en: "Gates with several inputs" }
+tipo: regla
+definicion:
+  es: "AND vale 1 si todas son 1; OR, si hay alguna; XOR, si los unos son impares. NAND y NOR niegan ese resultado."
+  en: "AND is 1 if all are 1; OR, if there is any; XOR, if the number of ones is odd. NAND and NOR negate that result."
+ejemplo:
+  es: "NAND de a, b y c es (abc)'."
+  en: "NAND of a, b and c is (abc)'."
+relacionados: [puerta-logica]
+errores:
+  - es: "Hacer un NAND de tres entradas con dos NAND seguidos."
+    en: "Making a three-input NAND with two NANDs in a row."

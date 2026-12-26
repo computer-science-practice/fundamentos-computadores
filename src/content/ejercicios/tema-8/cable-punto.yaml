@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: En un circuito, dos cables se cruzan sin un punto negro. ¿Qué significa?
+  en: In a circuit, two wires cross without a black dot. What does it mean?
+opciones:
+- texto:
+    es: Que no están unidos
+    en: That they are not joined
+  correcta: true
+  porque:
+    es: Uno pasa por encima del otro.
+    en: One passes over the other.
+- texto:
+    es: Que llevan la misma señal
+    en: That they carry the same signal
+  porque:
+    es: Para eso hace falta el punto.
+    en: The dot is needed for that.
+- texto:
+    es: Que se suman las dos señales
+    en: That the two signals are added
+  porque:
+    es: Para sumar hace falta un OR.
+    en: An OR is needed to add.
+- texto:
+    es: Que hay un error en el dibujo
+    en: That there is a mistake in the drawing
+  porque:
+    es: Es lo normal cuando hay varias entradas.
+    en: It is normal when there are several inputs.
+pistas:
+- es: El punto marca las uniones.
+  en: The dot marks the joints.
+explicacion:
+  es: Ver [[analizar-un-circuito]].
+  en: See [[analizar-un-circuito]].

@@ -1,0 +1,53 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- analizar-un-circuito
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla del circuito.
+  en: Complete the table of the circuit.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    funciones:
+      x: ab
+      y: a + b
+      f: x'y
+    salidas:
+    - f
+columnas:
+- a
+- b
+- x
+- y
+- f
+filas:
+- - '0'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - '0'
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - ?1
+  - ?1
+  - ?0
+pistas:
+- es: Primero los cables con nombre; después, la salida.
+  en: First the named wires; then, the output.
+explicacion:
+  es: f = (ab)'(a + b). Ver [[analizar-un-circuito]].
+  en: f = (ab)'(a + b). See [[analizar-un-circuito]].

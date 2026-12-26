@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- puerta-logica
+enunciado:
+  es: Una entrada de un XOR es un dato d y la otra, un control k. ¿Qué hace el circuito?
+  en: One input of an XOR is a data bit d and the other, a control k. What does the circuit do?
+opciones:
+- texto:
+    es: Con k = 1 da d; con k = 0, siempre 0
+    en: With k = 1 it gives d; with k = 0, always 0
+  porque:
+    es: Eso es un AND.
+    en: That is an AND.
+- texto:
+    es: Con k = 1 da d negado; con k = 0, d tal cual
+    en: With k = 1 it gives d negated; with k = 0, d as it is
+  correcta: true
+  porque:
+    es: d ⊕ 1 = d' y d ⊕ 0 = d.
+    en: d ⊕ 1 = d' and d ⊕ 0 = d.
+- texto:
+    es: Con k = 1 da siempre 0; con k = 0, d negado
+    en: With k = 1 it always gives 0; with k = 0, d negated
+  porque:
+    es: Eso es un NOR.
+    en: That is a NOR.
+- texto:
+    es: Con k = 1 da siempre 1; con k = 0, d
+    en: With k = 1 it always gives 1; with k = 0, d
+  porque:
+    es: Eso es un OR.
+    en: That is an OR.
+pistas:
+- es: Prueba los dos valores de k.
+  en: Try both values of k.
+explicacion:
+  es: Un XOR es un NOT que se puede encender y apagar. Ver [[puerta-logica]].
+  en: An XOR is a NOT that can be switched on and off. See [[puerta-logica]].

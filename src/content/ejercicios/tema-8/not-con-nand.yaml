@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nand-universal
+enunciado:
+  es: ¿Cómo se hace un NOT con una puerta NAND?
+  en: How do you make a NOT with a NAND gate?
+opciones:
+- texto:
+    es: Poniendo un 0 en una entrada
+    en: By putting a 0 on one input
+  porque:
+    es: Saldría siempre 1.
+    en: It would always give 1.
+- texto:
+    es: Uniendo las dos entradas
+    en: By joining both inputs
+  correcta: true
+  porque:
+    es: (aa)' = a'.
+    en: (aa)' = a'.
+- texto:
+    es: 'No se puede: hace falta un NOT'
+    en: 'It cannot be done: a NOT is needed'
+  porque:
+    es: Con NAND se puede hacer todo.
+    en: Everything can be done with NAND.
+- texto:
+    es: Usando solo una entrada y dejando la otra suelta
+    en: By using only one input and leaving the other loose
+  porque:
+    es: Una entrada suelta no tiene un valor seguro.
+    en: A loose input has no certain value.
+pistas:
+- es: ¿Qué da (aa)'?
+  en: What does (aa)' give?
+explicacion:
+  es: Ver [[nand-universal]].
+  en: See [[nand-universal]].

@@ -1,0 +1,36 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+- suma-de-productos-con-nand
+enunciado:
+  es: Escribe la función del circuito como suma de productos.
+  en: Write the function of the circuit as a sum of products.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    - d
+    funciones:
+      x: (a'b)'
+      y: (cd')'
+      f: (xy)'
+    salidas:
+    - f
+    negadas: true
+variables:
+- a
+- b
+- c
+- d
+solucion: a'b + cd'
+forma: suma
+pistas:
+- es: Escribe en cada cable la expresión que lleva.
+  en: Write on each wire the expression it carries.
+explicacion:
+  es: x = (a'b)', y = (cd')', f = (xy)'; f = ((a'b)'(cd')')' = (a'b)'' + (cd')'' = a'b + cd'. Ver [[analizar-un-circuito]].
+  en: x = (a'b)', y = (cd')', f = (xy)'; f = ((a'b)'(cd')')' = (a'b)'' + (cd')'' = a'b + cd'. See [[analizar-un-circuito]].

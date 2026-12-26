@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: Un circuito debía hacer f = a'b + c, pero se montó un NAND donde iba el AND. ¿Qué función hace?
+  en: A circuit was meant to compute f = a'b + c, but a NAND was fitted where the AND should go. Which
+    function does it compute?
+opciones:
+- texto:
+    es: (a'b + c)'
+    en: (a'b + c)'
+  porque:
+    es: El OR sigue como estaba.
+    en: The OR stays as it was.
+- texto:
+    es: a'b' + c
+    en: a'b' + c
+  porque:
+    es: Se niega el producto entero, no solo b.
+    en: The whole product is negated, not only b.
+- texto:
+    es: ab' + c
+    en: ab' + c
+  porque:
+    es: Falta cambiar la operación al negar.
+    en: The operation has to be swapped when negating.
+- texto:
+    es: a + b' + c
+    en: a + b' + c
+  correcta: true
+  porque:
+    es: (a'b)' = a + b'.
+    en: (a'b)' = a + b'.
+pistas:
+- es: Niega a'b con De Morgan.
+  en: Negate a'b with De Morgan.
+explicacion:
+  es: Ver [[analizar-un-circuito]].
+  en: See [[analizar-un-circuito]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-de-dos-niveles
+enunciado:
+  es: ¿Qué función da directamente un circuito de dos niveles, con AND y un OR detrás?
+  en: Which function directly gives a two-level circuit, with ANDs and an OR behind them?
+opciones:
+- texto:
+    es: (a + b)(c + d)
+    en: (a + b)(c + d)
+  porque:
+    es: Son OR y detrás un AND.
+    en: Those are ORs with an AND behind.
+- texto:
+    es: ab' + bc + a'd
+    en: ab' + bc + a'd
+  correcta: true
+  porque:
+    es: Es una suma de productos.
+    en: It is a sum of products.
+- texto:
+    es: a(b + c(d + a'))
+    en: a(b + c(d + a'))
+  porque:
+    es: Tiene cuatro niveles.
+    en: It has four levels.
+- texto:
+    es: ((ab)' + c)'
+    en: ((ab)' + c)'
+  porque:
+    es: Niega resultados por el camino.
+    en: It negates results along the way.
+pistas:
+- es: Busca la suma de productos.
+  en: Look for the sum of products.
+explicacion:
+  es: Ver [[circuito-de-dos-niveles]].
+  en: See [[circuito-de-dos-niveles]].

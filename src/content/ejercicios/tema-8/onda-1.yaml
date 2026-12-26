@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- cronograma
+enunciado:
+  es: Completa el cronograma de f = ab, sin contar el retardo.
+  en: Complete the timing diagram of f = ab, ignoring the delay.
+columnas:
+- es: Señal
+  en: Signal
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - a
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - b
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+- - f
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?0
+onda: true
+titulos: true
+pistas:
+- es: Cada instante es una fila de la tabla de verdad.
+  en: Each instant is a row of the truth table.
+explicacion:
+  es: 'f = ab: 0 1 0 1 0 0. Ver [[cronograma]].'
+  en: 'f = ab: 0 1 0 1 0 0. See [[cronograma]].'

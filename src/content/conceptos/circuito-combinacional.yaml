@@ -1,0 +1,6 @@
+nombre: { es: "Circuito combinacional", en: "Combinational circuit" }
+tipo: definicion
+definicion:
+  es: "Circuito cuya salida depende solo de las entradas de ese momento. No tiene memoria ni vueltas."
+  en: "Circuit whose output depends only on the inputs at that moment. It has no memory and no loops."
+relacionados: [puerta-logica, analizar-un-circuito]

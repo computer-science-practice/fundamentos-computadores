@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerta-logica
+enunciado:
+  es: ¿Qué significa la bolita en la salida de una puerta?
+  en: What does the bubble at the output of a gate mean?
+opciones:
+- texto:
+    es: Que la puerta tiene tres entradas
+    en: That the gate has three inputs
+  porque:
+    es: Las entradas se ven en el otro lado.
+    en: The inputs are on the other side.
+- texto:
+    es: Que el resultado sale negado
+    en: That the result comes out negated
+  correcta: true
+  porque:
+    es: AND con bolita es NAND.
+    en: AND with a bubble is NAND.
+- texto:
+    es: Que la puerta es más rápida
+    en: That the gate is faster
+  porque:
+    es: El dibujo no dice nada del tiempo.
+    en: The drawing says nothing about time.
+- texto:
+    es: Que la salida se une a otro cable
+    en: That the output is joined to another wire
+  porque:
+    es: Eso es un punto negro sobre el cable.
+    en: That is a black dot on the wire.
+pistas:
+- es: Compara el AND con el NAND.
+  en: Compare AND with NAND.
+explicacion:
+  es: Ver [[puerta-logica]].
+  en: See [[puerta-logica]].

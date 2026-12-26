@@ -1,0 +1,32 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- analizar-un-circuito
+- suma-de-productos-con-nand
+enunciado:
+  es: Escribe la función del circuito como suma de productos.
+  en: Write the function of the circuit as a sum of products.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      f: ((ab)'(b'c)')'
+    salidas:
+    - f
+    negadas: true
+variables:
+- a
+- b
+- c
+solucion: ab + b'c
+forma: suma
+pistas:
+- es: 'Es un circuito de puertas NAND: usa De Morgan.'
+  en: 'It is a circuit of NAND gates: use De Morgan.'
+explicacion:
+  es: ((ab)'(b'c)')' = (ab)'' + (b'c)'' = ab + b'c. Ver [[analizar-un-circuito]].
+  en: ((ab)'(b'c)')' = (ab)'' + (b'c)'' = ab + b'c. See [[analizar-un-circuito]].

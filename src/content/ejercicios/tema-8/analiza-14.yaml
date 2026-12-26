@@ -1,0 +1,32 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: Escribe la forma canónica de la función del circuito.
+  en: Write the canonical form of the function of the circuit.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      x: (ab)'
+      f: x(b + c)
+    salidas:
+    - f
+    negadas: true
+variables:
+- a
+- b
+- c
+solucion: a'b'c + a'bc' + a'bc + ab'c
+forma: canonica
+pistas:
+- es: Haz la tabla.
+  en: Make the table.
+explicacion:
+  es: x = (ab)', f = x(b + c); f = (ab)'(b + c) = a'b'c + a'bc' + a'bc + ab'c. Ver [[analizar-un-circuito]].
+  en: x = (ab)', f = x(b + c); f = (ab)'(b + c) = a'b'c + a'bc' + a'bc + ab'c. See [[analizar-un-circuito]].

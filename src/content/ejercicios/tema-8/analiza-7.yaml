@@ -1,0 +1,31 @@
+tipo: funcion
+dificultad: media
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: ¿Qué función hace el circuito? Vale cualquier expresión.
+  en: Which function does the circuit compute? Any expression is accepted.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      x: ab
+      y: b'c
+      f: x + y
+    salidas:
+    - f
+variables:
+- a
+- b
+- c
+solucion: ab + b'c
+pistas:
+- es: Escribe en cada cable la expresión que lleva.
+  en: Write on each wire the expression it carries.
+explicacion:
+  es: x = ab, y = b'c, f = x + y; f = ab + b'c. Ver [[analizar-un-circuito]].
+  en: x = ab, y = b'c, f = x + y; f = ab + b'c. See [[analizar-un-circuito]].

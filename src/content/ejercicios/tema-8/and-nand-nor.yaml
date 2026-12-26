@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- nand-universal
+enunciado:
+  es: ¿Cuántas puertas NOR de dos entradas hacen falta para un AND de dos entradas?
+  en: How many two-input NOR gates are needed for a two-input AND?
+base: 10
+solucion: '3'
+pistas:
+- es: ab = (a' + b')'.
+  en: ab = (a' + b')'.
+explicacion:
+  es: Dos para negar a y b, y un NOR al final. Ver [[nand-universal]].
+  en: Two to negate a and b, and a NOR at the end. See [[nand-universal]].

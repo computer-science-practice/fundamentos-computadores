@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: En el circuito de f = ab + c, la salida del AND se ha estropeado y vale siempre 0. ¿Con qué entradas
+    se nota?
+  en: In the circuit of f = ab + c, the output of the AND is broken and is always 0. With which inputs
+    is it noticed?
+opciones:
+- texto:
+    es: Con a = 1 y b = 1, sea cual sea c
+    en: With a = 1 and b = 1, whatever c is
+  porque:
+    es: Si c = 1, la salida ya es 1.
+    en: If c = 1, the output is already 1.
+- texto:
+    es: Con a = 0, b = 0 y c = 0
+    en: With a = 0, b = 0 and c = 0
+  porque:
+    es: Da 0, que es lo correcto.
+    en: It gives 0, which is right.
+- texto:
+    es: Solo con a = 1, b = 1 y c = 0
+    en: Only with a = 1, b = 1 and c = 0
+  correcta: true
+  porque:
+    es: Debería dar 1 y da 0.
+    en: It should give 1 and it gives 0.
+- texto:
+    es: Con c = 0, sean cuales sean a y b
+    en: With c = 0, whatever a and b are
+  porque:
+    es: Si ab es 0, el AND debía dar 0.
+    en: If ab is 0, the AND should give 0 anyway.
+pistas:
+- es: ¿Cuándo tenía que valer 1 el AND, y cuándo importa?
+  en: When should the AND be 1, and when does it matter?
+explicacion:
+  es: Para probar un circuito hay que elegir bien las entradas. Ver [[analizar-un-circuito]].
+  en: To test a circuit you have to choose the inputs well. See [[analizar-un-circuito]].

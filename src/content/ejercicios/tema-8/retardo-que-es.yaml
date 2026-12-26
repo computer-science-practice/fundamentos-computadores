@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- retardo
+enunciado:
+  es: Un circuito tiene tres caminos, de 4, 9 y 6 ns. ¿Cuánto hay que esperar para fiarse de la salida?
+  en: A circuit has three paths, of 4, 9 and 6 ns. How long must you wait to trust the output?
+base: 10
+solucion: '9'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Hay que esperar a la última señal.
+  en: You have to wait for the last signal.
+explicacion:
+  es: Manda el camino más largo. Ver [[retardo]].
+  en: The longest path rules. See [[retardo]].

@@ -1,0 +1,37 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: Escribe la función del circuito como suma de productos.
+  en: Write the function of the circuit as a sum of products.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    - d
+    funciones:
+      x: (a + b)'
+      y: (c + d)'
+      f: (x + y)'
+    salidas:
+    - f
+    negadas: true
+variables:
+- a
+- b
+- c
+- d
+solucion: ac + ad + bc + bd
+forma: suma
+pistas:
+- es: Escribe en cada cable la expresión que lleva.
+  en: Write on each wire the expression it carries.
+explicacion:
+  es: x = (a + b)', y = (c + d)', f = (x + y)'; f = (((a + b)') + ((c + d)'))' = (a + b)(c + d) = ac +
+    ad + bc + bd. Ver [[analizar-un-circuito]].
+  en: x = (a + b)', y = (c + d)', f = (x + y)'; f = (((a + b)') + ((c + d)'))' = (a + b)(c + d) = ac +
+    ad + bc + bd. See [[analizar-un-circuito]].

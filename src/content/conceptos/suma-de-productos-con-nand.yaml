@@ -1,0 +1,9 @@
+nombre: { es: "De suma de productos a NAND", en: "From sum of products to NAND" }
+tipo: metodo
+definicion:
+  es: "Se cambian todas las puertas por NAND. Una variable que iba sola al OR se niega."
+  en: "Change all the gates to NAND. A variable that went alone to the OR is negated."
+ejemplo:
+  es: "ab + cd = ((ab)'(cd)')'"
+  en: "ab + cd = ((ab)'(cd)')'"
+relacionados: [nand-universal, circuito-de-dos-niveles]

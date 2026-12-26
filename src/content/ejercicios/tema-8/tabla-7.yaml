@@ -1,0 +1,149 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+- tabla-de-verdad
+enunciado:
+  es: Completa la tabla del circuito.
+  en: Complete the table of the circuit.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    - d
+    funciones:
+      x: ab
+      y: x + c'
+      f: yd
+    salidas:
+    - f
+columnas:
+- a
+- b
+- c
+- d
+- x
+- y
+- f
+filas:
+- - '0'
+  - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+  - ?0
+- - '0'
+  - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - '0'
+  - '0'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '0'
+  - '1'
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+  - ?0
+- - '0'
+  - '1'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - '0'
+  - '1'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '0'
+  - '1'
+  - '1'
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - '0'
+  - '0'
+  - ?0
+  - ?1
+  - ?0
+- - '1'
+  - '0'
+  - '0'
+  - '1'
+  - ?0
+  - ?1
+  - ?1
+- - '1'
+  - '0'
+  - '1'
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+- - '1'
+  - '0'
+  - '1'
+  - '1'
+  - ?0
+  - ?0
+  - ?0
+- - '1'
+  - '1'
+  - '0'
+  - '0'
+  - ?1
+  - ?1
+  - ?0
+- - '1'
+  - '1'
+  - '0'
+  - '1'
+  - ?1
+  - ?1
+  - ?1
+- - '1'
+  - '1'
+  - '1'
+  - '0'
+  - ?1
+  - ?1
+  - ?0
+- - '1'
+  - '1'
+  - '1'
+  - '1'
+  - ?1
+  - ?1
+  - ?1
+pistas:
+- es: Primero los cables con nombre; después, la salida.
+  en: First the named wires; then, the output.
+explicacion:
+  es: f = (ab + c')d. Ver [[analizar-un-circuito]].
+  en: f = (ab + c')d. See [[analizar-un-circuito]].

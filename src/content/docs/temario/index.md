@@ -20,7 +20,7 @@ Explicación completa de cada tema de la asignatura.
 ## Circuitos combinacionales
 
 7. [Álgebra de Boole y funciones lógicas](tema-7/)
-8. Puertas lógicas
+8. [Puertas lógicas](tema-8/)
 9. Simplificar con mapas de Karnaugh
 10. Bloques que eligen y codifican
 11. Bloques que calculan

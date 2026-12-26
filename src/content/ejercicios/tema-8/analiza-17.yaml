@@ -1,0 +1,32 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: Escribe la función del circuito como suma mínima.
+  en: Write the function of the circuit as a minimal sum.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      x: a ⊕ b
+      y: ab
+      f: xc + y
+    salidas:
+    - f
+variables:
+- a
+- b
+- c
+solucion: ab + ac + bc
+forma: minima
+pistas:
+- es: Escribe el XOR como suma de productos y haz la tabla.
+  en: Write the XOR as a sum of products and make the table.
+explicacion:
+  es: x = a ⊕ b, y = ab, f = xc + y; f = (a ⊕ b)c + ab = a'bc + ab'c + ab = ab + ac + bc. Ver [[analizar-un-circuito]].
+  en: x = a ⊕ b, y = ab, f = xc + y; f = (a ⊕ b)c + ab = a'bc + ab'c + ab = ab + ac + bc. See [[analizar-un-circuito]].

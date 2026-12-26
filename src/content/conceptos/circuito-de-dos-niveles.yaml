@@ -1,0 +1,6 @@
+nombre: { es: "Circuito de dos niveles", en: "Two-level circuit" }
+tipo: definicion
+definicion:
+  es: "El de una suma de productos: puertas AND y, detrás, un OR. Sirve para cualquier función."
+  en: "That of a sum of products: AND gates and, behind them, an OR. It works for any function."
+relacionados: [suma-de-productos, retardo]

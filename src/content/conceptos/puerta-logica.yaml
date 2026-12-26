@@ -1,0 +1,9 @@
+nombre: { es: "Puerta lógica", en: "Logic gate" }
+tipo: definicion
+definicion:
+  es: "Circuito pequeño, hecho con transistores, que hace una operación lógica. Una bolita en la salida significa que está negada."
+  en: "Small circuit, made with transistors, that performs a logic operation. A bubble at the output means it is negated."
+ejemplo:
+  es: "AND, OR, NOT, NAND, NOR, XOR y XNOR."
+  en: "AND, OR, NOT, NAND, NOR, XOR and XNOR."
+relacionados: [operaciones-logicas, transistor]

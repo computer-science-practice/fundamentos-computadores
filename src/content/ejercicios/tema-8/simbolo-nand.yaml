@@ -1,0 +1,71 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puerta-logica
+enunciado:
+  es: ¿Qué función hace esta puerta?
+  en: Which function does this gate compute?
+figura:
+  diagrama:
+    tipo: circuito
+    descripcion: Una puerta NAND|A NAND gate
+    piezas:
+      a:
+        tipo: entrada
+        nombre: a
+        en:
+        - 0
+        - 0
+      b:
+        tipo: entrada
+        nombre: b
+        en:
+        - 0
+        - 2
+      g:
+        tipo: nand
+        en:
+        - 1
+        - 0.5
+      s:
+        tipo: salida
+        nombre: f
+        en:
+        - 2
+        - 1
+    cables:
+    - a > g.1
+    - b > g.2
+    - g.q > s
+opciones:
+- texto:
+    es: a'b'
+    en: a'b'
+  porque:
+    es: Se niega el resultado, no cada entrada.
+    en: The result is negated, not each input.
+- texto:
+    es: (a + b)'
+    en: (a + b)'
+  porque:
+    es: El NOR tiene la entrada curva.
+    en: NOR has a curved input side.
+- texto:
+    es: ab
+    en: ab
+  porque:
+    es: La bolita niega el resultado.
+    en: The bubble negates the result.
+- texto:
+    es: (ab)'
+    en: (ab)'
+  correcta: true
+  porque:
+    es: Es una puerta NAND.
+    en: It is a NAND gate.
+pistas:
+- es: Mira el lado de las entradas y si lleva bolita.
+  en: Look at the input side and whether it has a bubble.
+explicacion:
+  es: Ver [[puerta-logica]].
+  en: See [[puerta-logica]].

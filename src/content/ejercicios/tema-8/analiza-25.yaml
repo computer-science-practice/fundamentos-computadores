@@ -1,0 +1,33 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- analizar-un-circuito
+enunciado:
+  es: Escribe la forma canónica de la función del circuito.
+  en: Write the canonical form of the function of the circuit.
+figura:
+  diagrama:
+    tipo: circuito
+    variables:
+    - a
+    - b
+    - c
+    funciones:
+      x: a ⊕ b
+      y: b ⊕ c
+      f: (x + y)'
+    salidas:
+    - f
+    negadas: true
+variables:
+- a
+- b
+- c
+solucion: a'b'c' + abc
+forma: canonica
+pistas:
+- es: ¿Cuándo son 0 los dos XOR?
+  en: When are both XORs 0?
+explicacion:
+  es: x = a ⊕ b, y = b ⊕ c, f = (x + y)'; f = ((a ⊕ b) + (b ⊕ c))' = a'b'c' + abc. Ver [[analizar-un-circuito]].
+  en: x = a ⊕ b, y = b ⊕ c, f = (x + y)'; f = ((a ⊕ b) + (b ⊕ c))' = a'b'c' + abc. See [[analizar-un-circuito]].

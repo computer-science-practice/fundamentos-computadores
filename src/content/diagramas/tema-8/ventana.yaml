@@ -1,0 +1,3 @@
+tipo: circuito
+variables: [c, l, b]
+funciones: { v: "cl' + b" }

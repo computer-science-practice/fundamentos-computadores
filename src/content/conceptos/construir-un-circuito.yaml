@@ -1,0 +1,9 @@
+nombre: { es: "Construir un circuito", en: "Building a circuit" }
+tipo: metodo
+definicion:
+  es: "Poner una puerta por cada operación, en el orden en que se calcula la expresión."
+  en: "Use one gate for each operation, in the order in which the expression is worked out."
+ejemplo:
+  es: "cl' + b: un NOT, un AND y un OR."
+  en: "cl' + b: one NOT, one AND and one OR."
+relacionados: [analizar-un-circuito, coste-de-un-circuito]

@@ -1,0 +1,6 @@
+nombre: { es: "Cronograma", en: "Timing diagram" }
+tipo: definicion
+definicion:
+  es: "Dibujo de cómo cambian las señales con el tiempo. Abajo es 0 y arriba, 1."
+  en: "Drawing of how signals change over time. Low is 0 and high, 1."
+relacionados: [tabla-de-verdad]

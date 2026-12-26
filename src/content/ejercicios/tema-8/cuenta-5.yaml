@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coste-de-un-circuito
+- construir-un-circuito
+enunciado:
+  es: ¿Cuántas puertas hacen falta para construir f = a(b + c'd) tal como está escrita, con AND y OR del
+    número de entradas que haga falta?
+  en: How many gates are needed to build f = a(b + c'd) as it is written, with ANDs and ORs with as many
+    inputs as needed?
+base: 10
+solucion: '4'
+pistas:
+- es: Una por cada operación; lo que se repite, una sola vez.
+  en: One for each operation; what is repeated, only once.
+explicacion:
+  es: 1 NOT, 2 AND, 1 OR. Ver [[coste-de-un-circuito]].
+  en: 1 NOT, 2 AND, 1 OR. See [[coste-de-un-circuito]].

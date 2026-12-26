@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coste-de-un-circuito
+enunciado:
+  es: ¿Cuántas puertas se ahorran al construir a + bc en lugar de (a + b)(a + c)?
+  en: How many gates are saved by building a + bc instead of (a + b)(a + c)?
+base: 10
+solucion: '1'
+pistas:
+- es: Cuenta las de cada una.
+  en: Count those of each one.
+explicacion:
+  es: '(a + b)(a + c): 3 puertas. a + bc: 2. Ver [[coste-de-un-circuito]].'
+  en: '(a + b)(a + c): 3 gates. a + bc: 2. See [[coste-de-un-circuito]].'
