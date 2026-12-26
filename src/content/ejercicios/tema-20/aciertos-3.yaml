@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- localidad
+- memoria-cache
+enunciado:
+  es: 'La caché está vacía y cabe en ella todo lo que se pide. Los bloques son de 8 palabras: el primero,
+    las direcciones de 0 a 7; el segundo, de 8 a 15, y así. Escribe 1 si es un acierto y 0 si es un fallo.'
+  en: 'The cache is empty and everything asked for fits in it. Blocks have 8 words: the first, addresses
+    0 to 7; the second, 8 to 15, and so on. Write 1 for a hit and 0 for a miss.'
+columnas:
+- es: Dirección
+  en: Address
+- '7'
+- '8'
+- '15'
+- '16'
+- '12'
+- '31'
+- '0'
+filas:
+- - es: Acierto
+    en: Hit
+  - ?0
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+  - ?0
+  - ?1
+titulos: true
+pistas:
+- es: 'Divide la dirección entre 8: el cociente es el número de bloque.'
+  en: 'Divide the address by 8: the quotient is the block number.'
+- es: Es acierto si ya se ha pedido algo de ese bloque.
+  en: It is a hit if something from that block has already been asked for.
+explicacion:
+  es: 'Bloques: 0, 1, 1, 2, 1, 3, 0. Ver [[localidad]].'
+  en: 'Blocks: 0, 1, 1, 2, 1, 3, 0. See [[localidad]].'

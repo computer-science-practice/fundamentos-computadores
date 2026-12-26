@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-amdahl
+enunciado:
+  es: 'Un programa tarda 10 s: 9 leyendo del disco y 1 calculando. Se compra un procesador el doble de
+    rápido. ¿Qué pasa?'
+  en: 'A program takes 10 s: 9 reading from disk and 1 computing. Someone buys a processor twice as fast.
+    What happens?'
+opciones:
+- texto:
+    es: Tarda 5,5 s
+    en: It takes 5.5 s
+  porque:
+    es: Eso sería con un disco el doble de rápido.
+    en: That would be with a disk twice as fast.
+- texto:
+    es: Tarda 5 s
+    en: It takes 5 s
+  porque:
+    es: El disco sigue tardando 9.
+    en: The disk still takes 9.
+- texto:
+    es: Tarda 9 s
+    en: It takes 9 s
+  porque:
+    es: 'Calcular no baja a 0: baja a la mitad.'
+    en: 'Computing does not drop to 0: it halves.'
+- texto:
+    es: Tarda 9,5 s
+    en: It takes 9.5 s
+  correcta: true
+  porque:
+    es: Solo mejora el segundo de cálculo.
+    en: Only the second of computing improves.
+pistas:
+- es: ¿Qué parte mejora?
+  en: Which part improves?
+explicacion:
+  es: Hay que mejorar lo que más tarda. Ver [[ley-de-amdahl]].
+  en: What takes longest is what should be improved. See [[ley-de-amdahl]].

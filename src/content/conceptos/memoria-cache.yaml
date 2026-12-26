@@ -1,0 +1,7 @@
+nombre: { es: "Memoria caché", en: "Cache memory" }
+tipo: definicion
+definicion:
+  es: "Memoria pequeña y rápida que guarda copias de lo que se usa de la memoria principal."
+  en: "Small, fast memory that stores copies of what is used from main memory."
+alias: { es: ["acierto", "fallo"], en: ["hit", "miss"] }
+relacionados: [localidad, tiempo-medio-de-acceso, sram-y-dram]

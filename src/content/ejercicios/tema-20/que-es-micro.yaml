@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- microcontrolador
+enunciado:
+  es: ¿Qué distingue a un microcontrolador del procesador de un portátil?
+  en: What sets a microcontroller apart from the processor of a laptop?
+opciones:
+- texto:
+    es: Es más rápido y gasta más, porque hace una sola cosa
+    en: It is faster and uses more power, because it does just one thing
+  porque:
+    es: Es más lento y gasta muy poco.
+    en: It is slower and uses very little.
+- texto:
+    es: Lleva la memoria y las entradas y salidas en el mismo chip
+    en: It has the memory and the inputs and outputs on the same chip
+  correcta: true
+  porque:
+    es: Es un computador entero, pequeño.
+    en: It is a whole computer, a small one.
+- texto:
+    es: Solo sirve para tratar sonido e imágenes
+    en: It is only good for handling sound and images
+  porque:
+    es: Eso se acerca más a un DSP.
+    en: That is closer to a DSP.
+- texto:
+    es: 'No ejecuta programas: su circuito es siempre fijo'
+    en: 'It does not run programs: its circuit is always fixed'
+  porque:
+    es: Los ejecuta, como cualquier procesador.
+    en: It runs them, like any processor.
+pistas:
+- es: Piensa en una lavadora.
+  en: Think of a washing machine.
+explicacion:
+  es: Ver [[microcontrolador]].
+  en: See [[microcontrolador]].

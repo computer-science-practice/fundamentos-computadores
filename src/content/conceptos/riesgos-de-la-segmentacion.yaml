@@ -1,0 +1,7 @@
+nombre: { es: "Riesgos de la segmentación", en: "Pipeline hazards" }
+tipo: definicion
+definicion:
+  es: "Motivos por los que la cadena se para: datos que aún no están, saltos y piezas ocupadas."
+  en: "Reasons why the line stops: data not ready yet, jumps and busy pieces."
+alias: { es: ["burbuja"], en: ["bubble", "hazard"] }
+relacionados: [segmentacion, salto]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- paralelismo
+enunciado:
+  es: ¿Para qué trabajo es mejor una GPU?
+  en: Which job is a GPU best for?
+opciones:
+- texto:
+    es: Aclarar los 8 millones de píxeles de una foto
+    en: Brightening the 8 million pixels of a photo
+  correcta: true
+  porque:
+    es: La misma cuenta con muchos datos.
+    en: The same calculation on many data.
+- texto:
+    es: Esperar a que se pulse una tecla
+    en: Waiting for a key to be pressed
+  porque:
+    es: Eso no necesita calcular.
+    en: That needs no computing.
+- texto:
+    es: Leer un archivo del disco
+    en: Reading a file from disk
+  porque:
+    es: Lo que tarda es el disco.
+    en: What takes time is the disk.
+- texto:
+    es: Seguir un programa lleno de condiciones
+    en: Following a program full of conditions
+  porque:
+    es: Ahí cada paso depende del anterior.
+    en: There each step depends on the previous one.
+pistas:
+- es: Hace la misma operación con muchos datos.
+  en: It does the same operation on many data.
+explicacion:
+  es: Ver [[paralelismo]].
+  en: See [[paralelismo]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tiempo-medio-de-acceso
+enunciado:
+  es: Caché de 1 ns, un 10 % de fallos y 50 ns más en cada fallo. ¿Cuál es el tiempo medio, en nanosegundos?
+  en: Cache of 1 ns, 10% of misses and 50 ns more on each miss. What is the average time, in nanoseconds?
+base: 10
+solucion: '6'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Caché + proporción de fallos × tiempo extra.
+  en: Cache + proportion of misses × extra time.
+explicacion:
+  es: 1 + 0,1 × 50 = 6 ns. Ver [[tiempo-medio-de-acceso]].
+  en: 1 + 0.1 × 50 = 6 ns. See [[tiempo-medio-de-acceso]].

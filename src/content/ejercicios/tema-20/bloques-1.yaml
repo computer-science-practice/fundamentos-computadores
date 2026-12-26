@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- localidad
+enunciado:
+  es: La caché está vacía. Un programa lee 5 veces la misma posición de memoria. ¿Cuántos fallos hay?
+  en: The cache is empty. A program reads the same memory position 5 times. How many misses are there?
+base: 10
+solucion: '1'
+pistas:
+- es: Después de la primera, ya está en la caché.
+  en: After the first one, it is already in the cache.
+explicacion:
+  es: 'Falla la primera y acierta las otras cuatro: localidad temporal. Ver [[localidad]].'
+  en: 'The first one misses and the other four hit: temporal locality. See [[localidad]].'

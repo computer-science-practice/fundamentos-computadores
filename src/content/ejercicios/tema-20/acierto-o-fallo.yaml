@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-cache
+enunciado:
+  es: El procesador pide un dato que está en la caché. ¿Cómo se llama eso?
+  en: The processor asks for data that are in the cache. What is that called?
+opciones:
+- texto:
+    es: Bloque
+    en: Block
+  porque:
+    es: Es lo que se trae en un fallo.
+    en: That is what is fetched on a miss.
+- texto:
+    es: Fallo
+    en: Miss
+  porque:
+    es: Es cuando no está.
+    en: That is when they are not there.
+- texto:
+    es: Burbuja
+    en: Bubble
+  porque:
+    es: Es de la segmentación.
+    en: That belongs to pipelining.
+- texto:
+    es: Acierto
+    en: Hit
+  correcta: true
+  porque:
+    es: Se tarda poco.
+    en: It takes little time.
+pistas:
+- es: Lo contrario obliga a ir a la memoria principal.
+  en: The opposite means going to main memory.
+explicacion:
+  es: Ver [[memoria-cache]].
+  en: See [[memoria-cache]].

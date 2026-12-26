@@ -1,0 +1,6 @@
+nombre: { es: "Tiempo medio de acceso", en: "Average access time" }
+tipo: regla
+definicion:
+  es: "Tiempo de la caché más la proporción de fallos por el tiempo extra de cada fallo."
+  en: "Cache time plus the proportion of misses times the extra time of each miss."
+relacionados: [memoria-cache]

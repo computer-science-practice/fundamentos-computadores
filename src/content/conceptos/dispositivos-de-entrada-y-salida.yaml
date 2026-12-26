@@ -1,0 +1,6 @@
+nombre: { es: "Conectar dispositivos", en: "Connecting devices" }
+tipo: definicion
+definicion:
+  es: "Cada dispositivo tiene sus registros, muchas veces con direcciones como las de la memoria."
+  en: "Each device has its own registers, often with addresses like those of memory."
+relacionados: [entrada-y-salida, encuesta, interrupcion]

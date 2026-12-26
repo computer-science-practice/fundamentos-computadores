@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ley-de-amdahl
+enunciado:
+  es: Se quiere que un programa vaya 4 veces más rápido, y se puede repartir el 80 %. ¿Cuántos núcleos
+    hacen falta?
+  en: Someone wants a program to run 4 times faster, and 80% can be shared. How many cores are needed?
+base: 10
+solucion: '16'
+pistas:
+- es: Tiene que tardar la cuarta parte.
+  en: It has to take a quarter of the time.
+- es: 1 ÷ ((1 − p) + p ÷ n).
+  en: 1 ÷ ((1 − p) + p ÷ n).
+explicacion:
+  es: 0,2 + 0,8 ÷ n = 0,25, así que n = 0,8 ÷ 0,05 = 16. Ver [[ley-de-amdahl]].
+  en: 0.2 + 0.8 ÷ n = 0.25, so n = 0.8 ÷ 0.05 = 16. See [[ley-de-amdahl]].

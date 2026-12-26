@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- memoria-cache
+enunciado:
+  es: De 400 accesos a la memoria, 380 están en la caché. ¿Qué porcentaje de fallos hay?
+  en: Out of 400 memory accesses, 380 are in the cache. What is the percentage of misses?
+base: 10
+solucion: '5'
+unidad:
+  es: '%'
+  en: '%'
+pistas:
+- es: Cuenta los que no están.
+  en: Count those that are not.
+explicacion:
+  es: 20 ÷ 400 = 5 %. Ver [[memoria-cache]].
+  en: 20 ÷ 400 = 5%. See [[memoria-cache]].

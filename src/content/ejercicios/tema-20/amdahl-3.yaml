@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ley-de-amdahl
+enunciado:
+  es: El 90 % de un programa se puede repartir. ¿Qué aceleración no pasaría nunca, por muchos núcleos
+    que hubiera?
+  en: 90% of a program can be shared. Which speedup would it never exceed, however many cores there were?
+base: 10
+solucion: '10'
+pistas:
+- es: Con infinitos núcleos, la parte repartida no tarda nada.
+  en: With infinitely many cores, the shared part takes no time.
+explicacion:
+  es: 1 ÷ 0,1 = 10. Ver [[ley-de-amdahl]].
+  en: 1 ÷ 0.1 = 10. See [[ley-de-amdahl]].

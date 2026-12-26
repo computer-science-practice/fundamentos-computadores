@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- microcontrolador
+- dsp
+- paralelismo
+enunciado:
+  es: ¿Qué le va mejor a cada trabajo? Escribe M, microcontrolador; D, DSP, o G, GPU.
+  en: What suits each job best? Write M, microcontroller; D, DSP, or G, GPU.
+columnas:
+- es: Trabajo
+  en: Job
+- es: M, D o G
+  en: M, D or G
+filas:
+- - es: Regar cuando la tierra está seca
+    en: Watering when the soil is dry
+  - ?M
+- - es: Quitar el ruido en unos auriculares, muestra a muestra
+    en: Removing noise in headphones, sample by sample
+  - ?D
+- - es: Entrenar una inteligencia artificial
+    en: Training an artificial intelligence
+  - ?G
+casillas: texto
+titulos: true
+pistas:
+- es: Piensa en cuántas cuentas hay que hacer y con cuánta energía.
+  en: Think about how many calculations are needed and with how much energy.
+explicacion:
+  es: Ver [[microcontrolador]] y [[dsp]].
+  en: See [[microcontrolador]] and [[dsp]].

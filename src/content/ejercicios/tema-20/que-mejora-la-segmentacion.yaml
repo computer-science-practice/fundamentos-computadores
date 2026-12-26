@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- segmentacion
+enunciado:
+  es: ¿Qué mejora la segmentación?
+  en: What does pipelining improve?
+opciones:
+- texto:
+    es: Cuánta memoria se puede usar
+    en: How much memory can be used
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: Cuántas instrucciones tiene el programa
+    en: How many instructions the program has
+  porque:
+    es: El programa es el mismo.
+    en: The program is the same.
+- texto:
+    es: Cuántas instrucciones acaban por ciclo
+    en: How many instructions finish per cycle
+  correcta: true
+  porque:
+    es: Casi una, en lugar de una cada tres.
+    en: Almost one, instead of one in three.
+- texto:
+    es: Lo que tarda cada instrucción
+    en: How long each instruction takes
+  porque:
+    es: Cada una pasa por las mismas etapas.
+    en: Each one goes through the same stages.
+pistas:
+- es: Piensa en una cadena de montaje.
+  en: Think of an assembly line.
+explicacion:
+  es: Ver [[segmentacion]].
+  en: See [[segmentacion]].

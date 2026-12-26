@@ -1,0 +1,171 @@
+---
+title: 'Topic 20. How computers are made faster'
+description: 'An overview of what real computers add to a simple processor: pipelining, parallelism, caches, input and output, and processors for particular tasks.'
+sidebar:
+  label: '20. How computers are made faster'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Brote is complete, but slow. This topic tells, without going into the circuits, the ideas that make real computers fast.
+
+## How long it takes
+
+<Explica concepto="tiempo-de-ejecucion">
+
+The time of a program depends on three things:
+
+**time = instructions × CPI × period**
+
+The **CPI** is the cycles per instruction, on average: in Brote, 3. You can go faster with fewer instructions, with fewer cycles in each one or with shorter cycles.
+
+**Example.** 2 million instructions in Brote with a 100 MHz clock: 2 000 000 × 3 × 10 ns = 60 ms.
+
+</Explica>
+
+<Explica concepto="aceleracion">
+
+The **speedup** is the time before divided by the time now: if something took 60 ms and takes 20, it goes **3 times** faster.
+
+</Explica>
+
+## Several things at once
+
+<Explica concepto="segmentacion">
+
+While Brote executes an instruction, the circuit that fetches them is idle. **Pipelining** makes use of it: as on an assembly line, while one instruction is executed, the next is decoded and the one after that is fetched.
+
+| Cycle | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Instruction 1 | F | D | E | | |
+| Instruction 2 | | F | D | E | |
+| Instruction 3 | | | F | D | E |
+
+F is fetch; D, decode, and E, execute. Each instruction still takes 3 cycles, but **one finishes in every cycle**.
+
+</Explica>
+
+<Explica concepto="ciclos-segmentados">
+
+With k stages, the first instruction finishes in cycle k and the others, one per cycle: n instructions take **k + n − 1** cycles.
+
+**Example.** 100 instructions and 3 stages: 102 cycles, instead of 300. It is almost three times faster. With many instructions, the speedup approaches the number of stages.
+
+</Explica>
+
+<Explica concepto="riesgos-de-la-segmentacion">
+
+The line stops sometimes:
+
+- **Because of data**: an instruction needs the result of another one that has not finished yet.
+- **Because of jumps**: which one comes next is not known until the jump is executed, and what had been fetched is thrown away. Processors try to **guess** whether it will jump.
+- **Because of the pieces**: two stages want the same one at once, such as the memory.
+
+Each cycle lost is a **bubble**, and it is added to the total.
+
+</Explica>
+
+<Explica concepto="paralelismo">
+
+Another way to go faster is to **repeat circuits**:
+
+- **Inside a processor**: fetch and execute several instructions in each cycle. This is called a **superscalar** processor.
+- **Several cores**: several processors on the same chip. Around 2005 it stopped being possible to raise the frequency much, because of heat, and the extra transistors were used for this.
+- **The same operation on many data**: this is what graphics cards (**GPU**) do, with thousands of additions and multiplications at once. They are used for images and for artificial intelligence.
+
+</Explica>
+
+<Explica concepto="ley-de-amdahl">
+
+Not everything can be shared out. **Amdahl's law** says that the part that is not shared sets the limit: if a fraction p of the time is shared among n cores,
+
+**speedup = 1 ÷ ((1 − p) + p ÷ n)**
+
+**Example.** 80% is shared among 4 cores: 1 ÷ (0.2 + 0.2) = 2.5, and not 4. Even with infinitely many cores it would not exceed 1 ÷ 0.2 = 5.
+
+</Explica>
+
+## Memory
+
+<Explica concepto="jerarquia-de-memoria">
+
+Fast memory is expensive and small; large memory is slow. That is why there are several, and each level stores what is used most from the next one. The times are approximate:
+
+| Level | Size | Time |
+|---|---|---|
+| Registers | hundreds of bytes | less than 1 ns |
+| Cache (SRAM) | from KiB to tens of MiB | from 1 to 20 ns |
+| Main memory (DRAM) | tens of GiB | 100 ns |
+| SSD drive | TiB | 100 µs |
+
+</Explica>
+
+<Explica concepto="memoria-cache">
+
+The **cache** is a small SRAM memory between the processor and the main memory. If what is asked for is in it, it is a **hit**, and it takes little time. If not, it is a **miss**: it is fetched from main memory and stored in case it is needed again. The program does not notice: it only runs faster.
+
+</Explica>
+
+<Explica concepto="localidad">
+
+It works because programs repeat themselves:
+
+- **Temporal locality**: what has just been used will be used again soon, like the instructions in a loop.
+- **Spatial locality**: what is next to it will be used, like the next element of a list. That is why, on a miss, not just one word is fetched but a whole **block** of neighbouring words.
+
+**Example.** With blocks of 4 words, reading a list of 12 that starts at the beginning of a block gives 3 misses and 9 hits.
+
+</Explica>
+
+<Explica concepto="tiempo-medio-de-acceso">
+
+**Average time = cache time + proportion of misses × extra time of a miss**
+
+**Example.** 2 ns of cache, 5% of misses and 100 ns more on each miss: 2 + 0.05 × 100 = 7 ns. A few misses weigh a lot: with none it would be 2.
+
+</Explica>
+
+## Talking to the outside
+
+<Explica concepto="dispositivos-de-entrada-y-salida">
+
+A keyboard, a sensor or a screen is connected through registers of its own. In many processors they have **addresses**, as if they were memory: a LOAD reads the sensor and a STORE turns the motor on.
+
+</Explica>
+
+<Explica concepto="encuesta">
+
+The simple way to wait is **polling**: a loop that asks "is there anything?" over and over. It is easy, but the processor does nothing else while it waits.
+
+</Explica>
+
+<Explica concepto="interrupcion">
+
+With an **interrupt**, the device gives notice. The processor finishes the instruction at hand, **saves the PC**, jumps to a small program that deals with the notice and then goes back to where it was. That way it can work on something else.
+
+</Explica>
+
+<Explica concepto="dma">
+
+To move a lot of data, such as a file from disk, there is **direct memory access** (**DMA**): a separate circuit copies them to memory without going through the processor's registers, and gives notice at the end with an interrupt.
+
+</Explica>
+
+## They are not all alike
+
+<Explica concepto="microcontrolador">
+
+A **microcontroller** is a whole computer on one chip: processor, memory, and inputs and outputs. It is slow and has little memory, but it is cheap and uses very little power. It is in washing machines, toys, cars… and it is what the greenhouse would have.
+
+</Explica>
+
+<Explica concepto="dsp">
+
+A **digital signal processor** (**DSP**) is made for sound, images or radio. One operation is repeated there endlessly, multiply and add, and the DSP does it in **one cycle**. It is used where each sample has to be handled before the next one arrives.
+
+</Explica>
+
+## Practice
+
+This is the end of the subject: from a switch to a computer. The [exercises for topic 20](../../ejercicios/tema-20/) are simple calculations and choosing the idea needed in each case.

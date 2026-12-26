@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- riesgos-de-la-segmentacion
+enunciado:
+  es: ¿Qué pasa cuando el procesador adivina mal un salto?
+  en: What happens when the processor guesses a jump wrong?
+opciones:
+- texto:
+    es: El programa da un resultado equivocado
+    en: The program gives a wrong result
+  porque:
+    es: Lo mal buscado no llega a guardar nada.
+    en: What was wrongly fetched never stores anything.
+- texto:
+    es: Tira lo que había buscado y pierde ciclos
+    en: It throws away what it had fetched and loses cycles
+  correcta: true
+  porque:
+    es: El resultado es el mismo; solo tarda más.
+    en: The result is the same; it only takes longer.
+- texto:
+    es: Se queda parado hasta una interrupción
+    en: It stays stopped until an interrupt
+  porque:
+    es: Sigue por el camino bueno.
+    en: It goes on along the right path.
+- texto:
+    es: Vuelve a empezar el programa desde el principio
+    en: It starts the program again from the beginning
+  porque:
+    es: Solo desde el salto.
+    en: Only from the jump.
+pistas:
+- es: Adivinar no puede cambiar lo que hace el programa.
+  en: Guessing cannot change what the program does.
+explicacion:
+  es: Ver [[riesgos-de-la-segmentacion]].
+  en: See [[riesgos-de-la-segmentacion]].

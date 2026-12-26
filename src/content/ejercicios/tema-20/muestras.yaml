@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- dsp
+- sonido-en-bits
+enunciado:
+  es: Un DSP a 96 MHz trata un sonido de 48 000 muestras por segundo, y hace una multiplicación con suma
+    por ciclo. ¿Cuántas puede hacer, como mucho, antes de que llegue la muestra siguiente?
+  en: A 96 MHz DSP handles sound of 48 000 samples per second, and does one multiplication with addition
+    per cycle. How many can it do, at most, before the next sample arrives?
+base: 10
+solucion: '2000'
+pistas:
+- es: Reparte los ciclos de un segundo entre las muestras.
+  en: Share the cycles in a second among the samples.
+explicacion:
+  es: 96 000 000 ÷ 48 000 = 2000. Ver [[dsp]].
+  en: 96 000 000 ÷ 48 000 = 2000. See [[dsp]].

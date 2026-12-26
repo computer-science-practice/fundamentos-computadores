@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- encuesta
+enunciado:
+  es: ¿Qué hace un programa que usa encuesta para leer un botón?
+  en: What does a program that uses polling to read a button do?
+opciones:
+- texto:
+    es: Pregunta una y otra vez si está pulsado
+    en: It asks over and over whether it is pressed
+  correcta: true
+  porque:
+    es: Es un bucle.
+    en: It is a loop.
+- texto:
+    es: Espera a que el botón lo avise
+    en: It waits for the button to give notice
+  porque:
+    es: Eso es una interrupción.
+    en: That is an interrupt.
+- texto:
+    es: Copia el botón en la memoria sin el procesador
+    en: It copies the button to memory without the processor
+  porque:
+    es: Eso es DMA.
+    en: That is DMA.
+- texto:
+    es: Lo lee una sola vez, al empezar
+    en: It reads it just once, at the start
+  porque:
+    es: Se perdería lo que pasa después.
+    en: It would miss what happens later.
+pistas:
+- es: Es la forma sencilla de esperar.
+  en: It is the simple way to wait.
+explicacion:
+  es: Ver [[encuesta]].
+  en: See [[encuesta]].

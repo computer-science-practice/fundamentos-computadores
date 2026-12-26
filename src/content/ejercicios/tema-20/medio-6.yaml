@@ -1,0 +1,25 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tiempo-medio-de-acceso
+- jerarquia-de-memoria
+enunciado:
+  es: Hay dos cachés. La primera tarda 1 ns y falla el 10 %; entonces se mira en la segunda, 8 ns más,
+    que falla el 5 % de esas veces y obliga a ir a la memoria, 100 ns más. ¿Cuál es el tiempo medio, en
+    nanosegundos?
+  en: There are two caches. The first takes 1 ns and misses 10%; then the second is checked, 8 ns more,
+    which misses 5% of those times and means going to memory, 100 ns more. What is the average time, in
+    nanoseconds?
+base: 10
+solucion: 2,3
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: El tiempo extra de un fallo en la primera es el tiempo medio de lo que hay detrás.
+  en: The extra time of a miss in the first is the average time of what is behind it.
+- es: Caché + proporción de fallos × tiempo extra.
+  en: Cache + proportion of misses × extra time.
+explicacion:
+  es: 8 + 5 = 13, y 1 + 0,1 × 13 = 2,3 ns. Ver [[tiempo-medio-de-acceso]].
+  en: 8 + 5 = 13, and 1 + 0.1 × 13 = 2.3 ns. See [[tiempo-medio-de-acceso]].

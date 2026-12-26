@@ -43,3 +43,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 
 18. [Un procesador sencillo](tema-18/) · [examen](tema-18/examen/)
 19. [Programar en lenguaje máquina y ensamblador](tema-19/) · [examen](tema-19/examen/)
+20. [Cómo se mejora un computador](tema-20/) · [examen](tema-20/examen/)

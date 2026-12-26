@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- localidad
+enunciado:
+  es: Una tabla de 1000 × 1000 números se guarda fila tras fila, y es mucho mayor que la caché. ¿Cómo
+    se suma más deprisa?
+  en: A table of 1000 × 1000 numbers is stored row after row, and is much larger than the cache. How is
+    it added up faster?
+opciones:
+- texto:
+    es: En orden aleatorio
+    en: In random order
+  porque:
+    es: Es lo peor para la localidad.
+    en: That is the worst for locality.
+- texto:
+    es: Por columnas
+    en: By columns
+  porque:
+    es: 'Salta 1000 posiciones cada vez: casi siempre falla.'
+    en: 'It jumps 1000 positions each time: it almost always misses.'
+- texto:
+    es: Por filas
+    en: By rows
+  correcta: true
+  porque:
+    es: 'Cada número está al lado del anterior: un fallo sirve para varios.'
+    en: 'Each number is next to the previous one: one miss serves for several.'
+- texto:
+    es: 'Da igual: son las mismas sumas'
+    en: 'It does not matter: they are the same additions'
+  porque:
+    es: Las sumas sí; los fallos de caché, no.
+    en: The additions are; the cache misses are not.
+pistas:
+- es: ¿Qué números van juntos en un bloque?
+  en: Which numbers go together in a block?
+explicacion:
+  es: Ver [[localidad]].
+  en: See [[localidad]].

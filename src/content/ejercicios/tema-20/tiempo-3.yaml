@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tiempo-de-ejecucion
+enunciado:
+  es: De las instrucciones de un programa, la mitad gasta 1 ciclo y la otra mitad, 4. ¿Cuál es el CPI?
+  en: Half of the instructions of a program take 1 cycle and the other half, 4. What is the CPI?
+base: 10
+solucion: 2,5
+pistas:
+- es: Es una media.
+  en: It is an average.
+explicacion:
+  es: (1 + 4) ÷ 2 = 2,5. Ver [[tiempo-de-ejecucion]].
+  en: (1 + 4) ÷ 2 = 2.5. See [[tiempo-de-ejecucion]].

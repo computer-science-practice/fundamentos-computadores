@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- aceleracion
+enunciado:
+  es: Un programa tardaba 90 ms y ahora tarda 15. ¿Cuál es la aceleración?
+  en: A program took 90 ms and now takes 15. What is the speedup?
+base: 10
+solucion: '6'
+pistas:
+- es: Antes entre ahora.
+  en: Before divided by now.
+explicacion:
+  es: 90 ÷ 15 = 6. Ver [[aceleracion]].
+  en: 90 ÷ 15 = 6. See [[aceleracion]].

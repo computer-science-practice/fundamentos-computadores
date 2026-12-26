@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ciclos-segmentados
+enunciado:
+  es: Un programa sin burbujas tarda 31 ciclos en un procesador de 6 etapas. ¿Cuántas instrucciones ejecuta?
+  en: A program without bubbles takes 31 cycles on a 6-stage processor. How many instructions does it
+    execute?
+base: 10
+solucion: '26'
+pistas:
+- es: k + n − 1.
+  en: k + n − 1.
+explicacion:
+  es: '6 + n − 1 = 31: n = 26. Ver [[ciclos-segmentados]].'
+  en: '6 + n − 1 = 31: n = 26. See [[ciclos-segmentados]].'

@@ -1,0 +1,7 @@
+nombre: { es: "Acceso directo a memoria", en: "Direct memory access" }
+tipo: definicion
+definicion:
+  es: "Un circuito aparte copia datos entre un dispositivo y la memoria sin ocupar al procesador."
+  en: "A separate circuit copies data between a device and memory without keeping the processor busy."
+alias: { es: ["DMA"], en: ["DMA"] }
+relacionados: [interrupcion]

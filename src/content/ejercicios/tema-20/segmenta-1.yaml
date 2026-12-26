@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ciclos-segmentados
+enunciado:
+  es: Un procesador segmentado de 5 etapas ejecuta 20 instrucciones sin burbujas. ¿Cuántos ciclos tarda?
+  en: A pipelined processor with 5 stages executes 20 instructions without bubbles. How many cycles does
+    it take?
+base: 10
+solucion: '24'
+pistas:
+- es: k + n − 1.
+  en: k + n − 1.
+explicacion:
+  es: 5 + 20 − 1 = 24. Ver [[ciclos-segmentados]].
+  en: 5 + 20 − 1 = 24. See [[ciclos-segmentados]].

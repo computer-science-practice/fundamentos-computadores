@@ -41,4 +41,4 @@ A full explanation of each topic in the subject.
 
 18. [A simple processor](tema-18/)
 19. [Programming in machine code and assembly](tema-19/)
-20. How computers are made faster
+20. [How computers are made faster](tema-20/)

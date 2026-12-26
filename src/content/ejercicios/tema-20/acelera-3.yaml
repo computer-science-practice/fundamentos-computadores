@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- aceleracion
+- ciclos-segmentados
+enunciado:
+  es: Con 5 etapas, ¿cuántas veces más rápido es ejecutar 96 instrucciones segmentadas, sin burbujas,
+    que de una en una a 5 ciclos? Escríbelo con un decimal.
+  en: With 5 stages, how many times faster is it to run 96 pipelined instructions, without bubbles, than
+    one at a time at 5 cycles? Write it with one decimal.
+base: 10
+solucion: 4,8
+pistas:
+- es: Cuenta los ciclos de las dos maneras.
+  en: Count the cycles both ways.
+explicacion:
+  es: 480 ÷ 100 = 4,8, cerca de 5. Ver [[aceleracion]].
+  en: 480 ÷ 100 = 4.8, close to 5. See [[aceleracion]].

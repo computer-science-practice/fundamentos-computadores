@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tiempo-de-ejecucion
+enunciado:
+  es: ¿Qué es el CPI?
+  en: What is the CPI?
+opciones:
+- texto:
+    es: Lo que dura un ciclo de reloj
+    en: How long a clock cycle lasts
+  porque:
+    es: Eso es el periodo.
+    en: That is the period.
+- texto:
+    es: Las instrucciones que tiene un programa
+    en: The instructions a program has
+  porque:
+    es: Es otro de los tres factores.
+    en: That is another of the three factors.
+- texto:
+    es: Los ciclos que hay en un segundo
+    en: The cycles there are in a second
+  porque:
+    es: Eso es la frecuencia.
+    en: That is the frequency.
+- texto:
+    es: Los ciclos que gasta una instrucción, de media
+    en: The cycles an instruction takes, on average
+  correcta: true
+  porque:
+    es: En Brote, siempre 3.
+    en: In Brote, always 3.
+pistas:
+- es: 'Son siglas en inglés: *cycles per instruction*.'
+  en: It stands for cycles per instruction.
+explicacion:
+  es: Ver [[tiempo-de-ejecucion]].
+  en: See [[tiempo-de-ejecucion]].

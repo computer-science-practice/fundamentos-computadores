@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- paralelismo
+enunciado:
+  es: ¿Por qué se pusieron varios núcleos en lugar de seguir subiendo la frecuencia?
+  en: Why were several cores added instead of raising the frequency further?
+opciones:
+- texto:
+    es: Porque ya no cabían más transistores
+    en: Because no more transistors fitted
+  porque:
+    es: 'Al revés: sobraban transistores.'
+    en: 'On the contrary: there were transistors to spare.'
+- texto:
+    es: Por el calor
+    en: Because of heat
+  correcta: true
+  porque:
+    es: Con más frecuencia se gasta y se calienta más.
+    en: A higher frequency uses more power and gets hotter.
+- texto:
+    es: Porque un programa va siempre el doble de rápido con dos
+    en: Because a program always goes twice as fast with two
+  porque:
+    es: Solo si se puede repartir.
+    en: Only if it can be shared out.
+- texto:
+    es: Por el precio de la memoria
+    en: Because of the price of memory
+  porque:
+    es: No tiene que ver con la frecuencia.
+    en: It has nothing to do with frequency.
+pistas:
+- es: Pasó hacia 2005.
+  en: It happened around 2005.
+explicacion:
+  es: Ver [[paralelismo]].
+  en: See [[paralelismo]].

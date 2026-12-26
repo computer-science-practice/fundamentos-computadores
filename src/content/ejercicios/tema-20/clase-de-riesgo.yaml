@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- riesgos-de-la-segmentacion
+enunciado:
+  es: Detrás de LOAD R0, 9 va ADD R1, R0. ¿Por qué puede haber una burbuja?
+  en: After LOAD R0, 9 comes ADD R1, R0. Why can there be a bubble?
+opciones:
+- texto:
+    es: Porque ADD necesita R0 antes de que llegue
+    en: Because ADD needs R0 before it arrives
+  correcta: true
+  porque:
+    es: El dato aún está en camino.
+    en: The data are still on their way.
+- texto:
+    es: Porque no se sabe cuál es la siguiente
+    en: Because the next one is not known
+  porque:
+    es: Eso pasa con los saltos.
+    en: That happens with jumps.
+- texto:
+    es: Porque ADD y LOAD tienen códigos distintos
+    en: Because ADD and LOAD have different codes
+  porque:
+    es: Eso no estorba.
+    en: That is no hindrance.
+- texto:
+    es: Porque R1 no tiene ningún valor
+    en: Because R1 has no value
+  porque:
+    es: Siempre tiene alguno.
+    en: It always has one.
+pistas:
+- es: Mira qué registro comparten.
+  en: See which register they share.
+explicacion:
+  es: Ver [[riesgos-de-la-segmentacion]].
+  en: See [[riesgos-de-la-segmentacion]].

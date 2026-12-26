@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tiempo-medio-de-acceso
+enunciado:
+  es: Con una caché de 2 ns y 100 ns más en cada fallo, el tiempo medio es de 5 ns. ¿Qué porcentaje de
+    fallos hay?
+  en: With a 2 ns cache and 100 ns more on each miss, the average time is 5 ns. What is the percentage
+    of misses?
+base: 10
+solucion: '3'
+unidad:
+  es: '%'
+  en: '%'
+pistas:
+- es: Caché + proporción de fallos × tiempo extra.
+  en: Cache + proportion of misses × extra time.
+explicacion:
+  es: 3 ns de más ÷ 100 = 3 %. Ver [[tiempo-medio-de-acceso]].
+  en: 3 extra ns ÷ 100 = 3%. See [[tiempo-medio-de-acceso]].

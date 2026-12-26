@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- tiempo-de-ejecucion
+enunciado:
+  es: Un programa ejecuta 500 instrucciones con un CPI de 2 y un periodo de 5 ns. ¿Cuántos nanosegundos
+    tarda?
+  en: A program executes 500 instructions with a CPI of 2 and a period of 5 ns. How many nanoseconds does
+    it take?
+base: 10
+solucion: '5000'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Tiempo = instrucciones × CPI × periodo.
+  en: Time = instructions × CPI × period.
+explicacion:
+  es: 500 × 2 × 5 = 5000 ns. Ver [[tiempo-de-ejecucion]].
+  en: 500 × 2 × 5 = 5000 ns. See [[tiempo-de-ejecucion]].

@@ -1,0 +1,22 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- segmentacion
+- tiempo-de-ejecucion
+enunciado:
+  es: Un circuito hace una instrucción en 12 ns. Se parte en 4 etapas de 3 ns, y cada registro entre ellas
+    añade 1 ns. ¿Cuántos nanosegundos pasan entre que acaba una instrucción y la siguiente, sin burbujas?
+  en: A circuit does an instruction in 12 ns. It is split into 4 stages of 3 ns, and each register between
+    them adds 1 ns. How many nanoseconds go by between one instruction finishing and the next, without
+    bubbles?
+base: 10
+solucion: '4'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Acaba una en cada ciclo. ¿Cuánto dura el ciclo?
+  en: One finishes in each cycle. How long is the cycle?
+explicacion:
+  es: 'El ciclo dura 3 + 1 = 4 ns: la aceleración es 3, no 4. Ver [[segmentacion]].'
+  en: 'The cycle lasts 3 + 1 = 4 ns: the speedup is 3, not 4. See [[segmentacion]].'

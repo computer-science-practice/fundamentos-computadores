@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- dma
+enunciado:
+  es: ¿Qué gana el procesador con el DMA al leer un archivo del disco?
+  en: What does the processor gain with DMA when reading a file from disk?
+opciones:
+- texto:
+    es: Trabaja en otra cosa mientras se copia
+    en: It works on something else during the copy
+  correcta: true
+  porque:
+    es: Lo avisa una interrupción al acabar.
+    en: An interrupt gives notice when it is done.
+- texto:
+    es: El archivo ocupa menos en la memoria
+    en: The file takes less memory
+  porque:
+    es: Ocupa igual.
+    en: It takes the same.
+- texto:
+    es: No hace falta memoria principal
+    en: No main memory is needed
+  porque:
+    es: Es ahí donde se copia.
+    en: That is where it is copied.
+- texto:
+    es: El disco lee los datos más deprisa
+    en: The disk reads the data faster
+  porque:
+    es: El disco es el mismo.
+    en: The disk is the same.
+pistas:
+- es: ¿Quién mueve los datos?
+  en: Who moves the data?
+explicacion:
+  es: Ver [[dma]].
+  en: See [[dma]].

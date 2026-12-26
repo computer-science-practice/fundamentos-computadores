@@ -1,0 +1,7 @@
+nombre: { es: "Localidad", en: "Locality" }
+tipo: definicion
+definicion:
+  es: "Los programas vuelven a usar lo que acaban de usar (temporal) y lo que está al lado (espacial)."
+  en: "Programs reuse what they have just used (temporal) and what is next to it (spatial)."
+alias: { es: ["bloque"], en: ["block"] }
+relacionados: [memoria-cache, recorrer-una-lista]

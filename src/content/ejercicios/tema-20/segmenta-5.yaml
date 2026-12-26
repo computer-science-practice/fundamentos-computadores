@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ciclos-segmentados
+- riesgos-de-la-segmentacion
+enunciado:
+  es: De 200 instrucciones, el 20 % son saltos, y la mitad de los saltos pierde 2 ciclos. Con 5 etapas,
+    ¿cuántos ciclos tardan?
+  en: Out of 200 instructions, 20% are jumps, and half of the jumps lose 2 cycles. With 5 stages, how
+    many cycles do they take?
+base: 10
+solucion: '244'
+pistas:
+- es: Cuenta primero las burbujas.
+  en: Count the bubbles first.
+- es: k + n − 1.
+  en: k + n − 1.
+explicacion:
+  es: '40 saltos, 20 pierden 2: 40 burbujas. 204 + 40 = 244. Ver [[ciclos-segmentados]].'
+  en: '40 jumps, 20 lose 2: 40 bubbles. 204 + 40 = 244. See [[ciclos-segmentados]].'

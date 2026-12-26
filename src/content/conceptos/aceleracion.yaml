@@ -1,0 +1,6 @@
+nombre: { es: "Aceleración", en: "Speedup" }
+tipo: definicion
+definicion:
+  es: "El tiempo de antes entre el de ahora: cuántas veces más rápido va."
+  en: "The time before divided by the time now: how many times faster it goes."
+relacionados: [tiempo-de-ejecucion, ley-de-amdahl]

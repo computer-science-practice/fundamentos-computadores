@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ley-de-amdahl
+enunciado:
+  es: Se reparte el 75 % de un programa entre 3 núcleos. ¿Cuál es la aceleración?
+  en: 75% of a program is shared among 3 cores. What is the speedup?
+base: 10
+solucion: '2'
+pistas:
+- es: 1 ÷ ((1 − p) + p ÷ n).
+  en: 1 ÷ ((1 − p) + p ÷ n).
+explicacion:
+  es: 1 ÷ (0,25 + 0,25) = 2. Ver [[ley-de-amdahl]].
+  en: 1 ÷ (0.25 + 0.25) = 2. See [[ley-de-amdahl]].

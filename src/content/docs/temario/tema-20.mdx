@@ -1,0 +1,171 @@
+---
+title: 'Tema 20. Cómo se mejora un computador'
+description: 'Una vista general de lo que añaden los computadores de verdad a un procesador sencillo: segmentación, paralelismo, caché, entrada y salida, y procesadores para tareas concretas.'
+sidebar:
+  label: '20. Cómo se mejora un computador'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Brote es completo, pero lento. Este tema cuenta, sin entrar en los circuitos, las ideas que hacen rápidos a los computadores de verdad.
+
+## Cuánto tarda
+
+<Explica concepto="tiempo-de-ejecucion">
+
+El tiempo de un programa depende de tres cosas:
+
+**tiempo = instrucciones × CPI × periodo**
+
+El **CPI** son los ciclos por instrucción, de media: en Brote, 3. Se puede ir más deprisa con menos instrucciones, con menos ciclos en cada una o con ciclos más cortos.
+
+**Ejemplo.** 2 millones de instrucciones en Brote con un reloj de 100 MHz: 2 000 000 × 3 × 10 ns = 60 ms.
+
+</Explica>
+
+<Explica concepto="aceleracion">
+
+La **aceleración** es el tiempo de antes entre el de ahora: si algo tardaba 60 ms y tarda 20, va **3 veces** más rápido.
+
+</Explica>
+
+## Varias cosas a la vez
+
+<Explica concepto="segmentacion">
+
+Mientras Brote ejecuta una instrucción, el circuito que las busca está parado. La **segmentación** (*pipelining*) lo aprovecha: como en una cadena de montaje, mientras una instrucción se ejecuta, la siguiente se descodifica y la de después se busca.
+
+| Ciclo | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Instrucción 1 | B | D | E | | |
+| Instrucción 2 | | B | D | E | |
+| Instrucción 3 | | | B | D | E |
+
+B es búsqueda; D, descodificación, y E, ejecución. Cada instrucción sigue tardando 3 ciclos, pero **acaba una en cada ciclo**.
+
+</Explica>
+
+<Explica concepto="ciclos-segmentados">
+
+Con k etapas, la primera instrucción acaba en el ciclo k y las demás, una por ciclo: n instrucciones tardan **k + n − 1** ciclos.
+
+**Ejemplo.** 100 instrucciones y 3 etapas: 102 ciclos, en lugar de 300. Es casi el triple de rápido. Con muchas instrucciones, la aceleración se acerca al número de etapas.
+
+</Explica>
+
+<Explica concepto="riesgos-de-la-segmentacion">
+
+La cadena a veces se para:
+
+- **Por los datos**: una instrucción necesita el resultado de otra que aún no ha acabado.
+- **Por los saltos**: no se sabe cuál es la siguiente hasta ejecutar el salto, y lo que se había buscado se tira. Los procesadores intentan **adivinar** si se saltará.
+- **Por las piezas**: dos etapas quieren la misma a la vez, como la memoria.
+
+Cada ciclo perdido es una **burbuja**, y se suma al total.
+
+</Explica>
+
+<Explica concepto="paralelismo">
+
+Otra manera de ir más rápido es **repetir circuitos**:
+
+- **Dentro de un procesador**: buscar y ejecutar varias instrucciones en cada ciclo. Se llama procesador **superescalar**.
+- **Varios núcleos**: varios procesadores en el mismo chip. Hacia 2005 dejó de ser posible subir mucho la frecuencia, por el calor, y los transistores de más se usaron para esto.
+- **La misma operación con muchos datos**: es lo que hacen las tarjetas gráficas (**GPU**), con miles de sumas y multiplicaciones a la vez. Sirven para imágenes y para inteligencia artificial.
+
+</Explica>
+
+<Explica concepto="ley-de-amdahl">
+
+No todo se puede repartir. La **ley de Amdahl** dice que la parte que no se reparte pone el límite: si una fracción p del tiempo se reparte entre n núcleos,
+
+**aceleración = 1 ÷ ((1 − p) + p ÷ n)**
+
+**Ejemplo.** Se reparte el 80 % entre 4 núcleos: 1 ÷ (0,2 + 0,2) = 2,5, y no 4. Aun con infinitos núcleos no pasaría de 1 ÷ 0,2 = 5.
+
+</Explica>
+
+## La memoria
+
+<Explica concepto="jerarquia-de-memoria">
+
+La memoria rápida es cara y pequeña; la grande es lenta. Por eso se ponen varias, y cada nivel guarda lo que más se usa del siguiente. Los tiempos son aproximados:
+
+| Nivel | Tamaño | Tiempo |
+|---|---|---|
+| Registros | cientos de bytes | menos de 1 ns |
+| Caché (SRAM) | de KiB a decenas de MiB | de 1 a 20 ns |
+| Memoria principal (DRAM) | decenas de GiB | 100 ns |
+| Disco SSD | TiB | 100 µs |
+
+</Explica>
+
+<Explica concepto="memoria-cache">
+
+La **caché** es una memoria SRAM pequeña entre el procesador y la memoria principal. Si lo que se pide está en ella, es un **acierto**, y se tarda poco. Si no, es un **fallo**: se trae de la memoria principal y se guarda por si vuelve a hacer falta. El programa no se entera: solo nota que va más deprisa.
+
+</Explica>
+
+<Explica concepto="localidad">
+
+Funciona porque los programas repiten:
+
+- **Localidad temporal**: lo que se acaba de usar se volverá a usar pronto, como las instrucciones de un bucle.
+- **Localidad espacial**: se usará lo que está al lado, como el siguiente de una lista. Por eso, en un fallo no se trae una palabra sola, sino un **bloque** entero de palabras vecinas.
+
+**Ejemplo.** Con bloques de 4 palabras, leer una lista de 12 que empieza al principio de un bloque da 3 fallos y 9 aciertos.
+
+</Explica>
+
+<Explica concepto="tiempo-medio-de-acceso">
+
+**Tiempo medio = tiempo de la caché + proporción de fallos × tiempo extra de un fallo**
+
+**Ejemplo.** 2 ns de caché, un 5 % de fallos y 100 ns más en cada fallo: 2 + 0,05 × 100 = 7 ns. Pocos fallos pesan mucho: sin ninguno serían 2.
+
+</Explica>
+
+## Hablar con el exterior
+
+<Explica concepto="dispositivos-de-entrada-y-salida">
+
+Un teclado, un sensor o una pantalla se conectan con unos registros propios. En muchos procesadores tienen **direcciones**, como si fueran memoria: un LOAD lee el sensor y un STORE enciende el motor.
+
+</Explica>
+
+<Explica concepto="encuesta">
+
+La forma sencilla de esperar es la **encuesta** (*polling*): un bucle que pregunta "¿hay algo?" una y otra vez. Es fácil, pero el procesador no hace nada más mientras espera.
+
+</Explica>
+
+<Explica concepto="interrupcion">
+
+Con una **interrupción** avisa el dispositivo. El procesador termina la instrucción que tiene entre manos, **guarda el PC**, salta a un pequeño programa que atiende el aviso y después vuelve a donde estaba. Así puede trabajar en otra cosa.
+
+</Explica>
+
+<Explica concepto="dma">
+
+Para mover muchos datos, como un archivo del disco, está el **acceso directo a memoria** (**DMA**): un circuito aparte los copia a la memoria sin pasar por los registros del procesador, y avisa al acabar con una interrupción.
+
+</Explica>
+
+## No todos son iguales
+
+<Explica concepto="microcontrolador">
+
+Un **microcontrolador** es un computador entero en un chip: procesador, memoria, y entradas y salidas. Es lento y tiene poca memoria, pero cuesta poco y gasta poquísimo. Está en lavadoras, juguetes, coches… y es lo que llevaría el invernadero.
+
+</Explica>
+
+<Explica concepto="dsp">
+
+Un **procesador de señal** (**DSP**) está hecho para sonido, imagen o radio. Ahí se repite una operación sin parar, multiplicar y sumar, y el DSP la hace en **un ciclo**. Se usa donde hay que tratar cada muestra antes de que llegue la siguiente.
+
+</Explica>
+
+## Para practicar
+
+Con esto acaba la asignatura: de un interruptor a un computador. Los [ejercicios del tema 20](../../ejercicios/tema-20/) son de cuentas sencillas y de elegir la idea que hace falta en cada caso.

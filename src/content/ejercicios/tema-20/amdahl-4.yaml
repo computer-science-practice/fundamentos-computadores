@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ley-de-amdahl
+enunciado:
+  es: Se reparte el 60 % de un programa entre 6 núcleos. ¿Cuál es la aceleración?
+  en: 60% of a program is shared among 6 cores. What is the speedup?
+base: 10
+solucion: '2'
+pistas:
+- es: 1 ÷ ((1 − p) + p ÷ n).
+  en: 1 ÷ ((1 − p) + p ÷ n).
+explicacion:
+  es: 1 ÷ (0,4 + 0,1) = 2. Ver [[ley-de-amdahl]].
+  en: 1 ÷ (0.4 + 0.1) = 2. See [[ley-de-amdahl]].

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- segmentacion
+- riesgos-de-la-segmentacion
+enunciado:
+  es: ¿Por qué no se hacen procesadores de 200 etapas?
+  en: Why are there no processors with 200 stages?
+opciones:
+- texto:
+    es: Porque cada instrucción se repetiría 200 veces
+    en: Because each instruction would be repeated 200 times
+  porque:
+    es: Pasa una vez por cada etapa.
+    en: It goes once through each stage.
+- texto:
+    es: Por las burbujas y el retardo de los registros entre etapas
+    en: Because of bubbles and the delay of the registers between stages
+  correcta: true
+  porque:
+    es: Un salto mal adivinado tiraría casi 200 ciclos.
+    en: One jump guessed wrong would throw away almost 200 cycles.
+- texto:
+    es: Porque el ciclo sería 200 veces más largo que ahora
+    en: Because the cycle would be 200 times longer than now
+  porque:
+    es: Sería más corto.
+    en: It would be shorter.
+- texto:
+    es: Porque el programa tendría que tener 200 instrucciones
+    en: Because the program would need to have 200 instructions
+  porque:
+    es: Con menos funciona; solo se aprovecha peor.
+    en: It works with fewer; it is just less efficient.
+pistas:
+- es: ¿Qué se pierde en cada salto mal adivinado?
+  en: What is lost on each jump guessed wrong?
+explicacion:
+  es: Ver [[riesgos-de-la-segmentacion]].
+  en: See [[riesgos-de-la-segmentacion]].

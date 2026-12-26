@@ -1,0 +1,6 @@
+nombre: { es: "Encuesta", en: "Polling" }
+tipo: definicion
+definicion:
+  es: "Preguntar a un dispositivo una y otra vez, en un bucle, si tiene algo."
+  en: "Asking a device over and over, in a loop, whether it has anything."
+relacionados: [interrupcion, bucle-en-ensamblador]

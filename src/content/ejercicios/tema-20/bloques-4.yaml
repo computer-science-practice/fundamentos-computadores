@@ -1,0 +1,22 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- localidad
+enunciado:
+  es: 'Bloques de 4 palabras y la caché vacía. De una lista de 64 palabras, que empieza en la dirección
+    0, se lee una de cada 4: la 0, la 4, la 8… ¿Qué porcentaje de fallos hay?'
+  en: 'Blocks of 4 words and an empty cache. From a list of 64 words, which starts at address 0, one in
+    every 4 is read: 0, 4, 8… What is the percentage of misses?'
+base: 10
+solucion: '100'
+unidad:
+  es: '%'
+  en: '%'
+pistas:
+- es: ¿Hay dos lecturas en el mismo bloque?
+  en: Are there two reads in the same block?
+explicacion:
+  es: 'Cada lectura cae en un bloque nuevo: 16 fallos de 16. Con esos saltos no hay localidad espacial.
+    Ver [[localidad]].'
+  en: 'Each read falls in a new block: 16 misses out of 16. With those jumps there is no spatial locality.
+    See [[localidad]].'

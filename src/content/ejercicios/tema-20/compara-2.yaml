@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tiempo-de-ejecucion
+- aceleracion
+enunciado:
+  es: Un procesador nuevo tiene la mitad de CPI, pero su periodo es un 25 % más largo. ¿Cuál es la aceleración?
+  en: A new processor has half the CPI, but its period is 25% longer. What is the speedup?
+base: 10
+solucion: 1,6
+pistas:
+- es: Calcula cuánto tarda ahora lo que antes tardaba 1.
+  en: Work out how long what used to take 1 takes now.
+explicacion:
+  es: 1 ÷ (0,5 × 1,25) = 1 ÷ 0,625 = 1,6. Ver [[tiempo-de-ejecucion]].
+  en: 1 ÷ (0.5 × 1.25) = 1 ÷ 0.625 = 1.6. See [[tiempo-de-ejecucion]].

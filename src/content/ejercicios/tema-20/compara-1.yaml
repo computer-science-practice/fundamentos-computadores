@@ -1,0 +1,23 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tiempo-de-ejecucion
+- aceleracion
+enunciado:
+  es: A ejecuta un programa de 10 millones de instrucciones con CPI 2 a 2 GHz. B necesita 8 millones,
+    con CPI 3, a 3 GHz. ¿Cuántos milisegundos tarda el más rápido?
+  en: A runs a program of 10 million instructions with CPI 2 at 2 GHz. B needs 8 million, with CPI 3,
+    at 3 GHz. How many milliseconds does the faster one take?
+base: 10
+solucion: '8'
+unidad:
+  es: ms
+  en: ms
+pistas:
+- es: Tiempo = instrucciones × CPI × periodo.
+  en: Time = instructions × CPI × period.
+- es: Calcula los dos.
+  en: Work out both.
+explicacion:
+  es: 'A: 20 ÷ 2 = 10 ms. B: 24 ÷ 3 = 8 ms. Ver [[tiempo-de-ejecucion]].'
+  en: 'A: 20 ÷ 2 = 10 ms. B: 24 ÷ 3 = 8 ms. See [[tiempo-de-ejecucion]].'

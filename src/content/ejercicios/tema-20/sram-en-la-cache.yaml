@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-cache
+- sram-y-dram
+enunciado:
+  es: ¿Por qué no es SRAM toda la memoria principal?
+  en: Why is main memory not all SRAM?
+opciones:
+- texto:
+    es: Porque no se puede escribir en ella
+    en: Because it cannot be written
+  porque:
+    es: Se lee y se escribe.
+    en: It is read and written.
+- texto:
+    es: Porque es más lenta que la DRAM
+    en: Because it is slower than DRAM
+  porque:
+    es: Es más rápida.
+    en: It is faster.
+- texto:
+    es: Porque se borra si no se refresca
+    en: Because it is erased if not refreshed
+  porque:
+    es: Eso le pasa a la DRAM.
+    en: That happens to DRAM.
+- texto:
+    es: Porque ocupa y cuesta mucho más
+    en: Because it takes up and costs much more
+  correcta: true
+  porque:
+    es: Cada bit necesita varios transistores.
+    en: Each bit needs several transistors.
+pistas:
+- es: ¿Con qué se guarda un bit en cada una?
+  en: What is a bit stored with in each one?
+explicacion:
+  es: Ver [[memoria-cache]].
+  en: See [[memoria-cache]].

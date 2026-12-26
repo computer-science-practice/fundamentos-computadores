@@ -1,0 +1,7 @@
+nombre: { es: "Tiempo de ejecución", en: "Execution time" }
+tipo: regla
+definicion:
+  es: "Tiempo = instrucciones × CPI × periodo. El CPI son los ciclos por instrucción, de media."
+  en: "Time = instructions × CPI × period. The CPI is the cycles per instruction, on average."
+alias: { es: ["CPI"], en: ["CPI"] }
+relacionados: [coste-de-un-programa, periodo-y-frecuencia, aceleracion]

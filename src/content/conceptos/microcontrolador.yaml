@@ -1,0 +1,6 @@
+nombre: { es: "Microcontrolador", en: "Microcontroller" }
+tipo: definicion
+definicion:
+  es: "Computador entero en un chip, barato y de poco consumo, con memoria y entradas y salidas."
+  en: "Whole computer on a chip, cheap and low-power, with memory and inputs and outputs."
+relacionados: [computador, dispositivos-de-entrada-y-salida]

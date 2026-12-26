@@ -43,3 +43,4 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 
 18. [A simple processor](tema-18/) · [exam](tema-18/examen/)
 19. [Programming in machine code and assembly](tema-19/) · [exam](tema-19/examen/)
+20. [How computers are made faster](tema-20/) · [exam](tema-20/examen/)

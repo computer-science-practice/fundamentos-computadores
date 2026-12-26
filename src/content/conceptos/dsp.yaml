@@ -1,0 +1,7 @@
+nombre: { es: "Procesador de señal", en: "Digital signal processor" }
+tipo: definicion
+definicion:
+  es: "Procesador para sonido, imagen o radio, que multiplica y suma en un ciclo."
+  en: "Processor for sound, images or radio, which multiplies and adds in one cycle."
+alias: { es: ["DSP"], en: ["DSP"] }
+relacionados: [sonido-en-bits, microcontrolador]

@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- tiempo-medio-de-acceso
+- aceleracion
+enunciado:
+  es: Caché de 1 ns y 80 ns más en cada fallo. Los fallos bajan del 5 % al 1 %. ¿Cuántos nanosegundos
+    baja el tiempo medio?
+  en: Cache of 1 ns and 80 ns more on each miss. Misses drop from 5% to 1%. By how many nanoseconds does
+    the average time drop?
+base: 10
+solucion: 3,2
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: Caché + proporción de fallos × tiempo extra.
+  en: Cache + proportion of misses × extra time.
+explicacion:
+  es: De 5 ns a 1,8 ns. Ver [[tiempo-medio-de-acceso]].
+  en: From 5 ns to 1.8 ns. See [[tiempo-medio-de-acceso]].

@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ley-de-amdahl
+enunciado:
+  es: La mitad de un programa se reparte entre 5 núcleos y la otra mitad, no. Antes tardaba 100 s. ¿Cuántos
+    segundos tarda ahora?
+  en: Half of a program is shared among 5 cores and the other half is not. It used to take 100 s. How
+    many seconds does it take now?
+base: 10
+solucion: '60'
+unidad:
+  es: s
+  en: s
+pistas:
+- es: Calcula cada parte por separado.
+  en: Work out each part separately.
+explicacion:
+  es: 50 + 50 ÷ 5 = 60 s. Ver [[ley-de-amdahl]].
+  en: 50 + 50 ÷ 5 = 60 s. See [[ley-de-amdahl]].

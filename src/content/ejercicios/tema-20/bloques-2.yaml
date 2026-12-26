@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- localidad
+enunciado:
+  es: Se lee en orden una lista de 64 palabras que empieza al principio de un bloque. Los bloques son
+    de 8 palabras, y la caché está vacía. ¿Cuántos fallos hay?
+  en: A list of 64 words that starts at the beginning of a block is read in order. Blocks have 8 words,
+    and the cache is empty. How many misses are there?
+base: 10
+solucion: '8'
+pistas:
+- es: Un fallo trae el bloque entero.
+  en: A miss fetches the whole block.
+explicacion:
+  es: 64 ÷ 8 = 8 bloques, un fallo en cada uno. Ver [[localidad]].
+  en: 64 ÷ 8 = 8 blocks, one miss in each. See [[localidad]].

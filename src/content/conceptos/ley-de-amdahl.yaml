@@ -1,0 +1,6 @@
+nombre: { es: "Ley de Amdahl", en: "Amdahl's law" }
+tipo: regla
+definicion:
+  es: "Si se reparte una fracción p entre n, la aceleración es 1 ÷ ((1 − p) + p ÷ n). La parte sin repartir pone el límite."
+  en: "If a fraction p is shared among n, the speedup is 1 ÷ ((1 − p) + p ÷ n). The part not shared sets the limit."
+relacionados: [aceleracion, paralelismo]

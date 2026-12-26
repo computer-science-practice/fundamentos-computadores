@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interrupcion
+enunciado:
+  es: ¿Qué hay que guardar al atender una interrupción para poder volver?
+  en: What has to be saved when dealing with an interrupt to be able to return?
+opciones:
+- texto:
+    es: El programa entero
+    en: The whole program
+  porque:
+    es: Sigue en la memoria.
+    en: It is still in memory.
+- texto:
+    es: El PC
+    en: The PC
+  correcta: true
+  porque:
+    es: Es la dirección por la que iba el programa.
+    en: It is the address the program had reached.
+- texto:
+    es: La caché
+    en: The cache
+  porque:
+    es: 'Es una copia: no hace falta.'
+    en: 'It is a copy: there is no need.'
+- texto:
+    es: El reloj
+    en: The clock
+  porque:
+    es: No se para.
+    en: It does not stop.
+pistas:
+- es: ¿Quién sabe cuál es la próxima instrucción?
+  en: Who knows which instruction comes next?
+explicacion:
+  es: Ver [[interrupcion]].
+  en: See [[interrupcion]].

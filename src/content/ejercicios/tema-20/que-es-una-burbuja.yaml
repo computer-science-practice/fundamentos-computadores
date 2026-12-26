@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- riesgos-de-la-segmentacion
+enunciado:
+  es: En una segmentación, ¿qué es una burbuja?
+  en: In a pipeline, what is a bubble?
+opciones:
+- texto:
+    es: Un fallo de la memoria que da un dato mal
+    en: A memory failure giving wrong data
+  porque:
+    es: Todo es correcto, solo más lento.
+    en: Everything is right, just slower.
+- texto:
+    es: Una etapa más, que se añade al final
+    en: One more stage, added at the end
+  porque:
+    es: Las etapas no cambian.
+    en: The stages do not change.
+- texto:
+    es: Un ciclo en el que no avanza una etapa
+    en: A cycle in which a stage does not advance
+  correcta: true
+  porque:
+    es: Se pierde y se suma al total.
+    en: It is lost and added to the total.
+- texto:
+    es: Una instrucción que no hace nada útil
+    en: An instruction that does nothing useful
+  porque:
+    es: 'No está en el programa: la pone el procesador al esperar.'
+    en: 'It is not in the program: the processor puts it there while waiting.'
+pistas:
+- es: La cadena se para un momento.
+  en: The line stops for a moment.
+explicacion:
+  es: Ver [[riesgos-de-la-segmentacion]].
+  en: See [[riesgos-de-la-segmentacion]].

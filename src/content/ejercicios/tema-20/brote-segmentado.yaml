@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- riesgos-de-la-segmentacion
+- camino-de-datos-de-brote
+enunciado:
+  es: Si se segmentara Brote tal como es, ¿qué dos etapas querrían la memoria a la vez con un programa
+    lleno de LOAD?
+  en: If Brote were pipelined just as it is, which two stages would want the memory at the same time with
+    a program full of LOADs?
+opciones:
+- texto:
+    es: La descodificación y la ejecución
+    en: Decode and execute
+  porque:
+    es: Descodificar no usa la memoria.
+    en: Decoding does not use the memory.
+- texto:
+    es: La búsqueda y la descodificación
+    en: Fetch and decode
+  porque:
+    es: Descodificar no usa la memoria.
+    en: Decoding does not use the memory.
+- texto:
+    es: La búsqueda y la ejecución
+    en: Fetch and execute
+  correcta: true
+  porque:
+    es: Una lee la instrucción y otra, el dato. Por eso muchos procesadores tienen una caché para cada
+      cosa.
+    en: One reads the instruction and the other, the data. That is why many processors have a cache for
+      each.
+- texto:
+    es: 'Ninguna: solo hay una memoria'
+    en: 'None: there is only one memory'
+  porque:
+    es: Por haber solo una, chocan.
+    en: Precisely because there is only one, they clash.
+pistas:
+- es: ¿En qué ciclos usa Brote la memoria?
+  en: In which cycles does Brote use the memory?
+explicacion:
+  es: Ver [[riesgos-de-la-segmentacion]].
+  en: See [[riesgos-de-la-segmentacion]].

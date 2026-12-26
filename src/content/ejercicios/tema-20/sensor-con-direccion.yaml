@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- dispositivos-de-entrada-y-salida
+enunciado:
+  es: Un sensor de temperatura tiene la dirección 240 de la memoria de un procesador. ¿Cómo se lee?
+  en: A temperature sensor has address 240 in a processor's memory. How is it read?
+opciones:
+- texto:
+    es: SET R0, 240
+    en: SET R0, 240
+  porque:
+    es: Pone el número 240, no lo que marca.
+    en: It puts number 240, not what it reads.
+- texto:
+    es: JMP 240
+    en: JMP 240
+  porque:
+    es: Saltaría al sensor como si fuera un programa.
+    en: It would jump to the sensor as if it were a program.
+- texto:
+    es: LOAD R0, 240
+    en: LOAD R0, 240
+  correcta: true
+  porque:
+    es: Igual que un dato cualquiera.
+    en: Like any other data.
+- texto:
+    es: STORE R0, 240
+    en: STORE R0, 240
+  porque:
+    es: Eso escribe en él.
+    en: That writes to it.
+pistas:
+- es: Para el programa es una posición más.
+  en: For the program it is just another position.
+explicacion:
+  es: Ver [[dispositivos-de-entrada-y-salida]].
+  en: See [[dispositivos-de-entrada-y-salida]].

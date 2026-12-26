@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- encuesta
+- interrupcion
+enunciado:
+  es: Un procesador mira un botón 1000 veces por segundo, y cada vez gasta 200 ciclos. El reloj va a 10 MHz.
+    ¿Qué porcentaje del tiempo se va en preguntar?
+  en: A processor checks a button 1000 times per second, and each time it takes 200 cycles. The clock
+    runs at 10 MHz. What percentage of the time goes into asking?
+base: 10
+solucion: '2'
+unidad:
+  es: '%'
+  en: '%'
+pistas:
+- es: Ciclos gastados por segundo entre ciclos que hay en un segundo.
+  en: Cycles spent per second divided by the cycles in a second.
+explicacion:
+  es: 200 000 ÷ 10 000 000 = 2 %. Preguntar de vez en cuando cuesta poco. Ver [[encuesta]].
+  en: 200 000 ÷ 10 000 000 = 2%. Asking now and then costs little. See [[encuesta]].

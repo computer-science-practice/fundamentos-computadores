@@ -1,0 +1,6 @@
+nombre: { es: "Interrupción", en: "Interrupt" }
+tipo: definicion
+definicion:
+  es: "Aviso de un dispositivo: el procesador guarda el PC, lo atiende y vuelve a donde estaba."
+  en: "Notice from a device: the processor saves the PC, deals with it and goes back to where it was."
+relacionados: [encuesta, contador-de-programa, dma]

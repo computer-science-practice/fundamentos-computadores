@@ -1,0 +1,7 @@
+nombre: { es: "Paralelismo", en: "Parallelism" }
+tipo: definicion
+definicion:
+  es: "Repetir circuitos para hacer varias cosas a la vez: varias instrucciones por ciclo, varios núcleos o muchos datos con la misma operación."
+  en: "Repeating circuits to do several things at once: several instructions per cycle, several cores or many data with the same operation."
+alias: { es: ["superescalar", "núcleo", "GPU"], en: ["superscalar", "core", "GPU"] }
+relacionados: [ley-de-amdahl, ley-de-moore]

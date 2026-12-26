@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- ciclos-segmentados
+- riesgos-de-la-segmentacion
+enunciado:
+  es: Un procesador de 4 etapas ejecuta 50 instrucciones y pierde 7 ciclos en burbujas. ¿Cuántos ciclos
+    tarda?
+  en: A 4-stage processor executes 50 instructions and loses 7 cycles in bubbles. How many cycles does
+    it take?
+base: 10
+solucion: '60'
+pistas:
+- es: k + n − 1.
+  en: k + n − 1.
+explicacion:
+  es: 4 + 50 − 1 + 7 = 60. Ver [[ciclos-segmentados]].
+  en: 4 + 50 − 1 + 7 = 60. See [[ciclos-segmentados]].

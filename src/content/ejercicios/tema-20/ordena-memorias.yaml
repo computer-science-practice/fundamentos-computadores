@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- jerarquia-de-memoria
+enunciado:
+  es: ¿Cuál es el orden correcto, de la más rápida a la más lenta?
+  en: Which is the right order, from fastest to slowest?
+opciones:
+- texto:
+    es: Registros, caché, principal, SSD
+    en: Registers, cache, main, SSD
+  correcta: true
+  porque:
+    es: Cuanto más rápida, más pequeña.
+    en: The faster, the smaller.
+- texto:
+    es: Caché, registros, principal, SSD
+    en: Cache, registers, main, SSD
+  porque:
+    es: 'Los registros están dentro del procesador: no hay nada más rápido.'
+    en: 'Registers are inside the processor: nothing is faster.'
+- texto:
+    es: SSD, principal, caché, registros
+    en: SSD, main, cache, registers
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the opposite.
+- texto:
+    es: Registros, principal, caché, SSD
+    en: Registers, main, cache, SSD
+  porque:
+    es: La caché está para no ir a la principal.
+    en: The cache is there to avoid going to main memory.
+pistas:
+- es: Los registros están dentro del procesador.
+  en: Registers are inside the processor.
+explicacion:
+  es: Ver [[jerarquia-de-memoria]].
+  en: See [[jerarquia-de-memoria]].

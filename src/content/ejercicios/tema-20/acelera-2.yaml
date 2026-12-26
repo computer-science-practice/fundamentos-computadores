@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- aceleracion
+enunciado:
+  es: Un programa tarda 24 s y se consigue una aceleración de 8. ¿Cuántos segundos tarda ahora?
+  en: A program takes 24 s and a speedup of 8 is achieved. How many seconds does it take now?
+base: 10
+solucion: '3'
+unidad:
+  es: s
+  en: s
+pistas:
+- es: Antes entre ahora.
+  en: Before divided by now.
+explicacion:
+  es: 24 ÷ 8 = 3 s. Ver [[aceleracion]].
+  en: 24 ÷ 8 = 3 s. See [[aceleracion]].

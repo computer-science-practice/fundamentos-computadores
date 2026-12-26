@@ -1,0 +1,6 @@
+nombre: { es: "Ciclos con segmentación", en: "Cycles with pipelining" }
+tipo: regla
+definicion:
+  es: "Con k etapas, n instrucciones tardan k + n − 1 ciclos, más las burbujas."
+  en: "With k stages, n instructions take k + n − 1 cycles, plus the bubbles."
+relacionados: [segmentacion, aceleracion]

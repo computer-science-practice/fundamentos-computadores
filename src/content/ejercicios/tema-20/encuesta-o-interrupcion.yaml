@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- interrupcion
+- encuesta
+enunciado:
+  es: Un detector de humo a pilas pasa meses sin que ocurra nada. ¿Qué le conviene?
+  en: A battery-powered smoke detector goes months without anything happening. What suits it?
+opciones:
+- texto:
+    es: Dormir y despertar con una interrupción
+    en: Sleeping and waking up with an interrupt
+  correcta: true
+  porque:
+    es: No gasta mientras espera.
+    en: It uses no power while waiting.
+- texto:
+    es: Encuesta en un bucle, sin parar
+    en: Polling in a loop, endlessly
+  porque:
+    es: Funciona, pero agota la pila.
+    en: It works, but it drains the battery.
+- texto:
+    es: Un procesador con más núcleos
+    en: A processor with more cores
+  porque:
+    es: Gastaría más para nada.
+    en: It would use more power for nothing.
+- texto:
+    es: Acceso directo a memoria
+    en: Direct memory access
+  porque:
+    es: Es para mover muchos datos.
+    en: That is for moving a lot of data.
+pistas:
+- es: ¿Qué hace el procesador mientras no pasa nada?
+  en: What does the processor do while nothing happens?
+explicacion:
+  es: Ver [[interrupcion]].
+  en: See [[interrupcion]].

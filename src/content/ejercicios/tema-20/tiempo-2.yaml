@@ -1,0 +1,22 @@
+tipo: numero
+dificultad: media
+conceptos:
+- tiempo-de-ejecucion
+enunciado:
+  es: Un programa de 3 millones de instrucciones, con un CPI de 2, se ejecuta con un reloj de 1 GHz. ¿Cuántos
+    milisegundos tarda?
+  en: A program of 3 million instructions, with a CPI of 2, runs with a 1 GHz clock. How many milliseconds
+    does it take?
+base: 10
+solucion: '6'
+unidad:
+  es: ms
+  en: ms
+pistas:
+- es: 1 GHz es 1 ns por ciclo.
+  en: 1 GHz is 1 ns per cycle.
+- es: Tiempo = instrucciones × CPI × periodo.
+  en: Time = instructions × CPI × period.
+explicacion:
+  es: 6 millones de ns son 6 ms. Ver [[tiempo-de-ejecucion]].
+  en: 6 million ns is 6 ms. See [[tiempo-de-ejecucion]].

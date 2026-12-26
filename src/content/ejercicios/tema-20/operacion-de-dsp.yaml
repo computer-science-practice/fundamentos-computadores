@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dsp
+enunciado:
+  es: ¿Qué hace un DSP en un solo ciclo, porque lo repite sin parar?
+  en: What does a DSP do in a single cycle, because it repeats it endlessly?
+opciones:
+- texto:
+    es: Multiplicar y sumar
+    en: Multiply and add
+  correcta: true
+  porque:
+    es: Es la operación con la que se filtra un sonido.
+    en: It is the operation used to filter a sound.
+- texto:
+    es: Buscar en el disco
+    en: Search the disk
+  porque:
+    es: Eso no lo hace nadie en un ciclo.
+    en: Nobody does that in one cycle.
+- texto:
+    es: Traducir un programa
+    en: Translate a program
+  porque:
+    es: De eso se ocupa un compilador.
+    en: A compiler takes care of that.
+- texto:
+    es: Cambiar de base
+    en: Change base
+  porque:
+    es: Para el procesador todo está en binario.
+    en: For the processor everything is in binary.
+pistas:
+- es: Es una operación con números.
+  en: It is an operation with numbers.
+explicacion:
+  es: Ver [[dsp]].
+  en: See [[dsp]].

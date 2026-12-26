@@ -1,0 +1,10 @@
+nombre: { es: "Segmentación", en: "Pipelining" }
+tipo: definicion
+definicion:
+  es: "Empezar una instrucción antes de acabar la anterior, con cada etapa trabajando en una distinta."
+  en: "Starting an instruction before the previous one finishes, with each stage working on a different one."
+alias: { es: ["pipeline"], en: ["pipeline"] }
+relacionados: [ciclo-de-instruccion, ciclos-segmentados, riesgos-de-la-segmentacion]
+errores:
+  - es: "Pensar que cada instrucción tarda menos: lo que sube es cuántas acaban por ciclo."
+    en: "Thinking that each instruction takes less: what rises is how many finish per cycle."

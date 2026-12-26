@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- riesgos-de-la-segmentacion
+- tiempo-de-ejecucion
+enunciado:
+  es: Un procesador acabaría una instrucción por ciclo, pero el 30 % de ellas pierde 1 ciclo, y el 5 %,
+    4. ¿Cuál es el CPI?
+  en: A processor would finish one instruction per cycle, but 30% of them lose 1 cycle, and 5%, 4. What
+    is the CPI?
+base: 10
+solucion: 1,5
+pistas:
+- es: Suma a 1 los ciclos perdidos, de media.
+  en: Add to 1 the cycles lost, on average.
+explicacion:
+  es: 1 + 0,3 + 0,2 = 1,5. Ver [[riesgos-de-la-segmentacion]].
+  en: 1 + 0.3 + 0.2 = 1.5. See [[riesgos-de-la-segmentacion]].

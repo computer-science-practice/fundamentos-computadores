@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- segmentacion
+enunciado:
+  es: 'Completa la tabla de un procesador con tres etapas: B, búsqueda; D, descodificación, y E, ejecución.
+    Escribe un guion donde no haya nada.'
+  en: 'Complete the table of a processor with three stages: F, fetch; D, decode, and E, execute. Write
+    a hyphen where there is nothing.'
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - es: Instrucción 1
+    en: Instruction 1
+  - es: B
+    en: F
+  - D
+  - E
+  - '-'
+- - es: Instrucción 2
+    en: Instruction 2
+  - '-'
+  - es: ?B
+    en: ?F
+  - ?D
+  - ?E
+- - es: Instrucción 3
+    en: Instruction 3
+  - '-'
+  - ?-
+  - es: ?B
+    en: ?F
+  - ?D
+casillas: texto
+titulos: true
+pistas:
+- es: Cada una empieza un ciclo después que la anterior.
+  en: Each one starts one cycle after the previous one.
+explicacion:
+  es: Ver [[segmentacion]].
+  en: See [[segmentacion]].

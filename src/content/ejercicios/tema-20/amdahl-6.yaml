@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ley-de-amdahl
+- aceleracion
+enunciado:
+  es: Con 2 núcleos, un programa ha pasado de 100 s a 60 s. ¿Qué porcentaje se ha repartido?
+  en: With 2 cores, a program has gone from 100 s to 60 s. What percentage has been shared?
+base: 10
+solucion: '80'
+unidad:
+  es: '%'
+  en: '%'
+pistas:
+- es: Repartir x segundos entre 2 ahorra x ÷ 2.
+  en: Sharing x seconds between 2 saves x ÷ 2.
+explicacion:
+  es: 'Ahorra 40 s, la mitad de lo repartido: 80 s de 100. Ver [[ley-de-amdahl]].'
+  en: 'It saves 40 s, half of what was shared: 80 s out of 100. See [[ley-de-amdahl]].'

@@ -1,0 +1,31 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- localidad
+enunciado:
+  es: ¿Qué localidad aprovecha la caché en cada caso?
+  en: Which locality does the cache exploit in each case?
+columnas:
+- es: Caso
+  en: Case
+- es: Localidad
+  en: Locality
+filas:
+- - es: Las instrucciones de un bucle, vuelta tras vuelta
+    en: The instructions of a loop, turn after turn
+  - ?temporal
+- - es: Los elementos de una lista, uno detrás de otro
+    en: The elements of a list, one after another
+  - es: ?espacial
+    en: ?spatial
+- - es: Un contador que se suma en cada vuelta
+    en: A counter that is added to in each turn
+  - ?temporal
+casillas: texto
+titulos: true
+pistas:
+- es: 'Temporal: lo mismo otra vez. Espacial: lo de al lado.'
+  en: 'Temporal: the same again. Spatial: what is next to it.'
+explicacion:
+  es: Ver [[localidad]].
+  en: See [[localidad]].
