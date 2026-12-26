@@ -1,0 +1,25 @@
+tipo: numero
+dificultad: media
+conceptos:
+- si-en-ensamblador
+- comparar-en-ensamblador
+enunciado:
+  es: ¿Cuánto vale r al parar? Los registros empiezan en 0.
+  en: What is r when it stops? The registers start at 0.
+figura:
+  codigo:
+    es: "        LOAD R0, a\n        LOAD R1, b\n        SUB R0, R1\n        JZ fin\n        JN menor\n\
+      \        SET R2, 1\n        JMP fin\nmenor:  SET R2, 2\nfin:    STORE R2, r\n        HALT\na:  \
+      \    DATA 14\nb:      DATA 21\nr:      DATA 0"
+    en: "        LOAD R0, a\n        LOAD R1, b\n        SUB R0, R1\n        JZ end\n        JN less\n\
+      \        SET R2, 1\n        JMP end\nless:   SET R2, 2\nend:    STORE R2, r\n        HALT\na:  \
+      \    DATA 14\nb:      DATA 21\nr:      DATA 0"
+base: 10
+solucion: '2'
+pistas:
+- es: ¿Cómo es 14 − 21?
+  en: What is 14 − 21 like?
+explicacion:
+  es: '14 − 21 es negativo: pasa por "menor". Daría 1 si a > b y 0 si fueran iguales. Ver [[si-en-ensamblador]].'
+  en: '14 − 21 is negative: it goes through "less". It would give 1 if a > b and 0 if they were equal.
+    See [[si-en-ensamblador]].'

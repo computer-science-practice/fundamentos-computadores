@@ -1,0 +1,39 @@
+tipo: ensamblador
+dificultad: baja
+conceptos:
+- ensamblador
+enunciado:
+  es: Guarda en r el valor de a − b.
+  en: Store in r the value of a − b.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 30\nb:      DATA 12\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 30\nb:      DATA 12\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        SUB R0, R1\n        STORE R0, r\n        HALT\n\
+    a:      DATA 30\nb:      DATA 12\nr:      DATA 0\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        SUB R0, R1\n        STORE R0, r\n        HALT\n\
+    a:      DATA 30\nb:      DATA 12\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 30
+    b: 12
+  espera:
+    r: 18
+- datos:
+    a: 5
+    b: 9
+  espera:
+    r: -4
+- datos:
+    a: -7
+    b: -7
+  espera:
+    r: 0
+pistas:
+- es: Trae los dos datos a registros.
+  en: Fetch both pieces of data into registers.
+- es: SUB R0, R1 deja la resta en R0; falta guardarla.
+  en: SUB R0, R1 leaves the subtraction in R0; it still has to be stored.
+explicacion:
+  es: Traer, calcular y guardar. Ver [[ensamblador]].
+  en: Fetch, compute and store. See [[ensamblador]].

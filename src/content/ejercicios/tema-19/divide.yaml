@@ -1,0 +1,49 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+- comparar-en-ensamblador
+enunciado:
+  es: 'Divide a entre b: deja el cociente en q y el resto en s. a es 0 o mayor, y b, mayor que 0.'
+  en: 'Divide a by b: leave the quotient in q and the remainder in s. a is 0 or greater, and b, greater
+    than 0.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 17\nb:      DATA 5\nq:      DATA 0\ns:     \
+    \ DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 17\nb:      DATA 5\nq:      DATA 0\ns:      DATA\
+    \ 0\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        SET R2, 0\n        SET R3, 1\notra:   SUB R0, R1\n\
+    \        JN fin\n        ADD R2, R3\n        JMP otra\nfin:    ADD R0, R1\n        STORE R2, q\n \
+    \       STORE R0, s\n        HALT\na:      DATA 17\nb:      DATA 5\nq:      DATA 0\ns:      DATA 0\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        SET R2, 0\n        SET R3, 1\nagain:  SUB R0, R1\n\
+    \        JN end\n        ADD R2, R3\n        JMP again\nend:    ADD R0, R1\n        STORE R2, q\n\
+    \        STORE R0, s\n        HALT\na:      DATA 17\nb:      DATA 5\nq:      DATA 0\ns:      DATA\
+    \ 0\n"
+casos:
+- datos:
+    a: 17
+    b: 5
+  espera:
+    q: 3
+    s: 2
+- datos:
+    a: 4
+    b: 9
+  espera:
+    q: 0
+    s: 4
+- datos:
+    a: 24
+    b: 6
+  espera:
+    q: 4
+    s: 0
+pistas:
+- es: Resta b hasta que salga negativo y cuenta las veces.
+  en: Subtract b until it comes out negative and count the times.
+- es: 'La última resta sobra: deshazla sumando b.'
+  en: 'The last subtraction is one too many: undo it by adding b.'
+explicacion:
+  es: Ver [[bucle-en-ensamblador]].
+  en: See [[bucle-en-ensamblador]].

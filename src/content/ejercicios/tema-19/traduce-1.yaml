@@ -1,0 +1,42 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- dos-pasadas
+- codificar-una-instruccion
+enunciado:
+  es: Traduce el programa a lenguaje máquina, en hexadecimal.
+  en: Translate the program into machine language, in hexadecimal.
+figura:
+  codigo:
+    es: "        LOAD R0, n\notra:   SHR R0\n        JZ fin\n        JMP otra\nfin:    HALT\nn:      DATA\
+      \ 9"
+    en: "        LOAD R0, n\nagain:  SHR R0\n        JZ end\n        JMP again\nend:    HALT\nn:     \
+      \ DATA 9"
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '0'
+  - ?1005
+- - '1'
+  - ?A000
+- - '2'
+  - ?E004
+- - '3'
+  - ?D001
+- - '4'
+  - ?0000
+- - '5'
+  - ?0009
+casillas: hex
+titulos: true
+pistas:
+- es: 'Primera pasada: la dirección de cada etiqueta.'
+  en: 'First pass: the address of each label.'
+- es: n es la 5; otra, la 1; fin, la 4.
+  en: n is 5; again, 1; end, 4.
+explicacion:
+  es: otra = 1, fin = 4 y n = 5. Ver [[dos-pasadas]].
+  en: again = 1, end = 4 and n = 5. See [[dos-pasadas]].

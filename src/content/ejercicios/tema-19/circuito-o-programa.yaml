@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- coste-de-un-programa
+enunciado:
+  es: Un circuito calcula una media en 6 ciclos de reloj; Brote, con el mismo reloj, ejecuta 34 instrucciones
+    de 3 ciclos. ¿Cuántas veces más tarda Brote?
+  en: A circuit computes an average in 6 clock cycles; Brote, with the same clock, executes 34 instructions
+    of 3 cycles. How many times longer does Brote take?
+base: 10
+solucion: '17'
+pistas:
+- es: Pasa las instrucciones a ciclos.
+  en: Convert the instructions to cycles.
+explicacion:
+  es: 102 ÷ 6 = 17. A cambio, Brote sirve para cualquier otra cosa. Ver [[coste-de-un-programa]].
+  en: 102 ÷ 6 = 17. In exchange, Brote is good for anything else. See [[coste-de-un-programa]].

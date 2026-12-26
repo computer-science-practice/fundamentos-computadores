@@ -1,0 +1,49 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+- si-en-ensamblador
+enunciado:
+  es: 'Guarda en r el máximo común divisor de a y b, los dos mayores que 0: resta el menor al mayor hasta
+    que sean iguales.'
+  en: 'Store in r the greatest common divisor of a and b, both greater than 0: subtract the smaller from
+    the greater until they are equal.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 18\nb:      DATA 12\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 18\nb:      DATA 12\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\notra:   MOV R2, R0\n        SUB R2, R1\n        JZ fin\n\
+    \        JN menor\n        MOV R0, R2\n        JMP otra\nmenor:  SUB R1, R0\n        JMP otra\nfin:\
+    \    STORE R0, r\n        HALT\na:      DATA 18\nb:      DATA 12\nr:      DATA 0\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\nagain:  MOV R2, R0\n        SUB R2, R1\n        JZ end\n\
+    \        JN less\n        MOV R0, R2\n        JMP again\nless:   SUB R1, R0\n        JMP again\nend:\
+    \    STORE R0, r\n        HALT\na:      DATA 18\nb:      DATA 12\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 18
+    b: 12
+  espera:
+    r: 6
+- datos:
+    a: 7
+    b: 7
+  espera:
+    r: 7
+- datos:
+    a: 9
+    b: 4
+  espera:
+    r: 1
+- datos:
+    a: 5
+    b: 40
+  espera:
+    r: 5
+pistas:
+- es: Compara con una copia de a.
+  en: Compare with a copy of a.
+- es: 'Hay tres casos: iguales, a mayor y b mayor.'
+  en: 'There are three cases: equal, a greater and b greater.'
+explicacion:
+  es: Ver [[bucle-en-ensamblador]].
+  en: See [[bucle-en-ensamblador]].

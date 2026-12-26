@@ -1,0 +1,41 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- trucos-de-ensamblador
+- si-en-ensamblador
+enunciado:
+  es: Guarda en r un 1 si a es par y un 0 si es impar.
+  en: Store a 1 in r if a is even and a 0 if it is odd.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 10\nr:      DATA 5\n"
+  en: "        ; write here\n        HALT\na:      DATA 10\nr:      DATA 5\n"
+solucion:
+  es: "        LOAD R0, a\n        SET R1, 1\n        AND R0, R1\n        JZ par\n        SET R1, 0\n\
+    par:    STORE R1, r\n        HALT\na:      DATA 10\nr:      DATA 5\n"
+  en: "        LOAD R0, a\n        SET R1, 1\n        AND R0, R1\n        JZ even\n        SET R1, 0\n\
+    even:   STORE R1, r\n        HALT\na:      DATA 10\nr:      DATA 5\n"
+casos:
+- datos:
+    a: 10
+  espera:
+    r: 1
+- datos:
+    a: 7
+  espera:
+    r: 0
+- datos:
+    a: 0
+  espera:
+    r: 1
+- datos:
+    a: -3
+  espera:
+    r: 0
+pistas:
+- es: Quédate con el último bit de a.
+  en: Keep the last bit of a.
+- es: Si el AND da 0, es par.
+  en: If the AND gives 0, it is even.
+explicacion:
+  es: 'R1 ya vale 1: solo hay que ponerlo a 0 si es impar. Ver [[trucos-de-ensamblador]].'
+  en: 'R1 is already 1: it only has to be set to 0 if a is odd. See [[trucos-de-ensamblador]].'

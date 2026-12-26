@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: media
+conceptos:
+- recorrer-una-lista
+enunciado:
+  es: ¿Cuánto vale r al parar?
+  en: What is r when it stops?
+figura:
+  codigo:
+    es: "        SET R1, v\n        LOAD R0, [R1]\n        ADD R1, R0\n        LOAD R2, [R1]\n       \
+      \ STORE R2, r\n        HALT\nv:      DATA 2, 40, 50, 60\nr:      DATA 0"
+    en: "        SET R1, v\n        LOAD R0, [R1]\n        ADD R1, R0\n        LOAD R2, [R1]\n       \
+      \ STORE R2, r\n        HALT\nv:      DATA 2, 40, 50, 60\nr:      DATA 0"
+base: 10
+solucion: '50'
+pistas:
+- es: R1 es una dirección; R0, el primer número.
+  en: R1 is an address; R0, the first number.
+explicacion:
+  es: 'El primero, 2, sirve de distancia: lee v + 2. Ver [[recorrer-una-lista]].'
+  en: 'The first one, 2, works as a distance: it reads v + 2. See [[recorrer-una-lista]].'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- directiva-data
+enunciado:
+  es: ¿Por qué se ponen los datos después del HALT?
+  en: Why do data go after the HALT?
+opciones:
+- texto:
+    es: Para que el PC no llegue a ellos
+    en: So that the PC does not reach them
+  correcta: true
+  porque:
+    es: Los ejecutaría como instrucciones.
+    en: It would execute them as instructions.
+- texto:
+    es: Porque DATA borra lo que hay detrás
+    en: Because DATA erases what comes after it
+  porque:
+    es: Solo ocupa su sitio.
+    en: It just takes its place.
+- texto:
+    es: Para que el programa vaya más deprisa
+    en: To make the program faster
+  porque:
+    es: Una posición se lee igual que otra.
+    en: One position is read like any other.
+- texto:
+    es: Porque ocupan más que una instrucción
+    en: Because they take more than an instruction
+  porque:
+    es: Todo ocupa una palabra.
+    en: Everything takes one word.
+pistas:
+- es: ¿Qué haría Brote al encontrar un 18?
+  en: What would Brote do on finding an 18?
+explicacion:
+  es: Ver [[directiva-data]].
+  en: See [[directiva-data]].

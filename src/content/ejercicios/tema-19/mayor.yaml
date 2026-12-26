@@ -1,0 +1,46 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- si-en-ensamblador
+enunciado:
+  es: Guarda en r el mayor de a y b.
+  en: Store in r the greater of a and b.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 12\nb:      DATA 30\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 12\nb:      DATA 30\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        MOV R2, R0\n        SUB R2, R1\n        JN menor\n\
+    \        JMP fin\nmenor:  MOV R0, R1\nfin:    STORE R0, r\n        HALT\na:      DATA 12\nb:     \
+    \ DATA 30\nr:      DATA 0\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        MOV R2, R0\n        SUB R2, R1\n        JN less\n\
+    \        JMP end\nless:   MOV R0, R1\nend:    STORE R0, r\n        HALT\na:      DATA 12\nb:     \
+    \ DATA 30\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 12
+    b: 30
+  espera:
+    r: 30
+- datos:
+    a: 9
+    b: 4
+  espera:
+    r: 9
+- datos:
+    a: 6
+    b: 6
+  espera:
+    r: 6
+- datos:
+    a: -8
+    b: -3
+  espera:
+    r: -3
+pistas:
+- es: Resta para comparar, sin perder a.
+  en: Subtract to compare, without losing a.
+- es: Si a − b es negativo, el mayor es b.
+  en: If a − b is negative, the greater is b.
+explicacion:
+  es: Ver [[si-en-ensamblador]].
+  en: See [[si-en-ensamblador]].

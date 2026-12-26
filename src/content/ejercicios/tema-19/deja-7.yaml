@@ -1,0 +1,24 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+- trucos-de-ensamblador
+enunciado:
+  es: ¿Cuánto vale r al parar?
+  en: What is r when it stops?
+figura:
+  codigo:
+    es: "        LOAD R0, a\n        SET R2, 1\notra:   MOV R3, R0\n        AND R3, R2\n        JZ par\n\
+      \        JMP fin\npar:    SHR R0\n        JMP otra\nfin:    STORE R0, r\n        HALT\na:      DATA\
+      \ 88\nr:      DATA 0"
+    en: "        LOAD R0, a\n        SET R2, 1\nagain:  MOV R3, R0\n        AND R3, R2\n        JZ even\n\
+      \        JMP end\neven:   SHR R0\n        JMP again\nend:    STORE R0, r\n        HALT\na:     \
+      \ DATA 88\nr:      DATA 0"
+base: 10
+solucion: '11'
+pistas:
+- es: ¿Cuándo es 0 el último bit?
+  en: When is the last bit 0?
+explicacion:
+  es: 'Parte por la mitad mientras sea par: 88 → 44 → 22 → 11. Ver [[bucle-en-ensamblador]].'
+  en: 'It halves while it is even: 88 → 44 → 22 → 11. See [[bucle-en-ensamblador]].'

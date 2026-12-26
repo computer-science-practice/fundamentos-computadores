@@ -1,0 +1,38 @@
+tipo: ensamblador
+dificultad: baja
+conceptos:
+- ensamblador
+enunciado:
+  es: Guarda en r la suma de a, b y c.
+  en: Store in r the sum of a, b and c.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 4\nb:      DATA 10\nc:      DATA 25\nr:    \
+    \  DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 4\nb:      DATA 10\nc:      DATA 25\nr:      DATA\
+    \ 0\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        ADD R0, R1\n        LOAD R1, c\n        ADD R0,\
+    \ R1\n        STORE R0, r\n        HALT\na:      DATA 4\nb:      DATA 10\nc:      DATA 25\nr:    \
+    \  DATA 0\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        ADD R0, R1\n        LOAD R1, c\n        ADD R0,\
+    \ R1\n        STORE R0, r\n        HALT\na:      DATA 4\nb:      DATA 10\nc:      DATA 25\nr:    \
+    \  DATA 0\n"
+casos:
+- datos:
+    a: 4
+    b: 10
+    c: 25
+  espera:
+    r: 39
+- datos:
+    a: -3
+    b: 1
+    c: 0
+  espera:
+    r: -2
+pistas:
+- es: Puedes volver a usar el registro de b para c.
+  en: You can reuse the register of b for c.
+explicacion:
+  es: Ver [[ensamblador]].
+  en: See [[ensamblador]].

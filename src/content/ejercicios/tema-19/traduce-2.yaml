@@ -1,0 +1,46 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- dos-pasadas
+- codificar-una-instruccion
+enunciado:
+  es: Traduce el programa a lenguaje máquina, en hexadecimal.
+  en: Translate the program into machine language, in hexadecimal.
+figura:
+  codigo:
+    es: "        SET R1, v\n        LOAD R0, [R1]\n        OR R0, R0\n        JN neg\n        HALT\nneg:\
+      \    STORE R2, v\n        HALT\nv:      DATA -3"
+    en: "        SET R1, v\n        LOAD R0, [R1]\n        OR R0, R0\n        JN neg\n        HALT\nneg:\
+      \    STORE R2, v\n        HALT\nv:      DATA -3"
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '0'
+  - ?3407
+- - '1'
+  - ?B100
+- - '2'
+  - ?8000
+- - '3'
+  - ?F005
+- - '4'
+  - ?0000
+- - '5'
+  - ?2807
+- - '6'
+  - ?0000
+- - '7'
+  - ?FFFD
+casillas: hex
+titulos: true
+pistas:
+- es: 'Primera pasada: la dirección de cada etiqueta.'
+  en: 'First pass: the address of each label.'
+- es: El dato negativo va en complemento a 2, con 16 bits.
+  en: The negative data goes in two's complement, with 16 bits.
+explicacion:
+  es: neg = 5, v = 7 y −3 = FFFD. Ver [[dos-pasadas]].
+  en: neg = 5, v = 7 and −3 = FFFD. See [[dos-pasadas]].

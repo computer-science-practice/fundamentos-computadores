@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lenguaje-maquina
+enunciado:
+  es: Un programa en lenguaje máquina para ARM se copia en un portátil x86-64. ¿Funciona?
+  en: A machine language program for ARM is copied to an x86-64 laptop. Does it work?
+opciones:
+- texto:
+    es: 'Sí: los números son iguales en todos'
+    en: 'Yes: numbers are the same everywhere'
+  porque:
+    es: Los números sí; lo que significan, no.
+    en: The numbers are; their meaning is not.
+- texto:
+    es: 'No: los mismos números significan otra cosa'
+    en: 'No: the same numbers mean something else'
+  correcta: true
+  porque:
+    es: Cada familia tiene su juego de instrucciones.
+    en: Each family has its own instruction set.
+- texto:
+    es: 'No: un procesador no lee números'
+    en: 'No: a processor does not read numbers'
+  porque:
+    es: Es lo único que lee.
+    en: That is all it reads.
+- texto:
+    es: Sí, pero más despacio
+    en: Yes, but more slowly
+  porque:
+    es: No puede ejecutarlo tal cual.
+    en: It cannot run it as it is.
+pistas:
+- es: ¿Quién decide qué significa 1005?
+  en: Who decides what 1005 means?
+explicacion:
+  es: Ver [[lenguaje-maquina]].
+  en: See [[lenguaje-maquina]].

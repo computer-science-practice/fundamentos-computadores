@@ -1,0 +1,23 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- coste-de-un-programa
+enunciado:
+  es: ¿Cuántos ciclos tarda, contando el HALT?
+  en: How many cycles does it take, counting the HALT?
+figura:
+  codigo:
+    es: "        SET R1, v\n        SET R2, 6\n        SET R0, 0\notra:   LOAD R3, [R1]\n        ADD R0,\
+      \ R3\n        SET R3, 1\n        ADD R1, R3\n        SUB R2, R3\n        JZ fin\n        JMP otra\n\
+      fin:    STORE R0, r\n        HALT\nv:      DATA 1, 1, 1, 1, 1, 1\nr:      DATA 0"
+    en: "        SET R1, v\n        SET R2, 6\n        SET R0, 0\nagain:  LOAD R3, [R1]\n        ADD R0,\
+      \ R3\n        SET R3, 1\n        ADD R1, R3\n        SUB R2, R3\n        JZ end\n        JMP again\n\
+      end:    STORE R0, r\n        HALT\nv:      DATA 1, 1, 1, 1, 1, 1\nr:      DATA 0"
+base: 10
+solucion: '138'
+pistas:
+- es: Cuenta las instrucciones ejecutadas y multiplica por 3.
+  en: Count the instructions executed and multiply by 3.
+explicacion:
+  es: '3 antes, 6 · 7 − 1 = 41 en el bucle y 2 al final: 46 instrucciones, 138 ciclos. Ver [[coste-de-un-programa]].'
+  en: '3 before, 6 · 7 − 1 = 41 in the loop and 2 at the end: 46 instructions, 138 cycles. See [[coste-de-un-programa]].'

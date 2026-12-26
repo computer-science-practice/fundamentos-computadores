@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- etiqueta
+- directiva-data
+enunciado:
+  es: ¿Qué dirección tiene cada etiqueta? El programa empieza en la 0.
+  en: What is the address of each label? The program starts at 0.
+figura:
+  codigo:
+    es: "        LOAD R0, v\n        LOAD R1, w\n        ADD R0, R1\n        HALT\nv:      DATA 3, 8,\
+      \ 5\nw:      DATA 6"
+    en: "        LOAD R0, v\n        LOAD R1, w\n        ADD R0, R1\n        HALT\nv:      DATA 3, 8,\
+      \ 5\nw:      DATA 6"
+columnas:
+- v
+- w
+filas:
+- - ?4
+  - ?7
+casillas: dec
+pistas:
+- es: Un DATA con tres números ocupa tres posiciones.
+  en: A DATA with three numbers takes three positions.
+explicacion:
+  es: v ocupa 4, 5 y 6. Ver [[directiva-data]].
+  en: v takes 4, 5 and 6. See [[directiva-data]].

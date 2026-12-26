@@ -1,0 +1,35 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- trucos-de-ensamblador
+enunciado:
+  es: Guarda en r el valor de 6 · a, con 8 instrucciones como mucho, contando el HALT.
+  en: Store in r the value of 6 · a, with at most 8 instructions, counting the HALT.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 5\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 5\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        ADD R0, R0\n        MOV R1, R0\n        ADD R0, R0\n        ADD R0,\
+    \ R1\n        STORE R0, r\n        HALT\na:      DATA 5\nr:      DATA 0\n"
+  en: "        LOAD R0, a\n        ADD R0, R0\n        MOV R1, R0\n        ADD R0, R0\n        ADD R0,\
+    \ R1\n        STORE R0, r\n        HALT\na:      DATA 5\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 5
+  espera:
+    r: 30
+- datos:
+    a: -4
+  espera:
+    r: -24
+- datos:
+    a: 100
+  espera:
+    r: 600
+maximo: 8
+pistas:
+- es: 6a = 4a + 2a.
+  en: 6a = 4a + 2a.
+explicacion:
+  es: 2a se guarda en R1 y se le suma 4a. Ver [[trucos-de-ensamblador]].
+  en: 2a is kept in R1 and 4a is added to it. See [[trucos-de-ensamblador]].

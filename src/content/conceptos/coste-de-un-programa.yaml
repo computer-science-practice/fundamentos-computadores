@@ -1,0 +1,6 @@
+nombre: { es: "Cuánto tarda un programa", en: "How long a program takes" }
+tipo: metodo
+definicion:
+  es: "Las instrucciones ejecutadas, contando cada vuelta, por los ciclos de cada una."
+  en: "The instructions executed, counting every turn, times the cycles of each one."
+relacionados: [ciclo-de-instruccion, ciclos-de-un-asm]

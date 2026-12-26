@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alto-nivel
+enunciado:
+  es: ¿Qué hace un compilador?
+  en: What does a compiler do?
+opciones:
+- texto:
+    es: Convierte números de decimal a binario
+    en: It converts numbers from decimal to binary
+  porque:
+    es: Es solo una pequeña parte de lo que hace.
+    en: That is only a small part of what it does.
+- texto:
+    es: Traduce de un lenguaje de alto nivel a lenguaje máquina
+    en: It translates from a high-level language to machine language
+  correcta: true
+  porque:
+    es: Una línea suele dar muchas instrucciones.
+    en: One line usually gives many instructions.
+- texto:
+    es: Ejecuta instrucciones más deprisa que el procesador
+    en: It runs instructions faster than the processor
+  porque:
+    es: Quien ejecuta es el procesador.
+    en: It is the processor that runs them.
+- texto:
+    es: Pasa el lenguaje máquina a ensamblador
+    en: It turns machine language into assembly
+  porque:
+    es: Eso es desensamblar.
+    en: That is disassembling.
+pistas:
+- es: Piensa en un programa en C.
+  en: Think of a program in C.
+explicacion:
+  es: Ver [[alto-nivel]].
+  en: See [[alto-nivel]].

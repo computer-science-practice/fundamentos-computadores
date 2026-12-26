@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- directiva-data
+enunciado:
+  es: ¿Qué hace la línea DATA 18?
+  en: What does the line DATA 18 do?
+opciones:
+- texto:
+    es: Guarda 18 posiciones para datos
+    en: It reserves 18 positions for data
+  porque:
+    es: Solo una, con un 18 dentro.
+    en: Just one, with an 18 in it.
+- texto:
+    es: Carga un 18 en un registro al ejecutarse
+    en: It loads an 18 into a register when executed
+  porque:
+    es: Eso lo hace SET.
+    en: That is what SET does.
+- texto:
+    es: Salta a la posición 18
+    en: It jumps to position 18
+  porque:
+    es: Eso es JMP 18.
+    en: That is JMP 18.
+- texto:
+    es: Pone un 18 en esa posición de la memoria
+    en: It puts an 18 in that memory position
+  correcta: true
+  porque:
+    es: Lo hace el ensamblador, antes de ejecutar nada.
+    en: The assembler does it, before anything runs.
+pistas:
+- es: No es una instrucción del procesador.
+  en: It is not an instruction of the processor.
+explicacion:
+  es: Ver [[directiva-data]].
+  en: See [[directiva-data]].

@@ -1,0 +1,9 @@
+nombre: { es: "Comparar dos números", en: "Comparing two numbers" }
+tipo: metodo
+definicion:
+  es: "Restar a − b y mirar los indicadores: Z = 1, iguales; N = 1, a < b."
+  en: "Subtract a − b and look at the flags: Z = 1, equal; N = 1, a < b."
+relacionados: [indicadores-de-brote, salto, comparar-con-signo]
+errores:
+  - es: "Olvidar que SUB cambia el primer registro."
+    en: "Forgetting that SUB changes the first register."

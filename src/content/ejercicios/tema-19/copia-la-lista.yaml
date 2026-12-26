@@ -1,0 +1,48 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- recorrer-una-lista
+enunciado:
+  es: Copia los 4 números de la lista v en la lista w.
+  en: Copy the 4 numbers of list v into list w.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 5, 8, 2, 9\nw:      DATA 0, 0, 0, 0\n"
+  en: "        ; write here\n        HALT\nv:      DATA 5, 8, 2, 9\nw:      DATA 0, 0, 0, 0\n"
+solucion:
+  es: "        SET R0, v\n        SET R1, w\n        SET R2, 4\notra:   LOAD R3, [R0]\n        STORE R3,\
+    \ [R1]\n        SET R3, 1\n        ADD R0, R3\n        ADD R1, R3\n        SUB R2, R3\n        JZ\
+    \ fin\n        JMP otra\nfin:    HALT\nv:      DATA 5, 8, 2, 9\nw:      DATA 0, 0, 0, 0\n"
+  en: "        SET R0, v\n        SET R1, w\n        SET R2, 4\nagain:  LOAD R3, [R0]\n        STORE R3,\
+    \ [R1]\n        SET R3, 1\n        ADD R0, R3\n        ADD R1, R3\n        SUB R2, R3\n        JZ\
+    \ end\n        JMP again\nend:    HALT\nv:      DATA 5, 8, 2, 9\nw:      DATA 0, 0, 0, 0\n"
+casos:
+- datos:
+    v:
+    - 5
+    - 8
+    - 2
+    - 9
+  espera:
+    w:
+    - 5
+    - 8
+    - 2
+    - 9
+- datos:
+    v:
+    - -1
+    - 0
+    - 7
+    - 7
+  espera:
+    w:
+    - -1
+    - 0
+    - 7
+    - 7
+pistas:
+- es: Dos registros con direcciones, que avanzan a la vez.
+  en: Two registers with addresses, which advance together.
+explicacion:
+  es: También vale con ocho instrucciones LOAD y STORE, pero no serviría para una lista larga. Ver [[recorrer-una-lista]].
+  en: Eight LOAD and STORE instructions work too, but would not do for a long list. See [[recorrer-una-lista]].

@@ -1,0 +1,7 @@
+nombre: { es: "Un bucle en ensamblador", en: "A loop in assembly" }
+tipo: metodo
+definicion:
+  es: "Un salto hacia atrás y otro condicional para salir."
+  en: "A jump backwards and a conditional one to leave."
+alias: { es: ["bucle"], en: ["loop"] }
+relacionados: [salto, mientras-o-repetir, coste-de-un-programa]

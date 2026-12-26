@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trucos-de-ensamblador
+enunciado:
+  es: ¿Qué instrucción actualiza Z y N con el valor de R2 sin cambiarlo?
+  en: Which instruction updates Z and N with the value of R2 without changing it?
+opciones:
+- texto:
+    es: SUB R2, R2
+    en: SUB R2, R2
+  porque:
+    es: Lo pone a 0.
+    en: It sets it to 0.
+- texto:
+    es: ADD R2, R2
+    en: ADD R2, R2
+  porque:
+    es: Lo dobla.
+    en: It doubles it.
+- texto:
+    es: MOV R2, R2
+    en: MOV R2, R2
+  porque:
+    es: MOV no toca los indicadores.
+    en: MOV does not touch the flags.
+- texto:
+    es: OR R2, R2
+    en: OR R2, R2
+  correcta: true
+  porque:
+    es: x OR x = x, y pasa por la ALU.
+    en: x OR x = x, and it goes through the ALU.
+pistas:
+- es: Tiene que calcular.
+  en: It has to compute.
+explicacion:
+  es: También vale AND R2, R2. Ver [[trucos-de-ensamblador]].
+  en: AND R2, R2 works too. See [[trucos-de-ensamblador]].

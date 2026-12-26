@@ -1,0 +1,34 @@
+tipo: ensamblador
+dificultad: baja
+conceptos:
+- ensamblador
+enunciado:
+  es: Intercambia a y b.
+  en: Swap a and b.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 7\nb:      DATA 40\n"
+  en: "        ; write here\n        HALT\na:      DATA 7\nb:      DATA 40\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        STORE R0, b\n        STORE R1, a\n        HALT\n\
+    a:      DATA 7\nb:      DATA 40\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        STORE R0, b\n        STORE R1, a\n        HALT\n\
+    a:      DATA 7\nb:      DATA 40\n"
+casos:
+- datos:
+    a: 7
+    b: 40
+  espera:
+    a: 40
+    b: 7
+- datos:
+    a: -1
+    b: 6
+  espera:
+    a: 6
+    b: -1
+pistas:
+- es: Trae los dos antes de guardar ninguno.
+  en: Fetch both before storing either.
+explicacion:
+  es: Con los dos en registros, no se pierde ninguno. Ver [[ensamblador]].
+  en: With both in registers, neither is lost. See [[ensamblador]].

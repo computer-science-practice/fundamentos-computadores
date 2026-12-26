@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- etiqueta
+enunciado:
+  es: ¿Qué se gana con las etiquetas al añadir una línea en medio del programa?
+  en: What do labels gain you when adding a line in the middle of the program?
+opciones:
+- texto:
+    es: El programa tarda menos
+    en: The program takes less time
+  porque:
+    es: Se ejecutan los mismos números.
+    en: The same numbers are executed.
+- texto:
+    es: El programa ocupa menos
+    en: The program takes less space
+  porque:
+    es: 'Las etiquetas no se traducen: ocupa lo mismo.'
+    en: 'Labels are not translated: it takes the same.'
+- texto:
+    es: Se puede quitar el HALT
+    en: The HALT can be removed
+  porque:
+    es: No tiene que ver.
+    en: That is unrelated.
+- texto:
+    es: No hay que corregir direcciones
+    en: No addresses need fixing
+  correcta: true
+  porque:
+    es: El ensamblador las vuelve a calcular.
+    en: The assembler works them out again.
+pistas:
+- es: Si se mueve un dato, cambia su dirección.
+  en: If a piece of data moves, its address changes.
+explicacion:
+  es: Ver [[etiqueta]].
+  en: See [[etiqueta]].

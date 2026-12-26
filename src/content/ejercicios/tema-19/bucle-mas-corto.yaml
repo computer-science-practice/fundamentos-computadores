@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- coste-de-un-programa
+- bucle-en-ensamblador
+enunciado:
+  es: Un bucle da 100 vueltas y repite SET R3, 1 en cada una. Se consigue sacarlo fuera, antes del bucle.
+    ¿Cuántos ciclos se ahorran?
+  en: A loop makes 100 turns and repeats SET R3, 1 in each one. Someone manages to take it out, before
+    the loop. How many cycles are saved?
+base: 10
+solucion: '297'
+pistas:
+- es: Antes se ejecutaba 100 veces; ahora, una.
+  en: Before, it was executed 100 times; now, once.
+explicacion:
+  es: 99 instrucciones de 3 ciclos. Ver [[coste-de-un-programa]].
+  en: 99 instructions of 3 cycles. See [[coste-de-un-programa]].

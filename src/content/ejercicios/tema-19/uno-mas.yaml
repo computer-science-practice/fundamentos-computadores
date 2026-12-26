@@ -1,0 +1,30 @@
+tipo: ensamblador
+dificultad: baja
+conceptos:
+- trucos-de-ensamblador
+enunciado:
+  es: 'Una planta más: suma 1 a n y guárdalo en el mismo sitio.'
+  en: 'One more plant: add 1 to n and store it in the same place.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\nn:      DATA 14\n"
+  en: "        ; write here\n        HALT\nn:      DATA 14\n"
+solucion:
+  es: "        LOAD R0, n\n        SET R1, 1\n        ADD R0, R1\n        STORE R0, n\n        HALT\n\
+    n:      DATA 14\n"
+  en: "        LOAD R0, n\n        SET R1, 1\n        ADD R0, R1\n        STORE R0, n\n        HALT\n\
+    n:      DATA 14\n"
+casos:
+- datos:
+    n: 14
+  espera:
+    n: 15
+- datos:
+    n: -1
+  espera:
+    n: 0
+pistas:
+- es: El 1 tiene que estar en un registro.
+  en: The 1 has to be in a register.
+explicacion:
+  es: Ver [[trucos-de-ensamblador]].
+  en: See [[trucos-de-ensamblador]].

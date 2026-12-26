@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- recorrer-una-lista
+enunciado:
+  es: La etiqueta v es la posición 20, que guarda un 7. ¿Cuánto vale R1 después de cada una?
+  en: Label v is position 20, which stores a 7. What is R1 after each one?
+columnas:
+- es: Instrucción
+  en: Instruction
+- R1
+filas:
+- - SET R1, v
+  - ?20
+- - LOAD R1, v
+  - ?7
+casillas: dec
+titulos: true
+pistas:
+- es: Una pone la dirección y la otra, lo que hay en ella.
+  en: One puts the address and the other, what is in it.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

@@ -1,0 +1,176 @@
+---
+title: 'Tema 19. Programar en lenguaje máquina y ensamblador'
+description: 'Escribir programas para un procesador: etiquetas, datos, condiciones, bucles y listas, y cómo se traducen a unos y ceros.'
+sidebar:
+  label: '19. Programar en lenguaje máquina y ensamblador'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Un procesador solo entiende números. Escribirlos a mano es lento y se falla mucho, así que se escribe con palabras y un programa hace la traducción.
+
+## De las palabras a los números
+
+<Explica concepto="lenguaje-maquina">
+
+El **lenguaje máquina** son las instrucciones tal como están en la memoria: 1005, 1406, 5100… Es lo único que entiende un procesador, y cada familia tiene el suyo: x86-64 en casi todos los portátiles y servidores, ARM en los móviles, RISC-V, que es abierto. Un programa en lenguaje máquina de una no funciona en otra.
+
+</Explica>
+
+<Explica concepto="ensamblador">
+
+El **lenguaje ensamblador** (*assembly*) es lo mismo escrito con palabras: ADD R0, R1 en lugar de 5100. Cada línea es **una** instrucción. El programa que lo traduce también se llama **ensamblador** (*assembler*).
+
+Todo lo que va detrás de un punto y coma es un **comentario**: es para las personas, y no se traduce.
+
+</Explica>
+
+<Explica concepto="etiqueta">
+
+Una **etiqueta** es un nombre para una dirección. Se escribe con dos puntos delante de una línea y se usa en cualquier sitio donde iría la dirección. Así no hay que contar posiciones ni corregirlas todas al añadir una línea.
+
+</Explica>
+
+<Explica concepto="directiva-data">
+
+**DATA** no es una instrucción: le dice al ensamblador que ponga esos números en la memoria, uno por posición. Los datos van **después del HALT**, para que el PC no llegue a ellos.
+
+```asm
+        LOAD R0, a      ; R0 = 18
+        LOAD R1, b      ; R1 = 21
+        ADD R0, R1
+        STORE R0, r     ; r = 39
+        HALT
+a:      DATA 18
+b:      DATA 21
+r:      DATA 0
+```
+
+Es el programa del tema 18: a es 5, b es 6 y r es 7.
+
+</Explica>
+
+<Explica concepto="dos-pasadas">
+
+El ensamblador lee el programa **dos veces**. En la primera cuenta posiciones y apunta la dirección de cada etiqueta. En la segunda traduce cada línea, con las direcciones ya sabidas. Con una sola no podría traducir LOAD R0, a, porque a aparece más abajo.
+
+</Explica>
+
+<Explica concepto="alto-nivel">
+
+Casi nadie escribe programas enteros en ensamblador. Se usan **lenguajes de alto nivel**, como Python, C o Java, en los que una línea equivale a muchas instrucciones. En C, un **compilador** traduce el programa entero a lenguaje máquina antes de ejecutarlo. El ensamblador sirve para entender qué pasa debajo y para programar piezas muy pequeñas o muy rápidas.
+
+</Explica>
+
+## Las piezas de un programa
+
+<Explica concepto="trucos-de-ensamblador">
+
+Con pocas instrucciones hay que apañarse:
+
+| Para… | Se escribe |
+|---|---|
+| multiplicar por 2 | ADD R0, R0 |
+| dividir entre 4 | SHR R0 dos veces |
+| sumar 1 | SET R1, 1 y ADD R0, R1 |
+| cambiar el signo | NOT R0 y sumar 1 |
+| actualizar Z y N sin cambiar R0 | OR R0, R0 |
+| quedarse con el último bit | SET R1, 1 y AND R0, R1 |
+
+El último bit dice si un número es **par** (0) o **impar** (1).
+
+</Explica>
+
+<Explica concepto="comparar-en-ensamblador">
+
+Para **comparar** se resta y se miran los indicadores. Tras restar a − b: si Z = 1, son iguales; si N = 1, a \< b. Como SUB borra el primero, antes se copia con MOV si hace falta después.
+
+Para a > b, se resta al revés: b − a sale negativo. Todo esto vale si la resta no desborda.
+
+</Explica>
+
+<Explica concepto="si-en-ensamblador">
+
+Un **si** se hace saltando por encima de lo que no toca. Este programa guarda en r el mayor de a y b:
+
+```asm
+        LOAD R0, a
+        LOAD R1, b
+        MOV R2, R0
+        SUB R2, R1      ; a - b
+        JN menor        ; a < b
+        JMP fin
+menor:  MOV R0, R1      ; el mayor es b
+fin:    STORE R0, r
+        HALT
+a:      DATA 12
+b:      DATA 30
+r:      DATA 0
+```
+
+Si a \< b, pasa por la línea "menor"; si no, el JMP se la salta. Ese **JMP** es el que más se olvida: sin él se harían los dos caminos.
+
+</Explica>
+
+<Explica concepto="bucle-en-ensamblador">
+
+Un **bucle** es un salto hacia atrás con una condición para salir. Este suma los números de n a 1:
+
+```asm
+        LOAD R1, n
+        SET R0, 0       ; la suma
+        SET R2, 1
+        OR R1, R1       ; ¿n = 0?
+otra:   JZ fin
+        ADD R0, R1
+        SUB R1, R2      ; deja Z para el JZ
+        JMP otra
+fin:    STORE R0, r
+        HALT
+n:      DATA 4
+r:      DATA 0
+```
+
+El **último cálculo** antes de cada llegada al JZ tiene que dejar Z bien: la primera vez, el OR; las demás, el SUB. El JMP no toca los indicadores.
+
+</Explica>
+
+<Explica concepto="recorrer-una-lista">
+
+Una **lista** son posiciones seguidas. Un registro guarda la **dirección** del elemento, LOAD Rd, [Rs] lo lee y, sumando 1 al registro, se pasa al siguiente. SET R1, lista pone en R1 la dirección; LOAD R1, lista pondría el primer número.
+
+```asm
+        SET R1, temp    ; dirección de la primera
+        SET R2, 4       ; cuántas faltan
+        SET R0, 0       ; la suma
+otra:   LOAD R3, [R1]
+        ADD R0, R3
+        SET R3, 1
+        ADD R1, R3      ; la siguiente
+        SUB R2, R3
+        JZ fin
+        JMP otra
+fin:    SHR R0          ; entre 4
+        SHR R0
+        STORE R0, media
+        HALT
+temp:   DATA 18, 21, 24, 19
+media:  DATA 0
+```
+
+Es la media del invernadero, que en el tema 16 era un circuito entero. Deja 20. R3 se usa para dos cosas porque no hay más registros.
+
+</Explica>
+
+<Explica concepto="coste-de-un-programa">
+
+Para saber cuánto tarda se cuentan las instrucciones **ejecutadas**, no las escritas: lo de antes del bucle, más las de cada vuelta por las vueltas, más el final.
+
+En la media: 3 antes, 7 en cada vuelta menos el último JMP, 4 · 7 − 1 = 27, y 4 al final. Son **34 instrucciones** y 102 ciclos. El circuito del tema 16 lo hacía en muchos menos, pero solo sabía hacer eso.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 19](../../ejercicios/tema-19/) escribes programas que se ejecutan y se comprueban con varios datos. Para probar los tuyos está el [simulador](../../simulador/).

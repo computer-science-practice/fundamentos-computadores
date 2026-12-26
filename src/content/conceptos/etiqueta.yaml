@@ -1,0 +1,9 @@
+nombre: { es: "Etiqueta", en: "Label" }
+tipo: definicion
+definicion:
+  es: "Nombre para una dirección de memoria, que el ensamblador cambia por su número."
+  en: "Name for a memory address, which the assembler replaces with its number."
+ejemplo:
+  es: "a: DATA 18"
+  en: "a: DATA 18"
+relacionados: [ensamblador, directiva-data, dos-pasadas]

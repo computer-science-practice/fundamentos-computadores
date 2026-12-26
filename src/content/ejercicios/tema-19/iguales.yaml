@@ -1,0 +1,45 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- comparar-en-ensamblador
+- si-en-ensamblador
+enunciado:
+  es: Guarda en r un 1 si a y b son iguales y un 0 si no.
+  en: Store a 1 in r if a and b are equal and a 0 otherwise.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 8\nb:      DATA 8\nr:      DATA 5\n"
+  en: "        ; write here\n        HALT\na:      DATA 8\nb:      DATA 8\nr:      DATA 5\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        SET R2, 1\n        SUB R0, R1\n        JZ fin\n\
+    \        SET R2, 0\nfin:    STORE R2, r\n        HALT\na:      DATA 8\nb:      DATA 8\nr:      DATA\
+    \ 5\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        SET R2, 1\n        SUB R0, R1\n        JZ end\n\
+    \        SET R2, 0\nend:    STORE R2, r\n        HALT\na:      DATA 8\nb:      DATA 8\nr:      DATA\
+    \ 5\n"
+casos:
+- datos:
+    a: 8
+    b: 8
+  espera:
+    r: 1
+- datos:
+    a: 8
+    b: 9
+  espera:
+    r: 0
+- datos:
+    a: 9
+    b: 8
+  espera:
+    r: 0
+- datos:
+    a: 0
+    b: 0
+  espera:
+    r: 1
+pistas:
+- es: Si son iguales, la resta es 0.
+  en: If they are equal, the subtraction is 0.
+explicacion:
+  es: R2 empieza en 1 y solo se pone a 0 si son distintos. Ver [[comparar-en-ensamblador]].
+  en: R2 starts at 1 and is only set to 0 if they differ. See [[comparar-en-ensamblador]].

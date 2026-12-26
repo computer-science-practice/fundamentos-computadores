@@ -1,0 +1,56 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- recorrer-una-lista
+- comparar-en-ensamblador
+enunciado:
+  es: 'Cuenta en r cuántas de las 5 temperaturas de v son negativas: noches con helada.'
+  en: 'Count in r how many of the 5 temperatures in v are negative: nights with frost.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 4, -1, 0, -6, 2\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\nv:      DATA 4, -1, 0, -6, 2\nr:      DATA 0\n"
+solucion:
+  es: "        SET R1, v\n        SET R2, 5\n        SET R0, 0\notra:   LOAD R3, [R1]\n        OR R3,\
+    \ R3\n        SET R3, 1\n        JN neg\n        JMP sigue\nneg:    ADD R0, R3\nsigue:  ADD R1, R3\n\
+    \        SUB R2, R3\n        JZ fin\n        JMP otra\nfin:    STORE R0, r\n        HALT\nv:     \
+    \ DATA 4, -1, 0, -6, 2\nr:      DATA 0\n"
+  en: "        SET R1, v\n        SET R2, 5\n        SET R0, 0\nagain:  LOAD R3, [R1]\n        OR R3,\
+    \ R3\n        SET R3, 1\n        JN neg\n        JMP next\nneg:    ADD R0, R3\nnext:   ADD R1, R3\n\
+    \        SUB R2, R3\n        JZ end\n        JMP again\nend:    STORE R0, r\n        HALT\nv:    \
+    \  DATA 4, -1, 0, -6, 2\nr:      DATA 0\n"
+casos:
+- datos:
+    v:
+    - 4
+    - -1
+    - 0
+    - -6
+    - 2
+  espera:
+    r: 2
+- datos:
+    v:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  espera:
+    r: 0
+- datos:
+    v:
+    - -1
+    - -1
+    - -1
+    - -1
+    - -1
+  espera:
+    r: 5
+pistas:
+- es: Tras leer cada una, actualiza N.
+  en: After reading each one, update N.
+- es: 'SET no toca los indicadores: puedes poner un 1 en un registro antes de saltar.'
+  en: 'SET does not touch the flags: you can put a 1 in a register before jumping.'
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

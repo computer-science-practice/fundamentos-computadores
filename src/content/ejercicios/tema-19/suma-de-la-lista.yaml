@@ -1,0 +1,44 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- recorrer-una-lista
+enunciado:
+  es: Guarda en r la suma de los 5 números de la lista v.
+  en: Store in r the sum of the 5 numbers in list v.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 3, 9, 4, 12, 7\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\nv:      DATA 3, 9, 4, 12, 7\nr:      DATA 0\n"
+solucion:
+  es: "        SET R1, v\n        SET R2, 5\n        SET R0, 0\notra:   LOAD R3, [R1]\n        ADD R0,\
+    \ R3\n        SET R3, 1\n        ADD R1, R3\n        SUB R2, R3\n        JZ fin\n        JMP otra\n\
+    fin:    STORE R0, r\n        HALT\nv:      DATA 3, 9, 4, 12, 7\nr:      DATA 0\n"
+  en: "        SET R1, v\n        SET R2, 5\n        SET R0, 0\nagain:  LOAD R3, [R1]\n        ADD R0,\
+    \ R3\n        SET R3, 1\n        ADD R1, R3\n        SUB R2, R3\n        JZ end\n        JMP again\n\
+    end:    STORE R0, r\n        HALT\nv:      DATA 3, 9, 4, 12, 7\nr:      DATA 0\n"
+casos:
+- datos:
+    v:
+    - 3
+    - 9
+    - 4
+    - 12
+    - 7
+  espera:
+    r: 35
+- datos:
+    v:
+    - 0
+    - -5
+    - 5
+    - 1
+    - -2
+  espera:
+    r: -1
+pistas:
+- es: Un registro para la dirección, otro para las que faltan y otro para la suma.
+  en: One register for the address, another for how many are left and another for the sum.
+- es: R3 puede servir para el número leído y, después, para el 1.
+  en: R3 can serve for the number read and, afterwards, for the 1.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

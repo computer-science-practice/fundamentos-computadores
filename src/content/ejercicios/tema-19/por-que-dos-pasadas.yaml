@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- dos-pasadas
+enunciado:
+  es: ¿Por qué el ensamblador lee el programa dos veces?
+  en: Why does the assembler read the program twice?
+opciones:
+- texto:
+    es: Porque los bucles se ejecutan más de una vez
+    en: Because loops run more than once
+  porque:
+    es: El ensamblador no ejecuta nada.
+    en: The assembler does not run anything.
+- texto:
+    es: Porque una pasada es para instrucciones y otra para datos
+    en: Because one pass is for instructions and the other for data
+  porque:
+    es: Las dos recorren todas las líneas.
+    en: Both go through all the lines.
+- texto:
+    es: Para comprobar que no se ha equivocado
+    en: To check it has not made a mistake
+  porque:
+    es: 'La segunda vez hace otra cosa: traducir.'
+    en: 'The second time it does something else: translate.'
+- texto:
+    es: Porque se usan etiquetas que aparecen más abajo
+    en: Because labels are used that appear further down
+  correcta: true
+  porque:
+    es: Hasta no contar todas las líneas no se sabe su dirección.
+    en: Until all the lines are counted, their address is not known.
+pistas:
+- es: ¿Qué número va en LOAD R0, a si a está al final?
+  en: Which number goes in LOAD R0, a if a is at the end?
+explicacion:
+  es: Ver [[dos-pasadas]].
+  en: See [[dos-pasadas]].

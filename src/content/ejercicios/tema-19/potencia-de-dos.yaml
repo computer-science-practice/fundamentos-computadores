@@ -1,0 +1,37 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- bucle-en-ensamblador
+- trucos-de-ensamblador
+enunciado:
+  es: Guarda en r el valor de 2 elevado a n, con n de 0 a 14.
+  en: Store in r the value of 2 to the power of n, with n from 0 to 14.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nn:      DATA 5\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\nn:      DATA 5\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R1, n\n        SET R0, 1\n        SET R2, 1\n        OR R1, R1\notra:   JZ fin\n \
+    \       ADD R0, R0\n        SUB R1, R2\n        JMP otra\nfin:    STORE R0, r\n        HALT\nn:  \
+    \    DATA 5\nr:      DATA 0\n"
+  en: "        LOAD R1, n\n        SET R0, 1\n        SET R2, 1\n        OR R1, R1\nagain:  JZ end\n \
+    \       ADD R0, R0\n        SUB R1, R2\n        JMP again\nend:    STORE R0, r\n        HALT\nn: \
+    \     DATA 5\nr:      DATA 0\n"
+casos:
+- datos:
+    n: 5
+  espera:
+    r: 32
+- datos:
+    n: 0
+  espera:
+    r: 1
+- datos:
+    n: 14
+  espera:
+    r: 16384
+pistas:
+- es: Empieza en 1 y dobla n veces.
+  en: Start at 1 and double n times.
+explicacion:
+  es: Ver [[bucle-en-ensamblador]].
+  en: See [[bucle-en-ensamblador]].

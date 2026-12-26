@@ -1,0 +1,43 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+- trucos-de-ensamblador
+enunciado:
+  es: Cuenta en r cuántos unos tiene a en binario. a es 0 o mayor.
+  en: Count in r how many ones a has in binary. a is 0 or greater.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 13\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 13\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        SET R1, 0\n        SET R2, 1\n        OR R0, R0\notra:   JZ fin\n \
+    \       MOV R3, R0\n        AND R3, R2\n        ADD R1, R3\n        SHR R0\n        JMP otra\nfin:\
+    \    STORE R1, r\n        HALT\na:      DATA 13\nr:      DATA 0\n"
+  en: "        LOAD R0, a\n        SET R1, 0\n        SET R2, 1\n        OR R0, R0\nagain:  JZ end\n \
+    \       MOV R3, R0\n        AND R3, R2\n        ADD R1, R3\n        SHR R0\n        JMP again\nend:\
+    \    STORE R1, r\n        HALT\na:      DATA 13\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 13
+  espera:
+    r: 3
+- datos:
+    a: 0
+  espera:
+    r: 0
+- datos:
+    a: 255
+  espera:
+    r: 8
+- datos:
+    a: 16384
+  espera:
+    r: 1
+pistas:
+- es: Suma el último bit y desplaza, hasta llegar a 0.
+  en: Add the last bit and shift, until reaching 0.
+- es: La instrucción que deja Z para el JZ tiene que ser el SHR.
+  en: The instruction that leaves Z for the JZ has to be the SHR.
+explicacion:
+  es: Ver [[bucle-en-ensamblador]].
+  en: See [[bucle-en-ensamblador]].

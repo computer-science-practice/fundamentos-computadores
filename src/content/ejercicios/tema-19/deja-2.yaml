@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- trucos-de-ensamblador
+enunciado:
+  es: ¿Cuánto vale r al parar?
+  en: What is r when it stops?
+figura:
+  codigo:
+    es: "        LOAD R0, a\n        NOT R0\n        SET R1, 1\n        ADD R0, R1\n        STORE R0,\
+      \ r\n        HALT\na:      DATA 16\nr:      DATA 0"
+    en: "        LOAD R0, a\n        NOT R0\n        SET R1, 1\n        ADD R0, R1\n        STORE R0,\
+      \ r\n        HALT\na:      DATA 16\nr:      DATA 0"
+base: 10
+solucion: '-16'
+pistas:
+- es: Invertir y sumar 1.
+  en: Invert and add 1.
+explicacion:
+  es: 'Cambia el signo: −16. Ver [[trucos-de-ensamblador]].'
+  en: 'It changes the sign: −16. See [[trucos-de-ensamblador]].'

@@ -40,5 +40,5 @@ A condensed version of each topic, for revision.
 ## The computer
 
 18. [A simple processor](tema-18/)
-19. Programming in machine code and assembly
+19. [Programming in machine code and assembly](tema-19/)
 20. How computers are made faster

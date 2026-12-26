@@ -1,0 +1,52 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- recorrer-una-lista
+enunciado:
+  es: Guarda en r la media, sin decimales, de las 4 temperaturas de v.
+  en: Store in r the average, without decimals, of the 4 temperatures in v.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 18, 21, 24, 19\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\nv:      DATA 18, 21, 24, 19\nr:      DATA 0\n"
+solucion:
+  es: "        SET R1, v\n        SET R2, 4\n        SET R0, 0\notra:   LOAD R3, [R1]\n        ADD R0,\
+    \ R3\n        SET R3, 1\n        ADD R1, R3\n        SUB R2, R3\n        JZ fin\n        JMP otra\n\
+    fin:    SHR R0\n        SHR R0\n        STORE R0, r\n        HALT\nv:      DATA 18, 21, 24, 19\nr:\
+    \      DATA 0\n"
+  en: "        SET R1, v\n        SET R2, 4\n        SET R0, 0\nagain:  LOAD R3, [R1]\n        ADD R0,\
+    \ R3\n        SET R3, 1\n        ADD R1, R3\n        SUB R2, R3\n        JZ end\n        JMP again\n\
+    end:    SHR R0\n        SHR R0\n        STORE R0, r\n        HALT\nv:      DATA 18, 21, 24, 19\nr:\
+    \      DATA 0\n"
+casos:
+- datos:
+    v:
+    - 18
+    - 21
+    - 24
+    - 19
+  espera:
+    r: 20
+- datos:
+    v:
+    - 10
+    - 10
+    - 10
+    - 13
+  espera:
+    r: 10
+- datos:
+    v:
+    - 0
+    - 0
+    - 0
+    - 0
+  espera:
+    r: 0
+pistas:
+- es: Primero la suma, con un bucle o sin él.
+  en: First the sum, with a loop or without it.
+- es: Dividir entre 4 son dos desplazamientos.
+  en: Dividing by 4 is two shifts.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

@@ -1,0 +1,37 @@
+tipo: ensamblador
+dificultad: baja
+conceptos:
+- trucos-de-ensamblador
+enunciado:
+  es: Guarda en r la media de las temperaturas a y b, sin decimales.
+  en: Store in r the average of temperatures a and b, without decimals.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 20\nb:      DATA 26\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 20\nb:      DATA 26\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        LOAD R1, b\n        ADD R0, R1\n        SHR R0\n        STORE R0, r\n\
+    \        HALT\na:      DATA 20\nb:      DATA 26\nr:      DATA 0\n"
+  en: "        LOAD R0, a\n        LOAD R1, b\n        ADD R0, R1\n        SHR R0\n        STORE R0, r\n\
+    \        HALT\na:      DATA 20\nb:      DATA 26\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 20
+    b: 26
+  espera:
+    r: 23
+- datos:
+    a: 17
+    b: 20
+  espera:
+    r: 18
+- datos:
+    a: 0
+    b: 0
+  espera:
+    r: 0
+pistas:
+- es: SHR parte por la mitad.
+  en: SHR halves.
+explicacion:
+  es: Ver [[trucos-de-ensamblador]].
+  en: See [[trucos-de-ensamblador]].

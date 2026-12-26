@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- coste-de-un-programa
+enunciado:
+  es: Un bucle de 5 instrucciones da 20 vueltas completas. ¿Cuántas instrucciones ejecuta?
+  en: A loop of 5 instructions makes 20 complete turns. How many instructions does it execute?
+base: 10
+solucion: '100'
+pistas:
+- es: Se cuentan las ejecutadas, no las escritas.
+  en: Count those executed, not those written.
+explicacion:
+  es: 5 · 20 = 100. Ver [[coste-de-un-programa]].
+  en: 5 · 20 = 100. See [[coste-de-un-programa]].

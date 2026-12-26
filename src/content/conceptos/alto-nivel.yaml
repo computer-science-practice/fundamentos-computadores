@@ -1,0 +1,7 @@
+nombre: { es: "Lenguaje de alto nivel", en: "High-level language" }
+tipo: definicion
+definicion:
+  es: "Lenguaje en el que una línea equivale a muchas instrucciones, como Python, C o Java. Otro programa, como un compilador, lo traduce."
+  en: "Language in which one line is worth many instructions, such as Python, C or Java. Another program, such as a compiler, translates it."
+alias: { es: ["compilador"], en: ["compiler"] }
+relacionados: [ensamblador, niveles-de-abstraccion]

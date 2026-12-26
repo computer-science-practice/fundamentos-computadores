@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+enunciado:
+  es: Tendría que sumar los números de 1 a n, con n de 0 en adelante. ¿Con qué valor falla?
+  en: It should add the numbers from 1 to n, with n from 0 onwards. With which value does it fail?
+figura:
+  codigo:
+    es: "        LOAD R1, n\n        SET R0, 0\n        SET R2, 1\notra:   ADD R0, R1\n        SUB R1,\
+      \ R2\n        JZ fin\n        JMP otra\nfin:    STORE R0, r\n        HALT\nn:      DATA 4\nr:  \
+      \    DATA 0"
+    en: "        LOAD R1, n\n        SET R0, 0\n        SET R2, 1\nagain:  ADD R0, R1\n        SUB R1,\
+      \ R2\n        JZ end\n        JMP again\nend:    STORE R0, r\n        HALT\nn:      DATA 4\nr: \
+      \     DATA 0"
+opciones:
+- texto:
+    es: '0'
+    en: '0'
+  correcta: true
+  porque:
+    es: R1 pasa a −1 y no llega a 0 hasta dar toda la vuelta.
+    en: R1 becomes −1 and does not reach 0 until it wraps all the way around.
+- texto:
+    es: '2'
+    en: '2'
+  porque:
+    es: '2 + 1 = 3: bien.'
+    en: '2 + 1 = 3: right.'
+- texto:
+    es: '10'
+    en: '10'
+  porque:
+    es: 'Da 55: bien.'
+    en: 'It gives 55: right.'
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: 'Suma 1 y sale: bien.'
+    en: 'It adds 1 and leaves: right.'
+pistas:
+- es: 'Es un "repetir": mira la condición después de la primera vuelta.'
+  en: 'It is a "repeat": it checks the condition after the first turn.'
+explicacion:
+  es: Hay que mirar n = 0 antes de empezar. Ver [[mientras-o-repetir]].
+  en: n = 0 has to be checked before starting. See [[mientras-o-repetir]].

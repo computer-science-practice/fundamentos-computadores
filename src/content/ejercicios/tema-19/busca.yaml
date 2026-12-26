@@ -1,0 +1,69 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- recorrer-una-lista
+- comparar-en-ensamblador
+enunciado:
+  es: 'Busca x en la lista v, de 4 números, y guarda en r su posición: 0 si es el primero, 3 si es el
+    último y −1 si no está. No se repite.'
+  en: 'Look for x in list v, of 4 numbers, and store its position in r: 0 if it is the first one, 3 if
+    it is the last and −1 if it is not there. It is not repeated.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 6, 2, 9, 5\nx:      DATA 9\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\nv:      DATA 6, 2, 9, 5\nx:      DATA 9\nr:      DATA 0\n"
+solucion:
+  es: "        SET R1, v\n        SET R2, x\notra:   LOAD R0, [R1]\n        LOAD R3, x\n        SUB R0,\
+    \ R3\n        JZ listo\n        SET R3, 1\n        ADD R1, R3\n        MOV R3, R1\n        SUB R3,\
+    \ R2\n        JZ neg\n        JMP otra\nneg:    SET R1, -1\n        JMP fin\nlisto:  SET R2, v\n \
+    \       SUB R1, R2\nfin:    STORE R1, r\n        HALT\nv:      DATA 6, 2, 9, 5\nx:      DATA 9\nr:\
+    \      DATA 0\n"
+  en: "        SET R1, v\n        SET R2, x\nagain:  LOAD R0, [R1]\n        LOAD R3, x\n        SUB R0,\
+    \ R3\n        JZ done\n        SET R3, 1\n        ADD R1, R3\n        MOV R3, R1\n        SUB R3,\
+    \ R2\n        JZ neg\n        JMP again\nneg:    SET R1, -1\n        JMP end\ndone:   SET R2, v\n\
+    \        SUB R1, R2\nend:    STORE R1, r\n        HALT\nv:      DATA 6, 2, 9, 5\nx:      DATA 9\n\
+    r:      DATA 0\n"
+casos:
+- datos:
+    v:
+    - 6
+    - 2
+    - 9
+    - 5
+    x: 9
+  espera:
+    r: 2
+- datos:
+    v:
+    - 6
+    - 2
+    - 9
+    - 5
+    x: 6
+  espera:
+    r: 0
+- datos:
+    v:
+    - 6
+    - 2
+    - 9
+    - 5
+    x: 5
+  espera:
+    r: 3
+- datos:
+    v:
+    - 6
+    - 2
+    - 9
+    - 5
+    x: 1
+  espera:
+    r: -1
+pistas:
+- es: La posición es la dirección donde está menos la de v.
+  en: The position is the address where it is minus that of v.
+- es: La lista acaba cuando la dirección llega a la de x, que va justo detrás.
+  en: The list ends when the address reaches that of x, which comes right after it.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

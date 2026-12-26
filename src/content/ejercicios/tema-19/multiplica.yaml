@@ -1,0 +1,41 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+enunciado:
+  es: Guarda en r el producto a · b. b es 0 o mayor.
+  en: Store in r the product a · b. b is 0 or greater.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 12\nb:      DATA 5\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 12\nb:      DATA 5\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R1, a\n        LOAD R2, b\n        SET R0, 0\n        SET R3, 1\n        OR R2, R2\n\
+    otra:   JZ fin\n        ADD R0, R1\n        SUB R2, R3\n        JMP otra\nfin:    STORE R0, r\n  \
+    \      HALT\na:      DATA 12\nb:      DATA 5\nr:      DATA 0\n"
+  en: "        LOAD R1, a\n        LOAD R2, b\n        SET R0, 0\n        SET R3, 1\n        OR R2, R2\n\
+    again:  JZ end\n        ADD R0, R1\n        SUB R2, R3\n        JMP again\nend:    STORE R0, r\n \
+    \       HALT\na:      DATA 12\nb:      DATA 5\nr:      DATA 0\n"
+casos:
+- datos:
+    a: 12
+    b: 5
+  espera:
+    r: 60
+- datos:
+    a: 9
+    b: 0
+  espera:
+    r: 0
+- datos:
+    a: -7
+    b: 3
+  espera:
+    r: -21
+pistas:
+- es: Suma a tantas veces como diga b.
+  en: Add a as many times as b says.
+- es: Cuida el caso b = 0.
+  en: Mind the case b = 0.
+explicacion:
+  es: Ver [[bucle-en-ensamblador]].
+  en: See [[bucle-en-ensamblador]].

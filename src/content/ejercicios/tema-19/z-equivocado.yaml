@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+- indicadores-de-brote
+enunciado:
+  es: Tendría que sumar los 3 números de v y no para donde debe. ¿Qué pasa?
+  en: It should add the 3 numbers in v and does not stop where it should. What is wrong?
+figura:
+  codigo:
+    es: "        SET R1, v\n        SET R2, 3\n        SET R0, 0\notra:   LOAD R3, [R1]\n        ADD R0,\
+      \ R3\n        SET R3, 1\n        SUB R2, R3\n        ADD R1, R3\n        JZ fin\n        JMP otra\n\
+      fin:    STORE R0, r\n        HALT\nv:      DATA 4, 5, 6\nr:      DATA 0"
+    en: "        SET R1, v\n        SET R2, 3\n        SET R0, 0\nagain:  LOAD R3, [R1]\n        ADD R0,\
+      \ R3\n        SET R3, 1\n        SUB R2, R3\n        ADD R1, R3\n        JZ end\n        JMP again\n\
+      end:    STORE R0, r\n        HALT\nv:      DATA 4, 5, 6\nr:      DATA 0"
+opciones:
+- texto:
+    es: El JZ mira el resultado del ADD, no el del SUB
+    en: The JZ looks at the result of the ADD, not of the SUB
+  correcta: true
+  porque:
+    es: ADD R1, R3 cambia Z justo antes del salto.
+    en: ADD R1, R3 changes Z right before the jump.
+- texto:
+    es: Falta un OR R0, R0 antes del JZ
+    en: An OR R0, R0 is missing before the JZ
+  porque:
+    es: Miraría si la suma es 0.
+    en: It would check whether the sum is 0.
+- texto:
+    es: SET R1, v tendría que ser LOAD R1, v
+    en: SET R1, v should be LOAD R1, v
+  porque:
+    es: 'Hace falta la dirección: está bien.'
+    en: 'The address is needed: it is right.'
+- texto:
+    es: R3 no puede usarse para dos cosas
+    en: R3 cannot be used for two things
+  porque:
+    es: 'Puede: el número ya se ha sumado.'
+    en: 'It can: the number has already been added.'
+pistas:
+- es: ¿Cuál es el último cálculo antes del JZ?
+  en: Which is the last computation before the JZ?
+explicacion:
+  es: Se arregla restando de R2 después de sumar a R1. Ver [[bucle-en-ensamblador]].
+  en: It is fixed by subtracting from R2 after adding to R1. See [[bucle-en-ensamblador]].

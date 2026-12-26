@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparar-en-ensamblador
+enunciado:
+  es: R0 guarda a y R1 guarda b. Hay que saltar a la etiqueta x si a ≥ b, y si no, seguir. ¿Qué va tras
+    SUB R0, R1?
+  en: R0 holds a and R1 holds b. It has to jump to label x if a ≥ b, and carry on otherwise. What goes
+    after SUB R0, R1?
+opciones:
+- texto:
+    es: JZ x
+    en: JZ x
+  porque:
+    es: Salta solo si son iguales.
+    en: It jumps only if they are equal.
+- texto:
+    es: 'JZ y · JMP x · y: …'
+    en: 'JZ y · JMP x · y: …'
+  porque:
+    es: Salta si son distintos, también cuando a < b.
+    en: It jumps if they differ, also when a < b.
+- texto:
+    es: 'JN y · JMP x · y: …'
+    en: 'JN y · JMP x · y: …'
+  correcta: true
+  porque:
+    es: Si es negativo se salta el JMP; si no, va a x.
+    en: If it is negative it skips the JMP; otherwise, it goes to x.
+- texto:
+    es: JN x
+    en: JN x
+  porque:
+    es: Salta cuando a < b.
+    en: It jumps when a < b.
+pistas:
+- es: No hay un salto para "no negativo".
+  en: There is no jump for "not negative".
+explicacion:
+  es: Se salta por encima de un JMP. Ver [[comparar-en-ensamblador]].
+  en: You jump over a JMP. See [[comparar-en-ensamblador]].

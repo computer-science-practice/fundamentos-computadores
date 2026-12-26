@@ -1,0 +1,6 @@
+nombre: { es: "Las dos pasadas del ensamblador", en: "The two passes of the assembler" }
+tipo: definicion
+definicion:
+  es: "En la primera se apunta la dirección de cada etiqueta; en la segunda se traduce."
+  en: "In the first, the address of each label is written down; in the second, the program is translated."
+relacionados: [etiqueta, codificar-una-instruccion]

@@ -1,0 +1,23 @@
+tipo: numero
+dificultad: media
+conceptos:
+- bucle-en-ensamblador
+enunciado:
+  es: ¿Cuánto vale r al parar?
+  en: What is r when it stops?
+figura:
+  codigo:
+    es: "        LOAD R0, a\n        SET R1, 0\n        SET R2, 1\n        OR R0, R0\notra:   JZ fin\n\
+      \        ADD R1, R2\n        SHR R0\n        JMP otra\nfin:    STORE R1, r\n        HALT\na:   \
+      \   DATA 20\nr:      DATA 0"
+    en: "        LOAD R0, a\n        SET R1, 0\n        SET R2, 1\n        OR R0, R0\nagain:  JZ end\n\
+      \        ADD R1, R2\n        SHR R0\n        JMP again\nend:    STORE R1, r\n        HALT\na:  \
+      \    DATA 20\nr:      DATA 0"
+base: 10
+solucion: '5'
+pistas:
+- es: Apunta R0 en cada vuelta.
+  en: Write down R0 at each turn.
+explicacion:
+  es: '20 → 10 → 5 → 2 → 1 → 0: cinco vueltas, los bits que ocupa el 20. Ver [[bucle-en-ensamblador]].'
+  en: '20 → 10 → 5 → 2 → 1 → 0: five turns, the bits that 20 takes. See [[bucle-en-ensamblador]].'

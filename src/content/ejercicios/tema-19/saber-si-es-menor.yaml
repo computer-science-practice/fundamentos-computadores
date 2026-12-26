@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparar-en-ensamblador
+enunciado:
+  es: R0 guarda a y R1 guarda b. Tras SUB R0, R1, ¿con qué instrucción se salta si a < b?
+  en: R0 holds a and R1 holds b. After SUB R0, R1, which instruction jumps if a < b?
+opciones:
+- texto:
+    es: JZ
+    en: JZ
+  porque:
+    es: Salta si son iguales.
+    en: It jumps if they are equal.
+- texto:
+    es: HALT
+    en: HALT
+  porque:
+    es: 'No salta: para.'
+    en: 'It does not jump: it stops.'
+- texto:
+    es: JN
+    en: JN
+  correcta: true
+  porque:
+    es: a − b es negativo.
+    en: a − b is negative.
+- texto:
+    es: JMP
+    en: JMP
+  porque:
+    es: Salta siempre.
+    en: It always jumps.
+pistas:
+- es: ¿Qué signo tiene a − b?
+  en: What is the sign of a − b?
+explicacion:
+  es: Ver [[comparar-en-ensamblador]].
+  en: See [[comparar-en-ensamblador]].

@@ -1,0 +1,42 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- comparar-en-ensamblador
+- si-en-ensamblador
+enunciado:
+  es: El ventilador, v, tiene que quedar a 1 si la temperatura t pasa del límite m, y a 0 si no.
+  en: The fan, v, has to be left at 1 if temperature t exceeds the limit m, and at 0 otherwise.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nt:      DATA 28\nm:      DATA 26\nv:      DATA 5\n"
+  en: "        ; write here\n        HALT\nt:      DATA 28\nm:      DATA 26\nv:      DATA 5\n"
+solucion:
+  es: "        SET R2, 0\n        LOAD R0, m\n        LOAD R1, t\n        SUB R0, R1\n        JN sigue\n\
+    \        JMP fin\nsigue:  SET R2, 1\nfin:    STORE R2, v\n        HALT\nt:      DATA 28\nm:      DATA\
+    \ 26\nv:      DATA 5\n"
+  en: "        SET R2, 0\n        LOAD R0, m\n        LOAD R1, t\n        SUB R0, R1\n        JN next\n\
+    \        JMP end\nnext:   SET R2, 1\nend:    STORE R2, v\n        HALT\nt:      DATA 28\nm:      DATA\
+    \ 26\nv:      DATA 5\n"
+casos:
+- datos:
+    t: 28
+    m: 26
+  espera:
+    v: 1
+- datos:
+    t: 26
+    m: 26
+  espera:
+    v: 0
+- datos:
+    t: 14
+    m: 26
+  espera:
+    v: 0
+pistas:
+- es: Para t > m, mira el signo de m − t.
+  en: For t > m, look at the sign of m − t.
+- es: Si son iguales, no pasa del límite.
+  en: If they are equal, it does not exceed the limit.
+explicacion:
+  es: Ver [[comparar-en-ensamblador]].
+  en: See [[comparar-en-ensamblador]].

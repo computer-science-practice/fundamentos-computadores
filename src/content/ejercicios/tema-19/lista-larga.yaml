@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- recorrer-una-lista
+- brote
+enunciado:
+  es: Un programa de 20 instrucciones está al principio de la memoria de Brote. ¿Cuántos números puede
+    tener, como mucho, la lista que va detrás?
+  en: A 20-instruction program is at the start of Brote's memory. How many numbers, at most, can the list
+    after it have?
+base: 10
+solucion: '236'
+pistas:
+- es: La memoria tiene 256 posiciones para todo.
+  en: The memory has 256 positions for everything.
+explicacion:
+  es: 256 − 20 = 236. Ver [[recorrer-una-lista]].
+  en: 256 − 20 = 236. See [[recorrer-una-lista]].

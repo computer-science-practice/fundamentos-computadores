@@ -1,0 +1,9 @@
+nombre: { es: "DATA", en: "DATA" }
+tipo: definicion
+definicion:
+  es: "Orden para el ensamblador: poner esos números en la memoria. No es una instrucción del procesador."
+  en: "Order for the assembler: put those numbers in memory. It is not an instruction of the processor."
+relacionados: [etiqueta, seguir-un-programa]
+errores:
+  - es: "Poner los datos delante del HALT: el PC los ejecutaría."
+    en: "Putting data before the HALT: the PC would execute them."

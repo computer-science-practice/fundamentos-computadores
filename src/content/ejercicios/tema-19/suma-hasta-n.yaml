@@ -1,0 +1,42 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- bucle-en-ensamblador
+enunciado:
+  es: Guarda en r la suma de los números de 1 a n. Si n es 0, la suma es 0.
+  en: Store in r the sum of the numbers from 1 to n. If n is 0, the sum is 0.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nn:      DATA 4\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\nn:      DATA 4\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R1, n\n        SET R0, 0\n        SET R2, 1\n        OR R1, R1\notra:   JZ fin\n \
+    \       ADD R0, R1\n        SUB R1, R2\n        JMP otra\nfin:    STORE R0, r\n        HALT\nn:  \
+    \    DATA 4\nr:      DATA 0\n"
+  en: "        LOAD R1, n\n        SET R0, 0\n        SET R2, 1\n        OR R1, R1\nagain:  JZ end\n \
+    \       ADD R0, R1\n        SUB R1, R2\n        JMP again\nend:    STORE R0, r\n        HALT\nn: \
+    \     DATA 4\nr:      DATA 0\n"
+casos:
+- datos:
+    n: 4
+  espera:
+    r: 10
+- datos:
+    n: 1
+  espera:
+    r: 1
+- datos:
+    n: 0
+  espera:
+    r: 0
+- datos:
+    n: 20
+  espera:
+    r: 210
+pistas:
+- es: Suma n, n − 1, n − 2… hasta llegar a 0.
+  en: Add n, n − 1, n − 2… until reaching 0.
+- es: Mira si n es 0 antes de la primera vuelta.
+  en: Check whether n is 0 before the first turn.
+explicacion:
+  es: Ver [[bucle-en-ensamblador]].
+  en: See [[bucle-en-ensamblador]].

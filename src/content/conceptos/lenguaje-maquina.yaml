@@ -1,0 +1,6 @@
+nombre: { es: "Lenguaje máquina", en: "Machine language" }
+tipo: definicion
+definicion:
+  es: "Las instrucciones como números, tal como están en la memoria. Cada familia de procesadores tiene el suyo."
+  en: "Instructions as numbers, just as they are in memory. Each family of processors has its own."
+relacionados: [instruccion, ensamblador, codificar-una-instruccion]

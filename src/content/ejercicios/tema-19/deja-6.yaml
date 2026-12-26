@@ -1,0 +1,23 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- bucle-en-ensamblador
+enunciado:
+  es: ¿Cuánto vale r al parar?
+  en: What is r when it stops?
+figura:
+  codigo:
+    es: "        SET R0, 0\n        SET R1, 1\n        SET R2, 6\notra:   MOV R3, R1\n        ADD R1,\
+      \ R0\n        MOV R0, R3\n        SET R3, 1\n        SUB R2, R3\n        JZ fin\n        JMP otra\n\
+      fin:    STORE R0, r\n        HALT\nr:      DATA 0"
+    en: "        SET R0, 0\n        SET R1, 1\n        SET R2, 6\nagain:  MOV R3, R1\n        ADD R1,\
+      \ R0\n        MOV R0, R3\n        SET R3, 1\n        SUB R2, R3\n        JZ end\n        JMP again\n\
+      end:    STORE R0, r\n        HALT\nr:      DATA 0"
+base: 10
+solucion: '8'
+pistas:
+- es: Apunta R0 y R1 al final de cada vuelta.
+  en: Write down R0 and R1 at the end of each turn.
+explicacion:
+  es: 'R0 va tomando 1, 1, 2, 3, 5, 8: la sucesión de Fibonacci. Ver [[bucle-en-ensamblador]].'
+  en: 'R0 takes 1, 1, 2, 3, 5, 8: the Fibonacci sequence. See [[bucle-en-ensamblador]].'

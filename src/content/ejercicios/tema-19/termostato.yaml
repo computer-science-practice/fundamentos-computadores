@@ -1,0 +1,54 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- si-en-ensamblador
+- comparar-en-ensamblador
+enunciado:
+  es: La calefacción, c, se enciende (1) si t baja de 15, se apaga (0) si t pasa de 20 y, entre 15 y 20,
+    se queda como estaba.
+  en: The heating, c, turns on (1) if t falls below 15, turns off (0) if t exceeds 20 and, between 15
+    and 20, stays as it was.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nt:      DATA 12\nc:      DATA 0\n"
+  en: "        ; write here\n        HALT\nt:      DATA 12\nc:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, t\n        SET R1, 15\n        MOV R2, R0\n        SUB R2, R1\n        JN menor\n\
+    \        SET R1, 20\n        SUB R1, R0\n        JN sigue\n        HALT\nmenor:  SET R3, 1\n     \
+    \   JMP fin\nsigue:  SET R3, 0\nfin:    STORE R3, c\n        HALT\nt:      DATA 12\nc:      DATA 0\n"
+  en: "        LOAD R0, t\n        SET R1, 15\n        MOV R2, R0\n        SUB R2, R1\n        JN less\n\
+    \        SET R1, 20\n        SUB R1, R0\n        JN next\n        HALT\nless:   SET R3, 1\n      \
+    \  JMP end\nnext:   SET R3, 0\nend:    STORE R3, c\n        HALT\nt:      DATA 12\nc:      DATA 0\n"
+casos:
+- datos:
+    t: 12
+    c: 0
+  espera:
+    c: 1
+- datos:
+    t: 25
+    c: 1
+  espera:
+    c: 0
+- datos:
+    t: 15
+    c: 1
+  espera:
+    c: 1
+- datos:
+    t: 20
+    c: 0
+  espera:
+    c: 0
+- datos:
+    t: 18
+    c: 1
+  espera:
+    c: 1
+pistas:
+- es: 'Son dos comparaciones: t − 15 y 20 − t.'
+  en: 'There are two comparisons: t − 15 and 20 − t.'
+- es: Si no se cumple ninguna, no guardes nada.
+  en: If neither holds, do not store anything.
+explicacion:
+  es: Ver [[si-en-ensamblador]].
+  en: See [[si-en-ensamblador]].

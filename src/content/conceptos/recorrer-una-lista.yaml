@@ -1,0 +1,10 @@
+nombre: { es: "Recorrer una lista", en: "Going through a list" }
+tipo: metodo
+definicion:
+  es: "Un registro con la dirección, LOAD Rd, [Rs] para leer y sumar 1 para pasar al siguiente."
+  en: "A register with the address, LOAD Rd, [Rs] to read and adding 1 to move on to the next one."
+alias: { es: ["puntero"], en: ["pointer"] }
+relacionados: [bucle-en-ensamblador, instruccion]
+errores:
+  - es: "Confundir la dirección (SET R1, lista) con el dato (LOAD R1, lista)."
+    en: "Confusing the address (SET R1, list) with the data (LOAD R1, list)."

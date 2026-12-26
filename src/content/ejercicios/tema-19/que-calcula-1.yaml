@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- bucle-en-ensamblador
+enunciado:
+  es: Con a y b mayores que 0, ¿qué deja en r?
+  en: With a and b greater than 0, what does it leave in r?
+figura:
+  codigo:
+    es: "        LOAD R2, b\n        LOAD R3, a\n        SET R0, 0\n        SET R1, 1\notra:   ADD R0,\
+      \ R3\n        SUB R2, R1\n        JZ fin\n        JMP otra\nfin:    STORE R0, r\n        HALT\n\
+      a:      DATA 6\nb:      DATA 3\nr:      DATA 0"
+    en: "        LOAD R2, b\n        LOAD R3, a\n        SET R0, 0\n        SET R1, 1\nagain:  ADD R0,\
+      \ R3\n        SUB R2, R1\n        JZ end\n        JMP again\nend:    STORE R0, r\n        HALT\n\
+      a:      DATA 6\nb:      DATA 3\nr:      DATA 0"
+opciones:
+- texto:
+    es: a · b
+    en: a · b
+  correcta: true
+  porque:
+    es: Suma a tantas veces como dice b.
+    en: It adds a as many times as b says.
+- texto:
+    es: a − b
+    en: a − b
+  porque:
+    es: R1 se resta de b para contar vueltas.
+    en: R1 is subtracted from b to count turns.
+- texto:
+    es: 2 · a
+    en: 2 · a
+  porque:
+    es: Solo si b = 2.
+    en: Only if b = 2.
+- texto:
+    es: a + b
+    en: a + b
+  porque:
+    es: R0 suma a una vez por vuelta, no una sola.
+    en: R0 adds a once per turn, not just once.
+pistas:
+- es: Pruébalo a mano con unos datos pequeños.
+  en: Try it by hand with small data.
+explicacion:
+  es: Multiplicar es sumar varias veces. Ver [[bucle-en-ensamblador]].
+  en: Multiplying is adding several times. See [[bucle-en-ensamblador]].

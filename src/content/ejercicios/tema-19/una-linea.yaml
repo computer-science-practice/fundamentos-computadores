@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ensamblador
+enunciado:
+  es: En ensamblador, ¿en cuántas instrucciones del procesador se traduce ADD R0, R1?
+  en: In assembly, how many processor instructions is ADD R0, R1 translated into?
+base: 10
+solucion: '1'
+pistas:
+- es: El ensamblador es el lenguaje máquina con palabras.
+  en: Assembly is machine language with words.
+explicacion:
+  es: Ver [[ensamblador]].
+  en: See [[ensamblador]].

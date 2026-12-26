@@ -1,0 +1,34 @@
+tipo: ensamblador
+dificultad: baja
+conceptos:
+- trucos-de-ensamblador
+enunciado:
+  es: Guarda en r el doble de a.
+  en: Store in r twice a.
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA 9\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA 9\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        ADD R0, R0\n        STORE R0, r\n        HALT\na:      DATA 9\nr: \
+    \     DATA 0\n"
+  en: "        LOAD R0, a\n        ADD R0, R0\n        STORE R0, r\n        HALT\na:      DATA 9\nr: \
+    \     DATA 0\n"
+casos:
+- datos:
+    a: 9
+  espera:
+    r: 18
+- datos:
+    a: -20
+  espera:
+    r: -40
+- datos:
+    a: 0
+  espera:
+    r: 0
+pistas:
+- es: Un registro se puede sumar consigo mismo.
+  en: A register can be added to itself.
+explicacion:
+  es: Ver [[trucos-de-ensamblador]].
+  en: See [[trucos-de-ensamblador]].

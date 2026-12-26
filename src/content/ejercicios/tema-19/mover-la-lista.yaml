@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- recorrer-una-lista
+enunciado:
+  es: R1 guarda la dirección del primer elemento de una lista. ¿Cuál deja en R0 el tercero?
+  en: R1 holds the address of the first element of a list. Which one leaves the third in R0?
+opciones:
+- texto:
+    es: SET R1, 2 · LOAD R0, [R1]
+    en: SET R1, 2 · LOAD R0, [R1]
+  porque:
+    es: Lee la posición 2 de la memoria.
+    en: It reads position 2 of the memory.
+- texto:
+    es: SET R2, 2 · ADD R1, R2 · LOAD R0, [R1]
+    en: SET R2, 2 · ADD R1, R2 · LOAD R0, [R1]
+  correcta: true
+  porque:
+    es: El tercero está dos posiciones después.
+    en: The third is two positions later.
+- texto:
+    es: SET R2, 3 · ADD R1, R2 · LOAD R0, [R1]
+    en: SET R2, 3 · ADD R1, R2 · LOAD R0, [R1]
+  porque:
+    es: Es el cuarto.
+    en: That is the fourth.
+- texto:
+    es: SET R2, 2 · LOAD R0, [R1] · ADD R0, R2
+    en: SET R2, 2 · LOAD R0, [R1] · ADD R0, R2
+  porque:
+    es: Suma 2 al primer elemento.
+    en: It adds 2 to the first element.
+pistas:
+- es: El primero está a distancia 0.
+  en: The first one is at distance 0.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

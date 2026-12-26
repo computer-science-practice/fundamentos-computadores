@@ -1,0 +1,44 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- ensamblador
+enunciado:
+  es: La lista v tiene 3 números. Suma 7 al segundo y déjalo en su sitio; los otros no cambian.
+  en: List v has 3 numbers. Add 7 to the second one and leave it in its place; the others do not change.
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 10, 20, 30\n"
+  en: "        ; write here\n        HALT\nv:      DATA 10, 20, 30\n"
+solucion:
+  es: "        SET R1, v\n        SET R2, 1\n        ADD R1, R2\n        LOAD R0, [R1]\n        SET R2,\
+    \ 7\n        ADD R0, R2\n        STORE R0, [R1]\n        HALT\nv:      DATA 10, 20, 30\n"
+  en: "        SET R1, v\n        SET R2, 1\n        ADD R1, R2\n        LOAD R0, [R1]\n        SET R2,\
+    \ 7\n        ADD R0, R2\n        STORE R0, [R1]\n        HALT\nv:      DATA 10, 20, 30\n"
+casos:
+- datos:
+    v:
+    - 10
+    - 20
+    - 30
+  espera:
+    v:
+    - 10
+    - 27
+    - 30
+- datos:
+    v:
+    - 0
+    - -7
+    - 1
+  espera:
+    v:
+    - 0
+    - 0
+    - 1
+pistas:
+- es: La dirección del segundo es la de v más 1.
+  en: The address of the second one is that of v plus 1.
+- es: Con la dirección en un registro sirven LOAD y STORE con corchetes.
+  en: With the address in a register, use LOAD and STORE with brackets.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

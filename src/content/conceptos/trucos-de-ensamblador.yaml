@@ -1,0 +1,6 @@
+nombre: { es: "Trucos con pocas instrucciones", en: "Tricks with few instructions" }
+tipo: metodo
+definicion:
+  es: "Doblar con ADD Rd, Rd; cambiar el signo con NOT y sumar 1; actualizar Z y N con OR Rd, Rd; mirar si es par con AND 1."
+  en: "Double with ADD Rd, Rd; change the sign with NOT and adding 1; update Z and N with OR Rd, Rd; check whether it is even with AND 1."
+relacionados: [cambiar-de-signo, desplazamiento, indicadores-de-brote]

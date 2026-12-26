@@ -1,0 +1,176 @@
+---
+title: 'Topic 19. Programming in machine code and assembly'
+description: 'Writing programs for a processor: labels, data, conditions, loops and lists, and how they are translated into ones and zeros.'
+sidebar:
+  label: '19. Programming in machine code and assembly'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A processor only understands numbers. Writing them by hand is slow and error-prone, so we write with words and a program does the translation.
+
+## From words to numbers
+
+<Explica concepto="lenguaje-maquina">
+
+**Machine language** is the instructions just as they are in memory: 1005, 1406, 5100… It is the only thing a processor understands, and each family has its own: x86-64 in almost all laptops and servers, ARM in phones, RISC-V, which is open. A program in the machine language of one does not work on another.
+
+</Explica>
+
+<Explica concepto="ensamblador">
+
+**Assembly language** is the same thing written with words: ADD R0, R1 instead of 5100. Each line is **one** instruction. The program that translates it is called an **assembler**.
+
+Everything after a semicolon is a **comment**: it is for people, and it is not translated.
+
+</Explica>
+
+<Explica concepto="etiqueta">
+
+A **label** is a name for an address. It is written with a colon in front of a line and is used anywhere the address would go. That way there is no need to count positions or to fix them all when adding a line.
+
+</Explica>
+
+<Explica concepto="directiva-data">
+
+**DATA** is not an instruction: it tells the assembler to put those numbers in memory, one per position. Data go **after the HALT**, so that the PC does not reach them.
+
+```asm
+        LOAD R0, a      ; R0 = 18
+        LOAD R1, b      ; R1 = 21
+        ADD R0, R1
+        STORE R0, r     ; r = 39
+        HALT
+a:      DATA 18
+b:      DATA 21
+r:      DATA 0
+```
+
+It is the program from topic 18: a is 5, b is 6 and r is 7.
+
+</Explica>
+
+<Explica concepto="dos-pasadas">
+
+The assembler reads the program **twice**. In the first pass it counts positions and writes down the address of each label. In the second it translates each line, with the addresses already known. With just one it could not translate LOAD R0, a, because a appears further down.
+
+</Explica>
+
+<Explica concepto="alto-nivel">
+
+Hardly anyone writes whole programs in assembly. People use **high-level languages**, such as Python, C or Java, in which one line is worth many instructions. In C, a **compiler** translates the whole program into machine language before running it. Assembly is useful to understand what goes on underneath and to program very small or very fast pieces.
+
+</Explica>
+
+## The pieces of a program
+
+<Explica concepto="trucos-de-ensamblador">
+
+With few instructions, you have to make do:
+
+| To… | Write |
+|---|---|
+| multiply by 2 | ADD R0, R0 |
+| divide by 4 | SHR R0 twice |
+| add 1 | SET R1, 1 and ADD R0, R1 |
+| change the sign | NOT R0 and add 1 |
+| update Z and N without changing R0 | OR R0, R0 |
+| keep the last bit | SET R1, 1 and AND R0, R1 |
+
+The last bit says whether a number is **even** (0) or **odd** (1).
+
+</Explica>
+
+<Explica concepto="comparar-en-ensamblador">
+
+To **compare**, subtract and look at the flags. After subtracting a − b: if Z = 1, they are equal; if N = 1, a \< b. As SUB overwrites the first one, copy it first with MOV if it is needed later.
+
+For a > b, subtract the other way round: b − a comes out negative. All this holds if the subtraction does not overflow.
+
+</Explica>
+
+<Explica concepto="si-en-ensamblador">
+
+An **if** is made by jumping over what should not be done. This program stores in r the greater of a and b:
+
+```asm
+        LOAD R0, a
+        LOAD R1, b
+        MOV R2, R0
+        SUB R2, R1      ; a - b
+        JN less         ; a < b
+        JMP end
+less:   MOV R0, R1      ; the greater is b
+end:    STORE R0, r
+        HALT
+a:      DATA 12
+b:      DATA 30
+r:      DATA 0
+```
+
+If a \< b, it goes through the "less" line; if not, the JMP skips it. That **JMP** is the one most often forgotten: without it, both paths would be taken.
+
+</Explica>
+
+<Explica concepto="bucle-en-ensamblador">
+
+A **loop** is a jump backwards with a condition to leave. This one adds the numbers from n to 1:
+
+```asm
+        LOAD R1, n
+        SET R0, 0       ; the sum
+        SET R2, 1
+        OR R1, R1       ; n = 0?
+again:  JZ end
+        ADD R0, R1
+        SUB R1, R2      ; leaves Z for the JZ
+        JMP again
+end:    STORE R0, r
+        HALT
+n:      DATA 4
+r:      DATA 0
+```
+
+The **last computation** before each arrival at the JZ has to leave Z right: the first time, the OR; the others, the SUB. The JMP does not touch the flags.
+
+</Explica>
+
+<Explica concepto="recorrer-una-lista">
+
+A **list** is a run of consecutive positions. A register holds the **address** of the element, LOAD Rd, [Rs] reads it and, by adding 1 to the register, you move on to the next one. SET R1, list puts the address in R1; LOAD R1, list would put the first number.
+
+```asm
+        SET R1, temp    ; address of the first one
+        SET R2, 4       ; how many are left
+        SET R0, 0       ; the sum
+again:  LOAD R3, [R1]
+        ADD R0, R3
+        SET R3, 1
+        ADD R1, R3      ; the next one
+        SUB R2, R3
+        JZ end
+        JMP again
+end:    SHR R0          ; by 4
+        SHR R0
+        STORE R0, avg
+        HALT
+temp:   DATA 18, 21, 24, 19
+avg:    DATA 0
+```
+
+It is the greenhouse average, which in topic 16 was a whole circuit. It leaves 20. R3 is used for two things because there are no more registers.
+
+</Explica>
+
+<Explica concepto="coste-de-un-programa">
+
+To know how long it takes, count the instructions **executed**, not those written: what comes before the loop, plus those in each turn times the turns, plus the ending.
+
+In the average: 3 before, 7 in each turn except the last JMP, 4 · 7 − 1 = 27, and 4 at the end. That is **34 instructions** and 102 cycles. The circuit in topic 16 did it in far fewer, but that was all it could do.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 19](../../ejercicios/tema-19/) you write programs that are run and checked with several sets of data. To try your own there is the [simulator](../../simulador/).

@@ -1,0 +1,7 @@
+nombre: { es: "Lenguaje ensamblador", en: "Assembly language" }
+tipo: definicion
+definicion:
+  es: "El lenguaje máquina escrito con palabras, una línea por instrucción. También se llama así al programa que lo traduce."
+  en: "Machine language written with words, one line per instruction. The program that translates it is the assembler."
+alias: { es: ["ensamblador", "comentario"], en: ["assembly", "assembler", "comment"] }
+relacionados: [lenguaje-maquina, etiqueta, dos-pasadas]

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- si-en-ensamblador
+enunciado:
+  es: Este programa tendría que dejar en r el mayor de a y b, y falla con a = 30 y b = 12. ¿Qué le falta?
+  en: This program should leave the greater of a and b in r, and it fails with a = 30 and b = 12. What
+    is it missing?
+figura:
+  codigo:
+    es: "        LOAD R0, a\n        LOAD R1, b\n        MOV R2, R0\n        SUB R2, R1\n        JN menor\n\
+      menor:  MOV R0, R1\nfin:    STORE R0, r\n        HALT\na:      DATA 30\nb:      DATA 12\nr:    \
+      \  DATA 0"
+    en: "        LOAD R0, a\n        LOAD R1, b\n        MOV R2, R0\n        SUB R2, R1\n        JN less\n\
+      less:   MOV R0, R1\nend:    STORE R0, r\n        HALT\na:      DATA 30\nb:      DATA 12\nr:    \
+      \  DATA 0"
+opciones:
+- texto:
+    es: Un JZ fin en lugar del JN
+    en: A JZ end instead of the JN
+  porque:
+    es: Solo mira si son iguales.
+    en: It only checks whether they are equal.
+- texto:
+    es: Un OR R2, R2 antes del JN
+    en: An OR R2, R2 before the JN
+  porque:
+    es: SUB ya ha dejado N bien.
+    en: SUB has already left N right.
+- texto:
+    es: Un JMP fin después del JN
+    en: A JMP end after the JN
+  correcta: true
+  porque:
+    es: Sin él, el camino de a ≥ b entra también en "menor".
+    en: Without it, the path for a ≥ b goes into "less" too.
+- texto:
+    es: Un HALT antes de "menor"
+    en: A HALT before "less"
+  porque:
+    es: Pararía sin guardar nada en r.
+    en: It would stop without storing anything in r.
+pistas:
+- es: Síguelo con a = 30 y b = 12.
+  en: Follow it with a = 30 and b = 12.
+explicacion:
+  es: Ver [[si-en-ensamblador]].
+  en: See [[si-en-ensamblador]].

@@ -1,0 +1,39 @@
+tipo: ensamblador
+dificultad: media
+conceptos:
+- si-en-ensamblador
+- trucos-de-ensamblador
+enunciado:
+  es: 'Guarda en r el valor de a sin su signo: 7 si a es 7 o −7.'
+  en: 'Store in r the value of a without its sign: 7 if a is 7 or −7.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\na:      DATA -7\nr:      DATA 0\n"
+  en: "        ; write here\n        HALT\na:      DATA -7\nr:      DATA 0\n"
+solucion:
+  es: "        LOAD R0, a\n        OR R0, R0\n        JN neg\n        JMP fin\nneg:    NOT R0\n      \
+    \  SET R1, 1\n        ADD R0, R1\nfin:    STORE R0, r\n        HALT\na:      DATA -7\nr:      DATA\
+    \ 0\n"
+  en: "        LOAD R0, a\n        OR R0, R0\n        JN neg\n        JMP end\nneg:    NOT R0\n      \
+    \  SET R1, 1\n        ADD R0, R1\nend:    STORE R0, r\n        HALT\na:      DATA -7\nr:      DATA\
+    \ 0\n"
+casos:
+- datos:
+    a: -7
+  espera:
+    r: 7
+- datos:
+    a: 15
+  espera:
+    r: 15
+- datos:
+    a: 0
+  espera:
+    r: 0
+pistas:
+- es: 'LOAD no cambia N: hace falta un cálculo que no toque a.'
+  en: 'LOAD does not change N: you need a computation that does not alter a.'
+- es: 'Si es negativo, cambia el signo: NOT y sumar 1.'
+  en: 'If it is negative, change the sign: NOT and add 1.'
+explicacion:
+  es: Ver [[si-en-ensamblador]].
+  en: See [[si-en-ensamblador]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- alto-nivel
+- coste-de-un-programa
+enunciado:
+  es: En un lenguaje de alto nivel, r = a + b es una línea. Con a, b y r en la memoria, ¿cuántas instrucciones
+    de Brote hacen falta, sin el HALT?
+  en: In a high-level language, r = a + b is one line. With a, b and r in memory, how many Brote instructions
+    does it take, without the HALT?
+base: 10
+solucion: '4'
+pistas:
+- es: Brote solo suma registros.
+  en: Brote only adds registers.
+explicacion:
+  es: Dos LOAD, un ADD y un STORE. Ver [[alto-nivel]].
+  en: Two LOADs, an ADD and a STORE. See [[alto-nivel]].

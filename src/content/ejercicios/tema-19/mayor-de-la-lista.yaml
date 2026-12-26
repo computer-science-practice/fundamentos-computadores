@@ -1,0 +1,62 @@
+tipo: ensamblador
+dificultad: alta
+conceptos:
+- recorrer-una-lista
+- comparar-en-ensamblador
+enunciado:
+  es: 'Guarda en r la temperatura más alta de la lista v, de 4 números.
+
+
+    Si te faltan registros, guarda algo en la memoria: hay una posición libre, x.'
+  en: 'Store in r the highest temperature in list v, of 4 numbers.
+
+
+    If you run out of registers, keep something in memory: there is a free position, x.'
+inicio:
+  es: "        ; escribe aquí\n        HALT\nv:      DATA 18, 25, 21, 19\nx:      DATA 3\nr:      DATA\
+    \ 0\n"
+  en: "        ; write here\n        HALT\nv:      DATA 18, 25, 21, 19\nx:      DATA 3\nr:      DATA 0\n"
+solucion:
+  es: "        SET R1, v\n        LOAD R0, [R1]\notra:   SET R2, 1\n        ADD R1, R2\n        LOAD R2,\
+    \ [R1]\n        MOV R3, R0\n        SUB R3, R2\n        JN sigue\n        JMP fin\nsigue:  MOV R0,\
+    \ R2\nfin:    LOAD R2, x\n        SET R3, 1\n        SUB R2, R3\n        STORE R2, x\n        JZ listo\n\
+    \        JMP otra\nlisto:  STORE R0, r\n        HALT\nv:      DATA 18, 25, 21, 19\nx:      DATA 3\n\
+    r:      DATA 0\n"
+  en: "        SET R1, v\n        LOAD R0, [R1]\nagain:  SET R2, 1\n        ADD R1, R2\n        LOAD R2,\
+    \ [R1]\n        MOV R3, R0\n        SUB R3, R2\n        JN next\n        JMP end\nnext:   MOV R0,\
+    \ R2\nend:    LOAD R2, x\n        SET R3, 1\n        SUB R2, R3\n        STORE R2, x\n        JZ done\n\
+    \        JMP again\ndone:   STORE R0, r\n        HALT\nv:      DATA 18, 25, 21, 19\nx:      DATA 3\n\
+    r:      DATA 0\n"
+casos:
+- datos:
+    v:
+    - 18
+    - 25
+    - 21
+    - 19
+  espera:
+    r: 25
+- datos:
+    v:
+    - 30
+    - 2
+    - 8
+    - 11
+  espera:
+    r: 30
+- datos:
+    v:
+    - -9
+    - -4
+    - -6
+    - -2
+  espera:
+    r: -2
+pistas:
+- es: Empieza con el primero como mayor y compáralo con los otros tres.
+  en: Start with the first one as the highest and compare it with the other three.
+- es: En x puedes llevar la cuenta de los que faltan.
+  en: In x you can keep count of how many are left.
+explicacion:
+  es: Ver [[recorrer-una-lista]].
+  en: See [[recorrer-una-lista]].

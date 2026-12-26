@@ -1,0 +1,28 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- etiqueta
+enunciado:
+  es: ¿Qué dirección tiene cada etiqueta? El programa empieza en la 0.
+  en: What is the address of each label? The program starts at 0.
+figura:
+  codigo:
+    es: "        LOAD R0, x\n        LOAD R1, y\n        SUB R0, R1\n        STORE R0, z\n        HALT\n\
+      x:      DATA 50\ny:      DATA 8\nz:      DATA 0"
+    en: "        LOAD R0, x\n        LOAD R1, y\n        SUB R0, R1\n        STORE R0, z\n        HALT\n\
+      x:      DATA 50\ny:      DATA 8\nz:      DATA 0"
+columnas:
+- x
+- y
+- z
+filas:
+- - ?5
+  - ?6
+  - ?7
+casillas: dec
+pistas:
+- es: Cada línea ocupa una posición, y la primera es la 0.
+  en: Each line takes one position, and the first is 0.
+explicacion:
+  es: Cinco instrucciones, de la 0 a la 4, y después los datos. Ver [[etiqueta]].
+  en: Five instructions, from 0 to 4, and then the data. See [[etiqueta]].

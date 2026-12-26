@@ -1,0 +1,10 @@
+nombre: { es: "Un \"si\" en ensamblador", en: "An \"if\" in assembly" }
+tipo: metodo
+definicion:
+  es: "Comparar, saltar a un camino y, al final del otro, un JMP para no hacer los dos."
+  en: "Compare, jump to one path and, at the end of the other one, a JMP so as not to take both."
+alias: { es: ["condicional"], en: ["conditional", "if"] }
+relacionados: [salto, comparar-en-ensamblador]
+errores:
+  - es: "Olvidar el JMP entre los dos caminos."
+    en: "Forgetting the JMP between the two paths."
