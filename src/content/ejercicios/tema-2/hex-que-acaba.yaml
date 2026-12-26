@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hexadecimal
+- binario-y-hexadecimal
+enunciado:
+  es: Un número hexadecimal acaba en 0. ¿Qué se puede asegurar?
+  en: A hexadecimal number ends in 0. What can you be sure of?
+opciones:
+- texto:
+    es: En decimal acaba en 0
+    en: It ends in 0 in decimal
+  porque:
+    es: 10₁₆ = 16 acaba en 6.
+    en: 10₁₆ = 16 ends in 6.
+- texto:
+    es: En binario acaba en un solo 0
+    en: It ends in a single 0 in binary
+  porque:
+    es: Acaba, al menos, en cuatro.
+    en: It ends in at least four.
+- texto:
+    es: Es múltiplo de 16
+    en: It is a multiple of 16
+  correcta: true
+  porque:
+    es: Todos los demás pesos son múltiplos de 16.
+    en: All the other weights are multiples of 16.
+- texto:
+    es: Es múltiplo de 10
+    en: It is a multiple of 10
+  porque:
+    es: 10₁₆ = 16 no lo es.
+    en: 10₁₆ = 16 is not.
+pistas:
+- es: Mira qué pesos pueden aportar algo.
+  en: See which weights can contribute something.
+explicacion:
+  es: 'Un cero al final quiere decir múltiplo de la base: en [[hexadecimal]], de 16.'
+  en: 'A zero at the end means a multiple of the base: in [[hexadecimal]], of 16.'

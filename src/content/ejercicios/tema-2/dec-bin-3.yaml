@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 36 a binario.
+  en: Convert 36 to binary.
+base: 2
+solucion: 10 0100
+pistas:
+- es: Resta la mayor potencia de 2 que quepa, o divide entre 2 y guarda los restos.
+  en: Subtract the largest power of 2 that fits, or divide by 2 and keep the remainders.
+explicacion:
+  es: 36 = 32 + 4, así que es 10 0100₂. Con [[divisiones-sucesivas|divisiones]] salen los restos 0, 0,
+    1, 0, 0, 1, que se leen al revés.
+  en: 36 = 32 + 4, so it is 10 0100₂. With [[divisiones-sucesivas|divisions]] the remainders are 0, 0,
+    1, 0, 0, 1, read backwards.

@@ -1,0 +1,14 @@
+nombre: { es: "Peso de una cifra", en: "Weight of a digit" }
+tipo: definicion
+definicion:
+  es: "Lo que vale un puesto: la base elevada al número del puesto, contando desde la derecha y desde 0."
+  en: "What a place is worth: the base raised to the number of the place, counting from the right and from 0."
+formula: "peso = baseⁱ"
+ejemplo:
+  es: "En binario, el puesto 3 pesa 2³ = 8."
+  en: "In binary, place 3 weighs 2³ = 8."
+alias: { es: ["bit más significativo", "bit menos significativo"], en: ["most significant bit", "least significant bit", "MSB", "LSB"] }
+relacionados: [sistema-posicional, binario-a-decimal]
+errores:
+  - es: "Contar los puestos desde 1: el último pesa siempre 1."
+    en: "Counting places from 1: the last one always weighs 1."

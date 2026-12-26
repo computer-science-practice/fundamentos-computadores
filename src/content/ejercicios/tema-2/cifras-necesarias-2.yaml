@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- peso-de-una-cifra
+- hexadecimal
+enunciado:
+  es: ¿Cuántas cifras tiene 5000 en binario y cuántas en hexadecimal?
+  en: How many digits does 5000 have in binary and how many in hexadecimal?
+columnas:
+- es: Binario
+  en: Binary
+- Hexadecimal
+filas:
+- - ?13
+  - ?4
+casillas: dec
+pistas:
+- es: 'No hace falta pasarlo: busca entre qué dos potencias está.'
+  en: 'You do not need to convert it: find which two powers it lies between.'
+explicacion:
+  es: '2¹² = 4096 ≤ 5000 < 8192 = 2¹³: 13 bits. 4 cifras hexadecimales, una por cada 4 bits o resto. Ver
+    [[peso-de-una-cifra]].'
+  en: '2¹² = 4096 ≤ 5000 < 8192 = 2¹³: 13 bits. 4 hexadecimal digits, one for every 4 bits or part of
+    them. See [[peso-de-una-cifra]].'

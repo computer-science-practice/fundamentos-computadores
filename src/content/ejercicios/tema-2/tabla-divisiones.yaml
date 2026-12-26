@@ -1,0 +1,40 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- divisiones-sucesivas
+enunciado:
+  es: Completa las divisiones para pasar 38 a binario.
+  en: Fill in the divisions to convert 38 to binary.
+columnas:
+- es: División
+  en: Division
+- es: Cociente
+  en: Quotient
+- es: Resto
+  en: Remainder
+filas:
+- - 38 / 2
+  - ?19
+  - ?0
+- - 19 / 2
+  - ?9
+  - ?1
+- - 9 / 2
+  - ?4
+  - ?1
+- - 4 / 2
+  - ?2
+  - ?0
+- - 2 / 2
+  - ?1
+  - ?0
+- - 1 / 2
+  - ?0
+  - ?1
+casillas: dec
+pistas:
+- es: El cociente de una fila es lo que se divide en la siguiente.
+  en: The quotient of one row is what is divided in the next.
+explicacion:
+  es: '38 = 100110₂: los restos, del último al primero. Ver [[divisiones-sucesivas|divisiones sucesivas]].'
+  en: '38 = 100110₂: the remainders, from last to first. See [[divisiones-sucesivas|repeated division]].'

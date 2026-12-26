@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sistema-posicional
+- binario-a-decimal
+enunciado:
+  es: Pasa 341₅ a decimal.
+  en: Convert 341₅ to decimal.
+base: 10
+solucion: '96'
+pistas:
+- es: Los pesos son las potencias de 5.
+  en: The weights are the powers of 5.
+explicacion:
+  es: 3 × 25 + 4 × 5 + 1 × 1 = 96. Vale para cualquier [[sistema-posicional|base]].
+  en: 3 × 25 + 4 × 5 + 1 × 1 = 96. It works for any [[sistema-posicional|base]].

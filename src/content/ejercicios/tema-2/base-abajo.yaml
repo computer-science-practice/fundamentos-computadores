@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- subindice-de-la-base
+enunciado:
+  es: ¿Cuál es mayor?
+  en: Which is the largest?
+opciones:
+- texto:
+    es: 100₁₀
+    en: 100₁₀
+  correcta: true
+  porque:
+    es: Es cien.
+    en: It is a hundred.
+- texto:
+    es: 11₁₆
+    en: 11₁₆
+  porque:
+    es: Es 17.
+    en: It is 17.
+- texto:
+    es: 100₂
+    en: 100₂
+  porque:
+    es: Es 4.
+    en: It is 4.
+- texto:
+    es: 100₈
+    en: 100₈
+  porque:
+    es: Es 64.
+    en: It is 64.
+pistas:
+- es: Un 1 seguido de dos ceros vale la base al cuadrado.
+  en: A 1 followed by two zeros is worth the base squared.
+explicacion:
+  es: 'La [[subindice-de-la-base|base]] cambia el valor: 2² = 4, 8² = 64 y 10² = 100.'
+  en: 'The [[subindice-de-la-base|base]] changes the value: 2² = 4, 8² = 64 and 10² = 100.'

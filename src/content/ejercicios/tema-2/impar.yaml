@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- binario-a-decimal
+enunciado:
+  es: ¿Cuál de estos números binarios es impar?
+  en: Which of these binary numbers is odd?
+opciones:
+- texto:
+    es: '111110'
+    en: '111110'
+  porque:
+    es: 'Acaba en 0: es par, aunque tenga muchos unos.'
+    en: 'It ends in 0: it is even, although it has many ones.'
+- texto:
+    es: '100101'
+    en: '100101'
+  correcta: true
+  porque:
+    es: Acaba en 1.
+    en: It ends in 1.
+- texto:
+    es: '1100'
+    en: '1100'
+  porque:
+    es: Acaba en 0.
+    en: It ends in 0.
+- texto:
+    es: '10100'
+    en: '10100'
+  porque:
+    es: Acaba en 0.
+    en: It ends in 0.
+pistas:
+- es: ¿Qué peso es impar?
+  en: Which weight is odd?
+explicacion:
+  es: 'Todos los pesos son pares menos el último, que es 1: ver [[peso-de-una-cifra|peso]].'
+  en: 'All the weights are even except the last one, which is 1: see [[peso-de-una-cifra|weight]].'

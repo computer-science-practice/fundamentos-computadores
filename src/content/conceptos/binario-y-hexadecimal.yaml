@@ -1,0 +1,12 @@
+nombre: { es: "Entre binario y hexadecimal", en: "Between binary and hexadecimal" }
+tipo: metodo
+definicion:
+  es: "Cada cifra hexadecimal son 4 bits: se hacen grupos de 4 desde la derecha y se traduce cada uno."
+  en: "Each hexadecimal digit is 4 bits: make groups of 4 from the right and translate each one."
+ejemplo:
+  es: "0010 1101 1101₂ = 2DD₁₆"
+  en: "0010 1101 1101₂ = 2DD₁₆"
+relacionados: [hexadecimal, octal]
+errores:
+  - es: "Agrupar desde la izquierda, o quitar los ceros de una cifra de en medio."
+    en: "Grouping from the left, or dropping the zeros of a digit in the middle."

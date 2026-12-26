@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- decimal-a-hexadecimal
+enunciado:
+  es: Pasa 1000 a hexadecimal.
+  en: Convert 1000 to hexadecimal.
+base: 16
+solucion: '3E8'
+pistas:
+- es: Divide entre 16. Un resto de 10 a 15 es una letra.
+  en: Divide by 16. A remainder from 10 to 15 is a letter.
+explicacion:
+  es: Los restos de dividir entre 16 son, en orden, 8, E, 3; al revés, 3E8₁₆. Ver [[decimal-a-hexadecimal|de
+    decimal a hexadecimal]].
+  en: The remainders of dividing by 16 are, in order, 8, E, 3; backwards, 3E8₁₆. See [[decimal-a-hexadecimal|from
+    decimal to hexadecimal]].

@@ -1,0 +1,39 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+- binario-y-hexadecimal
+- octal
+enunciado:
+  es: Completa la tabla. El binario, con 8 bits.
+  en: Fill in the table. Binary, with 8 bits.
+columnas:
+- Decimal
+- es: Binario
+  en: Binary
+- Octal
+- Hexadecimal
+filas:
+- - ?219
+  - ?1101 1011
+  - ?333
+  - DB
+- - '149'
+  - ?1001 0101
+  - ?225
+  - ?95
+- - ?95
+  - ?0101 1111
+  - '137'
+  - ?5F
+casillas:
+- dec
+- bin
+- texto
+- hex
+pistas:
+- es: Pasa primero cada fila a binario.
+  en: First convert each row to binary.
+explicacion:
+  es: Del binario salen las otras dos por grupos de 3 y de 4 bits. Ver [[pasar-entre-dos-bases]].
+  en: The other two come from binary, in groups of 3 and 4 bits. See [[pasar-entre-dos-bases]].

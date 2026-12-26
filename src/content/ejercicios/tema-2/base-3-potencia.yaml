@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+enunciado:
+  es: ¿Entre qué dos bases se puede pasar traduciendo grupos de cifras, sin hacer cuentas?
+  en: Between which two bases can you convert by translating groups of digits, without arithmetic?
+opciones:
+- texto:
+    es: 2 y 10
+    en: 2 and 10
+  porque:
+    es: 10 no es potencia de 2.
+    en: 10 is not a power of 2.
+- texto:
+    es: 5 y 10
+    en: 5 and 10
+  porque:
+    es: 10 no es potencia de 5.
+    en: 10 is not a power of 5.
+- texto:
+    es: 2 y 6
+    en: 2 and 6
+  porque:
+    es: 6 es múltiplo de 2, pero no potencia.
+    en: 6 is a multiple of 2, but not a power.
+- texto:
+    es: 3 y 9
+    en: 3 and 9
+  correcta: true
+  porque:
+    es: '9 = 3²: cada cifra en base 9 son dos en base 3.'
+    en: '9 = 3²: each digit in base 9 is two in base 3.'
+pistas:
+- es: Tiene que haber una potencia.
+  en: There has to be a power.
+explicacion:
+  es: Solo hay atajo si una base es [[pasar-entre-dos-bases|potencia de la otra]].
+  en: There is a shortcut only if one base is a [[pasar-entre-dos-bases|power of the other]].

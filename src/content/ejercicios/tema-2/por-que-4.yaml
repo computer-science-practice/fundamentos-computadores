@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: ¿Por qué cada cifra hexadecimal corresponde a 4 bits?
+  en: Why does each hexadecimal digit correspond to 4 bits?
+opciones:
+- texto:
+    es: Porque 16 = 2⁴
+    en: Because 16 = 2⁴
+  correcta: true
+  porque:
+    es: Con 4 bits hay 16 combinaciones, una por cifra.
+    en: With 4 bits there are 16 combinations, one per digit.
+- texto:
+    es: Porque 16 / 4 = 4
+    en: Because 16 / 4 = 4
+  porque:
+    es: 'Es verdad, pero no explica nada: importa la potencia.'
+    en: 'It is true, but it explains nothing: what matters is the power.'
+- texto:
+    es: Porque la mayor cifra, F, tiene 4 unos y las demás menos
+    en: Because the largest digit, F, has 4 ones and the others fewer
+  porque:
+    es: Es una consecuencia, no la causa.
+    en: It is a consequence, not the cause.
+- texto:
+    es: Porque un byte tiene 8 bits
+    en: Because a byte has 8 bits
+  porque:
+    es: El tamaño del byte no influye.
+    en: The size of the byte has no influence.
+pistas:
+- es: ¿Cuántas combinaciones hay con 4 bits?
+  en: How many combinations are there with 4 bits?
+explicacion:
+  es: Cuando una base es potencia de la otra, [[binario-y-hexadecimal|se traduce por grupos]].
+  en: When one base is a power of the other, [[binario-y-hexadecimal|you translate by groups]].

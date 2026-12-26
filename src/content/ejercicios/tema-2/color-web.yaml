@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- binario-y-hexadecimal
+- hexadecimal
+enunciado:
+  es: 'Un color de una web se escribe con tres bytes en hexadecimal: rojo, verde y azul. En #C81E5A, ¿cuánto
+    vale el verde, en decimal?'
+  en: 'A web colour is written with three bytes in hexadecimal: red, green and blue. In #C81E5A, how much
+    is the green, in decimal?'
+base: 10
+solucion: '30'
+pistas:
+- es: 'Dos cifras por byte: C8, 1E, 5A.'
+  en: 'Two digits per byte: C8, 1E, 5A.'
+explicacion:
+  es: El verde es 1E₁₆ = 16 + 14 = 30. Un byte son dos cifras [[hexadecimal|hexadecimales]].
+  en: The green is 1E₁₆ = 16 + 14 = 30. A byte is two [[hexadecimal]] digits.

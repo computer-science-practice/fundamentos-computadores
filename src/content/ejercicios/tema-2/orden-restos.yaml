@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- divisiones-sucesivas
+enunciado:
+  es: Al dividir un número entre 2 varias veces han salido, en este orden, los restos 0, 1, 1, 0, 1. ¿Cuál
+    es el número en binario?
+  en: Dividing a number by 2 several times gives the remainders 0, 1, 1, 0, 1, in this order. What is
+    the number in binary?
+base: 2
+solucion: '10110'
+pistas:
+- es: El primer resto es la última cifra.
+  en: The first remainder is the last digit.
+explicacion:
+  es: 'Los restos se leen del último al primero: ver [[divisiones-sucesivas|divisiones sucesivas]].'
+  en: 'The remainders are read from last to first: see [[divisiones-sucesivas|repeated division]].'

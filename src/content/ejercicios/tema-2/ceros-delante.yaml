@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ceros-a-la-izquierda
+enunciado:
+  es: Escribe 13 en binario con 8 bits.
+  en: Write 13 in binary with 8 bits.
+base: 2
+solucion: 0000 1101
+cifras: 8
+pistas:
+- es: Pásalo a binario y completa por la izquierda.
+  en: Convert it to binary and fill in on the left.
+explicacion:
+  es: 13 = 8 + 4 + 1 = 1101₂, y se completa con [[ceros-a-la-izquierda|ceros a la izquierda]].
+  en: 13 = 8 + 4 + 1 = 1101₂, filled in with [[ceros-a-la-izquierda|leading zeros]].

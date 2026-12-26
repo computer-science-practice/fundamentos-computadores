@@ -1,0 +1,12 @@
+nombre: { es: "Restar potencias de 2", en: "Subtracting powers of 2" }
+tipo: metodo
+definicion:
+  es: "Se resta la mayor potencia de 2 que quepa y se repite: 1 en las que se restan y 0 en las que se saltan."
+  en: "Subtract the largest power of 2 that fits and repeat: 1 for those subtracted and 0 for those skipped."
+ejemplo:
+  es: "90 = 64 + 16 + 8 + 2 → 1011010₂"
+  en: "90 = 64 + 16 + 8 + 2 → 1011010₂"
+relacionados: [divisiones-sucesivas]
+errores:
+  - es: "Olvidar los ceros de las potencias saltadas."
+    en: "Forgetting the zeros of the powers skipped."

@@ -1,0 +1,181 @@
+---
+title: 'Topic 2. Number systems and base conversion'
+description: 'How numbers are written in binary and hexadecimal, and how to go from one base to another.'
+sidebar:
+  label: '2. Number systems and base conversion'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The greenhouse sensor reads 23 degrees. In memory there is no 2 and no 3: there are eight switches, some on and some off. To understand which number they form you do not need to learn anything new, but to look
+with fresh eyes at something you have done since primary school: writing a number with digits.
+
+## What position means
+
+<Explica concepto="sistema-posicional">
+
+In the number 353 there are two threes, and they are not worth the same. The first is worth three hundred; the last, three. A system in which the value of a digit depends on **where it is** is called **positional**.
+
+The **base** is how many different digits there are, and also by how much the value is multiplied when you move one place to the left. We use base 10: ten digits, from 0 to 9, and each place is worth ten times the one on its right.
+
+353 = 3 × 10² + 5 × 10¹ + 3 × 10⁰
+
+</Explica>
+
+<Explica concepto="peso-de-una-cifra">
+
+What a place is worth is called its **weight**. Places are counted from the right **starting at 0**, and the weight of place i is the **base raised to i**. The value of the number is the sum of each digit times its weight.
+
+Watch place 0: its weight is always 1, because any base raised to 0 gives 1.
+
+In binary, the leftmost digit, the one with the largest weight, is the **most significant bit**, and the rightmost, the **least significant bit**.
+
+</Explica>
+
+<Explica concepto="binario">
+
+**Binary** is base 2: there are only two digits, 0 and 1, and the weights are the powers of 2: 1, 2, 4, 8, 16, 32, 64, 128…
+
+This is how you count: 0, 1, 10, 11, 100, 101, 110, 111, 1000. When you run out of digits, you write a 0 and carry one to the next place, as when going from 9 to 10. Only here you run out straight away.
+
+</Explica>
+
+<Explica concepto="subindice-de-la-base">
+
+How much is 101? In base 10, a hundred and one. In base 2, five. To leave no doubt, the base is written below: **101₁₀** or **101₂**. If nothing is said, it is decimal.
+
+Programs use prefixes: `0b101` is binary and `0x2A`, hexadecimal, which comes further down.
+
+</Explica>
+
+## From binary to decimal
+
+<Explica concepto="binario-a-decimal">
+
+Add the weights of the places where there is a **1**. Zeros contribute nothing.
+
+**Example.** 10111₂:
+
+| Weight | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|
+| Digit | 1 | 0 | 1 | 1 | 1 |
+
+16 + 4 + 2 + 1 = **23**. It is the temperature of the sensor.
+
+It works for any base, multiplying each digit by its weight:
+
+1203₄ = 1 × 64 + 2 × 16 + 0 × 4 + 3 × 1 = 99
+
+</Explica>
+
+Two quick checks: a binary number is **odd** if it ends in 1, because all the weights are even except the last one. And a 1 followed by n zeros is worth 2ⁿ.
+
+## From decimal to binary
+
+<Explica concepto="divisiones-sucesivas">
+
+Divide the number by 2 and write down the **remainder**. The quotient is divided again, until the quotient is 0. The remainders, read **from last to first**, are the number in binary.
+
+**Example.** 23:
+
+| Division | Quotient | Remainder |
+|---|---|---|
+| 23 / 2 | 11 | **1** |
+| 11 / 2 | 5 | **1** |
+| 5 / 2 | 2 | **1** |
+| 2 / 2 | 1 | **0** |
+| 1 / 2 | 0 | **1** |
+
+From bottom to top: **10111₂**.
+
+Why backwards? The first remainder says whether the number is even or odd, and that is precisely the last digit. To go to another base, divide by that base: the method does not change.
+
+</Explica>
+
+<Explica concepto="restar-potencias">
+
+With small numbers it is quicker to **subtract powers of 2**. Look for the largest one that fits, subtract it and go on with what is left.
+
+**Example.** 90: 64 fits and 26 is left; 16 fits and 10 is left; 8 fits and 2 is left; 2 fits and 0 is left. Write a 1 in the weights 64, 16, 8 and 2, and **a 0 in the ones that were skipped**:
+
+| 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 1 | 1 | 0 | 1 | 0 |
+
+90 = 1011010₂. The typical mistake is to forget the zeros and write 1111.
+
+</Explica>
+
+<Explica concepto="ceros-a-la-izquierda">
+
+In a computer the number of bits is fixed, so a short number is filled in with **leading zeros**, which do not change its value: 23 with 8 bits is 0001 0111. It is usually written in groups of four so that it is easier to read.
+
+On the right, however, a zero does change the number: it multiplies it by 2.
+
+</Explica>
+
+## Hexadecimal: binary in shorthand
+
+Writing 16 bits is tedious, and copying them without a mistake, almost impossible. We need a shorthand that we can come back from without any arithmetic.
+
+<Explica concepto="hexadecimal">
+
+**Hexadecimal** is base **16**. It needs sixteen digits: from 0 to 9 and then the letters **A, B, C, D, E and F**, worth 10, 11, 12, 13, 14 and 15.
+
+| Hex | Decimal | Binary | | Hex | Decimal | Binary |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0000 | | 8 | 8 | 1000 |
+| 1 | 1 | 0001 | | 9 | 9 | 1001 |
+| 2 | 2 | 0010 | | A | 10 | 1010 |
+| 3 | 3 | 0011 | | B | 11 | 1011 |
+| 4 | 4 | 0100 | | C | 12 | 1100 |
+| 5 | 5 | 0101 | | D | 13 | 1101 |
+| 6 | 6 | 0110 | | E | 14 | 1110 |
+| 7 | 7 | 0111 | | F | 15 | 1111 |
+
+2C₁₆ = 2 × 16 + 12 = 44. And 3F7₁₆ = 3 × 256 + 15 × 16 + 7 = 1015.
+
+</Explica>
+
+<Explica concepto="binario-y-hexadecimal">
+
+16 is 2⁴, so **each hexadecimal digit is exactly 4 bits**, and they are translated separately, without going through decimal.
+
+**From binary to hexadecimal**: make groups of 4 **starting from the right**, fill the last one with zeros and replace each group with its digit.
+
+10 1101 1101₂ → 0010 1101 1101 → **2DD₁₆**
+
+**From hexadecimal to binary**: each digit, by its 4 bits, **with all its zeros**.
+
+5A3₁₆ → 0101 1010 0011₂
+
+A byte is always two hexadecimal digits. That is why memory addresses and the colours of a website (`#A9789C`) are written like this.
+
+</Explica>
+
+<Explica concepto="octal">
+
+**Octal** is base **8**. As 8 = 2³, it works the same way with groups of **3 bits**: 101 110₂ = 56₈. It is used much less; the place where you see it most is in Linux file permissions.
+
+</Explica>
+
+<Explica concepto="decimal-a-hexadecimal">
+
+There are two ways, and they give the same: divide by 16 and read the remainders backwards, or go through binary and make groups.
+
+**Example.** 500 / 16 = 31, remainder **4**. 31 / 16 = 1, remainder 15, which is **F**. 1 / 16 = 0, remainder **1**. The result is **1F4₁₆**. The remainder is written as a digit: 15 is not "15", but F.
+
+</Explica>
+
+<Explica concepto="pasar-entre-dos-bases">
+
+To go from any base to any other, go **through decimal**: first add digit times weight and then divide. There is a shortcut only when one base is a **power** of the other, such as 2 and 16 or 2 and 8. Between octal and hexadecimal the quickest way is through binary: groups of 3 and groups of 4.
+
+57₈ → 101 111 → 0010 1111 → 2F₁₆
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 2](../../ejercicios/tema-2/) almost everything is writing numbers. Do them by hand until the weights come out by themselves: 1, 2, 4, 8, 16, 32, 64, 128. Everything that comes later takes them for granted.

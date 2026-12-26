@@ -1,0 +1,181 @@
+---
+title: 'Tema 2. Sistemas de numeración y cambios de base'
+description: 'Cómo se escriben los números en binario y en hexadecimal, y cómo se pasa de una base a otra.'
+sidebar:
+  label: '2. Sistemas de numeración y cambios de base'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El sensor del invernadero marca 23 grados. En la memoria no hay un 2 ni un 3: hay ocho interruptores, unos encendidos y otros no. Para entender qué número forman no hace falta aprender nada nuevo, sino mirar
+con otros ojos algo que haces desde primaria: escribir un número con cifras.
+
+## Lo que significa la posición
+
+<Explica concepto="sistema-posicional">
+
+En el número 353 hay dos treses, y no valen lo mismo. El primero vale trescientos; el último, tres. Un sistema en que el valor de una cifra depende de **dónde está** se llama **posicional**.
+
+La **base** es cuántas cifras distintas hay, y también por cuánto se multiplica el valor al avanzar un puesto a la izquierda. Nosotros usamos la base 10: diez cifras, del 0 al 9, y cada puesto vale diez veces más que el de su derecha.
+
+353 = 3 × 10² + 5 × 10¹ + 3 × 10⁰
+
+</Explica>
+
+<Explica concepto="peso-de-una-cifra">
+
+Lo que vale un puesto se llama **peso**. Se cuentan los puestos desde la derecha **empezando en 0**, y el peso del puesto i es la **base elevada a i**. El valor del número es la suma de cada cifra por su peso.
+
+Ojo con el puesto 0: su peso es siempre 1, porque cualquier base elevada a 0 da 1.
+
+En binario, la cifra de más a la izquierda, la de más peso, es el **bit más significativo**, y la de más a la derecha, el **menos significativo**.
+
+</Explica>
+
+<Explica concepto="binario">
+
+El **binario** es la base 2: solo hay dos cifras, 0 y 1, y los pesos son las potencias de 2: 1, 2, 4, 8, 16, 32, 64, 128…
+
+Así se cuenta: 0, 1, 10, 11, 100, 101, 110, 111, 1000. Cuando se acaban las cifras, se pone un 0 y se lleva una al puesto siguiente, como al pasar de 9 a 10. Solo que aquí se acaban enseguida.
+
+</Explica>
+
+<Explica concepto="subindice-de-la-base">
+
+¿Cuánto vale 101? En base 10, ciento uno. En base 2, cinco. Para que no haya dudas, la base se escribe debajo: **101₁₀** o **101₂**. Si no se dice nada, es decimal.
+
+En los programas se usan prefijos: `0b101` es binario y `0x2A`, hexadecimal, que se ve más abajo.
+
+</Explica>
+
+## De binario a decimal
+
+<Explica concepto="binario-a-decimal">
+
+Se suman los pesos de los puestos donde hay un **1**. Los ceros no aportan nada.
+
+**Ejemplo.** 10111₂:
+
+| Peso | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|
+| Cifra | 1 | 0 | 1 | 1 | 1 |
+
+16 + 4 + 2 + 1 = **23**. Es la temperatura del sensor.
+
+Vale para cualquier base, multiplicando cada cifra por su peso:
+
+1203₄ = 1 × 64 + 2 × 16 + 0 × 4 + 3 × 1 = 99
+
+</Explica>
+
+Dos comprobaciones rápidas: un número binario es **impar** si acaba en 1, porque todos los pesos son pares menos el último. Y un 1 seguido de n ceros vale 2ⁿ.
+
+## De decimal a binario
+
+<Explica concepto="divisiones-sucesivas">
+
+Se divide el número entre 2 y se apunta el **resto**. El cociente se vuelve a dividir, hasta que el cociente sea 0. Los restos, leídos **del último al primero**, son el número en binario.
+
+**Ejemplo.** 23:
+
+| División | Cociente | Resto |
+|---|---|---|
+| 23 / 2 | 11 | **1** |
+| 11 / 2 | 5 | **1** |
+| 5 / 2 | 2 | **1** |
+| 2 / 2 | 1 | **0** |
+| 1 / 2 | 0 | **1** |
+
+De abajo arriba: **10111₂**.
+
+¿Por qué al revés? El primer resto dice si el número es par o impar, y eso es justo la última cifra. Para pasar a otra base se divide entre esa base: el método no cambia.
+
+</Explica>
+
+<Explica concepto="restar-potencias">
+
+Con números pequeños se tarda menos **restando potencias de 2**. Se busca la mayor que quepa, se resta y se sigue con lo que queda.
+
+**Ejemplo.** 90: cabe 64 y quedan 26; cabe 16 y quedan 10; cabe 8 y quedan 2; cabe 2 y quedan 0. Se pone un 1 en los pesos 64, 16, 8 y 2, y **un 0 en los que se han saltado**:
+
+| 64 | 32 | 16 | 8 | 4 | 2 | 1 |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 1 | 1 | 0 | 1 | 0 |
+
+90 = 1011010₂. El fallo típico es olvidar los ceros y escribir 1111.
+
+</Explica>
+
+<Explica concepto="ceros-a-la-izquierda">
+
+En un computador el número de bits es fijo, así que un número corto se completa con **ceros a la izquierda**, que no cambian su valor: 23 con 8 bits es 0001 0111. Se suele escribir en grupos de cuatro para que se lea mejor.
+
+A la derecha, en cambio, un cero sí cambia el número: lo multiplica por 2.
+
+</Explica>
+
+## Hexadecimal: el binario abreviado
+
+Escribir 16 bits es pesado, y copiarlos sin equivocarse, casi imposible. Hace falta una abreviatura de la que se pueda volver sin hacer cuentas.
+
+<Explica concepto="hexadecimal">
+
+El **hexadecimal** es la base **16**. Necesita dieciséis cifras: del 0 al 9 y, después, las letras **A, B, C, D, E y F**, que valen 10, 11, 12, 13, 14 y 15.
+
+| Hex | Decimal | Binario | | Hex | Decimal | Binario |
+|---|---|---|---|---|---|---|
+| 0 | 0 | 0000 | | 8 | 8 | 1000 |
+| 1 | 1 | 0001 | | 9 | 9 | 1001 |
+| 2 | 2 | 0010 | | A | 10 | 1010 |
+| 3 | 3 | 0011 | | B | 11 | 1011 |
+| 4 | 4 | 0100 | | C | 12 | 1100 |
+| 5 | 5 | 0101 | | D | 13 | 1101 |
+| 6 | 6 | 0110 | | E | 14 | 1110 |
+| 7 | 7 | 0111 | | F | 15 | 1111 |
+
+2C₁₆ = 2 × 16 + 12 = 44. Y 3F7₁₆ = 3 × 256 + 15 × 16 + 7 = 1015.
+
+</Explica>
+
+<Explica concepto="binario-y-hexadecimal">
+
+16 es 2⁴, así que **cada cifra hexadecimal son exactamente 4 bits**, y se traducen por separado, sin pasar por el decimal.
+
+**De binario a hexadecimal**: se hacen grupos de 4 **empezando por la derecha**, se rellena el último con ceros y se cambia cada grupo por su cifra.
+
+10 1101 1101₂ → 0010 1101 1101 → **2DD₁₆**
+
+**De hexadecimal a binario**: cada cifra, por sus 4 bits, **con todos sus ceros**.
+
+5A3₁₆ → 0101 1010 0011₂
+
+Un byte son siempre dos cifras hexadecimales. Por eso las direcciones de memoria y los colores de una web (`#A9789C`) se escriben así.
+
+</Explica>
+
+<Explica concepto="octal">
+
+El **octal** es la base **8**. Como 8 = 2³, funciona igual con grupos de **3 bits**: 101 110₂ = 56₈. Se usa mucho menos; donde más se ve es en los permisos de los archivos de Linux.
+
+</Explica>
+
+<Explica concepto="decimal-a-hexadecimal">
+
+Hay dos caminos, y dan lo mismo: dividir entre 16 y leer los restos al revés, o pasar por el binario y agrupar.
+
+**Ejemplo.** 500 / 16 = 31, resto **4**. 31 / 16 = 1, resto 15, que es **F**. 1 / 16 = 0, resto **1**. Queda **1F4₁₆**. El resto se escribe como cifra: 15 no es "15", sino F.
+
+</Explica>
+
+<Explica concepto="pasar-entre-dos-bases">
+
+Para ir de una base cualquiera a otra se pasa **por el decimal**: primero se suma cifra por peso y después se divide. Solo hay atajo cuando una base es **potencia** de la otra, como 2 y 16 o 2 y 8. Entre octal y hexadecimal lo más rápido es pasar por el binario: grupos de 3 y grupos de 4.
+
+57₈ → 101 111 → 0010 1111 → 2F₁₆
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 2](../../ejercicios/tema-2/) casi todo es escribir números. Hazlos a mano hasta que los pesos te salgan solos: 1, 2, 4, 8, 16, 32, 64, 128. Todo lo que viene después los da por sabidos.

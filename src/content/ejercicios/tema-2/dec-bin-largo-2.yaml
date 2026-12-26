@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 200 a binario.
+  en: Convert 200 to binary.
+base: 2
+solucion: 1100 1000
+pistas:
+- es: La mayor potencia de 2 que cabe marca la primera cifra.
+  en: The largest power of 2 that fits gives the first digit.
+explicacion:
+  es: 200 = 128 + 64 + 8 → 1100 1000₂. También con [[divisiones-sucesivas|divisiones sucesivas]].
+  en: 200 = 128 + 64 + 8 → 1100 1000₂. Also with [[divisiones-sucesivas|repeated division]].

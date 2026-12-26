@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- decimal-a-hexadecimal
+enunciado:
+  es: Pasa 2047 a hexadecimal.
+  en: Convert 2047 to hexadecimal.
+base: 16
+solucion: 7FF
+pistas:
+- es: Divide entre 16 tres veces.
+  en: Divide by 16 three times.
+explicacion:
+  es: 'Restos: F, F, 7; al revés, 7FF₁₆. Ver [[decimal-a-hexadecimal]].'
+  en: 'Remainders: F, F, 7; backwards, 7FF₁₆. See [[decimal-a-hexadecimal]].'

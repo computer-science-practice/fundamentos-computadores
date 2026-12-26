@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 9 a binario.
+  en: Convert 9 to binary.
+base: 2
+solucion: '1001'
+pistas:
+- es: Resta la mayor potencia de 2 que quepa, o divide entre 2 y guarda los restos.
+  en: Subtract the largest power of 2 that fits, or divide by 2 and keep the remainders.
+explicacion:
+  es: 9 = 8 + 1, así que es 1001₂. Con [[divisiones-sucesivas|divisiones]] salen los restos 1, 0, 0, 1,
+    que se leen al revés.
+  en: 9 = 8 + 1, so it is 1001₂. With [[divisiones-sucesivas|divisions]] the remainders are 1, 0, 0, 1,
+    read backwards.

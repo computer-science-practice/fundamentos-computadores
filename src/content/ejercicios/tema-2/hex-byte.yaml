@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: ¿Cuántas cifras hexadecimales hacen falta para escribir 32 bits?
+  en: How many hexadecimal digits are needed to write 32 bits?
+base: 10
+solucion: '8'
+pistas:
+- es: Una cifra sustituye a 4 bits.
+  en: One digit replaces 4 bits.
+explicacion:
+  es: '32 / 4 = 8: cada [[binario-y-hexadecimal|cifra son 4 bits]].'
+  en: '32 / 4 = 8: each [[binario-y-hexadecimal|digit is 4 bits]].'

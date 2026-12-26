@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sistema-posicional
+- binario-a-decimal
+enunciado:
+  es: Pasa 1302₄ a decimal.
+  en: Convert 1302₄ to decimal.
+base: 10
+solucion: '114'
+pistas:
+- es: Los pesos son las potencias de 4.
+  en: The weights are the powers of 4.
+explicacion:
+  es: 1 × 64 + 3 × 16 + 0 × 4 + 2 × 1 = 114. Vale para cualquier [[sistema-posicional|base]].
+  en: 1 × 64 + 3 × 16 + 0 × 4 + 2 × 1 = 114. It works for any [[sistema-posicional|base]].

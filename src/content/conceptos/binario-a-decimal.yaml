@@ -1,0 +1,9 @@
+nombre: { es: "De binario a decimal", en: "From binary to decimal" }
+tipo: metodo
+definicion:
+  es: "Se suman los pesos de los puestos donde hay un 1. En otra base, cada cifra por su peso."
+  en: "Add the weights of the places where there is a 1. In another base, each digit times its weight."
+ejemplo:
+  es: "10111₂ = 16 + 4 + 2 + 1 = 23"
+  en: "10111₂ = 16 + 4 + 2 + 1 = 23"
+relacionados: [peso-de-una-cifra, divisiones-sucesivas]

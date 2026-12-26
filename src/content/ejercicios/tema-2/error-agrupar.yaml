@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: 'Una persona pasa 1011010₂ a hexadecimal así: 1011 010 → B2. ¿Qué ha hecho mal?'
+  en: 'Someone converts 1011010₂ to hexadecimal like this: 1011 010 → B2. What did they do wrong?'
+opciones:
+- texto:
+    es: Ha confundido la B con la C
+    en: They confused B with C
+  porque:
+    es: '1011 es B: esa cifra la traduce bien.'
+    en: '1011 is B: that digit is translated correctly.'
+- texto:
+    es: Ha usado grupos de 4 en lugar de 3
+    en: They used groups of 4 instead of 3
+  porque:
+    es: Los grupos de 3 son para el octal.
+    en: Groups of 3 are for octal.
+- texto:
+    es: Ha agrupado desde la izquierda
+    en: They grouped from the left
+  correcta: true
+  porque:
+    es: 'Hay que empezar por la derecha: 0101 1010 → 5A.'
+    en: 'You have to start from the right: 0101 1010 → 5A.'
+- texto:
+    es: 'Nada: B2 es correcto'
+    en: 'Nothing: B2 is right'
+  porque:
+    es: B2₁₆ es 178, y 1011010₂ es 90.
+    en: B2₁₆ is 178, and 1011010₂ is 90.
+pistas:
+- es: Compara los valores en decimal.
+  en: Compare the values in decimal.
+explicacion:
+  es: 'Los grupos se hacen [[binario-y-hexadecimal|desde la derecha]]: 5A₁₆ = 90.'
+  en: 'Groups are made [[binario-y-hexadecimal|from the right]]: 5A₁₆ = 90.'

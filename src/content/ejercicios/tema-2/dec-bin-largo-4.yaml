@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 300 a binario.
+  en: Convert 300 to binary.
+base: 2
+solucion: 1 0010 1100
+pistas:
+- es: La mayor potencia de 2 que cabe marca la primera cifra.
+  en: The largest power of 2 that fits gives the first digit.
+explicacion:
+  es: 300 = 256 + 32 + 8 + 4 → 1 0010 1100₂. También con [[divisiones-sucesivas|divisiones sucesivas]].
+  en: 300 = 256 + 32 + 8 + 4 → 1 0010 1100₂. Also with [[divisiones-sucesivas|repeated division]].

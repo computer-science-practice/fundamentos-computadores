@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- sistema-posicional
+- binario-a-decimal
+enunciado:
+  es: Pasa 212₃ a decimal.
+  en: Convert 212₃ to decimal.
+base: 10
+solucion: '23'
+pistas:
+- es: Los pesos son las potencias de 3.
+  en: The weights are the powers of 3.
+explicacion:
+  es: 2 × 9 + 1 × 3 + 2 × 1 = 23. Vale para cualquier [[sistema-posicional|base]].
+  en: 2 × 9 + 1 × 3 + 2 × 1 = 23. It works for any [[sistema-posicional|base]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 50 a binario.
+  en: Convert 50 to binary.
+base: 2
+solucion: 11 0010
+pistas:
+- es: Resta la mayor potencia de 2 que quepa, o divide entre 2 y guarda los restos.
+  en: Subtract the largest power of 2 that fits, or divide by 2 and keep the remainders.
+explicacion:
+  es: 50 = 32 + 16 + 2, así que es 11 0010₂. Con [[divisiones-sucesivas|divisiones]] salen los restos
+    0, 1, 0, 0, 1, 1, que se leen al revés.
+  en: 50 = 32 + 16 + 2, so it is 11 0010₂. With [[divisiones-sucesivas|divisions]] the remainders are
+    0, 1, 0, 0, 1, 1, read backwards.

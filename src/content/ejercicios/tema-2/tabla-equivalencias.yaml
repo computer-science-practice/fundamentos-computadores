@@ -1,0 +1,33 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+- decimal-a-hexadecimal
+enunciado:
+  es: Completa la tabla. El binario, con 8 bits.
+  en: Fill in the table. Binary, with 8 bits.
+columnas:
+- Decimal
+- es: Binario
+  en: Binary
+- Hexadecimal
+filas:
+- - '77'
+  - ?0100 1101
+  - ?4D
+- - ?172
+  - 1010 1100
+  - ?AC
+- - ?57
+  - ?0011 1001
+  - '39'
+casillas:
+- dec
+- bin
+- hex
+pistas:
+- es: El binario y el hexadecimal se traducen directamente, de 4 en 4 bits.
+  en: Binary and hexadecimal are translated directly, 4 bits at a time.
+explicacion:
+  es: 77 = 64 + 8 + 4 + 1 = 4D₁₆; AC₁₆ = 10 × 16 + 12 = 172; 39₁₆ = 3 × 16 + 9 = 57. Ver [[binario-y-hexadecimal]].
+  en: 77 = 64 + 8 + 4 + 1 = 4D₁₆; AC₁₆ = 10 × 16 + 12 = 172; 39₁₆ = 3 × 16 + 9 = 57. See [[binario-y-hexadecimal]].

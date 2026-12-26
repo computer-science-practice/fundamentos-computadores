@@ -1,0 +1,23 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- peso-de-una-cifra
+- hexadecimal
+enunciado:
+  es: ¿Cuántas cifras tiene 300 en binario y cuántas en hexadecimal?
+  en: How many digits does 300 have in binary and how many in hexadecimal?
+columnas:
+- es: Binario
+  en: Binary
+- Hexadecimal
+filas:
+- - ?9
+  - ?3
+casillas: dec
+pistas:
+- es: 'No hace falta pasarlo: busca entre qué dos potencias está.'
+  en: 'You do not need to convert it: find which two powers it lies between.'
+explicacion:
+  es: '2⁸ = 256 ≤ 300 < 512 = 2⁹: 9 bits. 3 cifras hexadecimales, una por cada 4 bits o resto. Ver [[peso-de-una-cifra]].'
+  en: '2⁸ = 256 ≤ 300 < 512 = 2⁹: 9 bits. 3 hexadecimal digits, one for every 4 bits or part of them.
+    See [[peso-de-una-cifra]].'

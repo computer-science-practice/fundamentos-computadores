@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- hexadecimal
+enunciado:
+  es: ¿Cuánto vale la cifra hexadecimal D?
+  en: What is the hexadecimal digit D worth?
+base: 10
+solucion: '13'
+pistas:
+- es: Después del 9 viene la A, que vale 10.
+  en: After 9 comes A, which is worth 10.
+explicacion:
+  es: A = 10, B = 11, C = 12 y D = 13. Ver [[hexadecimal]].
+  en: A = 10, B = 11, C = 12 and D = 13. See [[hexadecimal]].

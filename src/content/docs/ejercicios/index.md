@@ -13,3 +13,4 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 ## Representar la información
 
 1. [Qué es un computador](tema-1/) · [examen](tema-1/examen/)
+2. [Sistemas de numeración y cambios de base](tema-2/) · [examen](tema-2/examen/)

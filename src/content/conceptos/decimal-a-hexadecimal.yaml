@@ -1,0 +1,9 @@
+nombre: { es: "De decimal a hexadecimal", en: "From decimal to hexadecimal" }
+tipo: metodo
+definicion:
+  es: "Se divide entre 16 y se leen los restos al revés, escribiendo de 10 a 15 como A a F; o se pasa por el binario."
+  en: "Divide by 16 and read the remainders backwards, writing 10 to 15 as A to F; or go through binary."
+ejemplo:
+  es: "500 → restos 4, 15, 1 → 1F4₁₆"
+  en: "500 → remainders 4, 15, 1 → 1F4₁₆"
+relacionados: [divisiones-sucesivas, hexadecimal]

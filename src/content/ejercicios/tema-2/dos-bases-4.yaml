@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+enunciado:
+  es: Pasa 320₄ a hexadecimal.
+  en: Convert 320₄ to hexadecimal.
+base: 16
+solucion: '38'
+pistas:
+- es: Primero a decimal y después a la otra base.
+  en: First to decimal and then to the other base.
+explicacion:
+  es: 3 × 16 + 2 × 4 + 0 × 1 = 56, que es 38₁₆. [[pasar-entre-dos-bases|Se pasa por el decimal]].
+  en: 3 × 16 + 2 × 4 + 0 × 1 = 56, which is 38₁₆. [[pasar-entre-dos-bases|You go through decimal]].

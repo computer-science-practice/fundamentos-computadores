@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Escribe 7₁₆ en binario, con 4 bits.
+  en: Write 7₁₆ in binary, with 4 bits.
+base: 2
+solucion: '0111'
+cifras: 4
+pistas:
+- es: Cada cifra, por sus 4 bits.
+  en: Each digit, by its 4 bits.
+explicacion:
+  es: 7 = 0111. Ver [[binario-y-hexadecimal|entre binario y hexadecimal]].
+  en: 7 = 0111. See [[binario-y-hexadecimal|between binary and hexadecimal]].

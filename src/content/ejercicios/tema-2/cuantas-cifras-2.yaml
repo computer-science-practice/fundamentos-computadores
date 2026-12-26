@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- peso-de-una-cifra
+- binario
+enunciado:
+  es: ¿Cuántos números naturales se escriben en binario con exactamente 10 cifras, sin ceros a la izquierda?
+  en: How many natural numbers are written in binary with exactly 10 digits, without leading zeros?
+base: 10
+solucion: '512'
+pistas:
+- es: La primera cifra tiene que ser 1. ¿Y las demás?
+  en: The first digit must be 1. What about the others?
+explicacion:
+  es: 'La primera es 1 y las otras 9, cualquiera: 2⁹ = 512, del 512 al 1023. Ver [[peso-de-una-cifra]].'
+  en: 'The first is 1 and the other 9, anything: 2⁹ = 512, from 512 to 1023. See [[peso-de-una-cifra]].'

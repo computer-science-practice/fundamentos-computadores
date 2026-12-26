@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ceros-a-la-izquierda
+- divisiones-sucesivas
+enunciado:
+  es: A 1101101₂ se le borran las dos últimas cifras. ¿Cuánto vale, en decimal, lo que queda?
+  en: The last two digits of 1101101₂ are deleted. What is what remains worth, in decimal?
+base: 10
+solucion: '27'
+pistas:
+- es: Borrar una cifra es quedarse con el cociente de dividir entre 2.
+  en: Deleting a digit means keeping the quotient of dividing by 2.
+explicacion:
+  es: Queda 11011₂ = 27, el cociente de 109 entre 4. Ver [[divisiones-sucesivas]].
+  en: What remains is 11011₂ = 27, the quotient of 109 divided by 4. See [[divisiones-sucesivas]].

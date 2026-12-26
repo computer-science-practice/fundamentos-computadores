@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- ceros-a-la-izquierda
+enunciado:
+  es: A un número binario se le añade un 0 al final. ¿Qué le pasa a su valor?
+  en: A 0 is added at the end of a binary number. What happens to its value?
+opciones:
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Es lo que pasa con un cero a la izquierda.
+    en: That is what happens with a leading zero.
+- texto:
+    es: Se multiplica por 2
+    en: It is multiplied by 2
+  correcta: true
+  porque:
+    es: Cada cifra pasa a un puesto con el doble de peso.
+    en: Each digit moves to a place with twice the weight.
+- texto:
+    es: Se multiplica por 10
+    en: It is multiplied by 10
+  porque:
+    es: Eso pasa en decimal.
+    en: That happens in decimal.
+- texto:
+    es: Aumenta en 2
+    en: It goes up by 2
+  porque:
+    es: 11₂ es 3 y 110₂ es 6.
+    en: 11₂ is 3 and 110₂ is 6.
+pistas:
+- es: Prueba con 11₂ y 110₂.
+  en: Try 11₂ and 110₂.
+explicacion:
+  es: Un cero a la derecha multiplica por la base; [[ceros-a-la-izquierda|a la izquierda]], no cambia
+    nada.
+  en: A zero on the right multiplies by the base; [[ceros-a-la-izquierda|on the left]], it changes nothing.

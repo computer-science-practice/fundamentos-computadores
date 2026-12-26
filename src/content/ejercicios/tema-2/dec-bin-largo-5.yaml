@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 417 a binario.
+  en: Convert 417 to binary.
+base: 2
+solucion: 1 1010 0001
+pistas:
+- es: La mayor potencia de 2 que cabe marca la primera cifra.
+  en: The largest power of 2 that fits gives the first digit.
+explicacion:
+  es: 417 = 256 + 128 + 32 + 1 → 1 1010 0001₂. También con [[divisiones-sucesivas|divisiones sucesivas]].
+  en: 417 = 256 + 128 + 32 + 1 → 1 1010 0001₂. Also with [[divisiones-sucesivas|repeated division]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- binario-a-decimal
+enunciado:
+  es: Pasa 101 1101₂ a decimal.
+  en: Convert 101 1101₂ to decimal.
+base: 10
+solucion: '93'
+pistas:
+- es: Suma solo los pesos de los unos.
+  en: Add only the weights of the ones.
+explicacion:
+  es: 64 + 16 + 8 + 4 + 1 = 93. Ver [[binario-a-decimal|de binario a decimal]].
+  en: 64 + 16 + 8 + 4 + 1 = 93. See [[binario-a-decimal|from binary to decimal]].

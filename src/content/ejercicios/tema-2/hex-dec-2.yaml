@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- hexadecimal
+enunciado:
+  es: Pasa A0₁₆ a decimal.
+  en: Convert A0₁₆ to decimal.
+base: 10
+solucion: '160'
+pistas:
+- es: Las letras valen de 10 (A) a 15 (F), y los pesos son 16 y 1.
+  en: The letters are worth from 10 (A) to 15 (F), and the weights are 16 and 1.
+explicacion:
+  es: 10 × 16 + 0 = 160. En [[hexadecimal]], A = 10.
+  en: 10 × 16 + 0 = 160. In [[hexadecimal]], A = 10.

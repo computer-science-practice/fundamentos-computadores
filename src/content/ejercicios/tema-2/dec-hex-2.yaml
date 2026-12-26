@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- decimal-a-hexadecimal
+enunciado:
+  es: Pasa 188 a hexadecimal.
+  en: Convert 188 to hexadecimal.
+base: 16
+solucion: BC
+pistas:
+- es: Divide entre 16. Un resto de 10 a 15 es una letra.
+  en: Divide by 16. A remainder from 10 to 15 is a letter.
+explicacion:
+  es: Los restos de dividir entre 16 son, en orden, C, B; al revés, BC₁₆. Ver [[decimal-a-hexadecimal|de
+    decimal a hexadecimal]].
+  en: The remainders of dividing by 16 are, in order, C, B; backwards, BC₁₆. See [[decimal-a-hexadecimal|from
+    decimal to hexadecimal]].

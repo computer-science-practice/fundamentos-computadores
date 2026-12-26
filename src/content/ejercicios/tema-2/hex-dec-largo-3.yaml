@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- hexadecimal
+- binario-a-decimal
+enunciado:
+  es: Pasa 3BC₁₆ a decimal.
+  en: Convert 3BC₁₆ to decimal.
+base: 10
+solucion: '956'
+pistas:
+- es: Los pesos son 256, 16 y 1.
+  en: The weights are 256, 16 and 1.
+explicacion:
+  es: 3 × 256 + 11 × 16 + 12 × 1 = 956. Ver [[hexadecimal]].
+  en: 3 × 256 + 11 × 16 + 12 × 1 = 956. See [[hexadecimal]].

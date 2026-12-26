@@ -1,0 +1,10 @@
+nombre: { es: "Binario", en: "Binary" }
+tipo: definicion
+definicion:
+  es: "Sistema de numeración en base 2: cifras 0 y 1, y pesos 1, 2, 4, 8, 16…"
+  en: "Number system in base 2: digits 0 and 1, and weights 1, 2, 4, 8, 16…"
+ejemplo:
+  es: "Del 0 al 4: 0, 1, 10, 11, 100."
+  en: "From 0 to 4: 0, 1, 10, 11, 100."
+alias: { es: ["base 2", "sistema binario"], en: ["base 2", "binary system"] }
+relacionados: [bit, binario-a-decimal, divisiones-sucesivas]

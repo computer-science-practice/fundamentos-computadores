@@ -1,0 +1,10 @@
+nombre: { es: "Subíndice de la base", en: "Base subscript" }
+tipo: regla
+definicion:
+  es: "La base de un número se escribe debajo, a la derecha. Sin ella, es decimal. En los programas, 0b es binario y 0x, hexadecimal."
+  en: "The base of a number is written below, on the right. Without it, it is decimal. In programs, 0b is binary and 0x, hexadecimal."
+ejemplo:
+  es: "101₂ = 5 y 101₁₀ es ciento uno."
+  en: "101₂ = 5 and 101₁₀ is a hundred and one."
+alias: { es: ["0b", "0x"], en: ["0b", "0x"] }
+relacionados: [sistema-posicional]

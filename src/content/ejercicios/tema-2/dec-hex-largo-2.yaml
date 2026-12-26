@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- decimal-a-hexadecimal
+enunciado:
+  es: Pasa 1536 a hexadecimal.
+  en: Convert 1536 to hexadecimal.
+base: 16
+solucion: '600'
+pistas:
+- es: Divide entre 16 tres veces.
+  en: Divide by 16 three times.
+explicacion:
+  es: 'Restos: 0, 0, 6; al revés, 600₁₆. Ver [[decimal-a-hexadecimal]].'
+  en: 'Remainders: 0, 0, 6; backwards, 600₁₆. See [[decimal-a-hexadecimal]].'

@@ -13,3 +13,4 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 ## Representing information
 
 1. [What a computer is](tema-1/) · [exam](tema-1/examen/)
+2. [Number systems and base conversion](tema-2/) · [exam](tema-2/examen/)

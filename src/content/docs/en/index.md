@@ -32,7 +32,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Representing information
 
 1. [What a computer is](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
-2. Number systems and base conversion
+2. [Number systems and base conversion](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. Natural numbers in binary
 4. Integers
 5. Numbers with a fractional part: fixed and floating point

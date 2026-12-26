@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 233 a binario.
+  en: Convert 233 to binary.
+base: 2
+solucion: 1110 1001
+pistas:
+- es: La mayor potencia de 2 que cabe marca la primera cifra.
+  en: The largest power of 2 that fits gives the first digit.
+explicacion:
+  es: 233 = 128 + 64 + 32 + 8 + 1 → 1110 1001₂. También con [[divisiones-sucesivas|divisiones sucesivas]].
+  en: 233 = 128 + 64 + 32 + 8 + 1 → 1110 1001₂. Also with [[divisiones-sucesivas|repeated division]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+enunciado:
+  es: Pasa 65₇ a binario.
+  en: Convert 65₇ to binary.
+base: 2
+solucion: 10 1111
+pistas:
+- es: Primero a decimal y después a la otra base.
+  en: First to decimal and then to the other base.
+explicacion:
+  es: 6 × 7 + 5 × 1 = 47, que es 10 1111₂. [[pasar-entre-dos-bases|Se pasa por el decimal]].
+  en: 6 × 7 + 5 × 1 = 47, which is 10 1111₂. [[pasar-entre-dos-bases|You go through decimal]].

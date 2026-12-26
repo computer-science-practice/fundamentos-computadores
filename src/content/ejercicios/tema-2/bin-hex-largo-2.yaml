@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Pasa 10000000101₂ a hexadecimal.
+  en: Convert 10000000101₂ to hexadecimal.
+base: 16
+solucion: '405'
+pistas:
+- es: Haz grupos de 4 bits desde la derecha.
+  en: Make groups of 4 bits from the right.
+explicacion:
+  es: 0100 0000 0101 → 405₁₆. Los grupos se hacen [[binario-y-hexadecimal|desde la derecha]].
+  en: 0100 0000 0101 → 405₁₆. Groups are made [[binario-y-hexadecimal|from the right]].

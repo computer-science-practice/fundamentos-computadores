@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Escribe F1C₁₆ en binario, con 12 bits.
+  en: Write F1C₁₆ in binary, with 12 bits.
+base: 2
+solucion: 1111 0001 1100
+cifras: 12
+pistas:
+- es: Cada cifra son 4 bits, con todos sus ceros.
+  en: Each digit is 4 bits, with all its zeros.
+explicacion:
+  es: F = 1111, 1 = 0001, C = 1100. Ver [[binario-y-hexadecimal]].
+  en: F = 1111, 1 = 0001, C = 1100. See [[binario-y-hexadecimal]].

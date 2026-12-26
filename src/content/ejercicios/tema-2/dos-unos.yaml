@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- peso-de-una-cifra
+enunciado:
+  es: ¿Cuántos números hay, entre 1 y 31, que en binario tengan un solo 1?
+  en: How many numbers are there between 1 and 31 that have a single 1 in binary?
+base: 10
+solucion: '5'
+pistas:
+- es: Un solo 1 es un solo peso.
+  en: A single 1 is a single weight.
+explicacion:
+  es: 'Son las potencias de 2: 1, 2, 4, 8 y 16. Ver [[peso-de-una-cifra|peso]].'
+  en: 'They are the powers of 2: 1, 2, 4, 8 and 16. See [[peso-de-una-cifra|weight]].'

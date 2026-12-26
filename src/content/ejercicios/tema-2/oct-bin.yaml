@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- octal
+enunciado:
+  es: Escribe 6₈ en binario, con 3 bits.
+  en: Write 6₈ in binary, with 3 bits.
+base: 2
+solucion: '110'
+cifras: 3
+pistas:
+- es: Cada cifra octal son 3 bits.
+  en: Each octal digit is 3 bits.
+explicacion:
+  es: 6 = 4 + 2 = 110₂. Ver [[octal]].
+  en: 6 = 4 + 2 = 110₂. See [[octal]].

@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Escribe C5₁₆ en binario, con 8 bits.
+  en: Write C5₁₆ in binary, with 8 bits.
+base: 2
+solucion: 1100 0101
+cifras: 8
+pistas:
+- es: Cada cifra, por sus 4 bits.
+  en: Each digit, by its 4 bits.
+explicacion:
+  es: C = 1100, 5 = 0101. Ver [[binario-y-hexadecimal|entre binario y hexadecimal]].
+  en: C = 1100, 5 = 0101. See [[binario-y-hexadecimal|between binary and hexadecimal]].

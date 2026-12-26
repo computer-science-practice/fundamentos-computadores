@@ -1,0 +1,12 @@
+nombre: { es: "Divisiones sucesivas", en: "Repeated division" }
+tipo: metodo
+definicion:
+  es: "Para pasar de decimal a una base se divide entre ella hasta llegar a 0 y se leen los restos del último al primero."
+  en: "To go from decimal to a base, divide by it until you reach 0 and read the remainders from last to first."
+ejemplo:
+  es: "23 → restos 1, 1, 1, 0, 1 → 10111₂"
+  en: "23 → remainders 1, 1, 1, 0, 1 → 10111₂"
+relacionados: [restar-potencias, decimal-a-hexadecimal]
+errores:
+  - es: "Leer los restos en el orden en que salen."
+    en: "Reading the remainders in the order in which they come out."

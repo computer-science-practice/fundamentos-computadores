@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- decimal-a-hexadecimal
+enunciado:
+  es: Pasa 3000 a hexadecimal.
+  en: Convert 3000 to hexadecimal.
+base: 16
+solucion: BB8
+pistas:
+- es: Divide entre 16 tres veces.
+  en: Divide by 16 three times.
+explicacion:
+  es: 'Restos: 8, B, B; al revés, BB8₁₆. Ver [[decimal-a-hexadecimal]].'
+  en: 'Remainders: 8, B, B; backwards, BB8₁₆. See [[decimal-a-hexadecimal]].'

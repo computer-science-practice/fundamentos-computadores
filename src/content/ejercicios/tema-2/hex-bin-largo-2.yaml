@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Escribe B07₁₆ en binario, con 12 bits.
+  en: Write B07₁₆ in binary, with 12 bits.
+base: 2
+solucion: 1011 0000 0111
+cifras: 12
+pistas:
+- es: Cada cifra son 4 bits, con todos sus ceros.
+  en: Each digit is 4 bits, with all its zeros.
+explicacion:
+  es: B = 1011, 0 = 0000, 7 = 0111. Ver [[binario-y-hexadecimal]].
+  en: B = 1011, 0 = 0000, 7 = 0111. See [[binario-y-hexadecimal]].

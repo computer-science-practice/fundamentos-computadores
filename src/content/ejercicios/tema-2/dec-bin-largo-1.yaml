@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 147 a binario.
+  en: Convert 147 to binary.
+base: 2
+solucion: 1001 0011
+pistas:
+- es: La mayor potencia de 2 que cabe marca la primera cifra.
+  en: The largest power of 2 that fits gives the first digit.
+explicacion:
+  es: 147 = 128 + 16 + 2 + 1 → 1001 0011₂. También con [[divisiones-sucesivas|divisiones sucesivas]].
+  en: 147 = 128 + 16 + 2 + 1 → 1001 0011₂. Also with [[divisiones-sucesivas|repeated division]].

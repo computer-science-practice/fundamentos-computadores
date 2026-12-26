@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Pasa 1010₂ a hexadecimal.
+  en: Convert 1010₂ to hexadecimal.
+base: 16
+solucion: A
+pistas:
+- es: Haz grupos de 4 bits desde la derecha.
+  en: Make groups of 4 bits from the right.
+explicacion:
+  es: 1010 → A₁₆. Cada [[binario-y-hexadecimal|cifra hexadecimal son 4 bits]].
+  en: 1010 → A₁₆. Each [[binario-y-hexadecimal|hexadecimal digit is 4 bits]].

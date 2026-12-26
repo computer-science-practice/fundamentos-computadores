@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- hexadecimal
+- binario-a-decimal
+enunciado:
+  es: Pasa C0D₁₆ a decimal.
+  en: Convert C0D₁₆ to decimal.
+base: 10
+solucion: '3085'
+pistas:
+- es: Los pesos son 256, 16 y 1.
+  en: The weights are 256, 16 and 1.
+explicacion:
+  es: 12 × 256 + 0 × 16 + 13 × 1 = 3085. Ver [[hexadecimal]].
+  en: 12 × 256 + 0 × 16 + 13 × 1 = 3085. See [[hexadecimal]].

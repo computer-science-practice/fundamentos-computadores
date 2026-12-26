@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- sistema-posicional
+enunciado:
+  es: Los números 243 y 1105 están escritos en la misma base, y no es la decimal. ¿Cuál es la base más
+    pequeña posible?
+  en: The numbers 243 and 1105 are written in the same base, and it is not decimal. What is the smallest
+    possible base?
+base: 10
+solucion: '6'
+pistas:
+- es: ¿Cuál es la mayor cifra que aparece?
+  en: What is the largest digit that appears?
+explicacion:
+  es: 'Aparece un 5, así que hacen falta al menos las cifras del 0 al 5: base 6. Ver [[sistema-posicional]].'
+  en: 'A 5 appears, so at least the digits from 0 to 5 are needed: base 6. See [[sistema-posicional]].'

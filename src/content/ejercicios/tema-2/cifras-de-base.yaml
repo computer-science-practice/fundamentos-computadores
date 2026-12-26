@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-posicional
+enunciado:
+  es: ¿Cuál de estos números no puede estar escrito en base 5?
+  en: Which of these numbers cannot be written in base 5?
+opciones:
+- texto:
+    es: '352'
+    en: '352'
+  correcta: true
+  porque:
+    es: 'En base 5 las cifras van del 0 al 4: el 5 no existe.'
+    en: 'In base 5 the digits go from 0 to 4: there is no 5.'
+- texto:
+    es: '4'
+    en: '4'
+  porque:
+    es: El 4 es la mayor cifra de la base 5.
+    en: 4 is the largest digit in base 5.
+- texto:
+    es: '1000'
+    en: '1000'
+  porque:
+    es: Todas sus cifras son menores que 5.
+    en: All its digits are less than 5.
+- texto:
+    es: '340'
+    en: '340'
+  porque:
+    es: Todas sus cifras son menores que 5.
+    en: All its digits are less than 5.
+pistas:
+- es: ¿Qué cifras hay en base 5?
+  en: Which digits are there in base 5?
+explicacion:
+  es: Una [[sistema-posicional|base]] b tiene las cifras del 0 al b − 1.
+  en: A [[sistema-posicional|base]] b has the digits from 0 to b − 1.

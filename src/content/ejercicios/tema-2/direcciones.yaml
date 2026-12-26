@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- hexadecimal
+enunciado:
+  es: Un bloque de memoria va de la dirección 2A0₁₆ a la 2BF₁₆, las dos incluidas. ¿Cuántas direcciones
+    tiene?
+  en: A block of memory goes from address 2A0₁₆ to 2BF₁₆, both included. How many addresses does it have?
+base: 10
+solucion: '32'
+pistas:
+- es: Resta y no olvides contar la primera.
+  en: Subtract and do not forget to count the first one.
+explicacion:
+  es: 2BF₁₆ − 2A0₁₆ = 1F₁₆ = 31, y con la primera son 32. Ver [[hexadecimal]].
+  en: 2BF₁₆ − 2A0₁₆ = 1F₁₆ = 31, and with the first one it is 32. See [[hexadecimal]].

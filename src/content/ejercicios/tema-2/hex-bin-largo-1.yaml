@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Escribe 9D4₁₆ en binario, con 12 bits.
+  en: Write 9D4₁₆ in binary, with 12 bits.
+base: 2
+solucion: 1001 1101 0100
+cifras: 12
+pistas:
+- es: Cada cifra son 4 bits, con todos sus ceros.
+  en: Each digit is 4 bits, with all its zeros.
+explicacion:
+  es: 9 = 1001, D = 1101, 4 = 0100. Ver [[binario-y-hexadecimal]].
+  en: 9 = 1001, D = 1101, 4 = 0100. See [[binario-y-hexadecimal]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Pasa 111100₂ a hexadecimal.
+  en: Convert 111100₂ to hexadecimal.
+base: 16
+solucion: 3C
+pistas:
+- es: Haz grupos de 4 bits desde la derecha.
+  en: Make groups of 4 bits from the right.
+explicacion:
+  es: 0011 1100 → 3C₁₆. Cada [[binario-y-hexadecimal|cifra hexadecimal son 4 bits]].
+  en: 0011 1100 → 3C₁₆. Each [[binario-y-hexadecimal|hexadecimal digit is 4 bits]].

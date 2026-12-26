@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- divisiones-sucesivas
+- restar-potencias
+enunciado:
+  es: Pasa 70 a binario.
+  en: Convert 70 to binary.
+base: 2
+solucion: 100 0110
+pistas:
+- es: Resta la mayor potencia de 2 que quepa, o divide entre 2 y guarda los restos.
+  en: Subtract the largest power of 2 that fits, or divide by 2 and keep the remainders.
+explicacion:
+  es: 70 = 64 + 4 + 2, así que es 100 0110₂. Con [[divisiones-sucesivas|divisiones]] salen los restos
+    0, 1, 1, 0, 0, 0, 1, que se leen al revés.
+  en: 70 = 64 + 4 + 2, so it is 100 0110₂. With [[divisiones-sucesivas|divisions]] the remainders are
+    0, 1, 1, 0, 0, 0, 1, read backwards.

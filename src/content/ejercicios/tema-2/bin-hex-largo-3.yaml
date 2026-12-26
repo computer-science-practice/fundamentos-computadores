@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- binario-y-hexadecimal
+enunciado:
+  es: Pasa 111010100111₂ a hexadecimal.
+  en: Convert 111010100111₂ to hexadecimal.
+base: 16
+solucion: EA7
+pistas:
+- es: Haz grupos de 4 bits desde la derecha.
+  en: Make groups of 4 bits from the right.
+explicacion:
+  es: 1110 1010 0111 → EA7₁₆. Los grupos se hacen [[binario-y-hexadecimal|desde la derecha]].
+  en: 1110 1010 0111 → EA7₁₆. Groups are made [[binario-y-hexadecimal|from the right]].

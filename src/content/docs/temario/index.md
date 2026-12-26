@@ -11,7 +11,7 @@ Explicación completa de cada tema de la asignatura.
 ## Representar la información
 
 1. [Qué es un computador](tema-1/)
-2. Sistemas de numeración y cambios de base
+2. [Sistemas de numeración y cambios de base](tema-2/)
 3. Números naturales en binario
 4. Números enteros
 5. Números con decimales: coma fija y coma flotante

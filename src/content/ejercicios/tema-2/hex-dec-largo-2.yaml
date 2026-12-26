@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- hexadecimal
+- binario-a-decimal
+enunciado:
+  es: Pasa 2F0₁₆ a decimal.
+  en: Convert 2F0₁₆ to decimal.
+base: 10
+solucion: '752'
+pistas:
+- es: Los pesos son 256, 16 y 1.
+  en: The weights are 256, 16 and 1.
+explicacion:
+  es: 2 × 256 + 15 × 16 + 0 × 1 = 752. Ver [[hexadecimal]].
+  en: 2 × 256 + 15 × 16 + 0 × 1 = 752. See [[hexadecimal]].

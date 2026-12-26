@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- hexadecimal
+enunciado:
+  es: Pasa 4F₁₆ a decimal.
+  en: Convert 4F₁₆ to decimal.
+base: 10
+solucion: '79'
+pistas:
+- es: Las letras valen de 10 (A) a 15 (F), y los pesos son 16 y 1.
+  en: The letters are worth from 10 (A) to 15 (F), and the weights are 16 and 1.
+explicacion:
+  es: 4 × 16 + 15 = 79. En [[hexadecimal]], F = 15.
+  en: 4 × 16 + 15 = 79. In [[hexadecimal]], F = 15.

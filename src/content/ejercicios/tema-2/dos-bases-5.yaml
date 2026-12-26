@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+enunciado:
+  es: Pasa 134₆ a binario.
+  en: Convert 134₆ to binary.
+base: 2
+solucion: 11 1010
+pistas:
+- es: Primero a decimal y después a la otra base.
+  en: First to decimal and then to the other base.
+explicacion:
+  es: 1 × 36 + 3 × 6 + 4 × 1 = 58, que es 11 1010₂. [[pasar-entre-dos-bases|Se pasa por el decimal]].
+  en: 1 × 36 + 3 × 6 + 4 × 1 = 58, which is 11 1010₂. [[pasar-entre-dos-bases|You go through decimal]].

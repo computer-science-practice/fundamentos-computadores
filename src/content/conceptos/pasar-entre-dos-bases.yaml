@@ -1,0 +1,9 @@
+nombre: { es: "Pasar entre dos bases", en: "Converting between two bases" }
+tipo: metodo
+definicion:
+  es: "En general se pasa por el decimal. Si las dos son potencias de 2, por el binario, con grupos de bits."
+  en: "In general you go through decimal. If both are powers of 2, through binary, with groups of bits."
+ejemplo:
+  es: "57₈ → 101 111 → 0010 1111 → 2F₁₆"
+  en: "57₈ → 101 111 → 0010 1111 → 2F₁₆"
+relacionados: [binario-y-hexadecimal, octal, binario-a-decimal]

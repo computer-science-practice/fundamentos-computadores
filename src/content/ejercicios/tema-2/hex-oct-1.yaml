@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+- octal
+enunciado:
+  es: Pasa B6₁₆ a octal.
+  en: Convert B6₁₆ to octal.
+base: 8
+solucion: '266'
+pistas:
+- es: 'Pasa por el binario: grupos de 4 y después grupos de 3.'
+  en: 'Go through binary: groups of 4 and then groups of 3.'
+explicacion:
+  es: 1011 0110 → 010 110 110 → 266₈. Ver [[pasar-entre-dos-bases]].
+  en: 1011 0110 → 010 110 110 → 266₈. See [[pasar-entre-dos-bases]].

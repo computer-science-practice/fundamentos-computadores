@@ -1,0 +1,10 @@
+nombre: { es: "Sistema posicional", en: "Positional system" }
+tipo: definicion
+definicion:
+  es: "Forma de escribir números en que el valor de una cifra depende de su puesto. La base es cuántas cifras distintas hay."
+  en: "Way of writing numbers in which the value of a digit depends on its place. The base is how many different digits there are."
+ejemplo:
+  es: "353 = 3 × 10² + 5 × 10¹ + 3 × 10⁰"
+  en: "353 = 3 × 10² + 5 × 10¹ + 3 × 10⁰"
+alias: { es: ["base", "sistema de numeración"], en: ["base", "radix", "number system"] }
+relacionados: [peso-de-una-cifra, binario]

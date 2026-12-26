@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- restar-potencias
+enunciado:
+  es: Para pasar 72 a binario, alguien resta 64 y luego 8, y escribe 11. ¿Qué falta?
+  en: To convert 72 to binary, someone subtracts 64 and then 8, and writes 11. What is missing?
+opciones:
+- texto:
+    es: 'Nada: el resultado es 11₂'
+    en: 'Nothing: the result is 11₂'
+  porque:
+    es: 11₂ vale 3.
+    en: 11₂ is worth 3.
+- texto:
+    es: Los ceros de los pesos saltados
+    en: The zeros of the skipped weights
+  correcta: true
+  porque:
+    es: Es 1001000₂.
+    en: It is 1001000₂.
+- texto:
+    es: Restar 1 al final
+    en: Subtracting 1 at the end
+  porque:
+    es: 64 + 8 ya son 72.
+    en: 64 + 8 is already 72.
+- texto:
+    es: Darle la vuelta
+    en: Turning it round
+  porque:
+    es: Solo se dan la vuelta los restos de las divisiones.
+    en: Only the remainders of divisions are turned round.
+pistas:
+- es: 'Escribe la fila de pesos: 64, 32, 16, 8, 4, 2, 1.'
+  en: 'Write the row of weights: 64, 32, 16, 8, 4, 2, 1.'
+explicacion:
+  es: Al [[restar-potencias|restar potencias]], cada puesto saltado lleva un 0.
+  en: When [[restar-potencias|subtracting powers]], each place skipped gets a 0.

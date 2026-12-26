@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- sistema-posicional
+- peso-de-una-cifra
+enunciado:
+  es: En una base desconocida, 62 vale 56 (en decimal). ¿Cuál es la base?
+  en: In an unknown base, 62 is worth 56 (in decimal). What is the base?
+base: 10
+solucion: '9'
+pistas:
+- es: Llama b a la base y escribe cada cifra por su peso.
+  en: Call the base b and write each digit times its weight.
+- es: 6 × b + 2 = 56
+  en: 6 × b + 2 = 56
+explicacion:
+  es: 6 × b + 2 = 56, y de ahí b = 9. Ver [[sistema-posicional]].
+  en: 6 × b + 2 = 56, which gives b = 9. See [[sistema-posicional]].

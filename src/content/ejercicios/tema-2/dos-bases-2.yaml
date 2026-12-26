@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+enunciado:
+  es: Pasa 1221₃ a hexadecimal.
+  en: Convert 1221₃ to hexadecimal.
+base: 16
+solucion: '34'
+pistas:
+- es: Primero a decimal y después a la otra base.
+  en: First to decimal and then to the other base.
+explicacion:
+  es: 1 × 27 + 2 × 9 + 2 × 3 + 1 × 1 = 52, que es 34₁₆. [[pasar-entre-dos-bases|Se pasa por el decimal]].
+  en: 1 × 27 + 2 × 9 + 2 × 3 + 1 × 1 = 52, which is 34₁₆. [[pasar-entre-dos-bases|You go through decimal]].

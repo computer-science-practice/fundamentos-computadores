@@ -1,0 +1,9 @@
+nombre: { es: "Ceros a la izquierda", en: "Leading zeros" }
+tipo: regla
+definicion:
+  es: "No cambian el valor: sirven para completar un número fijo de bits. A la derecha, un cero multiplica por la base."
+  en: "They do not change the value: they fill in a fixed number of bits. On the right, a zero multiplies by the base."
+ejemplo:
+  es: "23 con 8 bits es 0001 0111."
+  en: "23 with 8 bits is 0001 0111."
+relacionados: [binario]

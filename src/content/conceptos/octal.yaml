@@ -1,0 +1,10 @@
+nombre: { es: "Octal", en: "Octal" }
+tipo: definicion
+definicion:
+  es: "Sistema de numeración en base 8. Cada cifra, del 0 al 7, son 3 bits."
+  en: "Number system in base 8. Each digit, from 0 to 7, is 3 bits."
+ejemplo:
+  es: "101 110₂ = 56₈"
+  en: "101 110₂ = 56₈"
+alias: { es: ["base 8"], en: ["base 8"] }
+relacionados: [binario-y-hexadecimal]

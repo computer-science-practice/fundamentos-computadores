@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- hexadecimal
+enunciado:
+  es: Pasa 1B₁₆ a decimal.
+  en: Convert 1B₁₆ to decimal.
+base: 10
+solucion: '27'
+pistas:
+- es: Las letras valen de 10 (A) a 15 (F), y los pesos son 16 y 1.
+  en: The letters are worth from 10 (A) to 15 (F), and the weights are 16 and 1.
+explicacion:
+  es: 1 × 16 + 11 = 27. En [[hexadecimal]], B = 11.
+  en: 1 × 16 + 11 = 27. In [[hexadecimal]], B = 11.

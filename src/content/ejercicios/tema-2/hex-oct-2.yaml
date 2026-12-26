@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+- octal
+enunciado:
+  es: Pasa 1E9₁₆ a octal.
+  en: Convert 1E9₁₆ to octal.
+base: 8
+solucion: '751'
+pistas:
+- es: 'Pasa por el binario: grupos de 4 y después grupos de 3.'
+  en: 'Go through binary: groups of 4 and then groups of 3.'
+explicacion:
+  es: 0001 1110 1001 → 111 101 001 → 751₈. Ver [[pasar-entre-dos-bases]].
+  en: 0001 1110 1001 → 111 101 001 → 751₈. See [[pasar-entre-dos-bases]].

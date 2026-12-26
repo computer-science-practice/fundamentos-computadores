@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-a-decimal
+enunciado:
+  es: Pasa 101 1000₂ a decimal.
+  en: Convert 101 1000₂ to decimal.
+base: 10
+solucion: '88'
+pistas:
+- es: 'Escribe encima de cada cifra su peso: 1, 2, 4, 8… desde la derecha.'
+  en: 'Write above each digit its weight: 1, 2, 4, 8… from the right.'
+explicacion:
+  es: 'Se suman los pesos de los unos: 64 + 16 + 8 = 88. Ver [[binario-a-decimal|de binario a decimal]].'
+  en: 'Add the weights of the ones: 64 + 16 + 8 = 88. See [[binario-a-decimal|from binary to decimal]].'

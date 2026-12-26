@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- octal
+- binario-a-decimal
+enunciado:
+  es: Pasa 315₈ a decimal.
+  en: Convert 315₈ to decimal.
+base: 10
+solucion: '205'
+pistas:
+- es: Los pesos son 1, 8 y 64.
+  en: The weights are 1, 8 and 64.
+explicacion:
+  es: 3 × 64 + 1 × 8 + 5 × 1 = 205. Ver [[octal]].
+  en: 3 × 64 + 1 × 8 + 5 × 1 = 205. See [[octal]].

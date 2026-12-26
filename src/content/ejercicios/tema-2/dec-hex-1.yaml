@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- decimal-a-hexadecimal
+enunciado:
+  es: Pasa 95 a hexadecimal.
+  en: Convert 95 to hexadecimal.
+base: 16
+solucion: 5F
+pistas:
+- es: Divide entre 16. Un resto de 10 a 15 es una letra.
+  en: Divide by 16. A remainder from 10 to 15 is a letter.
+explicacion:
+  es: Los restos de dividir entre 16 son, en orden, F, 5; al revés, 5F₁₆. Ver [[decimal-a-hexadecimal|de
+    decimal a hexadecimal]].
+  en: The remainders of dividing by 16 are, in order, F, 5; backwards, 5F₁₆. See [[decimal-a-hexadecimal|from
+    decimal to hexadecimal]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- subindice-de-la-base
+enunciado:
+  es: En un programa aparece `0x10`. ¿Cuánto vale, en decimal?
+  en: A program contains `0x10`. What is it worth, in decimal?
+base: 10
+solucion: '16'
+pistas:
+- es: El prefijo 0x dice la base.
+  en: The prefix 0x tells you the base.
+explicacion:
+  es: 0x es el prefijo del hexadecimal, y 10₁₆ = 16. Ver [[subindice-de-la-base|cómo se indica la base]].
+  en: 0x is the hexadecimal prefix, and 10₁₆ = 16. See [[subindice-de-la-base|how the base is shown]].

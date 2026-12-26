@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+enunciado:
+  es: Pasa 243₅ a binario.
+  en: Convert 243₅ to binary.
+base: 2
+solucion: 100 1001
+pistas:
+- es: Primero a decimal y después a la otra base.
+  en: First to decimal and then to the other base.
+explicacion:
+  es: 2 × 25 + 4 × 5 + 3 × 1 = 73, que es 100 1001₂. [[pasar-entre-dos-bases|Se pasa por el decimal]].
+  en: 2 × 25 + 4 × 5 + 3 × 1 = 73, which is 100 1001₂. [[pasar-entre-dos-bases|You go through decimal]].

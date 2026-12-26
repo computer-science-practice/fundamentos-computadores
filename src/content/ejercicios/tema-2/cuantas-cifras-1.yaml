@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- peso-de-una-cifra
+- binario
+enunciado:
+  es: ¿Cuántos números naturales se escriben en binario con exactamente 7 cifras, sin ceros a la izquierda?
+  en: How many natural numbers are written in binary with exactly 7 digits, without leading zeros?
+base: 10
+solucion: '64'
+pistas:
+- es: La primera cifra tiene que ser 1. ¿Y las demás?
+  en: The first digit must be 1. What about the others?
+explicacion:
+  es: 'La primera es 1 y las otras 6, cualquiera: 2⁶ = 64, del 64 al 127. Ver [[peso-de-una-cifra]].'
+  en: 'The first is 1 and the other 6, anything: 2⁶ = 64, from 64 to 127. See [[peso-de-una-cifra]].'

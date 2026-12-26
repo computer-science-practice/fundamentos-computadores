@@ -1,0 +1,10 @@
+nombre: { es: "Hexadecimal", en: "Hexadecimal" }
+tipo: definicion
+definicion:
+  es: "Sistema de numeración en base 16. Después del 9 vienen A, B, C, D, E y F, que valen de 10 a 15."
+  en: "Number system in base 16. After 9 come A, B, C, D, E and F, worth 10 to 15."
+ejemplo:
+  es: "2C₁₆ = 2 × 16 + 12 = 44"
+  en: "2C₁₆ = 2 × 16 + 12 = 44"
+alias: { es: ["base 16", "hex"], en: ["base 16", "hex"] }
+relacionados: [binario-y-hexadecimal, decimal-a-hexadecimal]

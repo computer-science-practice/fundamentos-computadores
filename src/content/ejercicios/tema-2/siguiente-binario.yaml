@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario
+enunciado:
+  es: En binario, ¿qué número va después de 1011?
+  en: In binary, which number comes after 1011?
+base: 2
+solucion: '1100'
+pistas:
+- es: 'Como al pasar de 1099 a 1100: cuando no quedan cifras, se lleva una.'
+  en: 'As when going from 1099 to 1100: when there are no digits left, carry one.'
+explicacion:
+  es: '1011 es 11 y 1100 es 12: los dos unos finales pasan a 0 y se lleva una. Ver [[binario]].'
+  en: '1011 is 11 and 1100 is 12: the two final ones become 0 and one is carried. See [[binario|binary]].'

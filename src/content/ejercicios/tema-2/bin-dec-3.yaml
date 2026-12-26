@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- binario-a-decimal
+enunciado:
+  es: Pasa 11 0011₂ a decimal.
+  en: Convert 11 0011₂ to decimal.
+base: 10
+solucion: '51'
+pistas:
+- es: 'Escribe encima de cada cifra su peso: 1, 2, 4, 8… desde la derecha.'
+  en: 'Write above each digit its weight: 1, 2, 4, 8… from the right.'
+explicacion:
+  es: 'Se suman los pesos de los unos: 32 + 16 + 2 + 1 = 51. Ver [[binario-a-decimal|de binario a decimal]].'
+  en: 'Add the weights of the ones: 32 + 16 + 2 + 1 = 51. See [[binario-a-decimal|from binary to decimal]].'

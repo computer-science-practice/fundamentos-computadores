@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- octal
+- divisiones-sucesivas
+enunciado:
+  es: Pasa 100 a octal.
+  en: Convert 100 to octal.
+base: 8
+solucion: '144'
+pistas:
+- es: Divide entre 8 y lee los restos al revés.
+  en: Divide by 8 and read the remainders backwards.
+explicacion:
+  es: 100 / 8 = 12, resto 4; 12 / 8 = 1, resto 4; 1 / 8 = 0, resto 1. Queda 144₈. Ver [[octal]].
+  en: 100 / 8 = 12, remainder 4; 12 / 8 = 1, remainder 4; 1 / 8 = 0, remainder 1. The result is 144₈.
+    See [[octal]].

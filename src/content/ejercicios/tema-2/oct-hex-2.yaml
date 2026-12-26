@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- pasar-entre-dos-bases
+- octal
+enunciado:
+  es: Pasa 1307₈ a hexadecimal sin usar el decimal.
+  en: Convert 1307₈ to hexadecimal without using decimal.
+base: 16
+solucion: 2C7
+pistas:
+- es: Pasa por el binario.
+  en: Go through binary.
+- es: Grupos de 3 bits para entrar y de 4 para salir.
+  en: Groups of 3 bits on the way in and 4 on the way out.
+explicacion:
+  es: 001 011 000 111 → 0010 1100 0111 → 2C7₁₆. Ver [[pasar-entre-dos-bases|pasar entre dos bases]].
+  en: 001 011 000 111 → 0010 1100 0111 → 2C7₁₆. See [[pasar-entre-dos-bases|converting between two bases]].
