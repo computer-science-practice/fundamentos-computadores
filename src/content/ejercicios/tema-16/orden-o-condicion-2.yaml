@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condiciones
+enunciado:
+  es: La salida de un comparador que dice si A = B, ¿qué es para el controlador?
+  en: The output of a comparator that says whether A = B, what is it for the controller?
+opciones:
+- texto:
+    es: Una orden
+    en: An order
+  porque:
+    es: Las órdenes salen del controlador.
+    en: Orders come out of the controller.
+- texto:
+    es: Una condición
+    en: A condition
+  correcta: true
+  porque:
+    es: Sirve para elegir la flecha.
+    en: It is used to choose the arrow.
+- texto:
+    es: El resultado final
+    en: The final result
+  porque:
+    es: Es un aviso, no lo que se calculaba.
+    en: It is a notice, not what was being computed.
+- texto:
+    es: Un estado más
+    en: One more state
+  porque:
+    es: Es una entrada.
+    en: It is an input.
+pistas:
+- es: ¿Hacia dónde va?
+  en: Which way does it go?
+explicacion:
+  es: Ver [[condiciones]].
+  en: See [[condiciones]].

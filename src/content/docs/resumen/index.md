@@ -34,7 +34,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## De los circuitos al procesador
 
-16. Controlador y camino de datos
+16. [Controlador y camino de datos](tema-16/)
 17. Algoritmos hechos circuito
 
 ## El computador

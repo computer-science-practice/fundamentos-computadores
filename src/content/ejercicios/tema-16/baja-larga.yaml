@@ -1,0 +1,94 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+- condicion-con-el-valor-de-antes
+enunciado:
+  es: 'Un contador C empieza en N y baja.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | load | C ← N |
+
+    | dec | C ← C − 1 |
+
+
+    N = 4. Completa la ejecución.'
+  en: 'A counter C starts at N and goes down.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | load | C ← N |
+
+    | dec | C ← C − 1 |
+
+
+    N = 4. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: load
+      E1:
+        salida: dec
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: C = 0
+    - de: E1
+      a: E1
+      si: C ≠ 0
+    - de: E2
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+  - ?E0
+- - C
+  - '9'
+  - ?4
+  - ?3
+  - ?2
+  - ?1
+  - ?0
+  - ?255
+  - ?255
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 'Con C = 0 todavía se resta una vez: queda 255. Ver [[seguir-la-ejecucion]].'
+  en: 'With C = 0 it still subtracts once: 255 is left. See [[seguir-la-ejecucion]].'

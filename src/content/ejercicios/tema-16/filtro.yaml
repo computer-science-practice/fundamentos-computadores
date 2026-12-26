@@ -1,0 +1,102 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito suaviza una temperatura: guarda la media entre lo que tenía y lo que llega, sin decimales.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | load | R ← X |
+
+    | mix | R ← (R + X) ≫ 1 |
+
+
+    Completa la ejecución.'
+  en: 'This circuit smooths a temperature: it stores the average of what it had and what arrives, without
+    decimals.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | load | R ← X |
+
+    | mix | R ← (R + X) ≫ 1 |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: load
+      E1:
+        salida: mix
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1
+      si: go
+    - de: E1
+      a: E2
+      si: go'
+    - de: E2
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - go
+  - '1'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '1'
+- - X
+  - '20'
+  - '30'
+  - '40'
+  - '21'
+  - '10'
+  - '5'
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - R
+  - '0'
+  - ?20
+  - ?25
+  - ?32
+  - ?26
+  - ?18
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: (20 + 30) ÷ 2 = 25; (25 + 40) ÷ 2 = 32; (32 + 21) ÷ 2 = 26; (26 + 10) ÷ 2 = 18. Ver [[seguir-la-ejecucion]].
+  en: (20 + 30) ÷ 2 = 25; (25 + 40) ÷ 2 = 32; (32 + 21) ÷ 2 = 26; (26 + 10) ÷ 2 = 18. See [[seguir-la-ejecucion]].

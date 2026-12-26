@@ -1,0 +1,6 @@
+nombre: { es: "Diseñar controlador y camino de datos", en: "Designing controller and datapath" }
+tipo: metodo
+definicion:
+  es: "Decidir qué se guarda, qué operaciones se hacen y qué se pregunta; después, el grafo y sus órdenes, y probarlo."
+  en: "Decide what is stored, which operations are done and what is asked; then, the graph and its orders, and test it."
+relacionados: [camino-de-datos, controlador, disenar-un-grafo]

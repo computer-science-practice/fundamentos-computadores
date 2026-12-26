@@ -1,0 +1,23 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- periodo-minimo
+- camino-de-datos
+enunciado:
+  es: En un circuito, el biestable tarda 2 ns, el multiplexor 3, el sumador 9 y el comparador 5; el margen
+    antes del flanco es de 1 ns. En un estado se hace R ← R + (X o Y, con el multiplexor) y en otro se
+    compara R. ¿Cuál es el periodo mínimo, si el controlador no es lo más lento?
+  en: In a circuit, the flip-flop takes 2 ns, the multiplexer 3, the adder 9 and the comparator 5; the
+    margin before the edge is 1 ns. In one state, R ← R + (X or Y, with the multiplexer) is done and in
+    another R is compared. What is the minimum period, if the controller is not the slowest part?
+base: 10
+solucion: '15'
+unidad:
+  es: ns
+  en: ns
+pistas:
+- es: 'El reloj es el mismo en todos los estados: manda el camino más largo.'
+  en: 'The clock is the same in all the states: the longest path rules.'
+explicacion:
+  es: 2 + 3 + 9 + 1 = 15; comparar solo pide 2 + 5 + 1. Ver [[periodo-minimo]] y [[camino-de-datos]].
+  en: 2 + 3 + 9 + 1 = 15; comparing only needs 2 + 5 + 1. See [[periodo-minimo]] and [[camino-de-datos]].

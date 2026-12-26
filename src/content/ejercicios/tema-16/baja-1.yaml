@@ -1,0 +1,85 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-la-ejecucion
+- condicion-con-el-valor-de-antes
+enunciado:
+  es: 'Un contador C empieza en N y baja hasta 0.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | load | C ← N |
+
+    | dec | C ← C − 1 |
+
+
+    Completa la ejecución.'
+  en: 'A counter C starts at N and goes down to 0.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | load | C ← N |
+
+    | dec | C ← C − 1 |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: load
+      E1:
+        salida: dec
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: C = 0
+    - de: E1
+      a: E1
+      si: C ≠ 0
+    - de: E2
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - C
+  - '0'
+  - ?2
+  - ?1
+  - ?0
+  - ?255
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 'C baja una vez más de lo que parece: acaba en 255, que es −1. Ver [[seguir-la-ejecucion]].'
+  en: 'C goes down one more time than it seems: it ends at 255, which is −1. See [[seguir-la-ejecucion]].'

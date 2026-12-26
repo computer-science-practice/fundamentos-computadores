@@ -1,0 +1,102 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito divide R entre D restando.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    Completa la ejecución.'
+  en: 'A circuit divides R by D by subtracting.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: sub
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: R ≥ D
+    - de: E1
+      a: E3
+      si: R < D
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - R
+  - '17'
+  - ?17
+  - ?17
+  - ?10
+  - ?10
+  - ?3
+  - ?3
+- - Q
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 17 = 7 × 2 + 3. Ver [[seguir-la-ejecucion]].
+  en: 17 = 7 × 2 + 3. See [[seguir-la-ejecucion]].

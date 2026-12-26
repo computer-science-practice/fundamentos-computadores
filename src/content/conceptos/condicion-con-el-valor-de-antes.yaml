@@ -1,0 +1,12 @@
+nombre: { es: "Condición con el valor de antes", en: "Condition with the value before" }
+tipo: regla
+definicion:
+  es: "Una condición se mira durante el ciclo, con lo que los registros tienen antes del flanco que lo termina."
+  en: "A condition is looked at during the cycle, with what the registers hold before the edge that ends it."
+ejemplo:
+  es: "Contar de 0 y parar con C = 3 da 4 vueltas."
+  en: "Counting from 0 and stopping at C = 3 makes 4 rounds."
+relacionados: [condiciones, seguir-la-ejecucion]
+errores:
+  - es: "Comparar con n en vez de con n − 1 y dar una vuelta de más."
+    en: "Comparing with n instead of n − 1 and doing one round too many."

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- disenar-las-dos-mitades
+enunciado:
+  es: Un circuito recibe un dato por ciclo y, tras 100 datos, tiene que decir cuántos han pasado de 30.
+    ¿Qué tiene que guardar?
+  en: A circuit receives one piece of data per cycle and, after 100, has to say how many exceeded 30.
+    What does it have to store?
+opciones:
+- texto:
+    es: Cuántos han llegado y cuántos pasan de 30
+    en: How many have arrived and how many exceed 30
+  correcta: true
+  porque:
+    es: 'Dos contadores: los datos no hacen falta después de mirarlos.'
+    en: 'Two counters: data are not needed once looked at.'
+- texto:
+    es: Los 100 datos, en registros separados
+    en: All 100 pieces of data, in separate registers
+  porque:
+    es: Basta con mirar cada uno cuando llega.
+    en: It is enough to look at each one as it arrives.
+- texto:
+    es: Solo la suma de todos los datos recibidos
+    en: Only the sum of all the data received
+  porque:
+    es: Con la suma no se sabe cuántos pasan de 30.
+    en: The sum does not tell how many exceed 30.
+- texto:
+    es: Solo el último dato y el mayor de todos
+    en: Only the last piece of data and the greatest of all
+  porque:
+    es: No dicen cuántos ha habido.
+    en: They do not say how many there were.
+pistas:
+- es: Guarda lo mínimo para poder contestar.
+  en: Store the minimum needed to answer.
+explicacion:
+  es: Ver [[disenar-las-dos-mitades]].
+  en: See [[disenar-las-dos-mitades]].

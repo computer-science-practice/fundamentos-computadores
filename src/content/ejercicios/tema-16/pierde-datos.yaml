@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+- disenar-las-dos-mitades
+enunciado:
+  es: El circuito de la media pasa por E2 y E0 entre una serie y la siguiente. Los datos llegan sin parar,
+    uno por ciclo. ¿Cómo se evita perder ninguno?
+  en: The circuit of the average goes through E2 and E0 between one series and the next. Data arrive without
+    stopping, one per cycle. How can losing any be avoided?
+opciones:
+- texto:
+    es: Al acabar, cargando S ← X y C ← 1 y volviendo a E1
+    en: On finishing, loading S ← X and C ← 1 and going back to E1
+  correcta: true
+  porque:
+    es: El dato que llega durante E2 empieza la serie nueva.
+    en: The piece of data arriving during E2 starts the new series.
+- texto:
+    es: Con un reloj el doble de rápido en todo el circuito
+    en: With a clock twice as fast in the whole circuit
+  porque:
+    es: Los datos también llegarían el doble de rápido.
+    en: Data would also arrive twice as fast.
+- texto:
+    es: Con más bits en S para que quepan todas las sumas
+    en: With more bits in S so that all the sums fit
+  porque:
+    es: El problema son los ciclos, no el tamaño.
+    en: The problem is the cycles, not the size.
+- texto:
+    es: Quitando el registro S y sumando directamente en C
+    en: By removing register S and adding directly in C
+  porque:
+    es: 'C cuenta datos: hacen falta los dos.'
+    en: 'C counts data: both are needed.'
+pistas:
+- es: ¿Qué se podría hacer ya en E2?
+  en: What could already be done in E2?
+explicacion:
+  es: Aprovechar un ciclo de aviso para trabajar es una mejora habitual. Ver [[disenar-las-dos-mitades]].
+  en: Using a signalling cycle to do work is a common improvement. See [[disenar-las-dos-mitades]].

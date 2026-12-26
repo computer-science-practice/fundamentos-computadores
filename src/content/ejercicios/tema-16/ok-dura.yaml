@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- grafo-con-ordenes
+enunciado:
+  es: En un controlador, ok vale 1 en E2 y de E2 se vuelve siempre a E0. ¿Cuántos ciclos seguidos está
+    ok a 1?
+  en: In a controller, ok is 1 in E2 and from E2 it always goes back to E0. For how many cycles in a row
+    is ok at 1?
+base: 10
+solucion: '1'
+pistas:
+- es: ¿Cuánto se queda en E2?
+  en: How long does it stay in E2?
+explicacion:
+  es: 'Un ciclo: quien lo use tiene que estar atento. Ver [[grafo-con-ordenes]].'
+  en: 'One cycle: whoever uses it has to pay attention. See [[grafo-con-ordenes]].'

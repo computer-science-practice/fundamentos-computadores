@@ -1,0 +1,6 @@
+nombre: { es: "Grafo del controlador", en: "Graph of the controller" }
+tipo: definicion
+definicion:
+  es: "Grafo de Moore con las órdenes que valen 1 dentro de cada estado y las condiciones en las flechas."
+  en: "Moore graph with the orders that are 1 inside each state and the conditions on the arrows."
+relacionados: [grafo-de-estados, modelo-de-moore, tabla-de-ordenes]

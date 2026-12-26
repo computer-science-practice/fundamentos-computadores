@@ -1,0 +1,93 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- controlador
+- tabla-de-ordenes
+- maquina-con-rom
+enunciado:
+  es: Este controlador se hace con una ROM, con E0 = 00, E1 = 01, E2 = 10. La dirección es q1 q0 go u
+    (C = 3) y la palabra, D1 D0 clr add ok. Escribe su contenido en hexadecimal; en las direcciones que
+    sobran hay un 0.
+  en: This controller is made with a ROM, with E0 = 00, E1 = 01, E2 = 10. The address is q1 q0 go u (C
+    = 3) and the word, D1 D0 clr add ok. Write its contents in hexadecimal; the unused addresses hold
+    a 0.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+      si: go
+    - de: E0
+      a: E0
+      si: go'
+    - de: E1
+      a: E2
+      si: C = 3
+    - de: E1
+      a: E1
+      si: C ≠ 3
+    - de: E2
+      a: E0
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '0000'
+  - ?04
+  - '1000'
+  - ?01
+- - '0001'
+  - ?04
+  - '1001'
+  - ?01
+- - '0010'
+  - ?0C
+  - '1010'
+  - ?01
+- - '0011'
+  - ?0C
+  - '1011'
+  - ?01
+- - '0100'
+  - ?0A
+  - '1100'
+  - ?00
+- - '0101'
+  - ?12
+  - '1101'
+  - ?00
+- - '0110'
+  - ?0A
+  - '1110'
+  - ?00
+- - '0111'
+  - ?12
+  - '1111'
+  - ?00
+casillas:
+- texto
+- hex
+- texto
+- hex
+pistas:
+- es: 'Las palabras tienen 5 bits: dos cifras hexadecimales.'
+  en: 'Words have 5 bits: two hexadecimal digits.'
+explicacion:
+  es: 'En binario: 00100, 00100, 01100, 01100, 01010, 10010, 01010, 10010, 00001, 00001, 00001, 00001,
+    00000, 00000, 00000, 00000. Ver [[controlador]].'
+  en: 'In binary: 00100, 00100, 01100, 01100, 01010, 10010, 01010, 10010, 00001, 00001, 00001, 00001,
+    00000, 00000, 00000, 00000. See [[controlador]].'

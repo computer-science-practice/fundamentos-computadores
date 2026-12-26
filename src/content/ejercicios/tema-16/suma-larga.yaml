@@ -1,0 +1,124 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito suma varios datos, X, uno por ciclo.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | S ← 0; C ← 0 |
+
+    | add | S ← S + X; C ← C + 1 |
+
+
+    Completa la ejecución.'
+  en: 'A circuit adds several pieces of data, X, one per cycle.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | S ← 0; C ← 0 |
+
+    | add | S ← S + X; C ← C + 1 |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+      si: go
+    - de: E0
+      a: E0
+      si: go'
+    - de: E1
+      a: E2
+      si: C = 3
+    - de: E1
+      a: E1
+      si: C ≠ 3
+    - de: E2
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+filas:
+- - go
+  - '0'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+  - '0'
+- - X
+  - '5'
+  - '6'
+  - '31'
+  - '40'
+  - '18'
+  - '27'
+  - '9'
+  - '3'
+- - es: Estado
+    en: State
+  - E0
+  - ?E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+  - ?E0
+- - S
+  - '0'
+  - ?0
+  - ?0
+  - ?31
+  - ?71
+  - ?89
+  - ?116
+  - ?116
+- - C
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?2
+  - ?3
+  - ?0
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: '31 + 40 + 18 + 27 = 116. El segundo 1 de go no cambia nada: en E1 no se mira. Ver [[seguir-la-ejecucion]].'
+  en: '31 + 40 + 18 + 27 = 116. The second 1 of go changes nothing: it is not looked at in E1. See [[seguir-la-ejecucion]].'

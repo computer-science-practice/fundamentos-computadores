@@ -1,0 +1,7 @@
+nombre: { es: "Órdenes", en: "Orders" }
+tipo: definicion
+definicion:
+  es: "Bits que el controlador manda al camino de datos: cargas, puestas a cero, selecciones."
+  en: "Bits that the controller sends to the datapath: loads, resets, selections."
+alias: { es: ["señales de control"], en: ["control signals"] }
+relacionados: [controlador, registro-con-carga, condiciones]

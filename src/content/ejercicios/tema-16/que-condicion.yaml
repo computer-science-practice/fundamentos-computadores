@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- condiciones
+- disenar-las-dos-mitades
+enunciado:
+  es: Un circuito resta B de A mientras se pueda sin que dé negativo. ¿Qué condición necesita el controlador?
+  en: A circuit subtracts B from A as long as it can be done without going negative. Which condition does
+    the controller need?
+opciones:
+- texto:
+    es: B > 0
+    en: B > 0
+  porque:
+    es: 'B no cambia: no dice cuándo parar.'
+    en: 'B does not change: it does not say when to stop.'
+- texto:
+    es: A ≥ B
+    en: A ≥ B
+  correcta: true
+  porque:
+    es: Si no se cumple, no se puede restar otra vez.
+    en: If it does not hold, it cannot subtract again.
+- texto:
+    es: A = B
+    en: A = B
+  porque:
+    es: Puede que nunca lleguen a ser iguales.
+    en: They may never become equal.
+- texto:
+    es: A ≠ 0
+    en: A ≠ 0
+  porque:
+    es: Con A = 3 y B = 5 restaría de más.
+    en: With A = 3 and B = 5 it would subtract too much.
+pistas:
+- es: ¿Cuándo se puede restar?
+  en: When is subtraction possible?
+explicacion:
+  es: Ver [[condiciones]].
+  en: See [[condiciones]].

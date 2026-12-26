@@ -1,0 +1,9 @@
+tipo: circuito
+descripcion: "El controlador recibe la señal inicio y las condiciones, y manda las órdenes al camino de datos. El camino de datos recibe además el dato X, da el resultado y devuelve las condiciones al controlador.|The controller receives the start signal and the conditions, and sends the orders to the datapath. The datapath also receives data X, gives the result and returns the conditions to the controller."
+piezas:
+  i: { tipo: entrada, nombre: "inicio|start", en: [0, 1] }
+  x: { tipo: entrada, nombre: X, en: [0, 4] }
+  c: { tipo: bloque, nombre: "Controlador|Controller", izquierda: ['b:', 'a:'], derecha: ['q:'], reloj: true, ancho: 110, alto: 70, en: [1, 0] }
+  d: { tipo: bloque, nombre: "Camino de datos|Datapath", izquierda: ['a:', 'b:'], derecha: ['k:', 'q:'], reloj: true, ancho: 130, alto: 70, en: [2, 1.6] }
+  r: { tipo: salida, nombre: "resultado|result", en: [3, 2.4] }
+cables: [{ de: i, a: c.a }, { de: c.q, a: d.a, texto: "órdenes|orders" }, { de: x, a: d.b, bits: 8 }, { de: d.q, a: r, bits: 8 }, { de: d.k, a: c.b, texto: "condiciones|conditions" }]

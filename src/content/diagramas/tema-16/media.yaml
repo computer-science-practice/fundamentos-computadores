@@ -1,0 +1,3 @@
+tipo: grafo
+estados: { E0: { salida: "borra|clear" }, E1: { salida: "suma|add" }, E2: { salida: "fin|done" } }
+arcos: [{ de: E0, a: E0, si: "inicio'|start'" }, { de: E0, a: E1, si: "inicio|start" }, { de: E1, a: E1, si: "ult'|last'" }, { de: E1, a: E2, si: "ult|last" }, { de: E2, a: E0 }]

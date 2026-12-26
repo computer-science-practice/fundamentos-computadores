@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- controlador
+- camino-de-datos
+enunciado:
+  es: ¿Por qué no se hace la suma de cuatro temperaturas solo con un grafo de estados, sin registros aparte?
+  en: Why is the sum of four temperatures not done with just a state graph, without separate registers?
+opciones:
+- texto:
+    es: Las temperaturas cambian demasiado deprisa
+    en: Temperatures change too fast
+  porque:
+    es: No tiene que ver.
+    en: It is unrelated.
+- texto:
+    es: Los grafos no pueden tener lazos
+    en: Graphs cannot have loops
+  porque:
+    es: Claro que pueden.
+    en: They certainly can.
+- texto:
+    es: Un grafo solo tiene salidas de un bit
+    en: A graph only has one-bit outputs
+  porque:
+    es: Pueden ser de varios.
+    en: They can have several.
+- texto:
+    es: Haría falta un estado para cada valor de la suma
+    en: One state would be needed for each value of the sum
+  correcta: true
+  porque:
+    es: Son más de mil.
+    en: There are over a thousand.
+pistas:
+- es: El estado tendría que recordar la suma.
+  en: The state would have to remember the sum.
+explicacion:
+  es: Ver [[controlador]].
+  en: See [[controlador]].

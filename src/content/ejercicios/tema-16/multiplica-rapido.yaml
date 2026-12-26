@@ -1,0 +1,99 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+- condicion-con-el-valor-de-antes
+enunciado:
+  es: 'Esta versión multiplica A por B con un estado menos.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    A = 11. Completa la ejecución.'
+  en: 'This version multiplies A by B with one state fewer.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    A = 11. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: B = 1
+    - de: E1
+      a: E1
+      si: B ≠ 1
+    - de: E2
+      a: E2
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - P
+  - '0'
+  - ?0
+  - ?11
+  - ?22
+  - ?33
+  - ?44
+  - ?55
+- - B
+  - '5'
+  - ?5
+  - ?4
+  - ?3
+  - ?2
+  - ?1
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 11 × 5 = 55, en siete ciclos en vez de trece. Ver [[seguir-la-ejecucion]].
+  en: 11 × 5 = 55, in seven cycles instead of thirteen. See [[seguir-la-ejecucion]].

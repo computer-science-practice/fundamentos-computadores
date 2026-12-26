@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- compartir-un-bloque
+enunciado:
+  es: En un mismo estado se hacen S ← S + X y T ← T + Y. ¿Cuántos sumadores hacen falta?
+  en: In a single state, S ← S + X and T ← T + Y are done. How many adders are needed?
+base: 10
+solucion: '2'
+pistas:
+- es: ¿Se puede usar uno dos veces en el mismo ciclo?
+  en: Can one be used twice in the same cycle?
+explicacion:
+  es: Uno para cada suma, porque se hacen a la vez. Ver [[compartir-un-bloque]].
+  en: One for each addition, because they are done at once. See [[compartir-un-bloque]].

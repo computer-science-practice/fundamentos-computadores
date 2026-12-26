@@ -1,0 +1,101 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito resta el menor del mayor hasta que son iguales.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | sa | A ← A − B |
+
+    | sb | B ← B − A |
+
+
+    Completa la ejecución.'
+  en: 'This circuit subtracts the smaller from the larger until they are equal.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | sa | A ← A − B |
+
+    | sb | B ← B − A |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: —
+      E1:
+        salida: sa
+      E2:
+        salida: sb
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E3
+      si: A = B
+    - de: E0
+      a: E1
+      si: A > B
+    - de: E0
+      a: E2
+      si: si no|otherwise
+    - de: E1
+      a: E0
+    - de: E2
+      a: E0
+    - de: E3
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E2
+  - ?E0
+  - ?E1
+  - ?E0
+  - ?E3
+- - A
+  - '4'
+  - ?4
+  - ?4
+  - ?4
+  - ?2
+  - ?2
+- - B
+  - '6'
+  - ?6
+  - ?2
+  - ?2
+  - ?2
+  - ?2
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: El máximo común divisor de 4 y 6 es 2. Ver [[seguir-la-ejecucion]].
+  en: The greatest common divisor of 4 and 6 is 2. See [[seguir-la-ejecucion]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones
+enunciado:
+  es: Un circuito busca el máximo común divisor restando el menor del mayor hasta que A = B. ¿Qué pasa
+    con A = 6 y B = 0?
+  en: A circuit finds the greatest common divisor by subtracting the smaller from the larger until A =
+    B. What happens with A = 6 and B = 0?
+opciones:
+- texto:
+    es: Acaba con el resultado 6
+    en: It ends with result 6
+  porque:
+    es: Sería lo correcto, pero hay que añadir una condición.
+    en: That would be right, but a condition has to be added.
+- texto:
+    es: A pasa a ser negativo
+    en: A becomes negative
+  porque:
+    es: Restar 0 no lo cambia.
+    en: Subtracting 0 does not change it.
+- texto:
+    es: Acaba con el resultado 0
+    en: It ends with result 0
+  porque:
+    es: A no baja.
+    en: A does not go down.
+- texto:
+    es: No acaba nunca
+    en: It never ends
+  correcta: true
+  porque:
+    es: Hace A ← A − 0 una y otra vez.
+    en: It does A ← A − 0 again and again.
+pistas:
+- es: Haz la primera resta.
+  en: Do the first subtraction.
+explicacion:
+  es: Ver [[condiciones]].
+  en: See [[condiciones]].

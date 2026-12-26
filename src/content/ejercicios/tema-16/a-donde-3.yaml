@@ -1,0 +1,65 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-con-ordenes
+- condiciones
+enunciado:
+  es: El controlador está en E1 y R = 5, D = 9. ¿A qué estado va?
+  en: The controller is in E1 and R = 5, D = 9. Which state does it go to?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: sub
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: R ≥ D
+    - de: E1
+      a: E3
+      si: R < D
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+opciones:
+- texto:
+    es: E3
+    en: E3
+  correcta: true
+  porque:
+    es: Mira si se cumple R ≥ D.
+    en: Check whether R ≥ D holds.
+- texto:
+    es: E1
+    en: E1
+  porque:
+    es: La flecha que toca no lleva a E1.
+    en: The arrow to follow does not lead to E1.
+- texto:
+    es: E2
+    en: E2
+  porque:
+    es: La flecha que toca no lleva a E2.
+    en: The arrow to follow does not lead to E2.
+- texto:
+    es: E0
+    en: E0
+  porque:
+    es: La flecha que toca no lleva a E0.
+    en: The arrow to follow does not lead to E0.
+pistas:
+- es: Mira la condición de cada flecha que sale.
+  en: Look at the condition on each outgoing arrow.
+explicacion:
+  es: E1 → E3. Ver [[grafo-con-ordenes]].
+  en: E1 → E3. See [[grafo-con-ordenes]].

@@ -1,0 +1,86 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+- compartir-un-bloque
+enunciado:
+  es: 'Un solo sumador, con multiplexores delante, hace tres sumas en tres ciclos.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | l0 | R ← A + B |
+
+    | l1 | R ← R + C |
+
+    | l2 | R ← R + R |
+
+
+    A = 7, B = 12 y C = 5. Completa la ejecución.'
+  en: 'A single adder, with multiplexers in front, does three additions in three cycles.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | l0 | R ← A + B |
+
+    | l1 | R ← R + C |
+
+    | l2 | R ← R + R |
+
+
+    A = 7, B = 12 and C = 5. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: l0
+      E1:
+        salida: l1
+      E2:
+        salida: l2
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+    - de: E2
+      a: E3
+    - de: E3
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E3
+- - R
+  - '0'
+  - ?19
+  - ?24
+  - ?48
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: R = 2 · (A + B + C) = 48. Ver [[seguir-la-ejecucion]].
+  en: R = 2 · (A + B + C) = 48. See [[seguir-la-ejecucion]].

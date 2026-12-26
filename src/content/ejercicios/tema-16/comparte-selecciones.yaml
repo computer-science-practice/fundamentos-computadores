@@ -1,0 +1,85 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- compartir-un-bloque
+- tabla-de-ordenes
+enunciado:
+  es: 'Un solo sumador hace estas tres sumas. Su primera entrada sale de un multiplexor con selección
+    p (0: A, 1: R) y la segunda, de otro con selección q (00: B, 01: C, 10: R).
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | l0 | R ← A + B |
+
+    | l1 | R ← R + C |
+
+    | l2 | R ← R + R |
+
+
+    Completa las selecciones y la carga de R en cada estado.'
+  en: 'A single adder does these three additions. Its first input comes from a multiplexer with selection
+    p (0: A, 1: R) and the second, from another with selection q (00: B, 01: C, 10: R).
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | l0 | R ← A + B |
+
+    | l1 | R ← R + C |
+
+    | l2 | R ← R + R |
+
+
+    Complete the selections and the load of R in each state.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: l0
+      E1:
+        salida: l1
+      E2:
+        salida: l2
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+    - de: E2
+      a: E3
+    - de: E3
+      a: E3
+columnas:
+- es: Estado
+  en: State
+- p
+- q
+- load
+filas:
+- - E0
+  - ?0
+  - ?00
+  - ?1
+- - E1
+  - ?1
+  - ?01
+  - ?1
+- - E2
+  - ?1
+  - ?10
+  - ?1
+casillas: texto
+pistas:
+- es: En E1 se suma R + C.
+  en: In E1, R + C is added.
+explicacion:
+  es: 'E0: A + B; E1: R + C; E2: R + R. Ver [[compartir-un-bloque]].'
+  en: 'E0: A + B; E1: R + C; E2: R + R. See [[compartir-un-bloque]].'

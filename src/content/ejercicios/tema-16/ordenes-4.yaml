@@ -1,0 +1,65 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- tabla-de-ordenes
+enunciado:
+  es: Completa la tabla de órdenes de este controlador.
+  en: Complete the order table of this controller.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: —
+      E1:
+        salida: sa
+      E2:
+        salida: sb
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E3
+      si: A = B
+    - de: E0
+      a: E1
+      si: A > B
+    - de: E0
+      a: E2
+      si: si no|otherwise
+    - de: E1
+      a: E0
+    - de: E2
+      a: E0
+    - de: E3
+      a: E3
+columnas:
+- es: Estado
+  en: State
+- sa
+- sb
+- ok
+filas:
+- - E0
+  - ?0
+  - ?0
+  - ?0
+- - E1
+  - ?1
+  - ?0
+  - ?0
+- - E2
+  - ?0
+  - ?1
+  - ?0
+- - E3
+  - ?0
+  - ?0
+  - ?1
+casillas: texto
+pistas:
+- es: Las que no aparecen en un estado valen 0.
+  en: Those that do not appear in a state are 0.
+explicacion:
+  es: Un 1 por cada orden escrita en el estado. Ver [[tabla-de-ordenes]].
+  en: A 1 for each order written in the state. See [[tabla-de-ordenes]].

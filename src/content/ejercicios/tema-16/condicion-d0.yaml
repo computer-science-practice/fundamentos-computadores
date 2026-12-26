@@ -1,0 +1,29 @@
+tipo: funcion
+dificultad: alta
+conceptos:
+- controlador
+- entradas-de-los-biestables
+enunciado:
+  es: El controlador de la media tiene E0 = 00, E1 = 01 y E2 = 10, con las entradas g (inicio) y u (ult).
+    ¿Cuál es la suma de productos mínima de D0? El código sobrante es indiferente.
+  en: The controller of the average has E0 = 00, E1 = 01 and E2 = 10, with inputs g (start) and u (last).
+    What is the minimum sum of products of D0? The unused code is a don't care.
+variables:
+- q1
+- q0
+- g
+- u
+solucion: q1'q0'g + q0u'
+forma: minima
+nombre: D0
+indiferentes:
+- 12
+- 13
+- 14
+- 15
+pistas:
+- es: 'D0 vale 1 cuando se va a E1: desde E0 o quedándose.'
+  en: 'D0 is 1 when it goes to E1: from E0 or by staying.'
+explicacion:
+  es: De E0 con g = 1 y de E1 con u = 0. Ver [[controlador]].
+  en: From E0 with g = 1 and from E1 with u = 0. See [[controlador]].

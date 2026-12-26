@@ -1,0 +1,11 @@
+tipo: circuito
+descripcion: "X y S se suman, y el resultado entra en el registro S, que tiene las órdenes borra y suma. Un contador C con las mismas órdenes va a un comparador con 3, que da la condición ult.|X and S are added, and the result goes into register S, which has the orders clear and add. A counter C with the same orders goes to a comparator with 3, which gives the condition last."
+piezas:
+  x: { tipo: entrada, nombre: X, en: [0, 0] }
+  s: { tipo: bloque, nombre: "+", izquierda: ['a:', 'b:'], derecha: ['q:'], en: [1, 0] }
+  r: { tipo: bloque, nombre: S, izquierda: ['e:'], derecha: ['s:'], abajo: ['b:=borra|clear', 'l:=suma|add'], reloj: true, ancho: 110, alto: 56, en: [2, 0] }
+  o: { tipo: salida, nombre: S, en: [3, 0.6] }
+  c: { tipo: bloque, nombre: "Contador C|Counter C", derecha: ['s:'], abajo: ['b:=borra|clear', 'l:=suma|add'], reloj: true, ancho: 110, alto: 56, en: [2, 5] }
+  k: { tipo: bloque, nombre: "= 3", izquierda: ['a:'], derecha: ['q:'], ancho: 60, en: [3, 5] }
+  u: { tipo: salida, nombre: "ult|last", en: [4, 5.6] }
+cables: [{ de: x, a: s.a, bits: 8 }, { de: s.q, a: r.e, bits: 10 }, { de: r.s, a: o, bits: 10 }, { de: r.s, a: s.b }, { de: c.s, a: k.a, bits: 2 }, { de: k.q, a: u }]

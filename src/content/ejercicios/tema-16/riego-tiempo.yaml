@@ -1,0 +1,128 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'El riego, con un contador de 3 bits, T, que mide los tiempos; r abre el agua.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | T ← 0 |
+
+    | inc | T ← T + 1 |
+
+
+    Completa la ejecución.'
+  en: 'The watering, with a 3-bit counter, T, that measures the times; r turns on the water.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | T ← 0 |
+
+    | inc | T ← T + 1 |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+      E1:
+        salida: r inc
+      E2:
+        salida: clr
+      E3:
+        salida: inc
+    arcos:
+    - de: E0
+      a: E1
+      si: s
+    - de: E0
+      a: E0
+      si: s'
+    - de: E1
+      a: E2
+      si: T = 2
+    - de: E1
+      a: E1
+      si: T ≠ 2
+    - de: E2
+      a: E3
+    - de: E3
+      a: E0
+      si: T = 1
+    - de: E3
+      a: E3
+      si: T ≠ 1
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+filas:
+- - s
+  - '0'
+  - '1'
+  - '1'
+  - '1'
+  - '0'
+  - '0'
+  - '0'
+  - '1'
+  - '1'
+- - es: Estado
+    en: State
+  - E0
+  - ?E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E3
+  - ?E0
+- - T
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?2
+  - ?3
+  - ?0
+  - ?1
+  - ?2
+- - r
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+  - ?0
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: Riega tres ciclos y descansa otros tres. Ver [[seguir-la-ejecucion]].
+  en: It waters for three cycles and rests for another three. See [[seguir-la-ejecucion]].

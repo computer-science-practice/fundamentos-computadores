@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- compartir-un-bloque
+enunciado:
+  es: ¿Qué hace falta delante de un sumador que se usa para dos operaciones distintas?
+  en: What is needed in front of an adder used for two different operations?
+opciones:
+- texto:
+    es: Un reloj más rápido
+    en: A faster clock
+  porque:
+    es: Se usan en ciclos distintos.
+    en: They are used in different cycles.
+- texto:
+    es: Un contador
+    en: A counter
+  porque:
+    es: No hace falta contar.
+    en: There is nothing to count.
+- texto:
+    es: Multiplexores
+    en: Multiplexers
+  correcta: true
+  porque:
+    es: Eligen qué números entran.
+    en: They choose which numbers go in.
+- texto:
+    es: Otro sumador
+    en: Another adder
+  porque:
+    es: Justo eso es lo que se ahorra.
+    en: That is just what is saved.
+pistas:
+- es: En cada momento entra una pareja distinta.
+  en: A different pair goes in at each moment.
+explicacion:
+  es: Ver [[compartir-un-bloque]].
+  en: See [[compartir-un-bloque]].

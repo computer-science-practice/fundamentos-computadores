@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- camino-de-datos
+- multiplexor-de-buses
+enunciado:
+  es: Un registro R se carga unas veces con X, otras con S y otras con 0. ¿Qué hay delante de él?
+  en: A register R is sometimes loaded with X, sometimes with S and sometimes with 0. What is in front
+    of it?
+opciones:
+- texto:
+    es: Un multiplexor de buses
+    en: A bus multiplexer
+  correcta: true
+  porque:
+    es: Su selección es una orden.
+    en: Its selection is an order.
+- texto:
+    es: Un descodificador
+    en: A decoder
+  porque:
+    es: Enciende una salida; no elige un dato.
+    en: It switches on an output; it does not choose data.
+- texto:
+    es: Un comparador
+    en: A comparator
+  porque:
+    es: Compara, no elige.
+    en: It compares, it does not choose.
+- texto:
+    es: Tres registros
+    en: Three registers
+  porque:
+    es: Solo hay que guardar uno.
+    en: Only one has to be stored.
+pistas:
+- es: De varios datos, uno.
+  en: Out of several pieces of data, one.
+explicacion:
+  es: Ver [[camino-de-datos]].
+  en: See [[camino-de-datos]].

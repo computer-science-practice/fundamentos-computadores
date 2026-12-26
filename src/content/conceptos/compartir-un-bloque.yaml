@@ -1,0 +1,9 @@
+nombre: { es: "Compartir un bloque", en: "Sharing a block" }
+tipo: metodo
+definicion:
+  es: "Usar el mismo sumador para operaciones de estados distintos, con multiplexores delante que elige el controlador."
+  en: "Using the same adder for operations in different states, with multiplexers in front that the controller selects."
+relacionados: [multiplexor-de-buses, ordenes]
+errores:
+  - es: "Querer usarlo dos veces en el mismo ciclo."
+    en: "Trying to use it twice in the same cycle."

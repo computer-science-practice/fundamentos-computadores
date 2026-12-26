@@ -1,0 +1,102 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito multiplica A por B sumando A, B veces.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    A = 25. Completa la ejecución.'
+  en: 'A circuit multiplies A by B by adding A, B times.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    A = 25. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: add
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E3
+      si: B = 0
+    - de: E1
+      a: E2
+      si: B ≠ 0
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - P
+  - '7'
+  - ?0
+  - ?0
+  - ?25
+  - ?25
+  - ?50
+  - ?50
+- - B
+  - '2'
+  - ?2
+  - ?2
+  - ?1
+  - ?1
+  - ?0
+  - ?0
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 25 × 2 = 50. Ver [[seguir-la-ejecucion]].
+  en: 25 × 2 = 50. See [[seguir-la-ejecucion]].

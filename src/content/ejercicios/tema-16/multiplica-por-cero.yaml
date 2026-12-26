@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condicion-con-el-valor-de-antes
+enunciado:
+  es: 'Una versión rápida multiplica así: en E1 hace P ← P + A y B ← B − 1, y sale si B = 1. ¿Con qué
+    B falla?'
+  en: 'A fast version multiplies like this: in E1 it does P ← P + A and B ← B − 1, and leaves if B = 1.
+    For which B does it fail?'
+opciones:
+- texto:
+    es: Con B = 255
+    en: With B = 255
+  porque:
+    es: Tarda, pero acaba bien.
+    en: It takes long, but ends well.
+- texto:
+    es: Con B = 0
+    en: With B = 0
+  correcta: true
+  porque:
+    es: Suma una vez, B pasa a 255 y sigue 255 veces más.
+    en: It adds once, B becomes 255 and it goes on 255 more times.
+- texto:
+    es: Con B = 1
+    en: With B = 1
+  porque:
+    es: 'Suma una vez y sale: bien.'
+    en: 'It adds once and leaves: fine.'
+- texto:
+    es: Con ninguno
+    en: With none
+  porque:
+    es: Prueba el caso en que no hay que sumar nada.
+    en: Try the case in which nothing should be added.
+pistas:
+- es: Prueba los casos extremos.
+  en: Try the extreme cases.
+explicacion:
+  es: Ver [[condicion-con-el-valor-de-antes]].
+  en: See [[condicion-con-el-valor-de-antes]].

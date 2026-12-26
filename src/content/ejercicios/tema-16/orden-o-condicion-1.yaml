@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenes
+enunciado:
+  es: '"load = 1" para un registro, ¿qué es?'
+  en: '"load = 1" for a register, what is it?'
+opciones:
+- texto:
+    es: Una orden
+    en: An order
+  correcta: true
+  porque:
+    es: Va del controlador al camino de datos.
+    en: It goes from the controller to the datapath.
+- texto:
+    es: Un estado
+    en: A state
+  porque:
+    es: El estado está dentro del controlador.
+    en: The state is inside the controller.
+- texto:
+    es: Un dato
+    en: A piece of data
+  porque:
+    es: Los datos son los números que se guardan.
+    en: Data are the numbers that are stored.
+- texto:
+    es: Una condición
+    en: A condition
+  porque:
+    es: Las condiciones van al revés.
+    en: Conditions go the other way.
+pistas:
+- es: ¿Quién la manda?
+  en: Who sends it?
+explicacion:
+  es: Ver [[ordenes]].
+  en: See [[ordenes]].

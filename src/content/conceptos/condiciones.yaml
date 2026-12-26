@@ -1,0 +1,7 @@
+nombre: { es: "Condiciones", en: "Conditions" }
+tipo: definicion
+definicion:
+  es: "Bits que el camino de datos devuelve al controlador para que decida, como \"C = 3\" o \"A > B\"."
+  en: "Bits that the datapath returns to the controller so that it can decide, such as \"C = 3\" or \"A > B\"."
+alias: { es: ["señales de estado"], en: ["status signals"] }
+relacionados: [ordenes, comparador]

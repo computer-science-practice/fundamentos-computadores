@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- controlador
+- tabla-de-ordenes
+- maquina-con-rom
+enunciado:
+  es: Este controlador se hace con una ROM, con E0 = 00, E1 = 01, E2 = 10 y E3 = 11. La dirección es q1
+    q0 u (B = 0) y la palabra, D1 D0 ini add ok. Escribe su contenido en hexadecimal.
+  en: This controller is made with a ROM, with E0 = 00, E1 = 01, E2 = 10 and E3 = 11. The address is q1
+    q0 u (B = 0) and the word, D1 D0 ini add ok. Write its contents in hexadecimal.
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: add
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E3
+      si: B = 0
+    - de: E1
+      a: E2
+      si: B ≠ 0
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+columnas:
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+- es: Dirección
+  en: Address
+- es: Palabra
+  en: Word
+filas:
+- - '000'
+  - ?0C
+  - '100'
+  - ?0A
+- - '001'
+  - ?0C
+  - '101'
+  - ?0A
+- - '010'
+  - ?10
+  - '110'
+  - ?19
+- - '011'
+  - ?18
+  - '111'
+  - ?19
+casillas:
+- texto
+- hex
+- texto
+- hex
+pistas:
+- es: 'Las palabras tienen 5 bits: dos cifras hexadecimales.'
+  en: 'Words have 5 bits: two hexadecimal digits.'
+explicacion:
+  es: 'En binario: 01100, 01100, 10000, 11000, 01010, 01010, 11001, 11001. Ver [[controlador]].'
+  en: 'In binary: 01100, 01100, 10000, 11000, 01010, 01010, 11001, 11001. See [[controlador]].'

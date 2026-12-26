@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- camino-de-la-media
+enunciado:
+  es: ¿Cuántos bits necesita el registro que suma 16 números de 8 bits sin signo?
+  en: How many bits does the register that adds 16 unsigned 8-bit numbers need?
+base: 10
+solucion: '12'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 16 es 2⁴.
+  en: 16 is 2⁴.
+explicacion:
+  es: 16 × 255 = 4080, que cabe en 12 bits. Ver [[camino-de-la-media]].
+  en: 16 × 255 = 4080, which fits in 12 bits. See [[camino-de-la-media]].

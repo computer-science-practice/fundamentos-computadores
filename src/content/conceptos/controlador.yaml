@@ -1,0 +1,7 @@
+nombre: { es: "Controlador", en: "Controller" }
+tipo: definicion
+definicion:
+  es: "Máquina de estados que en cada ciclo dice al camino de datos qué tiene que hacer."
+  en: "State machine that tells the datapath what to do in each cycle."
+alias: { es: ["unidad de control"], en: ["control unit"] }
+relacionados: [camino-de-datos, maquina-de-estados]

@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito suma varios datos, X, uno por ciclo.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | S ← 0; C ← 0 |
+
+    | add | S ← S + X; C ← C + 1 |
+
+
+    Con go = 1 en el ciclo 1, ¿en qué ciclo está ok a 1?'
+  en: 'A circuit adds several pieces of data, X, one per cycle.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | S ← 0; C ← 0 |
+
+    | add | S ← S + X; C ← C + 1 |
+
+
+    With go = 1 in cycle 1, in which cycle is ok at 1?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+      si: go
+    - de: E0
+      a: E0
+      si: go'
+    - de: E1
+      a: E2
+      si: C = 15
+    - de: E1
+      a: E1
+      si: C ≠ 15
+    - de: E2
+      a: E0
+base: 10
+solucion: '18'
+pistas:
+- es: ¿Cuántas veces se suma?
+  en: How many times does it add?
+explicacion:
+  es: E0 en el 1, dieciséis ciclos en E1 y E2 en el 18. Ver [[seguir-la-ejecucion]].
+  en: E0 in 1, sixteen cycles in E1 and E2 in 18. See [[seguir-la-ejecucion]].

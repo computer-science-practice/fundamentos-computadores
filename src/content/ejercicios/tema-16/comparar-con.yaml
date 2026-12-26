@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- condicion-con-el-valor-de-antes
+- contador
+enunciado:
+  es: Un estado suma un dato y cuenta en cada ciclo, y sale cuando se cumple C = n. C empieza en 0 y hay
+    que sumar 10 datos. ¿Cuánto vale n?
+  en: A state adds one piece of data and counts in each cycle, and it leaves when C = n holds. C starts
+    at 0 and 10 pieces of data must be added. What is n?
+base: 10
+solucion: '9'
+pistas:
+- es: La décima suma se hace en el ciclo en que se cumple.
+  en: The tenth addition is done in the cycle in which it holds.
+explicacion:
+  es: De 0 a 9 hay 10 ciclos. Ver [[condicion-con-el-valor-de-antes]].
+  en: From 0 to 9 there are 10 cycles. See [[condicion-con-el-valor-de-antes]].

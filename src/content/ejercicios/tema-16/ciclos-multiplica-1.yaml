@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito multiplica A por B sumando A, B veces.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    B = 5. Si está en E0 en el ciclo 1, ¿en qué ciclo llega a E3?'
+  en: 'A circuit multiplies A by B by adding A, B times.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    B = 5. If it is in E0 in cycle 1, in which cycle does it reach E3?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: add
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E3
+      si: B = 0
+    - de: E1
+      a: E2
+      si: B ≠ 0
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+base: 10
+solucion: '13'
+pistas:
+- es: Cuenta las veces que pasa por E1 y por E2.
+  en: Count how many times it goes through E1 and E2.
+explicacion:
+  es: Uno en E0, 6 en E1 y 5 en E2; el siguiente es 13. Ver [[seguir-la-ejecucion]].
+  en: One in E0, 6 in E1 and 5 in E2; the next one is 13. See [[seguir-la-ejecucion]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ordenes
+- seguir-la-ejecucion
+enunciado:
+  es: En el circuito de la media se olvida poner C a cero al empezar. ¿Qué pasa la primera vez, si al
+    encender C vale 2?
+  en: In the circuit of the average, C is not cleared at the start. What happens the first time, if C
+    is 2 when switched on?
+opciones:
+- texto:
+    es: Suma seis datos
+    en: It adds six pieces of data
+  porque:
+    es: Cuenta los que faltan hasta el 3, no los que sobran.
+    en: Count those left until 3, not those in excess.
+- texto:
+    es: Suma cuatro datos igualmente
+    en: It still adds four pieces of data
+  porque:
+    es: La cuenta no empieza en 0.
+    en: The count does not start at 0.
+- texto:
+    es: No sale nunca de E1
+    en: It never leaves E1
+  porque:
+    es: Pronto llega a 3.
+    en: It soon reaches 3.
+- texto:
+    es: Solo suma dos datos
+    en: It only adds two pieces of data
+  correcta: true
+  porque:
+    es: Con C = 2 y con C = 3.
+    en: With C = 2 and with C = 3.
+pistas:
+- es: Sale cuando C = 3.
+  en: It leaves when C = 3.
+explicacion:
+  es: Ver [[ordenes]].
+  en: See [[ordenes]].

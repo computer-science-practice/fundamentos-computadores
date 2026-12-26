@@ -1,0 +1,59 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-con-ordenes
+- condiciones
+enunciado:
+  es: El controlador está en E1 y C = 2. ¿A qué estado va?
+  en: The controller is in E1 and C = 2. Which state does it go to?
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+      si: go
+    - de: E0
+      a: E0
+      si: go'
+    - de: E1
+      a: E2
+      si: C = 3
+    - de: E1
+      a: E1
+      si: C ≠ 3
+    - de: E2
+      a: E0
+opciones:
+- texto:
+    es: E0
+    en: E0
+  porque:
+    es: La flecha que toca no lleva a E0.
+    en: The arrow to follow does not lead to E0.
+- texto:
+    es: E1
+    en: E1
+  correcta: true
+  porque:
+    es: Mira si se cumple C = 3.
+    en: Check whether C = 3 holds.
+- texto:
+    es: E2
+    en: E2
+  porque:
+    es: La flecha que toca no lleva a E2.
+    en: The arrow to follow does not lead to E2.
+pistas:
+- es: Mira la condición de cada flecha que sale.
+  en: Look at the condition on each outgoing arrow.
+explicacion:
+  es: E1 → E1. Ver [[grafo-con-ordenes]].
+  en: E1 → E1. See [[grafo-con-ordenes]].

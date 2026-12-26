@@ -33,3 +33,7 @@ binarios se pueden escribir con espacios o sin ellos, y una negación, como `a'`
 13. [Registros, contadores y memoria RAM](tema-13/) · [examen](tema-13/examen/)
 14. [Grafos de estados](tema-14/) · [examen](tema-14/examen/)
 15. [Del grafo al circuito](tema-15/) · [examen](tema-15/examen/)
+
+## De los circuitos al procesador
+
+16. [Controlador y camino de datos](tema-16/) · [examen](tema-16/examen/)

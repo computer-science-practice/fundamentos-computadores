@@ -1,0 +1,7 @@
+nombre: { es: "Camino de datos", en: "Datapath" }
+tipo: definicion
+definicion:
+  es: "Parte de un circuito que guarda los números y calcula con ellos: registros, sumadores, comparadores, multiplexores."
+  en: "Part of a circuit that stores the numbers and computes with them: registers, adders, comparators, multiplexers."
+alias: { es: ["ruta de datos"], en: ["data path"] }
+relacionados: [controlador, ordenes, condiciones]

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- grafo-con-ordenes
+enunciado:
+  es: Una orden no aparece en el estado E2. ¿Qué vale en él?
+  en: An order does not appear in state E2. What is its value there?
+opciones:
+- texto:
+    es: '0'
+    en: '0'
+  correcta: true
+  porque:
+    es: Solo se escriben las que valen 1.
+    en: Only those that are 1 are written.
+- texto:
+    es: Da igual, es indiferente
+    en: It does not matter, it is a don't care
+  porque:
+    es: Una carga a 1 por error estropearía un registro.
+    en: A load at 1 by mistake would spoil a register.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Entonces estaría escrita.
+    en: Then it would be written.
+- texto:
+    es: Lo que valiera en el estado anterior
+    en: What it was in the previous state
+  porque:
+    es: 'El controlador es combinacional en la salida: no la recuerda.'
+    en: 'The output of the controller is combinational: it does not remember it.'
+pistas:
+- es: Se escriben las que se dan.
+  en: The ones given are written.
+explicacion:
+  es: Ver [[grafo-con-ordenes]].
+  en: See [[grafo-con-ordenes]].

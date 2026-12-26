@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- grafo-con-ordenes
+enunciado:
+  es: En el estado final, E3, la única flecha vuelve a E3. ¿Cómo se usa otra vez el circuito?
+  en: In the final state, E3, the only arrow goes back to E3. How is the circuit used again?
+opciones:
+- texto:
+    es: Cambiando los datos
+    en: By changing the data
+  porque:
+    es: No hay ninguna condición que los mire.
+    en: No condition looks at them.
+- texto:
+    es: Con la puesta a cero
+    en: With the reset
+  correcta: true
+  porque:
+    es: Lo lleva al estado inicial.
+    en: It takes it to the initial state.
+- texto:
+    es: No se puede
+    en: It cannot be done
+  porque:
+    es: Todo circuito con estados tiene puesta a cero.
+    en: Every circuit with states has a reset.
+- texto:
+    es: Esperando unos ciclos
+    en: By waiting a few cycles
+  porque:
+    es: El lazo no se acaba nunca.
+    en: The loop never ends.
+pistas:
+- es: ¿Qué lleva siempre al estado inicial?
+  en: What always leads to the initial state?
+explicacion:
+  es: Ver [[grafo-con-ordenes]].
+  en: See [[grafo-con-ordenes]].

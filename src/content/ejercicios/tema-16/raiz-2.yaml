@@ -1,0 +1,62 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- condicion-con-el-valor-de-antes
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito busca la raíz cuadrada de X probando números. T × T lo calcula un multiplicador.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | load | T ← 1 |
+
+    | inc | T ← T + 1 |
+
+
+    Con X = 30, ¿cuánto vale T al llegar a E2?'
+  en: 'This circuit looks for the square root of X by trying numbers. A multiplier works out T × T.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | load | T ← 1 |
+
+    | inc | T ← T + 1 |
+
+
+    With X = 30, what is T on reaching E2?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: load
+      E1:
+        salida: inc
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E1
+      si: X ≥ T × T
+    - de: E1
+      a: E2
+      si: X < T × T
+    - de: E2
+      a: E2
+base: 10
+solucion: '7'
+pistas:
+- es: T se aumenta también en el ciclo en que la pregunta falla.
+  en: T is also increased in the cycle in which the question fails.
+explicacion:
+  es: 'Sale cuando T × T > 30, con T = 6, y en ese ciclo aún suma 1: la raíz es T − 2. Ver [[condicion-con-el-valor-de-antes]].'
+  en: 'It leaves when T × T > 30, with T = 6, and in that cycle it still adds 1: the root is T − 2. See
+    [[condicion-con-el-valor-de-antes]].'

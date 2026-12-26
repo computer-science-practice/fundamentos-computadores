@@ -1,0 +1,6 @@
+nombre: { es: "Tabla de órdenes", en: "Order table" }
+tipo: definicion
+definicion:
+  es: "Una fila por estado con el valor de cada orden; es la función de salida del controlador."
+  en: "One row per state with the value of each order; it is the output function of the controller."
+relacionados: [ordenes, tabla-de-estados, maquina-con-rom]

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+- disenar-las-dos-mitades
+enunciado:
+  es: El circuito del máximo común divisor resta el menor del mayor. ¿Con qué pareja tarda más?
+  en: The greatest common divisor circuit subtracts the smaller from the larger. Which pair takes longest?
+opciones:
+- texto:
+    es: A = 200 y B = 150
+    en: A = 200 and B = 150
+  porque:
+    es: 'Tres restas: 50 y 150, 50 y 100, 50 y 50.'
+    en: 'Three subtractions: 50 and 150, 50 and 100, 50 and 50.'
+- texto:
+    es: A = 200 y B = 100
+    en: A = 200 and B = 100
+  porque:
+    es: Una resta.
+    en: One subtraction.
+- texto:
+    es: A = 200 y B = 200
+    en: A = 200 and B = 200
+  porque:
+    es: 'Ya son iguales: ninguna resta.'
+    en: 'They are already equal: no subtraction.'
+- texto:
+    es: A = 200 y B = 1
+    en: A = 200 and B = 1
+  correcta: true
+  porque:
+    es: Resta 199 veces.
+    en: It subtracts 199 times.
+pistas:
+- es: Cuenta las restas de cada una.
+  en: Count the subtractions in each one.
+explicacion:
+  es: Los ciclos dependen de los datos. Ver [[seguir-la-ejecucion]].
+  en: The cycles depend on the data. See [[seguir-la-ejecucion]].

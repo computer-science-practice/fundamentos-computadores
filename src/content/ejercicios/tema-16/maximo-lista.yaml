@@ -1,0 +1,138 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Una RAM V guarda 5, 9, 4 y 12 desde la dirección 0. Este circuito busca el mayor y lo deja en G.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | I ← 0; G ← 0 |
+
+    | load | G ← V[I] |
+
+    | inc | I ← I + 1 |
+
+
+    Completa los nueve primeros ciclos.'
+  en: 'A RAM V stores 5, 9, 4 and 12 from address 0. This circuit looks for the greatest and leaves it
+    in G.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | I ← 0; G ← 0 |
+
+    | load | G ← V[I] |
+
+    | inc | I ← I + 1 |
+
+
+    Complete the first nine cycles.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+        en:
+        - 0
+        - 0
+      E1:
+        salida: —
+        en:
+        - 0.9
+        - 0
+      E2:
+        salida: load
+        en:
+        - 1.9
+        - -0.8
+      E3:
+        salida: inc
+        en:
+        - 1.9
+        - 0.9
+      E4:
+        salida: ok
+        en:
+        - 2.8
+        - 0.9
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: V[I] > G
+    - de: E1
+      a: E3
+      si: V[I] ≤ G
+    - de: E2
+      a: E3
+    - de: E3
+      a: E4
+      si: I = 3
+    - de: E3
+      a: E1
+      si: I ≠ 3
+    - de: E4
+      a: E4
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E1
+  - ?E3
+- - I
+  - '0'
+  - ?0
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+- - G
+  - '0'
+  - ?0
+  - ?0
+  - ?5
+  - ?5
+  - ?5
+  - ?9
+  - ?9
+  - ?9
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: G solo cambia si aparece uno mayor. Ver [[seguir-la-ejecucion]].
+  en: G only changes if a greater one appears. See [[seguir-la-ejecucion]].

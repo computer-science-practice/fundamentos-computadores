@@ -1,0 +1,96 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito cuenta cuántos unos tiene N en binario. N & 1 es su último bit, y N ≫ 1, N desplazado
+    un bit a la derecha.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | K ← 0 |
+
+    | cnt | K ← K + (N&1); N ← N ≫ 1 |
+
+
+    Completa la ejecución.'
+  en: 'This circuit counts how many ones N has in binary. N & 1 is its last bit, and N ≫ 1, N shifted
+    one bit to the right.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | K ← 0 |
+
+    | cnt | K ← K + (N&1); N ← N ≫ 1 |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: cnt
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: N ≤ 1
+    - de: E1
+      a: E1
+      si: N > 1
+    - de: E2
+      a: E2
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - N
+  - '13'
+  - ?13
+  - ?6
+  - ?3
+  - ?1
+  - ?0
+- - K
+  - '0'
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?3
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: '13 = 1101₂: 3 unos. Ver [[seguir-la-ejecucion]].'
+  en: '13 = 1101₂: 3 ones. See [[seguir-la-ejecucion]].'

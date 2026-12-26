@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito divide R entre D restando.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    Con R = 40 y D = 9, ¿cuántos ciclos pasa en E1?'
+  en: 'A circuit divides R by D by subtracting.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    With R = 40 and D = 9, how many cycles does it spend in E1?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: sub
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: R ≥ D
+    - de: E1
+      a: E3
+      si: R < D
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+base: 10
+solucion: '5'
+pistas:
+- es: Una pregunta por resta, más la que dice que no.
+  en: One question per subtraction, plus the one that says no.
+explicacion:
+  es: '4 veces se cumple y una no: 5. Ver [[seguir-la-ejecucion]].'
+  en: 'It holds 4 times and once it does not: 5. See [[seguir-la-ejecucion]].'

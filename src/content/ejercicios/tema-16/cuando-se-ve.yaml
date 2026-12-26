@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: En el ciclo 7 el estado da la orden de sumar. ¿En qué ciclo se ve la suma en el registro?
+  en: In cycle 7 the state gives the order to add. In which cycle is the sum seen in the register?
+base: 10
+solucion: '8'
+pistas:
+- es: El registro guarda en el flanco que termina el ciclo.
+  en: The register stores at the edge that ends the cycle.
+explicacion:
+  es: Ver [[seguir-la-ejecucion]].
+  en: See [[seguir-la-ejecucion]].

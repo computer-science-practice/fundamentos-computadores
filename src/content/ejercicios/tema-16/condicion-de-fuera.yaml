@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condiciones
+enunciado:
+  es: El botón de inicio llega de fuera, no del camino de datos. ¿Puede usarlo el controlador para elegir
+    flecha?
+  en: The start button comes from outside, not from the datapath. Can the controller use it to choose
+    an arrow?
+opciones:
+- texto:
+    es: 'No: solo mira los registros'
+    en: 'No: it only looks at the registers'
+  porque:
+    es: 'No los ve: ve condiciones y entradas.'
+    en: 'It does not see them: it sees conditions and inputs.'
+- texto:
+    es: 'Sí: es una entrada más'
+    en: 'Yes: it is one more input'
+  correcta: true
+  porque:
+    es: Como inicio en el ejemplo de la media.
+    en: Like start in the example of the average.
+- texto:
+    es: Solo en un grafo de Mealy
+    en: Only in a Mealy graph
+  porque:
+    es: En los dos modelos las flechas dependen de las entradas.
+    en: In both models arrows depend on the inputs.
+- texto:
+    es: Solo si pasa antes por el sumador
+    en: Only if it goes through the adder first
+  porque:
+    es: No hay nada que sumar.
+    en: There is nothing to add.
+pistas:
+- es: ¿Qué hace que se salga de E0 en la media?
+  en: What makes it leave E0 in the average?
+explicacion:
+  es: Ver [[condiciones]].
+  en: See [[condiciones]].

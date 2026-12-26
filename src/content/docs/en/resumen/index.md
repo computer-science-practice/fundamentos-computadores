@@ -34,7 +34,7 @@ A condensed version of each topic, for revision.
 
 ## From circuits to the processor
 
-16. Controller and datapath
+16. [Controller and datapath](tema-16/)
 17. Algorithms turned into circuits
 
 ## The computer

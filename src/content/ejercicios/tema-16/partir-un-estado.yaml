@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- compartir-un-bloque
+- periodo-minimo
+enunciado:
+  es: Un estado hace R ← A + B + C con dos sumadores seguidos y obliga a un reloj lento. ¿Qué se gana
+    partiéndolo en dos estados, con una suma en cada uno?
+  en: A state does R ← A + B + C with two adders in a row and forces a slow clock. What is gained by splitting
+    it into two states, with one addition in each?
+opciones:
+- texto:
+    es: 'Nada: el trabajo es el mismo'
+    en: 'Nothing: the work is the same'
+  porque:
+    es: El reloj de todos los demás estados mejora.
+    en: The clock of all the other states improves.
+- texto:
+    es: Un reloj más rápido y un sumador menos
+    en: A faster clock and one adder fewer
+  correcta: true
+  porque:
+    es: A cambio, esa operación tarda dos ciclos.
+    en: In exchange, that operation takes two cycles.
+- texto:
+    es: Un ciclo menos y un sumador menos
+    en: One cycle fewer and one adder fewer
+  porque:
+    es: Tarda un ciclo más.
+    en: It takes one cycle more.
+- texto:
+    es: Un registro menos y un estado menos
+    en: One register fewer and one state fewer
+  porque:
+    es: Hay un estado más.
+    en: There is one state more.
+pistas:
+- es: ¿Qué camino marcaba el periodo?
+  en: Which path set the period?
+explicacion:
+  es: Ver [[compartir-un-bloque]].
+  en: See [[compartir-un-bloque]].

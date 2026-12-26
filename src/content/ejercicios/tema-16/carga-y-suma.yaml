@@ -1,0 +1,106 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Los dos números llegan por X, uno detrás de otro.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | la | A ← X |
+
+    | lb | B ← X |
+
+    | add | S ← A + B |
+
+
+    Completa la ejecución.'
+  en: 'Both numbers arrive through X, one after the other.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | la | A ← X |
+
+    | lb | B ← X |
+
+    | add | S ← A + B |
+
+
+    Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: la
+      E1:
+        salida: lb
+      E2:
+        salida: add
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+    - de: E2
+      a: E3
+    - de: E3
+      a: E0
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+filas:
+- - X
+  - '13'
+  - '29'
+  - '50'
+  - '4'
+  - '8'
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E3
+  - ?E0
+- - A
+  - '0'
+  - ?13
+  - ?13
+  - ?13
+  - ?13
+- - B
+  - '0'
+  - ?0
+  - ?29
+  - ?29
+  - ?29
+- - S
+  - '0'
+  - ?0
+  - ?0
+  - ?42
+  - ?42
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 13 + 29 = 42. Ver [[seguir-la-ejecucion]].
+  en: 13 + 29 = 42. See [[seguir-la-ejecucion]].

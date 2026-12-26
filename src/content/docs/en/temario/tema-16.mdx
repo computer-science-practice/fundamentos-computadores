@@ -1,0 +1,125 @@
+---
+title: 'Topic 16. Controller and datapath'
+description: 'Splitting the work: a datapath with registers and adders that computes, and a controller that tells it what to do in each cycle.'
+sidebar:
+  label: '16. Controller and datapath'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+To get the average of four temperatures you have to add and count. With a pure state graph, one state would be needed for each possible sum: thousands. The solution is to split the work between two circuits.
+
+## Two halves
+
+<Explica concepto="camino-de-datos">
+
+The **datapath** stores the numbers and computes with them: registers, counters, adders, comparators, multiplexers… It knows how to perform operations, but not when.
+
+</Explica>
+
+<Explica concepto="controlador">
+
+The **controller** is a small state machine that decides **what is done in each cycle**. It does not see the numbers, only a few bits.
+
+<Diagrama nombre="tema-16/dos-mitades" />
+
+</Explica>
+
+<Explica concepto="ordenes">
+
+**Orders** (or control signals) go from the controller to the datapath: the load of a register, the reset of a counter, the selection of a multiplexer. They are bits that are 1 or 0 in each state.
+
+</Explica>
+
+<Explica concepto="condiciones">
+
+**Conditions** (or status signals) go the other way: the datapath reports something needed to decide, such as "the counter has reached 3" or "A is greater than B". They are the inputs of the controller, together with those coming from outside.
+
+</Explica>
+
+## The average of four temperatures
+
+<Explica concepto="grafo-con-ordenes">
+
+In the **graph of the controller**, the orders that are 1 are written inside each state; those not shown are 0. Conditions go on the arrows: "last" is "if last = 1" and "last'", "if last = 0".
+
+<Diagrama nombre="tema-16/media" />
+
+- **clear**: S ← 0 and C ← 0.
+- **add**: S ← S + X and C ← C + 1.
+- **done**: signals that S is ready.
+- The condition **last** is 1 when C = 3.
+
+With three states, any four numbers are added. The value of S is not in the graph: it is in a register.
+
+</Explica>
+
+<Explica concepto="camino-de-la-media">
+
+Its datapath is the accumulator from topic 13, with a 2-bit counter and a comparator:
+
+<Diagrama nombre="tema-16/camino-media" />
+
+The sum of four 8-bit numbers needs 10. And dividing by 4 is dropping the two least significant bits: it does not cost a single gate.
+
+</Explica>
+
+<Explica concepto="seguir-la-ejecucion">
+
+It is followed like an ordinary graph, adding one row per register. The orders of a state are carried out **at the edge that ends it**, so their effects are seen in the next cycle:
+
+| Cycle | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| start | 1 | 0 | 0 | 0 | 0 | 0 |
+| X | 9 | 20 | 22 | 21 | 25 | 3 |
+| State | E0 | E1 | E1 | E1 | E1 | E2 |
+| S | 0 | 0 | 20 | 42 | 63 | 88 |
+| C | 0 | 0 | 1 | 2 | 3 | 0 |
+
+In cycle 5, C = 3: the last piece of data is added and it moves to E2. There S = 88 and the average is 22. C is back to 0 because it has 2 bits.
+
+</Explica>
+
+<Explica concepto="condicion-con-el-valor-de-antes">
+
+The condition is looked at **during** the cycle, with what the registers hold **before** the edge. This is the most common mistake in these circuits: that is why it is compared with 3, and not with 4, to add four pieces of data. When C = 3, the fourth addition is being done in that same cycle.
+
+</Explica>
+
+## Building it
+
+<Explica concepto="tabla-de-ordenes">
+
+The **order table** says what each one is in each state. It is the output of the controller, which is a Moore machine:
+
+| State | clear | add | done |
+|---|---|---|---|
+| E0 | 1 | 0 | 0 |
+| E1 | 0 | 1 | 0 |
+| E2 | 0 | 0 | 1 |
+
+With it and the graph, the controller is built like any machine in topic 15: with gates or with a ROM.
+
+</Explica>
+
+<Explica concepto="compartir-un-bloque">
+
+If two operations are done in **different states**, they can use the same adder: a **multiplexer** in front chooses what goes in, and its selection is one more order. If they are done in the **same cycle**, two adders are needed. It is the usual choice: less circuit or fewer cycles.
+
+</Explica>
+
+<Explica concepto="disenar-las-dos-mitades">
+
+1. Write what has to be **stored**: one register for each thing.
+2. Write which **operations** are done with each one, using arrows. The blocks and the orders come from there.
+3. Write what has to be **asked**: those are the conditions.
+4. Draw the graph of the controller and its order table.
+5. **Test it** with a short case, cycle by cycle.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 16](../../ejercicios/tema-16/), each statement says what each order does, and a dash (—) in a state means that none is given. Registers have 8 bits and numbers are in decimal unless stated otherwise.

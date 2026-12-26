@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+- condicion-con-el-valor-de-antes
+enunciado:
+  es: En E1 se ordena A ← A − B, y en su flecha se pregunta A = 0. ¿Con qué A se decide?
+  en: In E1, A ← A − B is ordered, and its arrow asks A = 0. Which A is used to decide?
+opciones:
+- texto:
+    es: Con las dos
+    en: Both
+  porque:
+    es: En un ciclo un registro tiene un solo valor.
+    en: A register has a single value in one cycle.
+- texto:
+    es: Con la de después de restar
+    en: The one after subtracting
+  porque:
+    es: Todavía no está guardada.
+    en: It is not stored yet.
+- texto:
+    es: Con la de antes de restar
+    en: The one before subtracting
+  correcta: true
+  porque:
+    es: El registro cambia en el flanco, al acabar el ciclo.
+    en: The register changes at the edge, when the cycle ends.
+- texto:
+    es: Con la del ciclo 1
+    en: The one in cycle 1
+  porque:
+    es: Se mira en cada ciclo.
+    en: It is looked at in each cycle.
+pistas:
+- es: ¿Qué tiene A durante el ciclo?
+  en: What does A hold during the cycle?
+explicacion:
+  es: Ver [[condicion-con-el-valor-de-antes]].
+  en: See [[condicion-con-el-valor-de-antes]].

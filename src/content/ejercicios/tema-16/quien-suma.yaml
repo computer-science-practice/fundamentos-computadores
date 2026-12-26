@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- camino-de-datos
+enunciado:
+  es: ¿Qué parte del circuito hace las sumas?
+  en: Which part of the circuit does the additions?
+opciones:
+- texto:
+    es: El comparador
+    en: The comparator
+  porque:
+    es: Compara, y además es parte del camino de datos.
+    en: It compares, and it is also part of the datapath.
+- texto:
+    es: El camino de datos
+    en: The datapath
+  correcta: true
+  porque:
+    es: Tiene los sumadores y los registros.
+    en: It has the adders and the registers.
+- texto:
+    es: El reloj
+    en: The clock
+  porque:
+    es: Solo marca los flancos.
+    en: It only marks the edges.
+- texto:
+    es: El controlador
+    en: The controller
+  porque:
+    es: Solo dice cuándo sumar.
+    en: It only says when to add.
+pistas:
+- es: ¿Quién ve los números?
+  en: Which one sees the numbers?
+explicacion:
+  es: Ver [[camino-de-datos]].
+  en: See [[camino-de-datos]].

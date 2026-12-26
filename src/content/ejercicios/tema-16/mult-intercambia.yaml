@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disenar-las-dos-mitades
+enunciado:
+  es: Un circuito multiplica sumando A tantas veces como diga B. ¿Cómo tardará menos en hacer 3 × 200?
+  en: A circuit multiplies by adding A as many times as B says. How will it take less time to do 3 × 200?
+opciones:
+- texto:
+    es: Con A = 0 y B = 600
+    en: With A = 0 and B = 600
+  porque:
+    es: Eso da 0.
+    en: That gives 0.
+- texto:
+    es: Con A = 3 y B = 200
+    en: With A = 3 and B = 200
+  porque:
+    es: Son doscientas sumas.
+    en: That is two hundred additions.
+- texto:
+    es: 'Da igual: el producto es el mismo'
+    en: 'It does not matter: the product is the same'
+  porque:
+    es: El resultado sí; los ciclos, no.
+    en: The result is; the cycles are not.
+- texto:
+    es: Con A = 200 y B = 3
+    en: With A = 200 and B = 3
+  correcta: true
+  porque:
+    es: Tres sumas en vez de doscientas.
+    en: Three additions instead of two hundred.
+pistas:
+- es: Las vueltas dependen de B.
+  en: The rounds depend on B.
+explicacion:
+  es: Comparar antes y cambiarlos cuesta un ciclo y puede ahorrar muchos. Ver [[disenar-las-dos-mitades]].
+  en: Comparing first and swapping them costs one cycle and may save many. See [[disenar-las-dos-mitades]].

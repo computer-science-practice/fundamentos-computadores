@@ -1,0 +1,102 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito divide R entre D restando. Q es el cociente y en R queda el resto.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    D = 14. Completa la ejecución.'
+  en: 'A circuit divides R by D by subtracting. Q is the quotient and the remainder is left in R.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    D = 14. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: sub
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: R ≥ D
+    - de: E1
+      a: E3
+      si: R < D
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - R
+  - '30'
+  - ?30
+  - ?30
+  - ?16
+  - ?16
+  - ?2
+  - ?2
+- - Q
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 30 = 14 × 2 + 2. Ver [[seguir-la-ejecucion]].
+  en: 30 = 14 × 2 + 2. See [[seguir-la-ejecucion]].

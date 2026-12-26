@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- camino-de-la-media
+enunciado:
+  es: ¿Cómo se divide entre 8 la suma de ocho temperaturas sin gastar puertas?
+  en: How is the sum of eight temperatures divided by 8 without spending gates?
+opciones:
+- texto:
+    es: Restando 8 una y otra vez
+    en: By subtracting 8 again and again
+  porque:
+    es: Funciona, pero hace falta un restador y muchos ciclos.
+    en: It works, but it takes a subtractor and many cycles.
+- texto:
+    es: Quitando los ocho bits de menos peso
+    en: By dropping the eight least significant bits
+  porque:
+    es: Eso divide entre 256.
+    en: That divides by 256.
+- texto:
+    es: Quitando los tres bits de menos peso
+    en: By dropping the three least significant bits
+  correcta: true
+  porque:
+    es: Cada uno que se quita divide entre 2.
+    en: Each one dropped divides by 2.
+- texto:
+    es: Con un sumador más
+    en: With one more adder
+  porque:
+    es: Basta con no conectar unos cables.
+    en: It is enough to leave some wires unconnected.
+pistas:
+- es: 8 es una potencia de 2.
+  en: 8 is a power of 2.
+explicacion:
+  es: Ver [[camino-de-la-media]].
+  en: See [[camino-de-la-media]].

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condiciones
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito divide restando: mientras R ≥ D, hace R ← R − D y Q ← Q + 1. ¿Qué pasa si D = 0?'
+  en: 'A circuit divides by subtracting: while R ≥ D, it does R ← R − D and Q ← Q + 1. What happens if
+    D = 0?'
+opciones:
+- texto:
+    es: Da el cociente correcto
+    en: It gives the correct quotient
+  porque:
+    es: Entre 0 no se puede dividir.
+    en: You cannot divide by 0.
+- texto:
+    es: Se para al desbordarse Q
+    en: It stops when Q overflows
+  porque:
+    es: Q vuelve a 0 y sigue.
+    en: Q goes back to 0 and carries on.
+- texto:
+    es: No acaba nunca
+    en: It never ends
+  correcta: true
+  porque:
+    es: R no baja y siempre es mayor o igual que 0.
+    en: R does not go down and is always greater than or equal to 0.
+- texto:
+    es: Acaba enseguida con Q = 0
+    en: It ends at once with Q = 0
+  porque:
+    es: 'R ≥ 0 se cumple: entra a restar.'
+    en: 'R ≥ 0 holds: it goes in to subtract.'
+pistas:
+- es: ¿Cambia R al restarle 0?
+  en: Does R change when 0 is subtracted from it?
+explicacion:
+  es: Por eso se comprueba antes, con una condición más. Ver [[condiciones]].
+  en: That is why it is checked first, with one more condition. See [[condiciones]].

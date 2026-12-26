@@ -1,0 +1,94 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito multiplica A por B con registros de 8 bits.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    A = 60. Los registros van en hexadecimal. Completa la ejecución.'
+  en: 'A circuit multiplies A by B with 8-bit registers.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | P ← 0 |
+
+    | add | P ← P + A; B ← B − 1 |
+
+
+    A = 60. Registers are in hexadecimal. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: B = 1
+    - de: E1
+      a: E1
+      si: B ≠ 1
+    - de: E2
+      a: E2
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E1
+  - ?E2
+- - P
+  - '00'
+  - ?00
+  - ?60
+  - ?C0
+  - ?20
+  - ?80
+- - B
+  - '04'
+  - ?04
+  - ?03
+  - ?02
+  - ?01
+  - ?00
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: '96 × 4 = 384 no cabe en 8 bits: queda 384 − 256 = 128 = 80₁₆. Ver [[seguir-la-ejecucion]].'
+  en: '96 × 4 = 384 does not fit in 8 bits: 384 − 256 = 128 = 80₁₆ is left. See [[seguir-la-ejecucion]].'

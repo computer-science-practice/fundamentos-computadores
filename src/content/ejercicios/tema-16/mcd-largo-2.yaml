@@ -1,0 +1,74 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito resta el menor del mayor hasta que son iguales.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | sa | A ← A − B |
+
+    | sb | B ← B − A |
+
+
+    Empieza en E0 con A = 10 y B = 16, en el ciclo 1. ¿Cuánto vale A al llegar a E3 y en qué ciclo llega?'
+  en: 'This circuit subtracts the smaller from the larger until they are equal.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | sa | A ← A − B |
+
+    | sb | B ← B − A |
+
+
+    It starts in E0 with A = 10 and B = 16, in cycle 1. What is A on reaching E3 and in which cycle does
+    it get there?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: —
+      E1:
+        salida: sa
+      E2:
+        salida: sb
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E3
+      si: A = B
+    - de: E0
+      a: E1
+      si: A > B
+    - de: E0
+      a: E2
+      si: si no|otherwise
+    - de: E1
+      a: E0
+    - de: E2
+      a: E0
+    - de: E3
+      a: E3
+columnas:
+- A
+- es: Ciclo
+  en: Cycle
+filas:
+- - ?2
+  - ?10
+casillas: dec
+pistas:
+- es: 'Dos ciclos por resta: uno para comparar y otro para restar.'
+  en: 'Two cycles per subtraction: one to compare and another to subtract.'
+explicacion:
+  es: (10, 16), (10, 6), (4, 6), (4, 2), (2, 2), (2, 2). Ver [[seguir-la-ejecucion]].
+  en: (10, 16), (10, 6), (4, 6), (4, 2), (2, 2), (2, 2). See [[seguir-la-ejecucion]].

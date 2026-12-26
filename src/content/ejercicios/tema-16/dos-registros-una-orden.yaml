@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ordenes
+enunciado:
+  es: ¿Verdadero o falso? Una sola orden puede hacer dos cosas a la vez, como S ← 0 y C ← 0.
+  en: True or false? A single order can do two things at once, such as S ← 0 and C ← 0.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Un cable puede ir a dos registros.
+  en: A wire can go to two registers.
+explicacion:
+  es: Su cable llega a los dos registros. Ver [[ordenes]].
+  en: Its wire goes to both registers. See [[ordenes]].

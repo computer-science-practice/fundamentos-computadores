@@ -1,0 +1,91 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito busca el mayor de cuatro números de una RAM, V, y lo deja en G.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | I ← 0; G ← 0 |
+
+    | load | G ← V[I] |
+
+    | inc | I ← I + 1 |
+
+
+    V guarda 30, 12, 45 y 45. Si está en E0 en el ciclo 1, ¿en qué ciclo llega a E4?'
+  en: 'This circuit looks for the greatest of four numbers in a RAM, V, and leaves it in G.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | I ← 0; G ← 0 |
+
+    | load | G ← V[I] |
+
+    | inc | I ← I + 1 |
+
+
+    V stores 30, 12, 45 and 45. If it is in E0 in cycle 1, in which cycle does it reach E4?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+        en:
+        - 0
+        - 0
+      E1:
+        salida: —
+        en:
+        - 0.9
+        - 0
+      E2:
+        salida: load
+        en:
+        - 1.9
+        - -0.8
+      E3:
+        salida: inc
+        en:
+        - 1.9
+        - 0.9
+      E4:
+        salida: ok
+        en:
+        - 2.8
+        - 0.9
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: V[I] > G
+    - de: E1
+      a: E3
+      si: V[I] ≤ G
+    - de: E2
+      a: E3
+    - de: E3
+      a: E4
+      si: I = 3
+    - de: E3
+      a: E1
+      si: I ≠ 3
+    - de: E4
+      a: E4
+base: 10
+solucion: '12'
+pistas:
+- es: Cada número pasa por E1 y E3, y además por E2 si es mayor que G.
+  en: Each number goes through E1 and E3, and also E2 if it is greater than G.
+explicacion:
+  es: '1 + 4 × 2 + 2 = 11 ciclos antes: solo el 30 y el primer 45 pasan por E2. Ver [[seguir-la-ejecucion]].'
+  en: '1 + 4 × 2 + 2 = 11 cycles before: only 30 and the first 45 go through E2. See [[seguir-la-ejecucion]].'

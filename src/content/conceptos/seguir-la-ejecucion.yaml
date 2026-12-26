@@ -1,0 +1,9 @@
+nombre: { es: "Seguir la ejecución", en: "Following the execution" }
+tipo: metodo
+definicion:
+  es: "Una fila para el estado y otra por registro; las órdenes de un ciclo se ven en el siguiente."
+  en: "One row for the state and one per register; the orders of one cycle are seen in the next."
+relacionados: [recorrer-un-grafo, transferencia-entre-registros]
+errores:
+  - es: "Cambiar el registro en el mismo ciclo en que se da la orden."
+    en: "Changing the register in the same cycle in which the order is given."

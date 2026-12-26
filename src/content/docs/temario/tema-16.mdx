@@ -1,0 +1,125 @@
+---
+title: 'Tema 16. Controlador y camino de datos'
+description: 'Repartir el trabajo: un camino de datos con registros y sumadores que calcula, y un controlador que le dice qué hacer en cada ciclo.'
+sidebar:
+  label: '16. Controlador y camino de datos'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Para sacar la media de cuatro temperaturas hay que sumar y contar. Con un grafo de estados puro haría falta un estado para cada suma posible: miles. La solución es repartir el trabajo entre dos circuitos.
+
+## Dos mitades
+
+<Explica concepto="camino-de-datos">
+
+El **camino de datos** guarda los números y calcula con ellos: registros, contadores, sumadores, comparadores, multiplexores… Sabe hacer operaciones, pero no cuándo hacerlas.
+
+</Explica>
+
+<Explica concepto="controlador">
+
+El **controlador** es una máquina de estados pequeña que decide **qué se hace en cada ciclo**. No ve los números, solo unos pocos bits.
+
+<Diagrama nombre="tema-16/dos-mitades" />
+
+</Explica>
+
+<Explica concepto="ordenes">
+
+Las **órdenes** (o señales de control) van del controlador al camino de datos: la carga de un registro, la puesta a cero de un contador, la selección de un multiplexor. Son bits que valen 1 o 0 en cada estado.
+
+</Explica>
+
+<Explica concepto="condiciones">
+
+Las **condiciones** (o señales de estado) van al revés: el camino de datos avisa de algo que hace falta para decidir, como "el contador ha llegado a 3" o "A es mayor que B". Son las entradas del controlador, junto con las que lleguen de fuera.
+
+</Explica>
+
+## La media de cuatro temperaturas
+
+<Explica concepto="grafo-con-ordenes">
+
+En el **grafo del controlador**, dentro de cada estado se escriben las órdenes que valen 1; las que no aparecen valen 0. En las flechas van las condiciones: "ult" es "si ult = 1" y "ult'", "si ult = 0".
+
+<Diagrama nombre="tema-16/media" />
+
+- **borra**: S ← 0 y C ← 0.
+- **suma**: S ← S + X y C ← C + 1.
+- **fin**: avisa de que S está lista.
+- La condición **ult** vale 1 cuando C = 3.
+
+Con tres estados se suman cuatro números cualesquiera. El valor de S no está en el grafo: está en un registro.
+
+</Explica>
+
+<Explica concepto="camino-de-la-media">
+
+Su camino de datos es el acumulador del tema 13, con un contador de 2 bits y un comparador:
+
+<Diagrama nombre="tema-16/camino-media" />
+
+La suma de cuatro números de 8 bits necesita 10. Y dividir entre 4 es quitar los dos bits de menos peso: no cuesta ninguna puerta.
+
+</Explica>
+
+<Explica concepto="seguir-la-ejecucion">
+
+Se sigue como un grafo normal, añadiendo una fila por registro. Las órdenes de un estado se cumplen **en el flanco que lo termina**, así que sus efectos se ven en el ciclo siguiente:
+
+| Ciclo | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| inicio | 1 | 0 | 0 | 0 | 0 | 0 |
+| X | 9 | 20 | 22 | 21 | 25 | 3 |
+| Estado | E0 | E1 | E1 | E1 | E1 | E2 |
+| S | 0 | 0 | 20 | 42 | 63 | 88 |
+| C | 0 | 0 | 1 | 2 | 3 | 0 |
+
+En el ciclo 5, C = 3: se suma el último dato y se pasa a E2. Allí S = 88 y la media es 22. C ha vuelto a 0 porque tiene 2 bits.
+
+</Explica>
+
+<Explica concepto="condicion-con-el-valor-de-antes">
+
+La condición se mira **durante** el ciclo, con lo que los registros tienen **antes** del flanco. Es el error más frecuente de estos circuitos: por eso se compara con 3, y no con 4, para sumar cuatro datos. Cuando C = 3, la cuarta suma se está haciendo en ese mismo ciclo.
+
+</Explica>
+
+## Construirlo
+
+<Explica concepto="tabla-de-ordenes">
+
+La **tabla de órdenes** dice qué vale cada una en cada estado. Es la salida del controlador, que es de Moore:
+
+| Estado | borra | suma | fin |
+|---|---|---|---|
+| E0 | 1 | 0 | 0 |
+| E1 | 0 | 1 | 0 |
+| E2 | 0 | 0 | 1 |
+
+Con ella y el grafo, el controlador se construye como cualquier máquina del tema 15: con puertas o con una ROM.
+
+</Explica>
+
+<Explica concepto="compartir-un-bloque">
+
+Si dos operaciones se hacen en **estados distintos**, pueden usar el mismo sumador: un **multiplexor** delante elige qué entra, y su selección es una orden más. Si se hacen en el **mismo ciclo**, hacen falta dos sumadores. Es la elección de siempre: menos circuito o menos ciclos.
+
+</Explica>
+
+<Explica concepto="disenar-las-dos-mitades">
+
+1. Escribe qué hay que **guardar**: un registro para cada cosa.
+2. Escribe qué **operaciones** se hacen con cada uno, con flechas. De ahí salen los bloques y las órdenes.
+3. Escribe qué hay que **preguntar**: esas son las condiciones.
+4. Dibuja el grafo del controlador y su tabla de órdenes.
+5. **Pruébalo** con un caso corto, ciclo a ciclo.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 16](../../ejercicios/tema-16/), cada enunciado dice qué hace cada orden, y una raya (—) en un estado es que no se da ninguna. Los registros tienen 8 bits y los números van en decimal si no se dice otra cosa.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- controlador
+enunciado:
+  es: Un circuito que suma datos de 8 bits se cambia para datos de 32. ¿Qué le pasa a su controlador?
+  en: A circuit that adds 8-bit data is changed for 32-bit data. What happens to its controller?
+opciones:
+- texto:
+    es: Necesita cuatro veces más estados
+    en: It needs four times as many states
+  porque:
+    es: Los pasos son los mismos.
+    en: The steps are the same.
+- texto:
+    es: Tiene que ser de Mealy
+    en: It has to be a Mealy machine
+  porque:
+    es: El modelo no depende del ancho.
+    en: The model does not depend on the width.
+- texto:
+    es: 'Nada: da las mismas órdenes'
+    en: 'Nothing: it gives the same orders'
+  correcta: true
+  porque:
+    es: Solo crecen los registros y el sumador.
+    en: Only the registers and the adder grow.
+- texto:
+    es: Necesita 32 órdenes
+    en: It needs 32 orders
+  porque:
+    es: Una orden de carga vale para un registro entero.
+    en: One load order works for a whole register.
+pistas:
+- es: ¿Ve el controlador los números?
+  en: Does the controller see the numbers?
+explicacion:
+  es: Es la gran ventaja de separar las dos mitades. Ver [[controlador]].
+  en: It is the great advantage of separating the two halves. See [[controlador]].

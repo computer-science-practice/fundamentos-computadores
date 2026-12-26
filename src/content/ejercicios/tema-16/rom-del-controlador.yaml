@@ -1,0 +1,21 @@
+tipo: numero
+dificultad: media
+conceptos:
+- controlador
+- tamano-de-la-rom-de-estados
+enunciado:
+  es: Un controlador de 6 estados recibe 2 condiciones y da 5 órdenes. Con una ROM y el mínimo de biestables,
+    ¿cuántos bits guarda la ROM?
+  en: A controller with 6 states receives 2 conditions and gives 5 orders. With a ROM and the minimum
+    number of flip-flops, how many bits does the ROM store?
+base: 10
+solucion: '256'
+unidad:
+  es: bits
+  en: bits
+pistas:
+- es: 3 biestables. Las condiciones van en la dirección y las órdenes, en la palabra.
+  en: 3 flip-flops. Conditions go in the address and orders, in the word.
+explicacion:
+  es: 2³⁺² × (3 + 5) = 32 × 8 = 256. Ver [[controlador]].
+  en: 2³⁺² × (3 + 5) = 32 × 8 = 256. See [[controlador]].

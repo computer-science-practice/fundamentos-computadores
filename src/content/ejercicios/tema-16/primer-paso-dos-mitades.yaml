@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- disenar-las-dos-mitades
+enunciado:
+  es: ¿Qué se decide primero al diseñar las dos mitades?
+  en: What is decided first when designing the two halves?
+opciones:
+- texto:
+    es: Cuántos estados habrá
+    en: How many states there will be
+  porque:
+    es: Dependen de las operaciones.
+    en: They depend on the operations.
+- texto:
+    es: El contenido de la ROM
+    en: The contents of the ROM
+  porque:
+    es: Es lo último.
+    en: It comes last.
+- texto:
+    es: Qué números hay que guardar
+    en: Which numbers have to be stored
+  correcta: true
+  porque:
+    es: Uno por registro.
+    en: One per register.
+- texto:
+    es: Los códigos de los estados
+    en: The state codes
+  porque:
+    es: Antes hay que saber qué estados hay.
+    en: First you have to know which states there are.
+pistas:
+- es: Los registros son la base.
+  en: Registers are the foundation.
+explicacion:
+  es: Ver [[disenar-las-dos-mitades]].
+  en: See [[disenar-las-dos-mitades]].

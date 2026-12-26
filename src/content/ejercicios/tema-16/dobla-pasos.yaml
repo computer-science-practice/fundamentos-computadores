@@ -1,0 +1,110 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito dobla P hasta que llega al límite L.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | P ← 1; K ← 0 |
+
+    | dbl | P ← P + P; K ← K + 1 |
+
+
+    L = 7. Completa la ejecución.'
+  en: 'This circuit doubles P until it reaches limit L.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | P ← 1; K ← 0 |
+
+    | dbl | P ← P + P; K ← K + 1 |
+
+
+    L = 7. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: dbl
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E3
+      si: P ≥ L
+    - de: E1
+      a: E2
+      si: P < L
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E3
+- - P
+  - '0'
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?4
+  - ?4
+  - ?8
+  - ?8
+- - K
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: 8 es la primera potencia de 2 que llega a 7. Ver [[seguir-la-ejecucion]].
+  en: 8 is the first power of 2 that reaches 7. See [[seguir-la-ejecucion]].

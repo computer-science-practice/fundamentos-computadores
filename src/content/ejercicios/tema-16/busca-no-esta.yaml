@@ -1,0 +1,124 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Una RAM V guarda 7, 2, 8 y 6 desde la dirección 0. Este circuito busca X. Condiciones: eq es V[I]
+    = X y u es I = 3.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | I ← 0 |
+
+    | inc | I ← I + 1 |
+
+
+    X = 5. Completa la ejecución.'
+  en: 'A RAM V stores 7, 2, 8 and 6 from address 0. This circuit looks for X. Conditions: eq is V[I] =
+    X and u is I = 3.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | I ← 0 |
+
+    | inc | I ← I + 1 |
+
+
+    X = 5. Complete the execution.'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+        en:
+        - 0
+        - 0
+      E1:
+        salida: —
+        en:
+        - 1.2
+        - 0
+      E2:
+        salida: inc
+        en:
+        - 1.2
+        - 1.4
+      E3:
+        salida: ok
+        en:
+        - 2.6
+        - 0
+      E4:
+        salida: 'no'
+        en:
+        - 2.6
+        - 1.2
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E3
+      si: eq
+    - de: E1
+      a: E4
+      si: eq'u
+    - de: E1
+      a: E2
+      si: eq'u'
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+    - de: E4
+      a: E4
+columnas:
+- es: Ciclo
+  en: Cycle
+- '1'
+- '2'
+- '3'
+- '4'
+- '5'
+- '6'
+- '7'
+- '8'
+- '9'
+filas:
+- - es: Estado
+    en: State
+  - E0
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E2
+  - ?E1
+  - ?E4
+- - I
+  - '0'
+  - ?0
+  - ?0
+  - ?1
+  - ?1
+  - ?2
+  - ?2
+  - ?3
+  - ?3
+casillas: texto
+titulos: true
+pistas:
+- es: En cada ciclo, mira el estado, sus órdenes y la condición de la flecha.
+  en: In each cycle, look at the state, its orders and the condition on the arrow.
+- es: Lo que se ordena en un ciclo se ve en el siguiente.
+  en: What is ordered in one cycle is seen in the next.
+explicacion:
+  es: Mira las cuatro y para en E4 con I = 3. Ver [[seguir-la-ejecucion]].
+  en: It looks at all four and stops in E4 with I = 3. See [[seguir-la-ejecucion]].

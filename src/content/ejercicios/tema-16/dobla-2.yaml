@@ -1,0 +1,73 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Este circuito dobla P hasta que llega al límite L.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | P ← 1; K ← 0 |
+
+    | dbl | P ← P + P; K ← K + 1 |
+
+
+    Con L = 100, empezando en E0 en el ciclo 1, ¿cuánto valen P y K al llegar a E3, y en qué ciclo llega?'
+  en: 'This circuit doubles P until it reaches limit L.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | P ← 1; K ← 0 |
+
+    | dbl | P ← P + P; K ← K + 1 |
+
+
+    With L = 100, starting in E0 in cycle 1, what are P and K on reaching E3, and in which cycle does
+    it get there?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: dbl
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E3
+      si: P ≥ L
+    - de: E1
+      a: E2
+      si: P < L
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+columnas:
+- P
+- K
+- es: Ciclo
+  en: Cycle
+filas:
+- - ?128
+  - ?7
+  - ?17
+casillas: dec
+pistas:
+- es: P vale 1, 2, 4, 8…
+  en: P is 1, 2, 4, 8…
+explicacion:
+  es: '2ᴷ ≥ L: es el número de bits que hacen falta para 100 casos. Ver [[seguir-la-ejecucion]].'
+  en: '2ᴷ ≥ L: it is the number of bits needed for 100 cases. See [[seguir-la-ejecucion]].'

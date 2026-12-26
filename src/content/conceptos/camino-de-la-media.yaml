@@ -1,0 +1,6 @@
+nombre: { es: "Camino de datos de la media", en: "Datapath of the average" }
+tipo: definicion
+definicion:
+  es: "Un acumulador, un contador y un comparador: suma cuatro datos y avisa del último."
+  en: "An accumulator, a counter and a comparator: it adds four pieces of data and signals the last one."
+relacionados: [acumulador, contador, comparador]

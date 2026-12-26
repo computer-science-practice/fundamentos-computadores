@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- seguir-la-ejecucion
+enunciado:
+  es: 'Un circuito divide R entre D restando.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    Con R = 200 y D = 8, empezando en E0 en el ciclo 1, ¿en qué ciclo llega a E3?'
+  en: 'A circuit divides R by D by subtracting.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | ini | Q ← 0 |
+
+    | sub | R ← R − D; Q ← Q + 1 |
+
+
+    With R = 200 and D = 8, starting in E0 in cycle 1, in which cycle does it reach E3?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: ini
+      E1:
+        salida: —
+      E2:
+        salida: sub
+      E3:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+    - de: E1
+      a: E2
+      si: R ≥ D
+    - de: E1
+      a: E3
+      si: R < D
+    - de: E2
+      a: E1
+    - de: E3
+      a: E3
+base: 10
+solucion: '53'
+pistas:
+- es: 200 ÷ 8 = 25 restas.
+  en: 200 ÷ 8 = 25 subtractions.
+explicacion:
+  es: 1 + 26 + 25 = 52 ciclos antes; llega en el 53. Ver [[seguir-la-ejecucion]].
+  en: 1 + 26 + 25 = 52 cycles before; it gets there in the 53rd. See [[seguir-la-ejecucion]].

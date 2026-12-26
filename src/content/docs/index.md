@@ -55,7 +55,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### De los circuitos al procesador
 
-16. Controlador y camino de datos
+16. [Controlador y camino de datos](temario/tema-16/) · [resumen](resumen/tema-16/) · [ejercicios](ejercicios/tema-16/) · [examen](ejercicios/tema-16/examen/)
 17. Algoritmos hechos circuito
 
 ### El computador

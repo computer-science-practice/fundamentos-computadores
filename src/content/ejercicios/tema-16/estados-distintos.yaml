@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- compartir-un-bloque
+enunciado:
+  es: S ← S + X se hace en E1 y T ← T + Y, en E2. ¿Cuántos sumadores hacen falta, como mínimo?
+  en: S ← S + X is done in E1 and T ← T + Y, in E2. How many adders are needed, at least?
+base: 10
+solucion: '1'
+pistas:
+- es: Nunca se hacen a la vez.
+  en: They are never done at once.
+explicacion:
+  es: Con dos multiplexores delante. Ver [[compartir-un-bloque]].
+  en: With two multiplexers in front. See [[compartir-un-bloque]].

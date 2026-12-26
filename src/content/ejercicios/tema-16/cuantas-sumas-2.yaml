@@ -1,0 +1,64 @@
+tipo: numero
+dificultad: media
+conceptos:
+- condicion-con-el-valor-de-antes
+enunciado:
+  es: 'Un circuito suma varios datos, X, uno por ciclo.
+
+
+    | Orden | En el flanco |
+
+    | --- | --- |
+
+    | clr | S ← 0; C ← 0 |
+
+    | add | S ← S + X; C ← C + 1 |
+
+
+    ¿Cuántos datos suma cada vez?'
+  en: 'A circuit adds several pieces of data, X, one per cycle.
+
+
+    | Order | At the edge |
+
+    | --- | --- |
+
+    | clr | S ← 0; C ← 0 |
+
+    | add | S ← S + X; C ← C + 1 |
+
+
+    How many pieces of data does it add each time?'
+figura:
+  diagrama:
+    tipo: grafo
+    estados:
+      E0:
+        salida: clr
+      E1:
+        salida: add
+      E2:
+        salida: ok
+    arcos:
+    - de: E0
+      a: E1
+      si: go
+    - de: E0
+      a: E0
+      si: go'
+    - de: E1
+      a: E2
+      si: C = 12
+    - de: E1
+      a: E1
+      si: C ≠ 12
+    - de: E2
+      a: E0
+base: 10
+solucion: '13'
+pistas:
+- es: C empieza en 0.
+  en: C starts at 0.
+explicacion:
+  es: 'C vale 0, 1, …, 12: 13 sumas. Ver [[condicion-con-el-valor-de-antes]].'
+  en: 'C is 0, 1, …, 12: 13 additions. See [[condicion-con-el-valor-de-antes]].'

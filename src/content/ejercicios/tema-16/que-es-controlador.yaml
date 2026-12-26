@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- controlador
+enunciado:
+  es: ¿Qué es el controlador?
+  en: What is the controller?
+opciones:
+- texto:
+    es: Un sumador con memoria
+    en: An adder with memory
+  porque:
+    es: Eso es un acumulador.
+    en: That is an accumulator.
+- texto:
+    es: Un programa
+    en: A program
+  porque:
+    es: Aquí es un circuito; los programas llegan en el tema 18.
+    en: Here it is a circuit; programs arrive in topic 18.
+- texto:
+    es: Un registro grande
+    en: A large register
+  porque:
+    es: Guarda solo el estado, unos pocos bits.
+    en: It only stores the state, a few bits.
+- texto:
+    es: Una máquina de estados
+    en: A state machine
+  correcta: true
+  porque:
+    es: Con las condiciones como entradas y las órdenes como salidas.
+    en: With the conditions as inputs and the orders as outputs.
+pistas:
+- es: Decide según en qué punto está.
+  en: It decides depending on what point it is at.
+explicacion:
+  es: Ver [[controlador]].
+  en: See [[controlador]].
