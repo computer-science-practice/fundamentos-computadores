@@ -1,0 +1,10 @@
+nombre: { es: "Norma IEEE 754", en: "IEEE 754 standard" }
+tipo: definicion
+definicion:
+  es: "Norma de coma flotante que usan casi todos los computadores: simple (8 bits de exponente y 23 de mantisa) y doble (11 y 52)."
+  en: "Floating-point standard used by almost all computers: single (8 exponent bits and 23 mantissa bits) and double (11 and 52)."
+ejemplo:
+  es: "Exponente todo unos: infinito o NaN. Exponente y mantisa a cero: el 0."
+  en: "Exponent all ones: infinity or NaN. Exponent and mantissa at zero: 0."
+alias: { es: ["float", "double", "NaN", "infinito"], en: ["float", "double", "NaN", "infinity"] }
+relacionados: [coma-flotante, representacion-en-exceso]

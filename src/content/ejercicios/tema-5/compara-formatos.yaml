@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precision-y-rango-flotantes
+enunciado:
+  es: 'Dos formatos de 12 bits: A tiene 5 de exponente y 6 de mantisa; B, 4 y 7. ¿Qué es verdad?'
+  en: 'Two 12-bit formats: A has 5 exponent bits and 6 mantissa bits; B, 4 and 7. Which is true?'
+opciones:
+- texto:
+    es: A es mejor en las dos cosas
+    en: A is better at both
+  porque:
+    es: B tiene un bit más de mantisa.
+    en: B has one more mantissa bit.
+- texto:
+    es: Son iguales, porque los dos tienen 12 bits
+    en: They are the same, because both have 12 bits
+  porque:
+    es: El reparto cambia lo que se puede guardar.
+    en: How they are shared out changes what can be stored.
+- texto:
+    es: B es mejor en las dos cosas
+    en: B is better at both
+  porque:
+    es: A tiene un bit más de exponente.
+    en: A has one more exponent bit.
+- texto:
+    es: A llega a números mayores y B guarda más cifras
+    en: A reaches larger numbers and B keeps more digits
+  correcta: true
+  porque:
+    es: Más exponente, más rango; más mantisa, más precisión.
+    en: More exponent, more range; more mantissa, more precision.
+pistas:
+- es: ¿Qué da cada campo?
+  en: What does each field give?
+explicacion:
+  es: 'Con los mismos bits se cambia rango por precisión: ver [[precision-y-rango-flotantes]].'
+  en: 'With the same bits you trade range for precision: see [[precision-y-rango-flotantes]].'

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-fija-con-signo
+enunciado:
+  es: Escribe −3,25 en coma fija y complemento a 2, con 4 bits delante de la coma y 4 detrás. No escribas
+    la coma.
+  en: Write −3.25 in two's complement fixed point, with 4 bits before the point and 4 after. Do not write
+    the point.
+base: 2
+solucion: 1100 1100
+cifras: 8
+pistas:
+- es: Multiplica por 2⁴ y escribe el entero.
+  en: Multiply by 2⁴ and write the integer.
+explicacion:
+  es: −3,25 × 16 = −52, que con 8 bits es 1100 1100. Ver [[coma-fija-con-signo]].
+  en: −3.25 × 16 = −52, which with 8 bits is 1100 1100. See [[coma-fija-con-signo]].

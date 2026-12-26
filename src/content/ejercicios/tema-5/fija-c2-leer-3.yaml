@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-fija-con-signo
+enunciado:
+  es: En coma fija y complemento a 2, con 3 bits delante de la coma y 5 detrás, ¿qué número es 1010 0000?
+  en: In two's complement fixed point, with 3 bits before the point and 5 after, which number is 1010 0000?
+base: 10
+solucion: '-3'
+pistas:
+- es: Léelo como entero y divide.
+  en: Read it as an integer and divide.
+explicacion:
+  es: Como entero es −96, y −96 / 32 = −3. Ver [[coma-fija-con-signo]].
+  en: As an integer it is −96, and −96 / 32 = −3. See [[coma-fija-con-signo]].

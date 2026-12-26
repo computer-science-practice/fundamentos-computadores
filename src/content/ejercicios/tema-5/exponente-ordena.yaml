@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coma-flotante
+- precision-y-rango-flotantes
+enunciado:
+  es: Dos números positivos en el mismo formato de coma flotante son 0 1001 00000 y 0 1000 11111. ¿Cuál
+    es mayor?
+  en: Two positive numbers in the same floating-point format are 0 1001 00000 and 0 1000 11111. Which
+    is larger?
+opciones:
+- texto:
+    es: Son iguales
+    en: They are equal
+  porque:
+    es: Ningún número normalizado tiene dos escrituras.
+    en: No normalised number can be written in two ways.
+- texto:
+    es: El primero, porque su exponente es mayor
+    en: The first, because its exponent is larger
+  correcta: true
+  porque:
+    es: 1,0 × 2ᵉ⁺¹ es mayor que 1,96875 × 2ᵉ.
+    en: 1.0 × 2ᵉ⁺¹ is larger than 1.96875 × 2ᵉ.
+- texto:
+    es: Depende del exceso
+    en: It depends on the excess
+  porque:
+    es: El exceso es el mismo para los dos.
+    en: The excess is the same for both.
+- texto:
+    es: El segundo, porque su mantisa es mayor
+    en: The second, because its mantissa is larger
+  porque:
+    es: Con el 1 implícito no llega a 2.
+    en: With the implicit 1 it does not reach 2.
+pistas:
+- es: Compáralos como si fueran naturales.
+  en: Compare them as if they were natural numbers.
+explicacion:
+  es: Con el exponente en exceso y delante, los positivos se comparan como naturales. Ver [[coma-flotante]].
+  en: With the exponent in excess and in front, positive numbers are compared as natural numbers. See
+    [[coma-flotante]].

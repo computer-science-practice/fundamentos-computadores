@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- errores-de-la-coma-flotante
+- coma-fija
+enunciado:
+  es: ¿Cómo conviene guardar los precios de una tienda?
+  en: How should the prices of a shop be stored?
+opciones:
+- texto:
+    es: En coma flotante, truncando cada suma
+    en: In floating point, truncating every addition
+  porque:
+    es: Aún se pierde más.
+    en: Even more is lost.
+- texto:
+    es: En céntimos, con enteros
+    en: In cents, with integers
+  correcta: true
+  porque:
+    es: Las sumas son exactas.
+    en: The additions are exact.
+- texto:
+    es: 'Da igual: son cantidades pequeñas'
+    en: 'It does not matter: the amounts are small'
+  porque:
+    es: El error está también en las pequeñas.
+    en: The error is there in small ones too.
+- texto:
+    es: En coma flotante simple
+    en: In single-precision floating point
+  porque:
+    es: 0,1 ya no es exacto, y los errores se acumulan.
+    en: 0.1 is already inexact, and errors build up.
+pistas:
+- es: 10 céntimos no son exactos en binario; 10 sí.
+  en: 10 cents of a euro is not exact in binary; 10 is.
+explicacion:
+  es: Ver [[errores-de-la-coma-flotante]].
+  en: See [[errores-de-la-coma-flotante]].

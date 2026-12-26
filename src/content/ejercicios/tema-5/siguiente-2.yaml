@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- precision-y-rango-flotantes
+enunciado:
+  es: En un formato con 1 bit de signo, 5 de exponente (exceso 15) y 6 de mantisa, con el 1 implícito,
+    ¿qué distancia hay entre 128 y el siguiente número que se puede representar?
+  en: In a format with 1 sign bit, 5 exponent bits (excess 15) and 6 mantissa bits, with the implicit
+    1, what is the distance between 128 and the next representable number?
+base: 10
+solucion: '2'
+pistas:
+- es: El siguiente cambia solo el último bit de la mantisa.
+  en: The next one changes only the last bit of the mantissa.
+explicacion:
+  es: '128 = 1 × 2⁷, y el último bit de la mantisa vale 2⁻⁶: 2⁻⁶ × 2⁷ = 2. Ver [[precision-y-rango-flotantes]].'
+  en: '128 = 1 × 2⁷, and the last bit of the mantissa is worth 2⁻⁶: 2⁻⁶ × 2⁷ = 2. See [[precision-y-rango-flotantes]].'

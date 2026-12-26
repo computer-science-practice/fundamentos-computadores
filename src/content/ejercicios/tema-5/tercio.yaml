@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decimales-que-no-acaban
+- multiplicaciones-sucesivas
+enunciado:
+  es: ¿Qué cifras se repiten sin fin detrás de la coma al escribir 1/3 en binario?
+  en: Which digits repeat endlessly after the point when writing 1/3 in binary?
+opciones:
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: 0,1111…₂ se acerca a 1.
+    en: 0.1111…₂ approaches 1.
+- texto:
+    es: '0011'
+    en: '0011'
+  porque:
+    es: 0,00110011…₂ es 1/5.
+    en: 0.00110011…₂ is 1/5.
+- texto:
+    es: '10'
+    en: '10'
+  porque:
+    es: 0,101010…₂ es 2/3.
+    en: 0.101010…₂ is 2/3.
+- texto:
+    es: '01'
+    en: '01'
+  correcta: true
+  porque:
+    es: 1/3 = 0,010101…₂
+    en: 1/3 = 0.010101…₂
+pistas:
+- es: 1/3 × 2 = 2/3 y 2/3 × 2 = 1 + 1/3.
+  en: 1/3 × 2 = 2/3 and 2/3 × 2 = 1 + 1/3.
+explicacion:
+  es: Sale 0, después 1 y se vuelve a 1/3. Ver [[decimales-que-no-acaban]].
+  en: You get 0, then 1 and you are back at 1/3. See [[decimales-que-no-acaban]].

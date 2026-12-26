@@ -1,0 +1,20 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- precision-y-rango-flotantes
+- coma-flotante
+enunciado:
+  es: Un formato tiene 1 bit de signo, 3 de exponente (exceso 3) y 4 de mantisa, con el 1 implícito y
+    sin combinaciones reservadas. ¿Cuál es el menor número positivo que se puede escribir?
+  en: A format has 1 sign bit, 3 exponent bits (excess 3) and 4 mantissa bits, with the implicit 1 and
+    no reserved combinations. What is the smallest positive number that can be written?
+base: 10
+solucion: '0.125'
+pistas:
+- es: Todo ceros.
+  en: All zeros.
+explicacion:
+  es: '1,0 × 2⁰⁻³ = 0,125. En este formato el 0 no se puede escribir: por eso la norma [[ieee-754]] reserva
+    combinaciones.'
+  en: '1.0 × 2⁰⁻³ = 0.125. In this format 0 cannot be written: that is why the [[ieee-754]] standard reserves
+    combinations.'

@@ -1,0 +1,9 @@
+nombre: { es: "Leer en coma flotante", en: "Reading floating point" }
+tipo: metodo
+definicion:
+  es: "Restar el exceso al exponente, poner el 1 implícito delante de la mantisa, multiplicar y añadir el signo."
+  en: "Subtract the excess from the exponent, put the implicit 1 before the mantissa, multiply and add the sign."
+ejemplo:
+  es: "0 0101 1100000 con exceso 7: 1,75 × 2⁻² = 0,4375"
+  en: "0 0101 1100000 with excess 7: 1.75 × 2⁻² = 0.4375"
+relacionados: [escribir-en-coma-flotante, bit-implicito]

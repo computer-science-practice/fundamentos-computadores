@@ -1,0 +1,9 @@
+nombre: { es: "Coma fija", en: "Fixed point" }
+tipo: definicion
+definicion:
+  es: "Representación en que la coma está siempre en el mismo sitio. Equivale a un entero dividido entre 2ᵐ, con m bits detrás de la coma."
+  en: "Representation in which the point is always in the same place. It is the same as an integer divided by 2ᵐ, with m bits after the point."
+ejemplo:
+  es: "23,375 con 5 y 3 bits: 10111 011"
+  en: "23.375 with 5 and 3 bits: 10111 011"
+relacionados: [resolucion-y-rango, coma-flotante]

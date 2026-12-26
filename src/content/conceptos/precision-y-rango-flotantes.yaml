@@ -1,0 +1,6 @@
+nombre: { es: "Precisión y rango en coma flotante", en: "Precision and range in floating point" }
+tipo: regla
+definicion:
+  es: "Los bits del exponente dan el rango; los de la mantisa, la precisión. Los números están más separados cuanto mayores son."
+  en: "The exponent bits give the range; the mantissa bits, the precision. The larger the numbers, the further apart they are."
+relacionados: [coma-flotante, resolucion-y-rango]

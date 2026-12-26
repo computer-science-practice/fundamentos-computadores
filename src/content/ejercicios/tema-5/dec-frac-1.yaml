@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 0,75 a binario.
+  en: Convert 0.75 to binary.
+base: 2
+solucion: '0.11'
+pistas:
+- es: La parte entera, como siempre. La otra, multiplicando por 2.
+  en: The integer part, as always. The other, multiplying by 2.
+explicacion:
+  es: 0,75 = 0,5 + 0,25 = 0,11₂. Ver [[multiplicaciones-sucesivas]].
+  en: 0.75 = 0.5 + 0.25 = 0.11₂. See [[multiplicaciones-sucesivas]].

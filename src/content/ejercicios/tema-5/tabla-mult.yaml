@@ -1,0 +1,34 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Completa las multiplicaciones para pasar 0,8125 a binario.
+  en: Fill in the multiplications to convert 0.8125 to binary.
+columnas:
+- es: Se multiplica
+  en: Multiply
+- es: Resultado
+  en: Result
+- es: Cifra
+  en: Digit
+filas:
+- - 0,8125 × 2
+  - ?1.625
+  - ?1
+- - 0,625 × 2
+  - ?1.25
+  - ?1
+- - 0,25 × 2
+  - ?0.5
+  - ?0
+- - 0,5 × 2
+  - ?1
+  - ?1
+casillas: dec
+pistas:
+- es: La cifra es la parte entera del resultado.
+  en: The digit is the integer part of the result.
+explicacion:
+  es: 0,8125 = 0,1101₂. Ver [[multiplicaciones-sucesivas]].
+  en: 0.8125 = 0.1101₂. See [[multiplicaciones-sucesivas]].

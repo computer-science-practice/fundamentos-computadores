@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- errores-de-la-coma-flotante
+enunciado:
+  es: Hay que sumar en coma flotante un número muy grande y mil muy pequeños. ¿En qué orden se pierde
+    menos?
+  en: A very large number and a thousand very small ones have to be added in floating point. In which
+    order is less lost?
+opciones:
+- texto:
+    es: Uno pequeño, el grande y el resto
+    en: One small one, the large one and the rest
+  porque:
+    es: A partir del grande, se pierden igual.
+    en: After the large one, they are lost all the same.
+- texto:
+    es: Primero los pequeños entre sí
+    en: First the small ones together
+  correcta: true
+  porque:
+    es: Juntos pueden llegar a pesar algo frente al grande.
+    en: Together they may add up to something next to the large one.
+- texto:
+    es: 'Da igual: la suma es la misma'
+    en: 'It does not matter: the sum is the same'
+  porque:
+    es: En coma flotante el orden cambia el resultado.
+    en: In floating point the order changes the result.
+- texto:
+    es: Primero el grande y después los pequeños
+    en: First the large one and then the small ones
+  porque:
+    es: Cada pequeño puede perderse entero al sumarse.
+    en: Each small one may be lost completely when added.
+pistas:
+- es: Al igualar exponentes, las cifras del pequeño se salen.
+  en: When the exponents are made equal, the digits of the small one fall off.
+explicacion:
+  es: Ver [[errores-de-la-coma-flotante]].
+  en: See [[errores-de-la-coma-flotante]].

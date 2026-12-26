@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- bit-implicito
+- leer-coma-flotante
+enunciado:
+  es: Con exponente 0 (ya sin el exceso), alguien lee la mantisa 1000 como 0,5. ¿Cuánto vale de verdad
+    el número?
+  en: With exponent 0 (excess already removed), someone reads the mantissa 1000 as 0.5. What is the number
+    really worth?
+base: 10
+solucion: '1.5'
+pistas:
+- es: Falta algo delante de la coma.
+  en: Something is missing before the point.
+explicacion:
+  es: 'Es 1,1000₂ = 1,5: falta el [[bit-implicito]].'
+  en: 'It is 1.1000₂ = 1.5: the [[bit-implicito]] is missing.'

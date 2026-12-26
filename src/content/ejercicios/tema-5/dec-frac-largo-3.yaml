@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 45,375 a binario.
+  en: Convert 45.375 to binary.
+base: 2
+solucion: '101101.011'
+pistas:
+- es: Divide la parte entera y multiplica la otra.
+  en: Divide the integer part and multiply the other.
+explicacion:
+  es: 45 = 10 1101 y 0,375 = 0,011. Ver [[multiplicaciones-sucesivas]].
+  en: 45 = 10 1101 and 0.375 = 0.011. See [[multiplicaciones-sucesivas]].

@@ -1,0 +1,24 @@
+tipo: tabla
+dificultad: baja
+conceptos:
+- resolucion-y-rango
+enunciado:
+  es: En coma fija sin signo, con 6 bits delante de la coma y 2 detrás, ¿qué distancia hay entre dos números
+    seguidos y cuál es el mayor?
+  en: In unsigned fixed point, with 6 bits before the point and 2 after, what is the distance between
+    two consecutive numbers and which is the largest?
+columnas:
+- es: Distancia
+  en: Distance
+- es: Mayor
+  en: Largest
+filas:
+- - ?0,25
+  - ?63,75
+casillas: dec
+pistas:
+- es: La distancia es el peso del último bit.
+  en: The distance is the weight of the last bit.
+explicacion:
+  es: 2⁻² = 0,25, y el mayor es 64 − 0,25. Ver [[resolucion-y-rango]].
+  en: 2⁻² = 0.25, and the largest is 64 − 0.25. See [[resolucion-y-rango]].

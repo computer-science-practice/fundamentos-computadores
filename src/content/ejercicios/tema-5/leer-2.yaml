@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- leer-coma-flotante
+- bit-implicito
+enunciado:
+  es: Un formato de coma flotante tiene 1 bit de signo, 3 de exponente (exceso 3) y 4 de mantisa, con
+    el 1 implícito. ¿Qué número es 1 011 0100?
+  en: A floating-point format has 1 sign bit, 3 exponent bits (excess 3) and 4 mantissa bits, with the
+    implicit 1. Which number is 1 011 0100?
+base: 10
+solucion: '-1.25'
+pistas:
+- es: Resta el exceso al exponente y pon el 1 delante de la mantisa.
+  en: Subtract the excess from the exponent and put the 1 before the mantissa.
+explicacion:
+  es: −1,0100₂ × 2⁰ = −1,25. Ver [[leer-coma-flotante]].
+  en: −1.0100₂ × 2⁰ = −1.25. See [[leer-coma-flotante]].

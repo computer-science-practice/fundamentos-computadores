@@ -1,0 +1,11 @@
+nombre: { es: "Coma flotante", en: "Floating point" }
+tipo: definicion
+definicion:
+  es: "Representación con tres campos: signo, exponente en exceso y mantisa."
+  en: "Representation with three fields: sign, exponent in excess and mantissa."
+formula: "± 1,M × 2^(E − exceso)"
+ejemplo:
+  es: "Con 4 bits de exponente en exceso 7: 1 1011 0111011 es −23,375."
+  en: "With 4 exponent bits in excess 7: 1 1011 0111011 is −23.375."
+alias: { es: ["mantisa", "exponente"], en: ["mantissa", "fraction", "significand", "exponent"] }
+relacionados: [representacion-en-exceso, bit-implicito, ieee-754]

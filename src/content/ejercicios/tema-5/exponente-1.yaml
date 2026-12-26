@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Al normalizar 110,1₂ como 1,… × 2ᵉ, ¿cuál es el exponente?
+  en: When normalising 110.1₂ as 1.… × 2ᵉ, what is the exponent?
+base: 10
+solucion: '2'
+pistas:
+- es: Cuenta cuántos puestos se mueve la coma y hacia dónde.
+  en: Count how many places the point moves and in which direction.
+explicacion:
+  es: 110,1₂ = 1,101₂ × 2². Ver [[notacion-cientifica]].
+  en: 110.1₂ = 1.101₂ × 2². See [[notacion-cientifica]].

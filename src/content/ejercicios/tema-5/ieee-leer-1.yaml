@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ieee-754
+- leer-coma-flotante
+enunciado:
+  es: ¿Qué número es 41A40000₁₆ en IEEE 754 de precisión simple (1, 8 y 23 bits, exceso 127)?
+  en: Which number is 41A40000₁₆ in single-precision IEEE 754 (1, 8 and 23 bits, excess 127)?
+base: 10
+solucion: '20.5'
+pistas:
+- es: El exponente empieza en el segundo bit.
+  en: The exponent starts at the second bit.
+explicacion:
+  es: 'S = 0, E = 10000011 = 131, M = 0100100…: exponente 4, 20,5. Ver [[ieee-754]].'
+  en: 'S = 0, E = 10000011 = 131, M = 0100100…: exponent 4, 20.5. See [[ieee-754]].'

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- pesos-fraccionarios
+enunciado:
+  es: Pasa 100,1₂ a decimal.
+  en: Convert 100.1₂ to decimal.
+base: 10
+solucion: '4.5'
+pistas:
+- es: Detrás de la coma los pesos son 0,5, 0,25, 0,125…
+  en: After the point the weights are 0.5, 0.25, 0.125…
+explicacion:
+  es: 4 + 0,5 = 4,5. Ver [[pesos-fraccionarios]].
+  en: 4 + 0.5 = 4.5. See [[pesos-fraccionarios]].

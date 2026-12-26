@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- pesos-fraccionarios
+enunciado:
+  es: ¿Cuánto pesa la tercera cifra detrás de la coma de un número binario?
+  en: What is the weight of the third digit after the point of a binary number?
+base: 10
+solucion: '0.125'
+pistas:
+- es: La primera pesa la mitad.
+  en: The first one weighs a half.
+explicacion:
+  es: 2⁻³ = 1/8 = 0,125. Ver [[pesos-fraccionarios]].
+  en: 2⁻³ = 1/8 = 0.125. See [[pesos-fraccionarios]].

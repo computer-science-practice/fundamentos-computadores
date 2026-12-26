@@ -1,0 +1,197 @@
+---
+title: 'Tema 5. Números con decimales: coma fija y coma flotante'
+description: 'Cómo se escriben en binario los números con decimales, qué diferencia hay entre coma fija y coma flotante y por qué un computador casi nunca guarda 0,1 exacto.'
+sidebar:
+  label: '5. Números con decimales: coma fija y coma flotante'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+La sonda buena del invernadero no dice 23 grados, sino 23,375. Los números con decimales plantean dos problemas nuevos. Uno es dónde poner la coma, porque en la memoria solo hay ceros y unos. El otro es que entre dos números
+cualesquiera siempre hay infinitos más, y con unos cuantos bits solo se puede guardar un puñado: casi siempre habrá que conformarse con uno **cercano**.
+
+## Detrás de la coma
+
+<Explica concepto="pesos-fraccionarios">
+
+Los pesos siguen bajando al otro lado de la coma. En decimal son décimas, centésimas, milésimas. En binario, **mitades, cuartos, octavos**: 2⁻¹ = 0,5; 2⁻² = 0,25; 2⁻³ = 0,125; 2⁻⁴ = 0,0625.
+
+**Ejemplo.** 10111,011₂:
+
+| 16 | 8 | 4 | 2 | 1 | , | 0,5 | 0,25 | 0,125 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 1 | 1 | 1 | , | 0 | 1 | 1 |
+
+16 + 4 + 2 + 1 + 0,25 + 0,125 = **23,375**.
+
+</Explica>
+
+<Explica concepto="multiplicaciones-sucesivas">
+
+Para pasar a binario un número con decimales se trata cada parte por su lado. La entera, dividiendo entre 2, como siempre. La de detrás de la coma, **multiplicando por 2**: la parte entera de cada resultado es la siguiente cifra, y se sigue con lo que queda detrás de la coma. Las cifras se leen **en el orden en que salen**.
+
+**Ejemplo.** 0,6875:
+
+| Multiplicación | Resultado | Cifra |
+|---|---|---|
+| 0,6875 × 2 | 1,375 | **1** |
+| 0,375 × 2 | 0,75 | **0** |
+| 0,75 × 2 | 1,5 | **1** |
+| 0,5 × 2 | 1,0 | **1** |
+
+0,6875 = **0,1011₂**. Se para al llegar a 0.
+
+</Explica>
+
+<Explica concepto="decimales-que-no-acaban">
+
+A veces no se llega nunca a 0. Con 0,1 salen 0,2; 0,4; 0,8; 1,6; 1,2; 0,4… y vuelta a empezar:
+
+0,1 = 0,0 0011 0011 0011…₂
+
+Solo tienen una escritura exacta en binario las fracciones cuyo denominador es una **potencia de 2**, una vez simplificadas: 3/8, sí; 1/10, no. En decimal pasa lo mismo con 1/3 = 0,333…, que tampoco acaba.
+
+Con un número limitado de bits, 0,1 se guarda **aproximado**. No es un fallo del computador, sino de la base.
+
+</Explica>
+
+<Explica concepto="truncar-y-redondear">
+
+Cuando sobran cifras hay dos salidas:
+
+- **Truncar**: cortar y ya está. El error es menor que el peso de la última cifra.
+- **Redondear**: quedarse con el valor más próximo. El error es, como mucho, la mitad.
+
+**Ejemplo.** 0,7 = 0,101100…₂ con tres cifras detrás de la coma. Truncado, 0,101₂ = 0,625: se equivoca en 0,075. Redondeado, 0,110₂ = 0,75: se equivoca en 0,05.
+
+</Explica>
+
+## Coma fija
+
+<Explica concepto="coma-fija">
+
+Lo más sencillo es **acordar dónde está la coma** y no moverla nunca. Por ejemplo, 8 bits con los 5 primeros para la parte entera y los 3 últimos para la fraccionaria. La coma no se guarda: la sabe quien usa el número.
+
+23,375 se guarda como 1011 1011. Leído como un natural sería 187, y 187 / 8 = 23,375: un número en coma fija con m bits detrás de la coma es un **entero dividido entre 2ᵐ**. Por eso se suma con el mismo circuito que los enteros.
+
+</Explica>
+
+<Explica concepto="resolucion-y-rango">
+
+La **resolución** es la distancia entre dos números seguidos: el peso del último bit, **2⁻ᵐ**. El **rango**, sin signo y con e bits delante y m detrás, va de **0** a **2ᵉ − 2⁻ᵐ**.
+
+Con 5 y 3 bits, la resolución es 0,125 y el mayor número, 31,875. Mover la coma cambia lo uno por lo otro: más bits detrás dan más detalle y dejan menos sitio para números grandes.
+
+</Explica>
+
+<Explica concepto="coma-fija-con-signo">
+
+Con signo valen las mismas ideas del tema 4. En signo y magnitud, el primer bit es el signo. En complemento a 2, se escribe el entero que sale de multiplicar por 2ᵐ.
+
+**Ejemplo.** −2,75 en complemento a 2, con 5 bits delante de la coma y 3 detrás: −2,75 × 8 = −22, que con 8 bits es 1110 1010. Con la coma, 11101,010.
+
+</Explica>
+
+## Coma flotante
+
+En un mismo programa puede hacer falta la distancia a una estrella y el grosor de un pelo. Con la coma quieta, o no cabe una o se pierde la otra.
+
+<Explica concepto="notacion-cientifica">
+
+La **notación científica** guarda aparte las cifras y el sitio de la coma: 5 300 000 = 5,3 × 10⁶ y 0,00053 = 5,3 × 10⁻⁴. En binario es igual, con potencias de 2: mover la coma un puesto a la izquierda suma 1 al exponente, y a la derecha, lo resta.
+
+10111,011₂ = **1,0111011₂ × 2⁴**
+
+Está **normalizado** cuando delante de la coma hay una sola cifra que no es 0. En binario, esa cifra solo puede ser un **1**.
+
+</Explica>
+
+<Explica concepto="coma-flotante">
+
+En **coma flotante** se guardan tres cosas, en este orden:
+
+- **S**, el **signo**: 0, positivo; 1, negativo.
+- **E**, el **exponente**, en exceso.
+- **M**, la **mantisa**: las cifras que van detrás de la coma.
+
+El número vale **± 1,M × 2ᴱ⁻ᵉˣᶜᵉˢᵒ**.
+
+El exponente va en exceso para que los números queden ordenados. Con k bits de exponente, el exceso suele ser 2ᵏ⁻¹ − 1.
+
+</Explica>
+
+<Explica concepto="bit-implicito">
+
+Como el número está normalizado, delante de la coma hay siempre un 1. Si siempre es el mismo, **no hace falta guardarlo**: se ahorra un bit y se vuelve a poner al leer. Es el **bit implícito**. Con 4 bits de mantisa se tienen, en realidad, 5 cifras.
+
+El olvido más típico al leer un número en coma flotante es justo ese 1.
+
+</Explica>
+
+<Explica concepto="escribir-en-coma-flotante">
+
+Los pasos, con un formato pequeño de **1 bit de signo, 4 de exponente (exceso 7) y 7 de mantisa**:
+
+1. Se pasa el número, sin el signo, a binario.
+2. Se normaliza: 1,… × 2ᵉ.
+3. Se suma el exceso al exponente y se escribe con sus bits.
+4. Se copian las cifras de detrás de la coma. Si faltan, se completa con ceros **por la derecha**; si sobran, se trunca o se redondea.
+
+**Ejemplo.** −23,375. En binario es 10111,011 = 1,0111011 × 2⁴. El signo es 1. El exponente, 4 + 7 = 11 = 1011. La mantisa, 0111011.
+
+| S | E | M |
+|---|---|---|
+| 1 | 1011 | 0111011 |
+
+</Explica>
+
+<Explica concepto="leer-coma-flotante">
+
+Se hace el camino contrario. Con el mismo formato, **0 0101 1100000**:
+
+- Signo: positivo.
+- Exponente: 0101 es 5, y 5 − 7 = −2.
+- Mantisa, con su 1 delante: 1,11₂ = 1,75.
+
+1,75 × 2⁻² = **0,4375**.
+
+</Explica>
+
+<Explica concepto="precision-y-rango-flotantes">
+
+Cada campo tiene su papel. Los bits del **exponente** dan el **rango**: lo grandes y lo pequeños que pueden ser los números. Los de la **mantisa** dan la **precisión**: cuántas cifras se conservan.
+
+Los números no están repartidos por igual: cerca del 0 van muy juntos y, al crecer, cada vez más separados. La distancia entre dos seguidos se duplica al subir 1 el exponente. Con 7 bits de mantisa, entre 1 y 2 van de 2⁻⁷ en 2⁻⁷; entre 1024 y 2048 irían de 8 en 8.
+
+
+</Explica>
+
+<Explica concepto="ieee-754">
+
+Casi todos los computadores usan el mismo acuerdo, la norma **IEEE 754**:
+
+| Formato | Signo | Exponente | Mantisa | Exceso | Cifras decimales |
+|---|---|---|---|---|---|
+| Simple (32 bits) | 1 | 8 | 23 | 127 | unas 7 |
+| Doble (64 bits) | 1 | 11 | 52 | 1023 | unas 16 |
+
+El 0 no se puede normalizar, porque no tiene ningún 1. Por eso el exponente **todo ceros** y el **todo unos** se reservan: exponente y mantisa a cero son el **0**; exponente todo unos y mantisa a cero, **infinito**; exponente todo unos y otra mantisa, **NaN** ("no es un número"), que es lo que sale de 0/0.
+
+</Explica>
+
+<Explica concepto="errores-de-la-coma-flotante">
+
+La coma flotante es muy buena, pero no es exacta. Tres consecuencias prácticas:
+
+- En casi cualquier lenguaje, `0.1 + 0.2` da `0.30000000000000004`. Ninguno de los tres se guarda exacto.
+- **No se comparan con "igual"**: se mira si la diferencia es muy pequeña.
+- Para sumar, primero hay que **igualar los exponentes**, moviendo la coma del pequeño. Si es muchísimo más pequeño, todas sus cifras se salen y la suma no cambia.
+
+Por eso el dinero se guarda en céntimos, con enteros, o en coma fija.
+
+</Explica>
+
+## Para practicar
+
+En los [ejercicios del tema 5](../../ejercicios/tema-5/) cada formato se dice en el enunciado: cuántos bits tiene cada campo y qué exceso usa el exponente. Es lo primero que hay que leer.

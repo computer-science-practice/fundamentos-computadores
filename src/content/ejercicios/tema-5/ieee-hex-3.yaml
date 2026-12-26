@@ -1,0 +1,19 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ieee-754
+- escribir-en-coma-flotante
+enunciado:
+  es: Escribe 100 en IEEE 754 de precisión simple (1, 8 y 23 bits, exceso 127), en hexadecimal.
+  en: Write 100 in single-precision IEEE 754 (1, 8 and 23 bits, excess 127), in hexadecimal.
+base: 16
+solucion: 42C80000
+cifras: 8
+pistas:
+- es: Normaliza y suma 127 al exponente.
+  en: Normalise and add 127 to the exponent.
+- es: Junta los 32 bits y agrúpalos de cuatro en cuatro.
+  en: Put the 32 bits together and group them in fours.
+explicacion:
+  es: '1,1001₂ × 2⁶: 0 10000101 1001000… = 42C80000. Ver [[ieee-754]].'
+  en: '1.1001₂ × 2⁶: 0 10000101 1001000… = 42C80000. See [[ieee-754]].'

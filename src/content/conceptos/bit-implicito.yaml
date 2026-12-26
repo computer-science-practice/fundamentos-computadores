@@ -1,0 +1,13 @@
+nombre: { es: "Bit implícito", en: "Implicit bit" }
+tipo: regla
+definicion:
+  es: "El 1 que va delante de la coma en un número normalizado no se guarda, porque siempre está. Se añade al leer."
+  en: "The 1 before the point in a normalised number is not stored, because it is always there. It is added when reading."
+ejemplo:
+  es: "Una mantisa 1100 quiere decir 1,1100₂."
+  en: "A mantissa 1100 means 1.1100₂."
+alias: { es: ["bit oculto"], en: ["hidden bit"] }
+relacionados: [coma-flotante, notacion-cientifica]
+errores:
+  - es: "Leer la mantisa como 0,M."
+    en: "Reading the mantissa as 0.M."

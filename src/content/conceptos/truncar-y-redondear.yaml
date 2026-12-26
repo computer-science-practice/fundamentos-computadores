@@ -1,0 +1,9 @@
+nombre: { es: "Truncar y redondear", en: "Truncating and rounding" }
+tipo: metodo
+definicion:
+  es: "Truncar es cortar las cifras que sobran; redondear, quedarse con el valor más próximo."
+  en: "Truncating means cutting off the extra digits; rounding, keeping the closest value."
+ejemplo:
+  es: "0,7 con tres bits detrás de la coma: truncado, 0,101₂ = 0,625; redondeado, 0,110₂ = 0,75."
+  en: "0.7 with three bits after the point: truncated, 0.101₂ = 0.625; rounded, 0.110₂ = 0.75."
+relacionados: [decimales-que-no-acaban]

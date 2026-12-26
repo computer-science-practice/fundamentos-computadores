@@ -1,0 +1,9 @@
+nombre: { es: "Pesos detrás de la coma", en: "Weights after the point" }
+tipo: definicion
+definicion:
+  es: "En binario, los puestos de detrás de la coma pesan 2⁻¹, 2⁻², 2⁻³…: la mitad, un cuarto, un octavo."
+  en: "In binary, the places after the point weigh 2⁻¹, 2⁻², 2⁻³…: a half, a quarter, an eighth."
+ejemplo:
+  es: "0,011₂ = 0,25 + 0,125 = 0,375"
+  en: "0.011₂ = 0.25 + 0.125 = 0.375"
+relacionados: [peso-de-una-cifra, multiplicaciones-sucesivas]

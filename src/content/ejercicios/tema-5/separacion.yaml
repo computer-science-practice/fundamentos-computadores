@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- precision-y-rango-flotantes
+enunciado:
+  es: En coma flotante, ¿cómo están repartidos los números que se pueden representar?
+  en: In floating point, how are the representable numbers spread out?
+opciones:
+- texto:
+    es: Más separados cuanto más grandes
+    en: Further apart the larger they are
+  correcta: true
+  porque:
+    es: La separación se duplica con cada exponente.
+    en: The gap doubles with each exponent.
+- texto:
+    es: Sin ningún orden
+    en: In no order at all
+  porque:
+    es: Siguen una regla fija.
+    en: They follow a fixed rule.
+- texto:
+    es: Más separados cuanto más pequeños
+    en: Further apart the smaller they are
+  porque:
+    es: 'Es al revés: cerca del 0 están muy juntos.'
+    en: 'It is the other way round: near 0 they are very close.'
+- texto:
+    es: Todos a la misma distancia
+    en: All at the same distance
+  porque:
+    es: Eso pasa en coma fija.
+    en: That happens in fixed point.
+pistas:
+- es: El último bit de la mantisa se multiplica por 2ᵉ.
+  en: The last bit of the mantissa is multiplied by 2ᵉ.
+explicacion:
+  es: Ver [[precision-y-rango-flotantes]].
+  en: See [[precision-y-rango-flotantes]].

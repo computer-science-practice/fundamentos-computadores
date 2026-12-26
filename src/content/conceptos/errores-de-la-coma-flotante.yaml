@@ -1,0 +1,9 @@
+nombre: { es: "Errores de la coma flotante", en: "Floating-point errors" }
+tipo: regla
+definicion:
+  es: "Los resultados son aproximados: no se comparan con \"igual\", y sumar un número muy pequeño a uno muy grande puede no cambiar nada."
+  en: "Results are approximate: they are not compared with \"equal\", and adding a very small number to a very large one may change nothing."
+ejemplo:
+  es: "0.1 + 0.2 da 0.30000000000000004."
+  en: "0.1 + 0.2 gives 0.30000000000000004."
+relacionados: [decimales-que-no-acaban, precision-y-rango-flotantes]

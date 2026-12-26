@@ -35,7 +35,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 2. [Sistemas de numeración y cambios de base](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 3. [Números naturales en binario](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 4. [Números enteros](temario/tema-4/) · [resumen](resumen/tema-4/) · [ejercicios](ejercicios/tema-4/) · [examen](ejercicios/tema-4/examen/)
-5. Números con decimales: coma fija y coma flotante
+5. [Números con decimales: coma fija y coma flotante](temario/tema-5/) · [resumen](resumen/tema-5/) · [ejercicios](ejercicios/tema-5/) · [examen](ejercicios/tema-5/examen/)
 6. Texto, imagen, sonido y otros códigos
 
 ### Circuitos combinacionales

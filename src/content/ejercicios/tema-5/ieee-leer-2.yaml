@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- ieee-754
+- leer-coma-flotante
+enunciado:
+  es: ¿Qué número es BE800000₁₆ en IEEE 754 de precisión simple (1, 8 y 23 bits, exceso 127)?
+  en: Which number is BE800000₁₆ in single-precision IEEE 754 (1, 8 and 23 bits, excess 127)?
+base: 10
+solucion: '-0.25'
+pistas:
+- es: El exponente empieza en el segundo bit.
+  en: The exponent starts at the second bit.
+explicacion:
+  es: 'S = 1, E = 01111101 = 125, M = 0000000…: exponente −2, −0,25. Ver [[ieee-754]].'
+  en: 'S = 1, E = 01111101 = 125, M = 0000000…: exponent −2, −0.25. See [[ieee-754]].'

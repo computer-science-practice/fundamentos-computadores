@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: media
+conceptos:
+- truncar-y-redondear
+enunciado:
+  es: Redondea 1,10111₂ a dos cifras detrás de la coma.
+  en: Round 1.10111₂ to two digits after the point.
+base: 2
+solucion: '1.11'
+pistas:
+- es: Los vecinos son 1,10 y 1,11.
+  en: Its neighbours are 1.10 and 1.11.
+explicacion:
+  es: 'Lo que sobra, 0,00111₂, es más de la mitad del último peso (0,001₂): sube a 1,11₂. Ver [[truncar-y-redondear]].'
+  en: 'What is left over, 0.00111₂, is more than half of the last weight (0.001₂): it goes up to 1.11₂.
+    See [[truncar-y-redondear]].'

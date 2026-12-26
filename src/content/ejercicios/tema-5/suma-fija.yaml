@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-fija
+enunciado:
+  es: En coma fija con 4 bits detrás de la coma se suman 0011 1000 y 0001 0110. ¿Cuánto vale el resultado,
+    en decimal?
+  en: In fixed point with 4 bits after the point, 0011 1000 and 0001 0110 are added. What is the result
+    worth, in decimal?
+base: 10
+solucion: '4.875'
+pistas:
+- es: Suma como si fueran enteros y pon la coma al final.
+  en: Add as if they were integers and put the point at the end.
+explicacion:
+  es: 0100 1110 → 0100,1110₂ = 4,875 (3,5 + 1,375). Ver [[coma-fija]].
+  en: 0100 1110 → 0100.1110₂ = 4.875 (3.5 + 1.375). See [[coma-fija]].

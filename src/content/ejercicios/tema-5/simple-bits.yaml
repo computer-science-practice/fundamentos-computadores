@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- ieee-754
+enunciado:
+  es: ¿Cuántos bits de mantisa se guardan en un número IEEE 754 de precisión simple (32 bits)?
+  en: How many mantissa bits are stored in a single-precision IEEE 754 number (32 bits)?
+base: 10
+solucion: '23'
+pistas:
+- es: Quita a 32 el signo y los 8 del exponente.
+  en: Take the sign and the 8 exponent bits away from 32.
+explicacion:
+  es: 32 − 1 − 8 = 23. Ver [[ieee-754]].
+  en: 32 − 1 − 8 = 23. See [[ieee-754]].

@@ -1,0 +1,16 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- errores-de-la-coma-flotante
+- precision-y-rango-flotantes
+enunciado:
+  es: En un formato con 5 bits de mantisa se suma 64 + 1 y se trunca. ¿Qué queda?
+  en: In a format with 5 mantissa bits, 64 + 1 is added and truncated. What is left?
+base: 10
+solucion: '64'
+pistas:
+- es: ¿Cuánto vale el último bit de la mantisa cuando el exponente es 6?
+  en: What is the last bit of the mantissa worth when the exponent is 6?
+explicacion:
+  es: 'El último bit pesa 2⁻⁵ × 2⁶ = 2: el siguiente a 64 es 66, y el 1 se pierde. Ver [[errores-de-la-coma-flotante]].'
+  en: 'The last bit weighs 2⁻⁵ × 2⁶ = 2: the number after 64 is 66, and the 1 is lost. See [[errores-de-la-coma-flotante]].'

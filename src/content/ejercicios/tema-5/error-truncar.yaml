@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- truncar-y-redondear
+enunciado:
+  es: Se guarda 0,8 truncado a tres cifras binarias detrás de la coma. ¿Qué error se comete?
+  en: 0.8 is stored truncated to three binary digits after the point. What error is made?
+base: 10
+solucion: '0.05'
+pistas:
+- es: 0,8 = 0,110011…₂
+  en: 0.8 = 0.110011…₂
+explicacion:
+  es: Se guarda 0,110₂ = 0,75, y 0,8 − 0,75 = 0,05. Ver [[truncar-y-redondear]].
+  en: 0.110₂ = 0.75 is stored, and 0.8 − 0.75 = 0.05. See [[truncar-y-redondear]].

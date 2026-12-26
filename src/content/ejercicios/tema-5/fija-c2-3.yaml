@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-fija-con-signo
+enunciado:
+  es: Escribe −6,625 en coma fija y complemento a 2, con 5 bits delante de la coma y 3 detrás. No escribas
+    la coma.
+  en: Write −6.625 in two's complement fixed point, with 5 bits before the point and 3 after. Do not write
+    the point.
+base: 2
+solucion: 1100 1011
+cifras: 8
+pistas:
+- es: Multiplica por 2³ y escribe el entero.
+  en: Multiply by 2³ and write the integer.
+explicacion:
+  es: −6,625 × 8 = −53, que con 8 bits es 1100 1011. Ver [[coma-fija-con-signo]].
+  en: −6.625 × 8 = −53, which with 8 bits is 1100 1011. See [[coma-fija-con-signo]].

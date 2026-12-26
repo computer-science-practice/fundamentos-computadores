@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 0,40625 a binario.
+  en: Convert 0.40625 to binary.
+base: 2
+solucion: '0.01101'
+pistas:
+- es: La parte entera, como siempre. La otra, multiplicando por 2.
+  en: The integer part, as always. The other, multiplying by 2.
+explicacion:
+  es: 0,40625 = 0,25 + 0,125 + 0,03125 = 0,01101₂. Ver [[multiplicaciones-sucesivas]].
+  en: 0.40625 = 0.25 + 0.125 + 0.03125 = 0.01101₂. See [[multiplicaciones-sucesivas]].

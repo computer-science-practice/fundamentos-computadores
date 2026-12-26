@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- decimales-que-no-acaban
+- multiplicaciones-sucesivas
+- truncar-y-redondear
+enunciado:
+  es: Pasa 0,9 a binario, truncando a 4 cifras detrás de la coma.
+  en: Convert 0.9 to binary, truncating to 4 digits after the point.
+base: 2
+solucion: '0.1110'
+pistas:
+- es: Multiplica por 2 tantas veces como cifras se piden.
+  en: Multiply by 2 as many times as digits are asked for.
+explicacion:
+  es: '0,9 = 0,1110011…₂; se cortan a 4. No acaba nunca: ver [[decimales-que-no-acaban]].'
+  en: '0.9 = 0.1110011…₂; cut to 4. It never ends: see [[decimales-que-no-acaban]].'

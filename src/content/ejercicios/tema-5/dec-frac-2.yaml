@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 0,3125 a binario.
+  en: Convert 0.3125 to binary.
+base: 2
+solucion: '0.0101'
+pistas:
+- es: La parte entera, como siempre. La otra, multiplicando por 2.
+  en: The integer part, as always. The other, multiplying by 2.
+explicacion:
+  es: 0,3125 = 0,25 + 0,0625 = 0,0101₂. Ver [[multiplicaciones-sucesivas]].
+  en: 0.3125 = 0.25 + 0.0625 = 0.0101₂. See [[multiplicaciones-sucesivas]].

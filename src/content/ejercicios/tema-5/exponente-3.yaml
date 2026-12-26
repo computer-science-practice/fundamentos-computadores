@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Al normalizar 10000₂ como 1,… × 2ᵉ, ¿cuál es el exponente?
+  en: When normalising 10000₂ as 1.… × 2ᵉ, what is the exponent?
+base: 10
+solucion: '4'
+pistas:
+- es: Cuenta cuántos puestos se mueve la coma y hacia dónde.
+  en: Count how many places the point moves and in which direction.
+explicacion:
+  es: 10000₂ = 1₂ × 2⁴. Ver [[notacion-cientifica]].
+  en: 10000₂ = 1₂ × 2⁴. See [[notacion-cientifica]].

@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- leer-coma-flotante
+- binario-y-hexadecimal
+enunciado:
+  es: En un formato con 1 bit de signo, 4 de exponente (exceso 7) y 7 de mantisa, con el 1 implícito,
+    un número se escribe en hexadecimal como F1E. ¿Cuál es?
+  en: In a format with 1 sign bit, 4 exponent bits (excess 7) and 7 mantissa bits, with the implicit 1,
+    a number is written in hexadecimal as F1E. Which one is it?
+base: 10
+solucion: '-158'
+pistas:
+- es: 'Pásalo a binario y separa los campos: no coinciden con las cifras hexadecimales.'
+  en: 'Convert it to binary and separate the fields: they do not match the hexadecimal digits.'
+explicacion:
+  es: 1 1110 0011110 = −1,001111₂ × 2⁷ = −158. Ver [[leer-coma-flotante]].
+  en: 1 1110 0011110 = −1.001111₂ × 2⁷ = −158. See [[leer-coma-flotante]].

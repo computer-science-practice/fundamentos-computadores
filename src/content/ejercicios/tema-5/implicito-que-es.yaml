@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bit-implicito
+enunciado:
+  es: ¿Por qué no se guarda el 1 que va delante de la coma?
+  en: Why is the 1 before the point not stored?
+opciones:
+- texto:
+    es: Porque en un número normalizado siempre está
+    en: Because in a normalised number it is always there
+  correcta: true
+  porque:
+    es: Se añade al leerlo y se ahorra un bit.
+    en: It is added when reading and one bit is saved.
+- texto:
+    es: Porque ya está en el exponente
+    en: Because it is already in the exponent
+  porque:
+    es: El exponente dice otra cosa.
+    en: The exponent says something else.
+- texto:
+    es: Porque no afecta al valor
+    en: Because it does not affect the value
+  porque:
+    es: 'Afecta, y mucho: hay que ponerlo al leer.'
+    en: 'It does, a lot: it has to be put back when reading.'
+- texto:
+    es: Porque solo se guarda si el número es negativo
+    en: Because it is only stored if the number is negative
+  porque:
+    es: El signo tiene su propio bit.
+    en: The sign has its own bit.
+pistas:
+- es: ¿Qué otra cifra podría haber ahí?
+  en: What other digit could be there?
+explicacion:
+  es: Es el [[bit-implicito]].
+  en: It is the [[bit-implicito]].

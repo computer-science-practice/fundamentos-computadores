@@ -1,0 +1,9 @@
+nombre: { es: "Coma fija con signo", en: "Signed fixed point" }
+tipo: metodo
+definicion:
+  es: "Se multiplica por 2ᵐ y el entero que sale se escribe en complemento a 2 (o en signo y magnitud)."
+  en: "Multiply by 2ᵐ and write the resulting integer in two's complement (or in sign and magnitude)."
+ejemplo:
+  es: "−2,75 con 5 y 3 bits: −22 → 11101 010"
+  en: "−2.75 with 5 and 3 bits: −22 → 11101 010"
+relacionados: [coma-fija, complemento-a-2]

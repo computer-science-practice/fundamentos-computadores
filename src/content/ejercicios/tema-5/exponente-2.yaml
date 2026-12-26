@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Al normalizar 0,00101₂ como 1,… × 2ᵉ, ¿cuál es el exponente?
+  en: When normalising 0.00101₂ as 1.… × 2ᵉ, what is the exponent?
+base: 10
+solucion: '-3'
+pistas:
+- es: Cuenta cuántos puestos se mueve la coma y hacia dónde.
+  en: Count how many places the point moves and in which direction.
+explicacion:
+  es: 0,00101₂ = 1,01₂ × 2⁻³. Ver [[notacion-cientifica]].
+  en: 0.00101₂ = 1.01₂ × 2⁻³. See [[notacion-cientifica]].

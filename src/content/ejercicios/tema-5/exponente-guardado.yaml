@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- escribir-en-coma-flotante
+enunciado:
+  es: El exponente de un número normalizado es 3 y el formato usa exceso 15 y 5 bits de exponente. ¿Qué
+    se guarda en ese campo?
+  en: The exponent of a normalised number is 3 and the format uses excess 15 and 5 exponent bits. What
+    is stored in that field?
+base: 2
+solucion: '10010'
+cifras: 5
+pistas:
+- es: Suma el exceso.
+  en: Add the excess.
+explicacion:
+  es: 3 + 15 = 18 = 10010₂. Ver [[escribir-en-coma-flotante]].
+  en: 3 + 15 = 18 = 10010₂. See [[escribir-en-coma-flotante]].

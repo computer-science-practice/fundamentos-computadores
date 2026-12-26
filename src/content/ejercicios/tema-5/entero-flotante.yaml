@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precision-y-rango-flotantes
+- ieee-754
+enunciado:
+  es: En IEEE 754 simple (23 bits de mantisa), ¿cuál es el primer entero positivo que no se puede guardar
+    exacto?
+  en: In single-precision IEEE 754 (23 mantissa bits), which is the first positive integer that cannot
+    be stored exactly?
+opciones:
+- texto:
+    es: 2²³ + 1
+    en: 2²³ + 1
+  porque:
+    es: 'Tiene 24 cifras: cabe gracias al 1 implícito.'
+    en: 'It has 24 digits: it fits thanks to the implicit 1.'
+- texto:
+    es: 2²⁴ + 1
+    en: 2²⁴ + 1
+  correcta: true
+  porque:
+    es: Necesita 25 cifras seguidas, y con el 1 implícito hay 24.
+    en: It needs 25 digits in a row, and with the implicit 1 there are 24.
+- texto:
+    es: 2³²
+    en: 2³²
+  porque:
+    es: 'Es una potencia de 2: mantisa a cero.'
+    en: 'It is a power of 2: zero mantissa.'
+- texto:
+    es: 2¹²⁷ + 1
+    en: 2¹²⁷ + 1
+  porque:
+    es: No se puede, pero hay otros mucho menores.
+    en: It cannot be stored, but there are many smaller ones.
+pistas:
+- es: Cuenta cuántas cifras binarias caben, con el 1 implícito.
+  en: Count how many binary digits fit, with the implicit 1.
+explicacion:
+  es: Hasta 2²⁴ caben todos los enteros. Ver [[precision-y-rango-flotantes]].
+  en: Up to 2²⁴ all integers fit. See [[precision-y-rango-flotantes]].

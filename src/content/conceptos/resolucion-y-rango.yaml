@@ -1,0 +1,10 @@
+nombre: { es: "Resolución y rango en coma fija", en: "Resolution and range in fixed point" }
+tipo: definicion
+definicion:
+  es: "La resolución es la distancia entre dos números seguidos, 2⁻ᵐ. Sin signo, el rango va de 0 a 2ᵉ − 2⁻ᵐ."
+  en: "The resolution is the distance between two consecutive numbers, 2⁻ᵐ. Unsigned, the range goes from 0 to 2ᵉ − 2⁻ᵐ."
+ejemplo:
+  es: "Con 5 y 3 bits: 0,125 y 31,875."
+  en: "With 5 and 3 bits: 0.125 and 31.875."
+alias: { es: ["resolución", "precisión"], en: ["resolution", "step"] }
+relacionados: [coma-fija, rango-de-los-naturales]

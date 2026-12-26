@@ -1,0 +1,27 @@
+tipo: tabla
+dificultad: media
+conceptos:
+- escribir-en-coma-flotante
+- coma-flotante
+enunciado:
+  es: Escribe −18 en un formato de coma flotante con 1 bit de signo, 4 de exponente (exceso 7) y 7 de
+    mantisa, con el 1 implícito.
+  en: Write −18 in a floating-point format with 1 sign bit, 4 exponent bits (excess 7) and 7 mantissa
+    bits, with the implicit 1.
+columnas:
+- S
+- E
+- M
+filas:
+- - ?1
+  - ?1011
+  - ?0010000
+casillas: bin
+pistas:
+- es: Pásalo a binario y normaliza.
+  en: Convert it to binary and normalise.
+- es: La mantisa se completa con ceros por la derecha.
+  en: The mantissa is filled in with zeros on the right.
+explicacion:
+  es: '10010₂ = 1,001₂ × 2⁴. Exponente: 4 + 7 = 11. Ver [[escribir-en-coma-flotante]].'
+  en: '10010₂ = 1.001₂ × 2⁴. Exponent: 4 + 7 = 11. See [[escribir-en-coma-flotante]].'

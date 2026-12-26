@@ -1,0 +1,12 @@
+nombre: { es: "Multiplicaciones sucesivas", en: "Repeated multiplication" }
+tipo: metodo
+definicion:
+  es: "Para pasar a binario la parte fraccionaria se multiplica por 2 y se apunta la parte entera, una y otra vez, hasta llegar a 0."
+  en: "To convert the fractional part to binary, multiply by 2 and write down the integer part, again and again, until you reach 0."
+ejemplo:
+  es: "0,6875 → 1, 0, 1, 1 → 0,1011₂"
+  en: "0.6875 → 1, 0, 1, 1 → 0.1011₂"
+relacionados: [divisiones-sucesivas, pesos-fraccionarios]
+errores:
+  - es: "Leer las cifras al revés, como en las divisiones."
+    en: "Reading the digits backwards, as in the divisions."

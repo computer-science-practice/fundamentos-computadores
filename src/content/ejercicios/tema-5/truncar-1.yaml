@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- truncar-y-redondear
+enunciado:
+  es: Trunca 0,10111₂ a tres cifras detrás de la coma.
+  en: Truncate 0.10111₂ to three digits after the point.
+base: 2
+solucion: '0.101'
+pistas:
+- es: Corta, sin mirar lo que hay detrás.
+  en: Cut, without looking at what comes next.
+explicacion:
+  es: Quedan 0,101₂; al [[truncar-y-redondear|redondear]] saldría 0,110₂.
+  en: 0.101₂ is left; [[truncar-y-redondear|rounding]] would give 0.110₂.

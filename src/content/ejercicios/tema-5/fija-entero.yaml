@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- coma-fija
+enunciado:
+  es: Un número en coma fija de 8 bits, con 4 detrás de la coma, se guarda como 0010 0100. ¿Cuánto vale?
+  en: An 8-bit fixed-point number, with 4 bits after the point, is stored as 0010 0100. What is it worth?
+base: 10
+solucion: '2.25'
+pistas:
+- es: Pon la coma en su sitio, o léelo como entero y divide entre 2⁴.
+  en: Put the point in its place, or read it as an integer and divide by 2⁴.
+explicacion:
+  es: 0010,0100₂ = 2,25, igual que 36 / 16. Ver [[coma-fija]].
+  en: 0010.0100₂ = 2.25, the same as 36 / 16. See [[coma-fija]].

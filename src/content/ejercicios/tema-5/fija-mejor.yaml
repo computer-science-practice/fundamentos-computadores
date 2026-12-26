@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- resolucion-y-rango
+enunciado:
+  es: Una sonda mide de 0 a 50 grados y hay que distinguir cuartos de grado. ¿Qué formato de coma fija
+    sin signo, de 8 bits, sirve?
+  en: A probe measures from 0 to 50 degrees and quarters of a degree have to be told apart. Which 8-bit
+    unsigned fixed-point format works?
+opciones:
+- texto:
+    es: 7 bits delante y 1 detrás
+    en: 7 bits before and 1 after
+  porque:
+    es: Va de 0,5 en 0,5.
+    en: It goes in steps of 0.5.
+- texto:
+    es: 5 bits delante y 3 detrás
+    en: 5 bits before and 3 after
+  porque:
+    es: Solo llega a 31,875.
+    en: It only reaches 31.875.
+- texto:
+    es: 8 bits delante
+    en: 8 bits before
+  porque:
+    es: No distingue los cuartos.
+    en: It does not tell quarters apart.
+- texto:
+    es: 6 bits delante y 2 detrás
+    en: 6 bits before and 2 after
+  correcta: true
+  porque:
+    es: Llega a 63,75 de 0,25 en 0,25.
+    en: It reaches 63.75 in steps of 0.25.
+pistas:
+- es: Mira primero cuántos bits pide el 50.
+  en: First see how many bits 50 needs.
+explicacion:
+  es: 50 pide 6 bits, y 0,25 = 2⁻², 2 bits. Ver [[resolucion-y-rango]].
+  en: 50 needs 6 bits, and 0.25 = 2⁻², 2 bits. See [[resolucion-y-rango]].

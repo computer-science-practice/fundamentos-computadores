@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- pesos-fraccionarios
+enunciado:
+  es: Pasa 11,01₂ a decimal.
+  en: Convert 11.01₂ to decimal.
+base: 10
+solucion: '3.25'
+pistas:
+- es: Detrás de la coma los pesos son 0,5, 0,25, 0,125…
+  en: After the point the weights are 0.5, 0.25, 0.125…
+explicacion:
+  es: 2 + 1 + 0,25 = 3,25. Ver [[pesos-fraccionarios]].
+  en: 2 + 1 + 0.25 = 3.25. See [[pesos-fraccionarios]].

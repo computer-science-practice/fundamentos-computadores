@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- errores-de-la-coma-flotante
+- escribir-en-coma-flotante
+enunciado:
+  es: Suma 1,01 × 2⁴ y 1,1 × 2⁰ (mantisas en binario) y escribe el resultado en un formato con 1 bit de
+    signo, 4 de exponente (exceso 7) y 5 de mantisa, con el 1 implícito.
+  en: Add 1.01 × 2⁴ and 1.1 × 2⁰ (mantissas in binary) and write the result in a format with 1 sign bit,
+    4 exponent bits (excess 7) and 5 mantissa bits, with the implicit 1.
+columnas:
+- S
+- E
+- M
+filas:
+- - ?0
+  - ?1011
+  - ?01011
+casillas: bin
+pistas:
+- es: 'Iguala los exponentes: mueve la coma del más pequeño.'
+  en: 'Make the exponents equal: move the point of the smaller one.'
+explicacion:
+  es: 'Con el mismo exponente, 1,01 + 0,00011 = 1,01011, por 2⁴: es 21,5. Ver [[errores-de-la-coma-flotante]].'
+  en: 'With the same exponent, 1.01 + 0.00011 = 1.01011, times 2⁴: it is 21.5. See [[errores-de-la-coma-flotante]].'

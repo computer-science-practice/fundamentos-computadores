@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- coma-fija
+enunciado:
+  es: Escribe 12,25 en coma fija sin signo, con 5 bits para la parte entera y 3 para la fraccionaria.
+    No escribas la coma.
+  en: Write 12.25 in unsigned fixed point, with 5 bits for the integer part and 3 for the fractional part.
+    Do not write the point.
+base: 2
+solucion: 01100 010
+cifras: 8
+pistas:
+- es: Completa la parte entera por la izquierda y la otra, por la derecha.
+  en: Fill in the integer part on the left and the other one on the right.
+explicacion:
+  es: '12,25 = 1100,01₂: con todos sus bits, 01100 y 010. Ver [[coma-fija]].'
+  en: '12.25 = 1100.01₂: with all its bits, 01100 and 010. See [[coma-fija]].'

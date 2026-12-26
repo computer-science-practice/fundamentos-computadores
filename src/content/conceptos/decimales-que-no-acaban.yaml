@@ -1,0 +1,9 @@
+nombre: { es: "Decimales que no acaban", en: "Fractions that never end" }
+tipo: regla
+definicion:
+  es: "Un número solo se escribe exacto en binario si, como fracción simplificada, su denominador es una potencia de 2."
+  en: "A number can only be written exactly in binary if, as a simplified fraction, its denominator is a power of 2."
+ejemplo:
+  es: "3/8 = 0,011₂; 1/10 = 0,000110011…₂"
+  en: "3/8 = 0.011₂; 1/10 = 0.000110011…₂"
+relacionados: [multiplicaciones-sucesivas, errores-de-la-coma-flotante]

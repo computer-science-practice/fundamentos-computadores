@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 6,125 a binario.
+  en: Convert 6.125 to binary.
+base: 2
+solucion: '110.001'
+pistas:
+- es: La parte entera, como siempre. La otra, multiplicando por 2.
+  en: The integer part, as always. The other, multiplying by 2.
+explicacion:
+  es: 6,125 = 4 + 2 + 0,125 = 110,001₂. Ver [[multiplicaciones-sucesivas]].
+  en: 6.125 = 4 + 2 + 0.125 = 110.001₂. See [[multiplicaciones-sucesivas]].

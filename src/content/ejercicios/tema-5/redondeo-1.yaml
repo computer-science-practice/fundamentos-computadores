@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- truncar-y-redondear
+enunciado:
+  es: Redondea 0,01101₂ a tres cifras detrás de la coma.
+  en: Round 0.01101₂ to three digits after the point.
+base: 2
+solucion: '0.011'
+pistas:
+- es: ¿Está más cerca de 0,011 o de 0,100?
+  en: Is it closer to 0.011 or to 0.100?
+explicacion:
+  es: 0,01101₂ = 0,40625, a 0,03125 de 0,011₂ y a 0,09375 de 0,100₂. Ver [[truncar-y-redondear]].
+  en: 0.01101₂ = 0.40625, which is 0.03125 from 0.011₂ and 0.09375 from 0.100₂. See [[truncar-y-redondear]].

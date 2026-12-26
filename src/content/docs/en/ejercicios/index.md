@@ -16,3 +16,4 @@ be written with or without spaces, and a negation as `a'` or as `!a`.
 2. [Number systems and base conversion](tema-2/) · [exam](tema-2/examen/)
 3. [Natural numbers in binary](tema-3/) · [exam](tema-3/examen/)
 4. [Integers](tema-4/) · [exam](tema-4/examen/)
+5. [Numbers with a fractional part: fixed and floating point](tema-5/) · [exam](tema-5/examen/)

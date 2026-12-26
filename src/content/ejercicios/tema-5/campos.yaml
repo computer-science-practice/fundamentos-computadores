@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coma-flotante
+enunciado:
+  es: En un número en coma flotante, ¿qué campo dice dónde va la coma?
+  en: In a floating-point number, which field says where the point goes?
+opciones:
+- texto:
+    es: 'Ninguno: está siempre en el mismo sitio'
+    en: 'None: it is always in the same place'
+  porque:
+    es: Eso es la coma fija.
+    en: That is fixed point.
+- texto:
+    es: El exponente
+    en: The exponent
+  correcta: true
+  porque:
+    es: Dice cuántos puestos se mueve.
+    en: It says how many places it moves.
+- texto:
+    es: La mantisa
+    en: The mantissa
+  porque:
+    es: Lleva las cifras.
+    en: It carries the digits.
+- texto:
+    es: El signo
+    en: The sign
+  porque:
+    es: Solo dice si es negativo.
+    en: It only says whether the number is negative.
+pistas:
+- es: '"Flotante" quiere decir que se mueve.'
+  en: '"Floating" means that it moves.'
+explicacion:
+  es: Ver [[coma-flotante]].
+  en: See [[coma-flotante]].

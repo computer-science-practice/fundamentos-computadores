@@ -1,0 +1,9 @@
+nombre: { es: "Escribir en coma flotante", en: "Writing in floating point" }
+tipo: metodo
+definicion:
+  es: "Pasar a binario, normalizar, sumar el exceso al exponente y copiar las cifras de detrás de la coma, con ceros por la derecha si faltan."
+  en: "Convert to binary, normalise, add the excess to the exponent and copy the digits after the point, with zeros on the right if needed."
+relacionados: [notacion-cientifica, representacion-en-exceso, leer-coma-flotante]
+errores:
+  - es: "Completar la mantisa con ceros por la izquierda."
+    en: "Filling in the mantissa with zeros on the left."

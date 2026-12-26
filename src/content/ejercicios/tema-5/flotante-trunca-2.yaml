@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- escribir-en-coma-flotante
+- decimales-que-no-acaban
+enunciado:
+  es: Escribe −9,7, truncando la mantisa, en un formato con 1 bit de signo, 4 de exponente (exceso 7)
+    y 6 de mantisa, con el 1 implícito. ¿Qué número queda guardado de verdad?
+  en: Write −9.7, truncating the mantissa, in a format with 1 sign bit, 4 exponent bits (excess 7) and
+    6 mantissa bits, with the implicit 1. Which number is really stored?
+columnas:
+- S
+- E
+- M
+- es: Valor guardado
+  en: Stored value
+filas:
+- - ?1
+  - ?1010
+  - ?001101
+  - ?−9,625
+casillas:
+- bin
+- bin
+- bin
+- dec
+pistas:
+- es: Saca en binario una cifra más de las que caben, contando desde el primer 1.
+  en: Get one more binary digit than fits, counting from the first 1.
+explicacion:
+  es: 9,7 = 1001,10110…₂, con exponente 3. Se guarda −9,625. Ver [[escribir-en-coma-flotante]].
+  en: 9.7 = 1001.10110…₂, with exponent 3. −9.625 is stored. See [[escribir-en-coma-flotante]].

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decimales-que-no-acaban
+enunciado:
+  es: ¿Cuál de estos números se puede escribir exacto en binario?
+  en: Which of these numbers can be written exactly in binary?
+opciones:
+- texto:
+    es: 0,625
+    en: '0.625'
+  correcta: true
+  porque:
+    es: 'Es 5/8, y 8 es potencia de 2: 0,101₂.'
+    en: 'It is 5/8, and 8 is a power of 2: 0.101₂.'
+- texto:
+    es: 0,3
+    en: '0.3'
+  porque:
+    es: Es 3/10.
+    en: It is 3/10.
+- texto:
+    es: 0,7
+    en: '0.7'
+  porque:
+    es: Es 7/10.
+    en: It is 7/10.
+- texto:
+    es: 0,1
+    en: '0.1'
+  porque:
+    es: Es 1/10.
+    en: It is 1/10.
+pistas:
+- es: Escríbelos como fracciones.
+  en: Write them as fractions.
+explicacion:
+  es: Solo si el denominador es [[decimales-que-no-acaban|potencia de 2]].
+  en: Only if the denominator is a [[decimales-que-no-acaban|power of 2]].

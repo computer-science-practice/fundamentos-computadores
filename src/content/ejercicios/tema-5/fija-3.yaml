@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- coma-fija
+enunciado:
+  es: Escribe 0,875 en coma fija sin signo, con 3 bits para la parte entera y 5 para la fraccionaria.
+    No escribas la coma.
+  en: Write 0.875 in unsigned fixed point, with 3 bits for the integer part and 5 for the fractional part.
+    Do not write the point.
+base: 2
+solucion: 000 11100
+cifras: 8
+pistas:
+- es: Completa la parte entera por la izquierda y la otra, por la derecha.
+  en: Fill in the integer part on the left and the other one on the right.
+explicacion:
+  es: '0,875 = 0,111₂: con todos sus bits, 000 y 11100. Ver [[coma-fija]].'
+  en: '0.875 = 0.111₂: with all its bits, 000 and 11100. See [[coma-fija]].'

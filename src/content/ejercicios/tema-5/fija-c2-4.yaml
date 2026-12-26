@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-fija-con-signo
+enunciado:
+  es: Escribe −10,75 en coma fija y complemento a 2, con 6 bits delante de la coma y 4 detrás. No escribas
+    la coma.
+  en: Write −10.75 in two's complement fixed point, with 6 bits before the point and 4 after. Do not write
+    the point.
+base: 2
+solucion: 11 0101 0100
+cifras: 10
+pistas:
+- es: Multiplica por 2⁴ y escribe el entero.
+  en: Multiply by 2⁴ and write the integer.
+explicacion:
+  es: −10,75 × 16 = −172, que con 10 bits es 11 0101 0100. Ver [[coma-fija-con-signo]].
+  en: −10.75 × 16 = −172, which with 10 bits is 11 0101 0100. See [[coma-fija-con-signo]].

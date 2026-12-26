@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: media
+conceptos:
+- leer-coma-flotante
+enunciado:
+  es: En un formato de coma flotante con 1 bit de signo, 4 de exponente (exceso 7) y 5 de mantisa, con
+    el 1 implícito, ¿qué número es 1 0110 11000?
+  en: In a floating-point format with 1 sign bit, 4 exponent bits (excess 7) and 5 mantissa bits, with
+    the implicit 1, which number is 1 0110 11000?
+base: 10
+solucion: '-0.875'
+pistas:
+- es: 'Primero el exponente: resta el exceso.'
+  en: 'First the exponent: subtract the excess.'
+explicacion:
+  es: −1,11000₂ × 2⁻¹ = −0,875. Ver [[leer-coma-flotante]].
+  en: −1.11000₂ × 2⁻¹ = −0.875. See [[leer-coma-flotante]].

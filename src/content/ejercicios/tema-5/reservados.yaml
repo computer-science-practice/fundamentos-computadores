@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ieee-754
+enunciado:
+  es: En IEEE 754, ¿qué representa un exponente todo ceros con la mantisa a cero?
+  en: In IEEE 754, what does an all-zeros exponent with a zero mantissa represent?
+opciones:
+- texto:
+    es: El 0
+    en: '0'
+  correcta: true
+  porque:
+    es: No se puede normalizar, así que tiene una combinación reservada.
+    en: It cannot be normalised, so it has a reserved combination.
+- texto:
+    es: NaN
+    en: NaN
+  porque:
+    es: Lleva el exponente todo unos y una mantisa distinta de cero.
+    en: It has the all-ones exponent and a non-zero mantissa.
+- texto:
+    es: El infinito
+    en: Infinity
+  porque:
+    es: Ese lleva el exponente todo unos.
+    en: That one has the all-ones exponent.
+- texto:
+    es: El 1
+    en: '1'
+  porque:
+    es: El 1 es 1,0 × 2⁰, con el exponente igual al exceso.
+    en: 1 is 1.0 × 2⁰, with the exponent equal to the excess.
+pistas:
+- es: ¿Qué número no tiene ningún 1 que poner delante de la coma?
+  en: Which number has no 1 to put before the point?
+explicacion:
+  es: Ver [[ieee-754]].
+  en: See [[ieee-754]].

@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-flotante
+enunciado:
+  es: Un formato tiene 6 bits de exponente y usa el exceso habitual. ¿Cuál es ese exceso?
+  en: A format has 6 exponent bits and uses the usual excess. What is that excess?
+base: 10
+solucion: '31'
+pistas:
+- es: 2ᵏ⁻¹ − 1.
+  en: 2ᵏ⁻¹ − 1.
+explicacion:
+  es: 2⁵ − 1 = 31. Ver [[coma-flotante]].
+  en: 2⁵ − 1 = 31. See [[coma-flotante]].

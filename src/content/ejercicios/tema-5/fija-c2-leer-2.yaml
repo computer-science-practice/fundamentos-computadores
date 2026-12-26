@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- coma-fija-con-signo
+enunciado:
+  es: En coma fija y complemento a 2, con 5 bits delante de la coma y 3 detrás, ¿qué número es 1111 0110?
+  en: In two's complement fixed point, with 5 bits before the point and 3 after, which number is 1111 0110?
+base: 10
+solucion: '-1.25'
+pistas:
+- es: Léelo como entero y divide.
+  en: Read it as an integer and divide.
+explicacion:
+  es: Como entero es −10, y −10 / 8 = −1,25. Ver [[coma-fija-con-signo]].
+  en: As an integer it is −10, and −10 / 8 = −1.25. See [[coma-fija-con-signo]].

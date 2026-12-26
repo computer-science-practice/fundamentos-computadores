@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- escribir-en-coma-flotante
+enunciado:
+  es: Un número normalizado es 1,101₂ × 2² y la mantisa tiene 6 bits. ¿Qué se guarda en ella?
+  en: A normalised number is 1.101₂ × 2² and the mantissa has 6 bits. What is stored in it?
+opciones:
+- texto:
+    es: '000101'
+    en: '000101'
+  porque:
+    es: Con ceros por la izquierda sería 1,000101.
+    en: With zeros on the left it would be 1.000101.
+- texto:
+    es: '110100'
+    en: '110100'
+  porque:
+    es: Ha incluido el 1 de delante.
+    en: The 1 in front has been included.
+- texto:
+    es: '001101'
+    en: '001101'
+  porque:
+    es: Ha incluido el 1 y ha puesto los ceros por la izquierda.
+    en: The 1 has been included and the zeros put on the left.
+- texto:
+    es: '101000'
+    en: '101000'
+  correcta: true
+  porque:
+    es: Las cifras de detrás de la coma, con ceros por la derecha.
+    en: The digits after the point, with zeros on the right.
+pistas:
+- es: ¿Por dónde se puede añadir un cero sin cambiar 1,101?
+  en: Where can you add a zero without changing 1.101?
+explicacion:
+  es: Ver [[escribir-en-coma-flotante]].
+  en: See [[escribir-en-coma-flotante]].

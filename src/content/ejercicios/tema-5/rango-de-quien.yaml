@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- precision-y-rango-flotantes
+enunciado:
+  es: Se quiere que un formato de coma flotante admita números mucho más grandes. ¿A qué campo hay que
+    darle más bits?
+  en: We want a floating-point format to allow much larger numbers. Which field needs more bits?
+opciones:
+- texto:
+    es: Al signo
+    en: The sign
+  porque:
+    es: Con un bit basta.
+    en: One bit is enough.
+- texto:
+    es: Al exponente
+    en: The exponent
+  correcta: true
+  porque:
+    es: Da el rango.
+    en: It gives the range.
+- texto:
+    es: A la mantisa
+    en: The mantissa
+  porque:
+    es: Da más cifras exactas, no números más grandes.
+    en: It gives more exact digits, not larger numbers.
+- texto:
+    es: 'A ninguno: basta con cambiar la coma de sitio'
+    en: 'None: moving the point is enough'
+  porque:
+    es: La coma la mueve el exponente.
+    en: The exponent is what moves the point.
+pistas:
+- es: ¿Quién mueve la coma más lejos?
+  en: Which one moves the point further?
+explicacion:
+  es: Ver [[precision-y-rango-flotantes]].
+  en: See [[precision-y-rango-flotantes]].

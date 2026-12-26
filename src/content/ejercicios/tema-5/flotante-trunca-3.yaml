@@ -1,0 +1,32 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- escribir-en-coma-flotante
+- decimales-que-no-acaban
+enunciado:
+  es: Escribe 33,4, truncando la mantisa, en un formato con 1 bit de signo, 5 de exponente (exceso 15)
+    y 7 de mantisa, con el 1 implícito. ¿Qué número queda guardado de verdad?
+  en: Write 33.4, truncating the mantissa, in a format with 1 sign bit, 5 exponent bits (excess 15) and
+    7 mantissa bits, with the implicit 1. Which number is really stored?
+columnas:
+- S
+- E
+- M
+- es: Valor guardado
+  en: Stored value
+filas:
+- - ?0
+  - ?10100
+  - ?0000101
+  - ?33,25
+casillas:
+- bin
+- bin
+- bin
+- dec
+pistas:
+- es: Saca en binario una cifra más de las que caben, contando desde el primer 1.
+  en: Get one more binary digit than fits, counting from the first 1.
+explicacion:
+  es: 33,4 = 100001,0110…₂, con exponente 5. Se guarda 33,25. Ver [[escribir-en-coma-flotante]].
+  en: 33.4 = 100001.0110…₂, with exponent 5. 33.25 is stored. See [[escribir-en-coma-flotante]].

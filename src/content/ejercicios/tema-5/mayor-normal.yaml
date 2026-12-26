@@ -1,0 +1,18 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- precision-y-rango-flotantes
+- coma-flotante
+enunciado:
+  es: Un formato tiene 1 bit de signo, 3 de exponente (exceso 3) y 4 de mantisa, con el 1 implícito y
+    sin combinaciones reservadas. ¿Cuál es el mayor número que se puede escribir?
+  en: A format has 1 sign bit, 3 exponent bits (excess 3) and 4 mantissa bits, with the implicit 1 and
+    no reserved combinations. What is the largest number that can be written?
+base: 10
+solucion: '31'
+pistas:
+- es: Todo unos, menos el signo.
+  en: All ones, except for the sign.
+explicacion:
+  es: 1,1111₂ × 2⁷⁻³ = 1,9375 × 16 = 31. Ver [[precision-y-rango-flotantes]].
+  en: 1.1111₂ × 2⁷⁻³ = 1.9375 × 16 = 31. See [[precision-y-rango-flotantes]].

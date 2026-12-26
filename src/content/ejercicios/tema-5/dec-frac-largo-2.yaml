@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 19,65625 a binario.
+  en: Convert 19.65625 to binary.
+base: 2
+solucion: '10011.10101'
+pistas:
+- es: Divide la parte entera y multiplica la otra.
+  en: Divide the integer part and multiply the other.
+explicacion:
+  es: 19 = 1 0011 y 0,65625 = 0,10101. Ver [[multiplicaciones-sucesivas]].
+  en: 19 = 1 0011 and 0.65625 = 0.10101. See [[multiplicaciones-sucesivas]].

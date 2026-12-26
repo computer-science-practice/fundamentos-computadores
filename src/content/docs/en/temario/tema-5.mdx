@@ -1,0 +1,196 @@
+---
+title: 'Topic 5. Numbers with a fractional part: fixed and floating point'
+description: 'How numbers with a fractional part are written in binary, what the difference is between fixed and floating point and why a computer almost never stores exactly 0.1.'
+sidebar:
+  label: '5. Numbers with a fractional part: fixed and floating point'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The good probe in the greenhouse does not say 23 degrees, but 23.375. Numbers with a fractional part bring two new problems. One is where to put the point, because in memory there are only zeros and ones. The other is that between any two numbers
+there are always infinitely many more, and with a few bits only a handful can be stored: almost always you will have to settle for one that is **close**.
+
+## After the point
+
+<Explica concepto="pesos-fraccionarios">
+
+The weights keep going down on the other side of the point. In decimal they are tenths, hundredths, thousandths. In binary, **halves, quarters, eighths**: 2⁻¹ = 0.5; 2⁻² = 0.25; 2⁻³ = 0.125; 2⁻⁴ = 0.0625.
+
+**Example.** 10111.011₂:
+
+| 16 | 8 | 4 | 2 | 1 | . | 0.5 | 0.25 | 0.125 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | 1 | 1 | 1 | . | 0 | 1 | 1 |
+
+16 + 4 + 2 + 1 + 0.25 + 0.125 = **23.375**.
+
+</Explica>
+
+<Explica concepto="multiplicaciones-sucesivas">
+
+To convert a number with a fractional part to binary, each part is dealt with separately. The integer part, dividing by 2, as always. The part after the point, **multiplying by 2**: the integer part of each result is the next digit, and you go on with what is left after the point. The digits are read **in the order in which they come out**.
+
+**Example.** 0.6875:
+
+| Multiplication | Result | Digit |
+|---|---|---|
+| 0.6875 × 2 | 1.375 | **1** |
+| 0.375 × 2 | 0.75 | **0** |
+| 0.75 × 2 | 1.5 | **1** |
+| 0.5 × 2 | 1.0 | **1** |
+
+0.6875 = **0.1011₂**. You stop when you reach 0.
+
+</Explica>
+
+<Explica concepto="decimales-que-no-acaban">
+
+Sometimes you never reach 0. With 0.1 you get 0.2; 0.4; 0.8; 1.6; 1.2; 0.4… and round again:
+
+0.1 = 0.0 0011 0011 0011…₂
+
+Only fractions whose denominator is a **power of 2**, once simplified, can be written exactly in binary: 3/8 can; 1/10 cannot. In decimal the same happens with 1/3 = 0.333…, which does not end either.
+
+With a limited number of bits, 0.1 is stored **approximately**. It is not the computer's fault, but the base's.
+
+</Explica>
+
+<Explica concepto="truncar-y-redondear">
+
+When there are too many digits there are two ways out:
+
+- **Truncating**: just cutting. The error is less than the weight of the last digit.
+- **Rounding**: keeping the closest value. The error is at most half of that.
+
+**Example.** 0.7 = 0.101100…₂ with three digits after the point. Truncated, 0.101₂ = 0.625: it is off by 0.075. Rounded, 0.110₂ = 0.75: it is off by 0.05.
+
+</Explica>
+
+## Fixed point
+
+<Explica concepto="coma-fija">
+
+The simplest thing is to **agree on where the point is** and never move it. For example, 8 bits with the first 5 for the integer part and the last 3 for the fractional part. The point is not stored: whoever uses the number knows it.
+
+23.375 is stored as 1011 1011. Read as a natural number it would be 187, and 187 / 8 = 23.375: a fixed-point number with m bits after the point is an **integer divided by 2ᵐ**. That is why it is added with the same circuit as integers.
+
+</Explica>
+
+<Explica concepto="resolucion-y-rango">
+
+The **resolution** is the distance between two consecutive numbers: the weight of the last bit, **2⁻ᵐ**. The **range**, unsigned and with e bits before and m after, goes from **0** to **2ᵉ − 2⁻ᵐ**.
+
+With 5 and 3 bits, the resolution is 0.125 and the largest number, 31.875. Moving the point trades one for the other: more bits after it give more detail and leave less room for large numbers.
+
+</Explica>
+
+<Explica concepto="coma-fija-con-signo">
+
+With a sign, the same ideas from topic 4 apply. In sign and magnitude, the first bit is the sign. In two's complement, you write the integer that results from multiplying by 2ᵐ.
+
+**Example.** −2.75 in two's complement, with 5 bits before the point and 3 after: −2.75 × 8 = −22, which with 8 bits is 1110 1010. With the point, 11101.010.
+
+</Explica>
+
+## Floating point
+
+A single program may need the distance to a star and the thickness of a hair. With the point standing still, either one does not fit or the other is lost.
+
+<Explica concepto="notacion-cientifica">
+
+**Scientific notation** keeps the digits and the place of the point separately: 5,300,000 = 5.3 × 10⁶ and 0.00053 = 5.3 × 10⁻⁴. In binary it is the same, with powers of 2: moving the point one place to the left adds 1 to the exponent, and to the right, subtracts it.
+
+10111.011₂ = **1.0111011₂ × 2⁴**
+
+It is **normalised** when there is a single digit before the point and it is not 0. In binary, that digit can only be a **1**.
+
+</Explica>
+
+<Explica concepto="coma-flotante">
+
+In **floating point** three things are stored, in this order:
+
+- **S**, the **sign**: 0, positive; 1, negative.
+- **E**, the **exponent**, in excess.
+- **M**, the **mantissa** (or fraction): the digits that go after the point.
+
+The number is worth **± 1.M × 2ᴱ⁻ᵉˣᶜᵉˢˢ**.
+
+The exponent is in excess so that the numbers end up in order. With k bits of exponent, the excess is usually 2ᵏ⁻¹ − 1.
+
+</Explica>
+
+<Explica concepto="bit-implicito">
+
+As the number is normalised, there is always a 1 before the point. If it is always the same, **there is no need to store it**: a bit is saved and it is put back when reading. It is the **implicit bit**. With 4 bits of mantissa you really have 5 digits.
+
+The most typical slip when reading a floating-point number is precisely that 1.
+
+</Explica>
+
+<Explica concepto="escribir-en-coma-flotante">
+
+The steps, with a small format of **1 sign bit, 4 exponent bits (excess 7) and 7 mantissa bits**:
+
+1. Convert the number, without its sign, to binary.
+2. Normalise: 1.… × 2ᵉ.
+3. Add the excess to the exponent and write it with its bits.
+4. Copy the digits after the point. If there are too few, fill in with zeros **on the right**; if there are too many, truncate or round.
+
+**Example.** −23.375. In binary it is 10111.011 = 1.0111011 × 2⁴. The sign is 1. The exponent, 4 + 7 = 11 = 1011. The mantissa, 0111011.
+
+| S | E | M |
+|---|---|---|
+| 1 | 1011 | 0111011 |
+
+</Explica>
+
+<Explica concepto="leer-coma-flotante">
+
+Go the opposite way. With the same format, **0 0101 1100000**:
+
+- Sign: positive.
+- Exponent: 0101 is 5, and 5 − 7 = −2.
+- Mantissa, with its 1 in front: 1.11₂ = 1.75.
+
+1.75 × 2⁻² = **0.4375**.
+
+</Explica>
+
+<Explica concepto="precision-y-rango-flotantes">
+
+Each field has its role. The **exponent** bits give the **range**: how large and how small the numbers can be. The **mantissa** bits give the **precision**: how many digits are kept.
+
+The numbers are not evenly spread: near 0 they are very close together and, as they grow, further and further apart. The distance between two consecutive ones doubles when the exponent goes up by 1. With 7 mantissa bits, between 1 and 2 they go in steps of 2⁻⁷; between 1024 and 2048 they would go in steps of 8.
+
+</Explica>
+
+<Explica concepto="ieee-754">
+
+Almost all computers use the same agreement, the **IEEE 754** standard:
+
+| Format | Sign | Exponent | Mantissa | Excess | Decimal digits |
+|---|---|---|---|---|---|
+| Single (32 bits) | 1 | 8 | 23 | 127 | about 7 |
+| Double (64 bits) | 1 | 11 | 52 | 1023 | about 16 |
+
+0 cannot be normalised, because it has no 1. That is why the **all-zeros** and **all-ones** exponents are reserved: exponent and mantissa at zero are **0**; exponent all ones and mantissa zero, **infinity**; exponent all ones and any other mantissa, **NaN** ("not a number"), which is what 0/0 gives.
+
+</Explica>
+
+<Explica concepto="errores-de-la-coma-flotante">
+
+Floating point is very good, but it is not exact. Three practical consequences:
+
+- In almost any language, `0.1 + 0.2` gives `0.30000000000000004`. None of the three is stored exactly.
+- **They are not compared with "equal"**: you check whether the difference is very small.
+- To add, you first have to **make the exponents equal**, moving the point of the small one. If it is very much smaller, all its digits fall off and the sum does not change.
+
+That is why money is stored in cents, with integers, or in fixed point.
+
+</Explica>
+
+## Practice
+
+In the [exercises for topic 5](../../ejercicios/tema-5/) each format is given in the question: how many bits each field has and which excess the exponent uses. It is the first thing to read.

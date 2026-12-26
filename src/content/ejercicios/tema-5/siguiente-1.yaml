@@ -1,0 +1,17 @@
+tipo: numero
+dificultad: alta
+conceptos:
+- precision-y-rango-flotantes
+enunciado:
+  es: En un formato con 1 bit de signo, 4 de exponente (exceso 7) y 5 de mantisa, con el 1 implícito,
+    ¿qué distancia hay entre 8 y el siguiente número que se puede representar?
+  en: In a format with 1 sign bit, 4 exponent bits (excess 7) and 5 mantissa bits, with the implicit 1,
+    what is the distance between 8 and the next representable number?
+base: 10
+solucion: '0.25'
+pistas:
+- es: El siguiente cambia solo el último bit de la mantisa.
+  en: The next one changes only the last bit of the mantissa.
+explicacion:
+  es: '8 = 1 × 2³, y el último bit de la mantisa vale 2⁻⁵: 2⁻⁵ × 2³ = 0,25. Ver [[precision-y-rango-flotantes]].'
+  en: '8 = 1 × 2³, and the last bit of the mantissa is worth 2⁻⁵: 2⁻⁵ × 2³ = 0.25. See [[precision-y-rango-flotantes]].'

@@ -1,0 +1,10 @@
+nombre: { es: "Normalizar en binario", en: "Normalising in binary" }
+tipo: metodo
+definicion:
+  es: "Escribir un número como 1,… × 2ᵉ: se mueve la coma hasta dejar un solo 1 delante y se cuenta en el exponente."
+  en: "Writing a number as 1.… × 2ᵉ: the point is moved until a single 1 is left in front, and the exponent keeps count."
+ejemplo:
+  es: "10111,011₂ = 1,0111011₂ × 2⁴"
+  en: "10111.011₂ = 1.0111011₂ × 2⁴"
+alias: { es: ["notación científica", "número normalizado"], en: ["scientific notation", "normalised number"] }
+relacionados: [coma-flotante, bit-implicito]

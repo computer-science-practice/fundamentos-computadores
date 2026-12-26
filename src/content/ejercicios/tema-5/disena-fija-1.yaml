@@ -1,0 +1,25 @@
+tipo: tabla
+dificultad: alta
+conceptos:
+- resolucion-y-rango
+- coma-fija
+enunciado:
+  es: Hay que guardar en coma fija sin signo medidas de 0 a 100, con una separación entre números seguidos
+    de 0,1 como mucho. ¿Cuántos bits hacen falta delante y detrás de la coma, como mínimo?
+  en: Measurements from 0 to 100 have to be stored in unsigned fixed point, with a gap between consecutive
+    numbers of at most 0.1. How many bits are needed before and after the point, at least?
+columnas:
+- es: Delante
+  en: Before
+- es: Detrás
+  en: After
+filas:
+- - ?7
+  - ?4
+casillas: dec
+pistas:
+- es: 2⁻ᵐ no puede pasar de la separación pedida.
+  en: 2⁻ᵐ cannot exceed the gap asked for.
+explicacion:
+  es: 100 pide 7 bits. 2⁻⁴ = 0,0625 ya basta, y 2⁻³ = 0,125 no. Ver [[resolucion-y-rango]].
+  en: 100 needs 7 bits. 2⁻⁴ = 0.0625 is enough, and 2⁻³ = 0.125 is not. See [[resolucion-y-rango]].

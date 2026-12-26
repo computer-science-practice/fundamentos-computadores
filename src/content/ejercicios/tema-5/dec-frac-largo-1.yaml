@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: media
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 10,8125 a binario.
+  en: Convert 10.8125 to binary.
+base: 2
+solucion: '1010.1101'
+pistas:
+- es: Divide la parte entera y multiplica la otra.
+  en: Divide the integer part and multiply the other.
+explicacion:
+  es: 10 = 1010 y 0,8125 = 0,1101. Ver [[multiplicaciones-sucesivas]].
+  en: 10 = 1010 and 0.8125 = 0.1101. See [[multiplicaciones-sucesivas]].

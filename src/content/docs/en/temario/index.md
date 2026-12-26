@@ -14,7 +14,7 @@ A full explanation of each topic in the subject.
 2. [Number systems and base conversion](tema-2/)
 3. [Natural numbers in binary](tema-3/)
 4. [Integers](tema-4/)
-5. Numbers with a fractional part: fixed and floating point
+5. [Numbers with a fractional part: fixed and floating point](tema-5/)
 6. Text, images, sound and other codes
 
 ## Combinational circuits

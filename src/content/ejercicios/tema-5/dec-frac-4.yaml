@@ -1,0 +1,15 @@
+tipo: numero
+dificultad: baja
+conceptos:
+- multiplicaciones-sucesivas
+enunciado:
+  es: Pasa 2,5 a binario.
+  en: Convert 2.5 to binary.
+base: 2
+solucion: '10.1'
+pistas:
+- es: La parte entera, como siempre. La otra, multiplicando por 2.
+  en: The integer part, as always. The other, multiplying by 2.
+explicacion:
+  es: 2,5 = 2 + 0,5 = 10,1₂. Ver [[multiplicaciones-sucesivas]].
+  en: 2.5 = 2 + 0.5 = 10.1₂. See [[multiplicaciones-sucesivas]].
